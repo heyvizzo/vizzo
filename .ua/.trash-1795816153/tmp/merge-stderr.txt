@@ -1,0 +1,40 @@
+Found 23 batch files (23 logical batches, 0 multi-part):
+  batch-1.json: 78 nodes, 220 edges
+  batch-2.json: 188 nodes, 530 edges
+  batch-3.json: 123 nodes, 413 edges
+  batch-4.json: 195 nodes, 599 edges
+  batch-5.json: 87 nodes, 314 edges
+  batch-6.json: 107 nodes, 260 edges
+  batch-7.json: 88 nodes, 335 edges
+  batch-8.json: 68 nodes, 167 edges
+  batch-9.json: 104 nodes, 267 edges
+  batch-10.json: 90 nodes, 237 edges
+  batch-11.json: 116 nodes, 378 edges
+  batch-12.json: 67 nodes, 179 edges
+  batch-13.json: 59 nodes, 139 edges
+  batch-14.json: 38 nodes, 84 edges
+  batch-15.json: 3 nodes, 49 edges
+  batch-16.json: 11 nodes, 123 edges
+  batch-17.json: 6 nodes, 0 edges
+  batch-18.json: 9 nodes, 7 edges
+  batch-19.json: 7 nodes, 0 edges
+  batch-20.json: 3 nodes, 0 edges
+  batch-21.json: 3 nodes, 4 edges
+  batch-22.json: 49 nodes, 52 edges
+  batch-23.json: 58 nodes, 89 edges
+
+Input: 1557 nodes, 4446 edges
+
+Fixed (1 corrections):
+     1 × tested_by edges dropped (orphan endpoint or test↔test / prod↔prod pair)
+
+Tested-by linker:
+     1 × tested_by edges produced (path-convention supplement, production → test)
+   110 × production nodes tagged "tested"
+
+Output: 1557 nodes, 4446 edges
+
+Imports edge recovery:
+  Recovered 0 `imports` edges from importMap (418 entries scanned)
+
+Written to /Users/j/Sites/vizzo/.ua/intermediate/assembled-graph.json (1527 KB)

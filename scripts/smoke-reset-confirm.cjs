@@ -46,13 +46,14 @@ const states = {
 const choices = ['commit', 'keep', 'keep', 'keep'].map((mode, i) => ({ threadId: threads[i].threadId, mode }));
 const evaluate = source => chat.webContents.executeJavaScript(source);
 const confirmText = () => evaluate('document.querySelector(".reset-confirm")?.innerText ?? null');
-const confirmReady = () => evaluate('!!document.querySelector(".reset-confirm .danger")');
+const confirmReady = () => evaluate('!!document.querySelector(".reset-confirm .danger:not(.force-delete)")');
+const buttons = () => evaluate('[...document.querySelectorAll(".reset-confirm-actions button")].map(b => b.textContent)');
 const listed = () => evaluate('document.querySelectorAll(".thread-item").length');
 // The reset button only shows once the conversation has something in it.
 const addNote = () => evaluate('(() => { const p = document.createElement("p"); p.className = "status note"; p.textContent = "earlier"; document.getElementById("messages").append(p); })()');
 const clickReset = () => evaluate('document.getElementById("reset").click()');
-async function until(fn, label) {
-  const deadline = Date.now() + 10000;
+async function until(fn, label, timeout = 10000) {
+  const deadline = Date.now() + timeout;
   while (Date.now() < deadline) {
     assert.deepEqual(errors, [], 'renderer must not throw');
     if (await fn()) return;
@@ -100,6 +101,7 @@ async function main() {
   await clickReset();
   await until(() => previews().length === 1, 'first preview requested');
   assert.match(await confirmText(), /Checking thread changes/);
+  assert.deepEqual(await buttons(), ['Cancel']);
   await evaluate('document.querySelector(".reset-confirm-actions button").click()');
   assert.equal(await confirmText(), null, 'Cancel closes it');
   assert.equal(await evaluate('document.activeElement.id'), 'reset', 'Cancel restores focus');
@@ -269,6 +271,40 @@ async function main() {
   await until(confirmReady, 'nothing-to-commit preview confirmed');
   assert.equal(await evaluate('!!document.querySelector(".reset-confirm-actions .keep-uncommitted")'), false, 'no keep-all button when nothing would commit');
   await evaluate('document.querySelector(".reset-confirm-actions button").click()');
+
+  // Force delete is explicit, scoped, and still available after the real preview deadline.
+  send({ type: 'thread', thread: { ...threads[3], pageUrl: 'https://other.invalid/' } });
+  await until(() => evaluate('document.querySelectorAll(".thread-group").length === 2'), 'two pages');
+  for (const [selector, ids, timeout] of [
+    ['.thread-del[data-thread-id=t1]', ['t1'], false],
+    ['.thread-bulk[data-page="data:text/html"]', ['t2', 't3'], false],
+    ['#threads-clear', ['t4'], true],
+  ]) {
+    const before = mutations().length, checks = previews().length;
+    await evaluate(`document.querySelector(${JSON.stringify(selector)}).click()`);
+    await until(() => previews().length === checks + 1, 'preview started');
+    const check = previews().at(-1);
+    assert.deepEqual(check.threadIds, ids);
+    assert.deepEqual(await buttons(), ['Cancel', 'Force delete']);
+    assert.equal(await evaluate('document.activeElement.textContent'), 'Cancel');
+    if (timeout) {
+      await until(async () => (await confirmText())?.includes('Checking thread changes timed out.'), 'preview timed out', 20000);
+      assert.deepEqual(await buttons(), ['Cancel', 'Force delete']);
+    }
+    assert.equal(mutations().length, before);
+    await evaluate('document.querySelector(".force-delete").click()');
+    await until(() => mutations().length === before + 1, 'forced deletion sent');
+    const deletion = mutations().at(-1);
+    assert.equal(deletion.type, selector.startsWith('.thread-del') ? 'thread.delete' : 'threads.delete');
+    assert.deepEqual((deletion.threads ?? [deletion]).map(({ threadId, mode }) => ({ threadId, mode })),
+      ids.map(threadId => ({ threadId, mode: 'force' })));
+    reply(check, states);
+    send({ type: 'thread.delete.done', requestId: deletion.requestId });
+    await until(() => evaluate('!document.getElementById("threads-clear").disabled'), 'deletion acknowledged');
+    assert.equal(await confirmText(), null, 'late preview cannot reopen the dialog');
+    assert.equal(mutations().length, before + 1);
+  }
+  assert.equal(await listed(), 0);
   assert.deepEqual(errors, []);
   console.log('Reset confirm smoke passed: batches count tied and working threads, refresh when work starts, preserve Keep choices and markers, and reset without a preceding cancellation.');
 }

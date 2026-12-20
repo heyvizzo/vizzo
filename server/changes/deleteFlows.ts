@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { resolve } from "node:path";
 import { isDeepStrictEqual } from "node:util";
+import type { ThreadDeleteMode } from "../../shared/threads.ts";
 import { readChangesPreferences } from "../../electron/settings.ts";
 import { beginTask } from "../activity.ts";
 import type { CommitScan } from "./changesService.ts";
@@ -21,7 +22,7 @@ export interface ThreadDeleteTarget {
   requests: readonly string[];
   summary?: string;
   messageContext?: readonly CommitContextMessage[];
-  mode: "commit" | "keep";
+  mode: ThreadDeleteMode;
   working?: boolean;
   interruptedExecutionId?: string;
 }
@@ -175,7 +176,7 @@ function uniqueTargets(targets: readonly ThreadDeleteTarget[]): ThreadDeleteTarg
     const previous = unique.get(target.threadId);
     if (previous) {
       if (previous.folder !== folder) throw new Error("A thread was selected with two different project folders");
-      if (target.mode === "keep") previous.mode = "keep";
+      if (target.mode === "force" || previous.mode === "commit") previous.mode = target.mode;
       previous.working ||= target.working;
     } else {
       unique.set(target.threadId, { ...target, folder });
@@ -228,6 +229,19 @@ export class ThreadDeletes {
         ...(target.working && { reason: STOPPED }),
       };
       if (!folder) return { target, preview };
+      if (target.mode === "force") {
+        // Use only the ledger's saved project. A Git review may still hold the repository queue.
+        const project = context?.project;
+        if (!project) return { target, preview };
+        reserve?.(project, target);
+        return {
+          target, project, preview: { ...preview, owned: undefined },
+          handoff: context.closed ? undefined : {
+            project, threadId: target.threadId, title: target.title, requests: [...target.requests], summary: target.summary,
+            messageContext: target.messageContext, reason: "Kept uncommitted",
+          },
+        };
+      }
       if (!discovered.has(folder)) discovered.set(folder, ledger.discover(folder));
       const found = await discovered.get(folder)!;
       const project = context?.project ?? found.project;

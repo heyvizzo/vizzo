@@ -5,6 +5,8 @@ describe("thread lifecycle messages", () => {
   it.each([
     { type: "thread.delete.preview", requestId: "one", threadIds: ["a", "b"] },
     { type: "thread.delete", threadId: "a", mode: "keep" },
+    { type: "thread.delete", threadId: "a", mode: "force" },
+    { type: "threads.delete", requestId: "forced", threads: [{ threadId: "a", mode: "force" }] },
     { type: "threads.delete", requestId: "many", threads: [{ threadId: "a", mode: "commit" }, { threadId: "b", mode: "keep" }] },
     { type: "conversation.reset", requestId: "all", threads: [{ threadId: "a", mode: "keep" }] },
     { type: "conversation.reset" },

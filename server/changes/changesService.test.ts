@@ -155,6 +155,42 @@ describe.each(["files", "reftable"] as const)("durable thread deletion on %s ref
   beforeEach(() => vi.stubEnv("FAKE_VENDORS", "1"));
   afterEach(() => vi.unstubAllEnvs());
 
+  it("force deletes while a preview is blocked, keeping edits and handing off tracked work without another Git scan", async () => {
+    const repo = await repository(format);
+    await repo.edit("A", base, onlyA);
+    const started = deferred(), release = deferred();
+    const review = repo.scanner.reviewProject.bind(repo.scanner);
+    const scan = vi.spyOn(repo.scanner, "reviewProject").mockImplementationOnce(async (project) => {
+      started.resolve();
+      await release.promise;
+      return review(project);
+    });
+    const targets = [deleteTarget(repo, "A"), deleteTarget(repo, "new", { working: true })];
+    const pending = repo.service.previewThreadDeletes(targets);
+    await started.promise;
+    const discover = vi.spyOn(repo.ledger, "discover");
+    const stop = vi.fn();
+    try {
+      await repo.service.deleteThreads(targets.map((target) => ({ ...target, mode: "force" })), {
+        stop, remove: async (ids) => {
+          expect(ids).toEqual(["A", "new"]);
+          expect(stop).toHaveBeenCalledWith("new");
+          expect(await repo.service.pendingThreadDeletes()).toEqual(["A"]);
+        },
+      });
+      expect(discover).not.toHaveBeenCalled();
+      expect(scan).toHaveBeenCalledOnce();
+      expect(await repo.service.pendingThreadDeletes()).toEqual([]);
+      expect(await repo.ledger.closedThreads(repo.project)).toMatchObject([{ threadId: "A", removalPending: false }]);
+    } finally {
+      release.resolve();
+      await pending;
+    }
+    expect(await repo.service.jobs()).toEqual([]);
+    expect(repo.git("rev-parse", "HEAD").trim()).toBe(repo.originalHead);
+    expect(readFileSync(join(repo.root, selectedPath), "utf8")).toBe(onlyA);
+  });
+
   it("commits complete owned work in the old repository, keeps chosen and incomplete work, and deletes no-work threads", async () => {
     const repo = await repository(format);
     const current = await repository(format);

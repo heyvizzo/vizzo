@@ -1,0 +1,2813 @@
+{
+  "scriptCompleted": true,
+  "entryPointCandidates": [
+    {
+      "id": "file:electron/main.ts",
+      "score": 5,
+      "name": "main.ts",
+      "summary": "Owns Electron startup, browser and sidebar views, IPC and permission boundaries, settings windows and the per-project server process."
+    },
+    {
+      "id": "file:server/index.ts",
+      "score": 5,
+      "name": "index.ts",
+      "summary": "Starts the local Node HTTP and WebSocket server, wiring API routes and per-connection voice session orchestration."
+    },
+    {
+      "id": "file:web/chat/main.ts",
+      "score": 4,
+      "name": "main.ts",
+      "summary": "Drives the chat sidebar's voice and text interactions, capturing and playing audio, dispatching feedback, and rendering streamed responses, settings and diagnostics."
+    },
+    {
+      "id": "file:web/settings/main.ts",
+      "score": 4,
+      "name": "main.ts",
+      "summary": "Bootstraps Electron Settings, connects its sections to preferences, permissions, cookies, secrets, and voice-server APIs, and presents their current status on the Dashboard."
+    },
+    {
+      "id": "file:web/changes/main.ts",
+      "score": 4,
+      "name": "main.ts",
+      "summary": "Drives the Changes window, refreshing review and job status, reconciling user selection, drafting messages and submitting commits."
+    }
+  ],
+  "fanInRanking": [
+    {
+      "id": "file:shared/protocol.ts",
+      "name": "protocol.ts",
+      "fanIn": 92
+    },
+    {
+      "id": "file:shared/config.ts",
+      "name": "config.ts",
+      "fanIn": 85
+    },
+    {
+      "id": "file:server/adapters/types.ts",
+      "name": "types.ts",
+      "fanIn": 38
+    },
+    {
+      "id": "file:shared/threads.ts",
+      "name": "threads.ts",
+      "fanIn": 34
+    },
+    {
+      "id": "file:shared/annotations.ts",
+      "name": "annotations.ts",
+      "fanIn": 31
+    },
+    {
+      "id": "file:server/adapters/harnesses.ts",
+      "name": "harnesses.ts",
+      "fanIn": 25
+    },
+    {
+      "id": "file:server/threads/store.ts",
+      "name": "store.ts",
+      "fanIn": 25
+    },
+    {
+      "id": "file:server/changes/writers.ts",
+      "name": "writers.ts",
+      "fanIn": 23
+    },
+    {
+      "id": "file:server/orchestrators/types.ts",
+      "name": "types.ts",
+      "fanIn": 23
+    },
+    {
+      "id": "file:server/conversation.ts",
+      "name": "conversation.ts",
+      "fanIn": 19
+    },
+    {
+      "id": "file:shared/changes.ts",
+      "name": "changes.ts",
+      "fanIn": 19
+    },
+    {
+      "id": "file:electron/settings.ts",
+      "name": "settings.ts",
+      "fanIn": 17
+    },
+    {
+      "id": "file:server/adapters/claude.ts",
+      "name": "claude.ts",
+      "fanIn": 17
+    },
+    {
+      "id": "file:server/project.ts",
+      "name": "project.ts",
+      "fanIn": 17
+    },
+    {
+      "id": "file:server/adapters/warmPool.ts",
+      "name": "warmPool.ts",
+      "fanIn": 16
+    },
+    {
+      "id": "file:web/cursor/pageBridge.ts",
+      "name": "pageBridge.ts",
+      "fanIn": 16
+    },
+    {
+      "id": "file:server/changes/ledgerWorkerClient.ts",
+      "name": "ledgerWorkerClient.ts",
+      "fanIn": 15
+    },
+    {
+      "id": "file:server/changes/commitTransaction.ts",
+      "name": "commitTransaction.ts",
+      "fanIn": 14
+    },
+    {
+      "id": "file:shared/pointing.ts",
+      "name": "pointing.ts",
+      "fanIn": 14
+    },
+    {
+      "id": "file:server/changes/changesService.ts",
+      "name": "changesService.ts",
+      "fanIn": 13
+    }
+  ],
+  "fanOutRanking": [
+    {
+      "id": "file:web/chat/main.ts",
+      "name": "main.ts",
+      "fanOut": 35
+    },
+    {
+      "id": "document:docs/ARCHITECTURE.md",
+      "name": "ARCHITECTURE.md",
+      "fanOut": 31
+    },
+    {
+      "id": "file:electron/main.ts",
+      "name": "main.ts",
+      "fanOut": 30
+    },
+    {
+      "id": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "name": "vizzo-codebase-2026-11-27.md",
+      "fanOut": 29
+    },
+    {
+      "id": "file:server/orchestrators/pipeline.ts",
+      "name": "pipeline.ts",
+      "fanOut": 25
+    },
+    {
+      "id": "file:server/session.ts",
+      "name": "session.ts",
+      "fanOut": 24
+    },
+    {
+      "id": "file:server/threads/runner.ts",
+      "name": "runner.ts",
+      "fanOut": 23
+    },
+    {
+      "id": "file:server/adapters/claude.ts",
+      "name": "claude.ts",
+      "fanOut": 22
+    },
+    {
+      "id": "document:docs/PLAN-source-control.md",
+      "name": "PLAN-source-control.md",
+      "fanOut": 21
+    },
+    {
+      "id": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "name": "trace-default-and-dmg-layout-2026-11-27.md",
+      "fanOut": 19
+    },
+    {
+      "id": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "name": "PLAN-agent-capabilities-and-debugging.md",
+      "fanOut": 19
+    },
+    {
+      "id": "file:server/changes/changesService.ts",
+      "name": "changesService.ts",
+      "fanOut": 18
+    },
+    {
+      "id": "file:server/changes/http.test.ts",
+      "name": "http.test.ts",
+      "fanOut": 17
+    },
+    {
+      "id": "file:electron/page-preload.ts",
+      "name": "page-preload.ts",
+      "fanOut": 16
+    },
+    {
+      "id": "file:web/cursor/threadOverlay.ts",
+      "name": "threadOverlay.ts",
+      "fanOut": 16
+    },
+    {
+      "id": "config:package.json",
+      "name": "package.json",
+      "fanOut": 15
+    },
+    {
+      "id": "document:docs/TASKS.md",
+      "name": "TASKS.md",
+      "fanOut": 15
+    },
+    {
+      "id": "file:electron/server-entry.ts",
+      "name": "server-entry.ts",
+      "fanOut": 15
+    },
+    {
+      "id": "file:server/changes/ledger.ts",
+      "name": "ledger.ts",
+      "fanOut": 14
+    },
+    {
+      "id": "file:server/orchestrators/jobs.ts",
+      "name": "jobs.ts",
+      "fanOut": 14
+    }
+  ],
+  "bfsTraversal": {
+    "startNode": "file:electron/main.ts",
+    "order": [
+      "file:electron/main.ts",
+      "file:electron/cookies.ts",
+      "file:electron/instructions.ts",
+      "file:electron/pageReload.ts",
+      "file:electron/permissions.ts",
+      "file:electron/rename.ts",
+      "file:electron/secrets.ts",
+      "file:electron/settings.ts",
+      "file:electron/shellPath.ts",
+      "file:electron/threadPanel.ts",
+      "file:electron/uninstall.ts",
+      "file:electron/webServer.ts",
+      "file:shared/changes.ts",
+      "file:shared/changesPreferences.ts",
+      "file:shared/hotkeys.ts",
+      "file:shared/instructions.ts",
+      "file:shared/sessionResume.ts",
+      "file:shared/theme.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/settings/attention.ts",
+      "file:web/cursor/commentOverlay.ts",
+      "file:web/cursor/threadPanel.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts",
+      "file:web/cursor/threadLayout.ts",
+      "file:shared/config.ts",
+      "file:shared/annotations.ts",
+      "file:shared/harnessSession.ts",
+      "file:web/settings/speechModels.ts",
+      "file:web/cursor/inlineForm.ts",
+      "file:web/cursor/overlay.ts",
+      "file:web/cursor/panelDrag.ts",
+      "file:shared/cues.ts",
+      "file:web/common.ts",
+      "file:web/cursor/drawingPreview.ts",
+      "file:web/cursor/markdown.ts",
+      "file:web/sessionBadge.ts",
+      "file:shared/marks.ts",
+      "file:web/cursor/colors.ts",
+      "file:shared/languages.ts",
+      "file:web/chat/logic.ts",
+      "file:web/audio/ptt.ts",
+      "file:shared/pointing.ts",
+      "file:web/cursor/session.ts",
+      "file:web/ws.ts",
+      "file:shared/clickCoords.ts",
+      "file:web/cursor/pageContext.ts",
+      "file:shared/clock.ts",
+      "file:web/cursor/dom.ts"
+    ],
+    "depthMap": {
+      "file:electron/main.ts": 0,
+      "file:electron/cookies.ts": 1,
+      "file:electron/instructions.ts": 1,
+      "file:electron/pageReload.ts": 1,
+      "file:electron/permissions.ts": 1,
+      "file:electron/rename.ts": 1,
+      "file:electron/secrets.ts": 1,
+      "file:electron/settings.ts": 1,
+      "file:electron/shellPath.ts": 1,
+      "file:electron/threadPanel.ts": 1,
+      "file:electron/uninstall.ts": 1,
+      "file:electron/webServer.ts": 1,
+      "file:shared/changes.ts": 1,
+      "file:shared/changesPreferences.ts": 1,
+      "file:shared/hotkeys.ts": 1,
+      "file:shared/instructions.ts": 1,
+      "file:shared/sessionResume.ts": 1,
+      "file:shared/theme.ts": 1,
+      "file:web/cursor/pageBridge.ts": 1,
+      "file:web/settings/attention.ts": 1,
+      "file:web/cursor/commentOverlay.ts": 2,
+      "file:web/cursor/threadPanel.ts": 2,
+      "file:shared/protocol.ts": 2,
+      "file:shared/threads.ts": 2,
+      "file:web/cursor/threadLayout.ts": 2,
+      "file:shared/config.ts": 2,
+      "file:shared/annotations.ts": 2,
+      "file:shared/harnessSession.ts": 2,
+      "file:web/settings/speechModels.ts": 2,
+      "file:web/cursor/inlineForm.ts": 3,
+      "file:web/cursor/overlay.ts": 3,
+      "file:web/cursor/panelDrag.ts": 3,
+      "file:shared/cues.ts": 3,
+      "file:web/common.ts": 3,
+      "file:web/cursor/drawingPreview.ts": 3,
+      "file:web/cursor/markdown.ts": 3,
+      "file:web/sessionBadge.ts": 3,
+      "file:shared/marks.ts": 3,
+      "file:web/cursor/colors.ts": 3,
+      "file:shared/languages.ts": 3,
+      "file:web/chat/logic.ts": 3,
+      "file:web/audio/ptt.ts": 4,
+      "file:shared/pointing.ts": 4,
+      "file:web/cursor/session.ts": 4,
+      "file:web/ws.ts": 4,
+      "file:shared/clickCoords.ts": 5,
+      "file:web/cursor/pageContext.ts": 5,
+      "file:shared/clock.ts": 5,
+      "file:web/cursor/dom.ts": 6
+    },
+    "byDepth": {
+      "0": [
+        "file:electron/main.ts"
+      ],
+      "1": [
+        "file:electron/cookies.ts",
+        "file:electron/instructions.ts",
+        "file:electron/pageReload.ts",
+        "file:electron/permissions.ts",
+        "file:electron/rename.ts",
+        "file:electron/secrets.ts",
+        "file:electron/settings.ts",
+        "file:electron/shellPath.ts",
+        "file:electron/threadPanel.ts",
+        "file:electron/uninstall.ts",
+        "file:electron/webServer.ts",
+        "file:shared/changes.ts",
+        "file:shared/changesPreferences.ts",
+        "file:shared/hotkeys.ts",
+        "file:shared/instructions.ts",
+        "file:shared/sessionResume.ts",
+        "file:shared/theme.ts",
+        "file:web/cursor/pageBridge.ts",
+        "file:web/settings/attention.ts"
+      ],
+      "2": [
+        "file:web/cursor/commentOverlay.ts",
+        "file:web/cursor/threadPanel.ts",
+        "file:shared/protocol.ts",
+        "file:shared/threads.ts",
+        "file:web/cursor/threadLayout.ts",
+        "file:shared/config.ts",
+        "file:shared/annotations.ts",
+        "file:shared/harnessSession.ts",
+        "file:web/settings/speechModels.ts"
+      ],
+      "3": [
+        "file:web/cursor/inlineForm.ts",
+        "file:web/cursor/overlay.ts",
+        "file:web/cursor/panelDrag.ts",
+        "file:shared/cues.ts",
+        "file:web/common.ts",
+        "file:web/cursor/drawingPreview.ts",
+        "file:web/cursor/markdown.ts",
+        "file:web/sessionBadge.ts",
+        "file:shared/marks.ts",
+        "file:web/cursor/colors.ts",
+        "file:shared/languages.ts",
+        "file:web/chat/logic.ts"
+      ],
+      "4": [
+        "file:web/audio/ptt.ts",
+        "file:shared/pointing.ts",
+        "file:web/cursor/session.ts",
+        "file:web/ws.ts"
+      ],
+      "5": [
+        "file:shared/clickCoords.ts",
+        "file:web/cursor/pageContext.ts",
+        "file:shared/clock.ts"
+      ],
+      "6": [
+        "file:web/cursor/dom.ts"
+      ]
+    }
+  },
+  "nonCodeFiles": {
+    "documentation": [
+      {
+        "id": "document:deep-dive/interruption-behavior-2026-11-16.md",
+        "name": "interruption-behavior-2026-11-16.md",
+        "type": "document",
+        "summary": "Explains observed voice interruptions and distinguishes when the app cuts spoken output, cancels ongoing work or queues another request."
+      },
+      {
+        "id": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+        "name": "trace-default-and-dmg-layout-2026-11-27.md",
+        "type": "document",
+        "summary": "Walks through default-on trace capture settings and the versioned macOS installer background and layout tooling."
+      },
+      {
+        "id": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+        "name": "vizzo-codebase-2026-11-27.md",
+        "type": "document",
+        "summary": "Introduces Vizzo's Electron and server structure through its pointing pipeline, streaming output and separate lifetimes for different kinds of work."
+      },
+      {
+        "id": "document:docs/API-NOTES.md",
+        "name": "API-NOTES.md",
+        "type": "document",
+        "summary": "Records vendor API contracts, model and voice options, pricing notes and dated verification results for the speech and model adapters."
+      },
+      {
+        "id": "document:docs/ARCHITECTURE.md",
+        "name": "ARCHITECTURE.md",
+        "type": "document",
+        "summary": "Describes Vizzo's process boundaries, voice protocol and adapters, pointing and timing rules, harness sessions, diagnostics and annotations."
+      },
+      {
+        "id": "document:docs/BENCH-claude-backends.md",
+        "name": "BENCH-claude-backends.md",
+        "type": "document",
+        "summary": "Records latency measurements for Claude API calls and command-line harnesses across routing, progress and end-to-end work."
+      },
+      {
+        "id": "document:docs/BENCH-tts.md",
+        "name": "BENCH-tts.md",
+        "type": "document",
+        "summary": "Records standalone and end-to-end speech synthesis latency for ElevenLabs and on-device macOS voices."
+      },
+      {
+        "id": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+        "name": "PLAN-agent-capabilities-and-debugging.md",
+        "type": "document",
+        "summary": "Documents decisions and implementation work for native agent instructions, session continuity, request context and full-path debugging."
+      },
+      {
+        "id": "document:docs/PLAN-drawing.md",
+        "name": "PLAN-drawing.md",
+        "type": "document",
+        "summary": "Describes the drawing feedback feature, shared attachment contract, voice linkage and validation strategy."
+      },
+      {
+        "id": "document:docs/PLAN-source-control.md",
+        "name": "PLAN-source-control.md",
+        "type": "document",
+        "summary": "Documents source-control design for thread-owned edits, change review, exact attribution, commit publication and thread deletion."
+      },
+      {
+        "id": "document:docs/PLAN-threads.md",
+        "name": "PLAN-threads.md",
+        "type": "document",
+        "summary": "Describes how element-anchored threads persist feedback and work across the server and inspected page."
+      },
+      {
+        "id": "document:docs/PRD.md",
+        "name": "PRD.md",
+        "type": "document",
+        "summary": "Defines Vizzo's product goals, voice and pointing flow, interaction requirements and success criteria."
+      },
+      {
+        "id": "document:docs/README.md",
+        "name": "README.md",
+        "type": "document",
+        "summary": "Introduces Vizzo, development commands, desktop controls, drawing feedback and the documentation index."
+      },
+      {
+        "id": "document:docs/TASKS.md",
+        "name": "TASKS.md",
+        "type": "document",
+        "summary": "Preserves the original implementation milestones, dependency graph and verification plan for the voice and pointing product."
+      },
+      {
+        "id": "document:server/adapters/__fixtures__/claude-edit-events.md",
+        "name": "claude-edit-events.md",
+        "type": "document",
+        "summary": "Documents captured Claude Code edit events used to establish the adapter's evidence handling assumptions."
+      },
+      {
+        "id": "document:server/prompts/fillers.md",
+        "name": "fillers.md",
+        "type": "document",
+        "summary": "Defines the model prompt and output conventions for short spoken progress lines during foreground work."
+      },
+      {
+        "id": "document:server/prompts/router.md",
+        "name": "router.md",
+        "type": "document",
+        "summary": "Specifies how the routing model should classify requests, interpret pointing context and return structured intent, timing and spoken text."
+      },
+      {
+        "id": "document:server/prompts/solver.md",
+        "name": "solver.md",
+        "type": "document",
+        "summary": "Defines how the coding model should use captured web context, conversation history and drawing attachments, and return spoken and detailed replies."
+      },
+      {
+        "id": "document:docs/branding/vizzo branding.txt",
+        "name": "vizzo branding.txt",
+        "type": "document",
+        "summary": "Records the gradient stops and representative colors for the Vizzo logo and its background."
+      }
+    ],
+    "infrastructure": [],
+    "data": [],
+    "configuration": [
+      {
+        "id": "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+        "name": "codex-0.170.0-edit-events.json",
+        "type": "config",
+        "summary": "Stores captured Codex edit evidence for edge cases including batches, file creation, moves, partial writes and cancellation."
+      },
+      {
+        "id": "config:server/adapters/__fixtures__/omp-move-target.json",
+        "name": "omp-move-target.json",
+        "type": "config",
+        "summary": "Stores OhMyPi RPC events for moves onto an existing file and a dangling symlink."
+      },
+      {
+        "id": "config:server/adapters/__fixtures__/omp-rpc-edits.json",
+        "name": "omp-rpc-edits.json",
+        "type": "config",
+        "summary": "Stores OhMyPi RPC write and hashline edit events with boot and reconnect records for adapter tests."
+      },
+      {
+        "id": "config:server/adapters/__fixtures__/omp-symlink.json",
+        "name": "omp-symlink.json",
+        "type": "config",
+        "summary": "Stores OhMyPi RPC events showing how symlink file and directory operations report lexical paths and referent bytes."
+      },
+      {
+        "id": "config:server/adapters/__fixtures__/opencodeEditEvents.json",
+        "name": "opencodeEditEvents.json",
+        "type": "config",
+        "summary": "Stores OpenCode event-stream captures for deterministic edit operations across test sessions."
+      },
+      {
+        "id": "config:server/adapters/__fixtures__/pi-rpc-edits.json",
+        "name": "pi-rpc-edits.json",
+        "type": "config",
+        "summary": "Stores Pi RPC tool events and reconnect snapshots covering line-ending differences, new files and overwrites."
+      },
+      {
+        "id": "config:docs/branding/vizzo.icon/icon.json",
+        "name": "icon.json",
+        "type": "config",
+        "summary": "Defines the Icon Composer layer, color, and appearance configuration for Vizzo's macOS app icon."
+      },
+      {
+        "id": "config:docs/report-data/bench-claude-backends.json",
+        "name": "bench-claude-backends.json",
+        "type": "config",
+        "summary": "Stores measured model backend benchmark results used in the harness comparison report."
+      },
+      {
+        "id": "config:docs/report-data/bench-tts.json",
+        "name": "bench-tts.json",
+        "type": "config",
+        "summary": "Stores recorded TTS benchmark data for comparing local and API speech models."
+      },
+      {
+        "id": "config:package.json",
+        "name": "package.json",
+        "type": "config",
+        "summary": "Defines Vizzo's desktop development and verification commands, dependencies, and electron-builder application and DMG packaging settings."
+      },
+      {
+        "id": "config:tsconfig.json",
+        "name": "tsconfig.json",
+        "type": "config",
+        "summary": "Sets the TypeScript compiler options and source scope used by Vizzo's type-checking command."
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "nodes": [
+        "file:server/changes/changesService.test.ts",
+        "file:server/changes/changesService.ts",
+        "file:server/changes/commitTransaction.ts",
+        "file:server/changes/components.ts",
+        "file:server/changes/deleteFlows.ts"
+      ],
+      "edgeCount": 12
+    },
+    {
+      "nodes": [
+        "file:electron/threadPanel.ts",
+        "file:shared/anchor.test.ts",
+        "file:shared/anchor.ts",
+        "file:shared/protocol.ts",
+        "file:shared/threads.ts"
+      ],
+      "edgeCount": 10
+    },
+    {
+      "nodes": [
+        "file:server/adapters/claudeCli.ts",
+        "file:server/adapters/harnesses.ts",
+        "file:server/adapters/nativeProcess.ts",
+        "file:server/changes/writers.test.ts",
+        "file:server/changes/writers.ts"
+      ],
+      "edgeCount": 10
+    },
+    {
+      "nodes": [
+        "file:shared/anchor.ts",
+        "file:shared/annotations.ts",
+        "file:shared/pointing.ts",
+        "file:shared/protocol.ts",
+        "file:web/chat/annotations.test.ts"
+      ],
+      "edgeCount": 9
+    },
+    {
+      "nodes": [
+        "file:server/adapters/claude.ts",
+        "file:server/adapters/llmApi.ts",
+        "file:shared/annotations.ts",
+        "file:shared/protocol.ts",
+        "file:web/chat/main.ts"
+      ],
+      "edgeCount": 9
+    },
+    {
+      "nodes": [
+        "file:scripts/smoke-delete-quit-seed.ts",
+        "file:scripts/smoke-source-control.ts",
+        "file:server/adapters/nativeProcess.test.ts",
+        "file:server/changes/ledgerWorkerClient.ts",
+        "file:server/changes/writers.ts"
+      ],
+      "edgeCount": 8
+    },
+    {
+      "nodes": [
+        "file:server/adapters/types.ts",
+        "file:server/threads/lifecycle.ts",
+        "file:server/threads/runner.ts",
+        "file:server/threads/store.ts",
+        "file:shared/protocol.ts"
+      ],
+      "edgeCount": 8
+    }
+  ],
+  "layers": {
+    "count": 9,
+    "list": [
+      {
+        "id": "layer:desktop",
+        "name": "Electron Desktop",
+        "description": "The main process boots the desktop shell, manages the browser and utility process, and mediates access to native settings and permissions."
+      },
+      {
+        "id": "layer:browser-interaction",
+        "name": "Embedded Browser Interaction",
+        "description": "Page-side code captures pointing, clicks and drawings and renders comments, thread markers and panels over the embedded page."
+      },
+      {
+        "id": "layer:sidebar-and-audio",
+        "name": "Chat, Settings and Audio",
+        "description": "The sidebar and settings renderers manage chat, session controls and preferences, while audio modules capture and play speech."
+      },
+      {
+        "id": "layer:voice-runtime",
+        "name": "Voice Session and Thread Runtime",
+        "description": "The local HTTP and WebSocket server turns voice or text feedback into routed work, manages element threads and background jobs, and streams replies."
+      },
+      {
+        "id": "layer:provider-adapters",
+        "name": "Model and Speech Adapters",
+        "description": "Provider adapters translate model and speech operations into the app’s shared interfaces and manage installed models and native helper processes."
+      },
+      {
+        "id": "layer:source-control",
+        "name": "Changes and Source Control",
+        "description": "The Changes feature records coding-agent edits, groups them for review and coordinates Git operations from the server through the Changes window."
+      },
+      {
+        "id": "layer:shared-contracts",
+        "name": "Shared Contracts and Utilities",
+        "description": "Shared TypeScript defines the wire protocol, configuration, element anchors, thread and Changes records, and reusable rules used across processes."
+      },
+      {
+        "id": "layer:build-and-tooling",
+        "name": "Build and Verification",
+        "description": "The package and tool configuration, release and setup scripts, and smoke and benchmark fixtures support building and validating Vizzo."
+      },
+      {
+        "id": "layer:documentation",
+        "name": "Project Documentation",
+        "description": "Architecture guides, feature plans, benchmark reports, branding assets and deep dives document Vizzo and its implementation."
+      }
+    ]
+  },
+  "nodeSummaryIndex": {
+    "file:electron/page-preload.ts": {
+      "name": "page-preload.ts",
+      "type": "file",
+      "summary": "Captures talk-key state, cursor samples, clicks and highlights from the inspected page and coordinates the page's thread, comment and drawing overlays through the isolated Electron preload."
+    },
+    "file:electron/pageReload.ts": {
+      "name": "pageReload.ts",
+      "type": "file",
+      "summary": "Coordinates the private preload handoff between consecutive documents in the inspected browser pane, including readiness and held talk state."
+    },
+    "file:electron/panel-preload.ts": {
+      "name": "panel-preload.ts",
+      "type": "file",
+      "summary": "Runs the persistent thread editor in its own preload and relays thread, inline form and dictation interactions through Electron."
+    },
+    "file:electron/preload.ts": {
+      "name": "preload.ts",
+      "type": "file",
+      "summary": "Exposes narrow Electron bridges for the browser toolbar, splitter, keyboard settings and integration between the inspected page and chat sidebar."
+    },
+    "file:electron/threadPanel.ts": {
+      "name": "threadPanel.ts",
+      "type": "file",
+      "summary": "Creates and lays out the inspected page's sibling thread panel, preserving it across reloads and closing it when navigation leaves the thread's page."
+    },
+    "file:electron/tooltip.ts": {
+      "name": "tooltip.ts",
+      "type": "file",
+      "summary": "Tracks hover candidates in the inspected page and asks Electron to display a single tooltip above its other views."
+    },
+    "file:scripts/smoke-thread-resume.cjs": {
+      "name": "smoke-thread-resume.cjs",
+      "type": "file",
+      "summary": "Drives the Electron thread panel and chat with scripted harness responses to exercise native session continuation, previews, and delete interactions."
+    },
+    "file:server/memory.test.ts": {
+      "name": "memory.test.ts",
+      "type": "file",
+      "summary": "Checks process tree discovery and memory accounting, including footprint preference with resident-memory fallback."
+    },
+    "file:server/memory.ts": {
+      "name": "memory.ts",
+      "type": "file",
+      "summary": "Samples memory consumption for native worker process trees using process listings and platform footprint information."
+    },
+    "file:server/orchestrators/segmentOutput.test.ts": {
+      "name": "segmentOutput.test.ts",
+      "type": "file",
+      "summary": "Checks how the output stream cuts or silently discards a segment depending on how much text and audio have reached playback."
+    },
+    "file:server/traceStore.test.ts": {
+      "name": "traceStore.test.ts",
+      "type": "file",
+      "summary": "Checks pairing, retention and deletion of persisted model-call traces and live reporting with capture off."
+    },
+    "file:server/traceStore.ts": {
+      "name": "traceStore.ts",
+      "type": "file",
+      "summary": "Writes versioned model-call trace records to daily JSONL files and manages capture storage through age and size retention limits."
+    },
+    "file:shared/anchor.test.ts": {
+      "name": "anchor.test.ts",
+      "type": "file",
+      "summary": "Checks anchor inference priority, document-coordinate normalization and how stored element anchors match live page samples."
+    },
+    "file:shared/anchor.ts": {
+      "name": "anchor.ts",
+      "type": "file",
+      "summary": "Turns pointing, cursor rests and drawing markers into reusable thread anchors and matches them against live element and page samples."
+    },
+    "file:shared/annotations.test.ts": {
+      "name": "annotations.test.ts",
+      "type": "file",
+      "summary": "Tests validation limits and nested geometry for drawing attachments crossing the shared protocol boundary."
+    },
+    "file:shared/annotations.ts": {
+      "name": "annotations.ts",
+      "type": "file",
+      "summary": "Defines the shared drawing attachment contract, stroke appearance values and geometry and payload validation for captured feedback."
+    },
+    "file:shared/clickCoords.test.ts": {
+      "name": "clickCoords.test.ts",
+      "type": "file",
+      "summary": "Checks element-local and page-relative pixel and percentage coordinates, including scroll, zero-sized geometry and formatting."
+    },
+    "file:shared/clickCoords.ts": {
+      "name": "clickCoords.ts",
+      "type": "file",
+      "summary": "Captures a click in both element and page coordinates and formats pixel and percentage positions for downstream context."
+    },
+    "file:shared/comment.test.ts": {
+      "name": "comment.test.ts",
+      "type": "file",
+      "summary": "Verifies synthetic timestamps for typed comments and their use in deriving a whole-utterance pointing rest."
+    },
+    "file:shared/comment.ts": {
+      "name": "comment.ts",
+      "type": "file",
+      "summary": "Assigns a synthetic word clock and span to typed comments so the pointing pipeline can handle text and speech uniformly."
+    },
+    "file:shared/cues.test.ts": {
+      "name": "cues.test.ts",
+      "type": "file",
+      "summary": "Checks that performance cues are stripped from visible text, including cues arriving in an incomplete stream."
+    },
+    "file:shared/cues.ts": {
+      "name": "cues.ts",
+      "type": "file",
+      "summary": "Removes speech performance instructions and unfinished voice cues from text displayed to the user."
+    },
+    "file:shared/elementDetails.test.ts": {
+      "name": "elementDetails.test.ts",
+      "type": "file",
+      "summary": "Checks lookup, deduplication and prompt formatting for referenced element snapshots."
+    },
+    "file:shared/elementDetails.ts": {
+      "name": "elementDetails.ts",
+      "type": "file",
+      "summary": "Collects element snapshots by DOM path and renders referenced elements in compact or full text for agent context."
+    },
+    "file:shared/harnessSession.ts": {
+      "name": "harnessSession.ts",
+      "type": "file",
+      "summary": "Defines the shared representation of a native harness session reference used to associate agent sessions with app work."
+    },
+    "file:shared/hotkeys.test.ts": {
+      "name": "hotkeys.test.ts",
+      "type": "file",
+      "summary": "Tests hotkey matching, labels, persistence normalization and validation against unsupported shortcuts."
+    },
+    "file:shared/hotkeys.ts": {
+      "name": "hotkeys.ts",
+      "type": "file",
+      "summary": "Defines keyboard settings and translates browser and Electron key events into consistent shortcut matching and labeling."
+    },
+    "file:shared/pointing.test.ts": {
+      "name": "pointing.test.ts",
+      "type": "file",
+      "summary": "Exercises pointing word normalization, timing windows, cursor speed calculations and selection heuristics."
+    },
+    "file:electron/server-entry.ts": {
+      "name": "server-entry.ts",
+      "type": "file",
+      "summary": "Runs the voice server in an Electron utility process, applying project, page and environment changes from the desktop process and relaying activity and Changes status."
+    },
+    "file:scripts/smoke-delete-quit-seed.ts": {
+      "name": "smoke-delete-quit-seed.ts",
+      "type": "file",
+      "summary": "Creates Git-backed fixture state for exercising thread deletion and quitting in the desktop smoke tests."
+    },
+    "file:scripts/smoke-source-control.ts": {
+      "name": "smoke-source-control.ts",
+      "type": "file",
+      "summary": "Exercises the Changes service against a temporary Git repository and checks that thread-owned work publishes independently."
+    },
+    "file:server/activity.ts": {
+      "name": "activity.ts",
+      "type": "file",
+      "summary": "Maintains the running task registry and publishes activity changes used by desktop quit and background-work controls."
+    },
+    "file:server/adapters/nativeProcess.test.ts": {
+      "name": "nativeProcess.test.ts",
+      "type": "file",
+      "summary": "Tests process-group ownership and recovery rules, including authenticated orphan shutdown and waiting for resistant descendants."
+    },
+    "file:server/adapters/nativeProcess.ts": {
+      "name": "nativeProcess.ts",
+      "type": "file",
+      "summary": "Starts and tracks native harness process groups and verifies persisted process identity before stopping an active or orphaned group."
+    },
+    "file:server/changes/annotations.ts": {
+      "name": "annotations.ts",
+      "type": "file",
+      "summary": "Carries writer ownership across successive file versions, deriving visible hunk ownership and rebasing surviving annotations when HEAD moves."
+    },
+    "file:server/changes/chain.ts": {
+      "name": "chain.ts",
+      "type": "file",
+      "summary": "Builds each file's evidence chain by placing complete edit proofs against observed versions and bounding unresolved history."
+    },
+    "file:server/changes/changesService.test.ts": {
+      "name": "changesService.test.ts",
+      "type": "file",
+      "summary": "Exercises scoped review commits and thread deletion, including tied work, late edit evidence, ordered jobs and refusal recovery."
+    },
+    "file:server/changes/changesService.ts": {
+      "name": "changesService.ts",
+      "type": "file",
+      "summary": "Coordinates review, commit and delete flows across the Changes ledger, scan runtime and writer registry for the current project."
+    },
+    "file:server/changes/commitOwnership.test.ts": {
+      "name": "commitOwnership.test.ts",
+      "type": "file",
+      "summary": "Checks that published selection settlement preserves independently owned changes and safely handles file modes, ties, moves and retries."
+    },
+    "file:server/changes/commitOwnership.ts": {
+      "name": "commitOwnership.ts",
+      "type": "file",
+      "summary": "Pins exact proof for a commit selection and settles ownership on the published base while preserving unrelated changes and late evidence."
+    },
+    "file:server/changes/commitRecovery.test.ts": {
+      "name": "commitRecovery.test.ts",
+      "type": "file",
+      "summary": "Exercises interrupted commit recovery, verified index locks, irreversible publication evidence and idempotent ledger settlement."
+    },
+    "file:server/changes/commitRecovery.ts": {
+      "name": "commitRecovery.ts",
+      "type": "file",
+      "summary": "Classifies interrupted commit jobs, verifies repository and index state, and repairs the index or retries ownership settlement when publication is proven."
+    },
+    "file:server/changes/commitSeparately.ts": {
+      "name": "commitSeparately.ts",
+      "type": "file",
+      "summary": "Selects reviewed change components and adapts their frozen selection and message into the separate Git commit flow."
+    },
+    "file:server/changes/commitTransaction.test.ts": {
+      "name": "commitTransaction.test.ts",
+      "type": "file",
+      "summary": "Checks selected-only publication in real Git repositories, including staging refusal, reservations, linked worktrees and unborn SHA-256 branches."
+    },
+    "file:server/changes/commitTransaction.ts": {
+      "name": "commitTransaction.ts",
+      "type": "file",
+      "summary": "Runs a reviewed commit as a durable transaction that freezes ownership, creates a candidate tree, verifies publication conditions and settles the ledger."
+    },
+    "file:server/changes/components.test.ts": {
+      "name": "components.test.ts",
+      "type": "file",
+      "summary": "Tests hunk splitting, tied ownership, explicit Other selection, immutable proofs and restrictions on incomplete work."
+    },
+    "file:server/changes/components.ts": {
+      "name": "components.ts",
+      "type": "file",
+      "summary": "Constructs reviewable components from Git changes and ledger ownership, exposes their diffs and freezes exact selections for commit and later settlement."
+    },
+    "file:server/changes/deleteFlows.ts": {
+      "name": "deleteFlows.ts",
+      "type": "file",
+      "summary": "Plans and executes thread-deletion choices, waiting for stopped writers and keeping unresolved, shared or explicitly retained work in the ledger."
+    },
+    "file:server/changes/entries.ts": {
+      "name": "entries.ts",
+      "type": "file",
+      "summary": "Provides shared file entry equality and content lookup for present, absent and stored evidence states."
+    },
+    "file:server/changes/evidence.ts": {
+      "name": "evidence.ts",
+      "type": "file",
+      "summary": "Represents bounded writer evidence and applies patches against exact source bytes to support reliable ownership attribution."
+    },
+    "file:server/changes/gitPublication.test.ts": {
+      "name": "gitPublication.test.ts",
+      "type": "file",
+      "summary": "Checks index lock ownership and recovery, ref presence, linked worktrees and refusal to operate on replaced or symlinked indexes."
+    },
+    "file:server/changes/gitPublication.ts": {
+      "name": "gitPublication.ts",
+      "type": "file",
+      "summary": "Owns Git index lock handling, guarded ref updates and conservative classification of interrupted publication outcomes."
+    },
+    "file:server/changes/gitScan.test.ts": {
+      "name": "gitScan.test.ts",
+      "type": "file",
+      "summary": "Tests Git scanning for branches, unborn bases, conversions, renames, symlinks, replacements and linked-worktree indexes."
+    },
+    "file:server/changes/gitScan.ts": {
+      "name": "gitScan.ts",
+      "type": "file",
+      "summary": "Reads project-scoped Git base, staging and working-tree evidence to construct exact change records for review."
+    },
+    "file:server/changes/gitTree.test.ts": {
+      "name": "gitTree.test.ts",
+      "type": "file",
+      "summary": "Checks construction of commit trees and index bytes under staging conflicts, filters, sparse paths and unborn repositories."
+    },
+    "file:server/changes/gitTree.ts": {
+      "name": "gitTree.ts",
+      "type": "file",
+      "summary": "Builds a commit candidate tree and corresponding index bytes in a temporary index while preserving unrelated staged entries."
+    },
+    "file:server/changes/http.test.ts": {
+      "name": "http.test.ts",
+      "type": "file",
+      "summary": "Exercises Changes request validation, project scope, status broadcasts, exact review and generated commit-message context."
+    },
+    "file:server/changes/http.ts": {
+      "name": "http.ts",
+      "type": "file",
+      "summary": "Exposes local Changes HTTP and WebSocket status operations for review, diffs, commit messages, publication and jobs."
+    },
+    "file:server/changes/ledger.test.ts": {
+      "name": "ledger.test.ts",
+      "type": "file",
+      "summary": "Exercises edit evidence placement, chain ownership, Git base selection, pending events and durable ledger behavior."
+    },
+    "file:server/changes/ledger.ts": {
+      "name": "ledger.ts",
+      "type": "file",
+      "summary": "Stores versioned file evidence, pending edit events, writer ownership and durable commit jobs for Changes review and recovery."
+    },
+    "file:server/changes/ledgerLease.test.ts": {
+      "name": "ledgerLease.test.ts",
+      "type": "file",
+      "summary": "Tests exclusive journal leases, canonical paths, descriptor lifetime and refusal to write after lock replacement."
+    },
+    "file:server/changes/ledgerLease.ts": {
+      "name": "ledgerLease.ts",
+      "type": "file",
+      "summary": "Maintains exclusive ledger ownership and verifies that the held lock still protects the intended private journal."
+    },
+    "file:server/changes/ledgerWorker.ts": {
+      "name": "ledgerWorker.ts",
+      "type": "file",
+      "summary": "Runs ledger operations in a worker thread, responding to requests and notifying the parent when state or pending evidence expiry changes."
+    },
+    "file:server/changes/ledgerWorkerClient.ts": {
+      "name": "ledgerWorkerClient.ts",
+      "type": "file",
+      "summary": "Provides the asynchronous client for worker-backed ledger operations and translates worker failures into caller-facing errors."
+    },
+    "file:server/changes/lineDiff.ts": {
+      "name": "lineDiff.ts",
+      "type": "file",
+      "summary": "Computes line-level diff ranges and alternative hunk boundaries from exact before and after file content."
+    },
+    "file:server/changes/message.ts": {
+      "name": "message.ts",
+      "type": "file",
+      "summary": "Drafts a bounded commit message from reviewed changes and writer context, with a fallback when model generation is unavailable."
+    },
+    "file:server/changes/messageContext.ts": {
+      "name": "messageContext.ts",
+      "type": "file",
+      "summary": "Extracts bounded, chronological thread messages for commit drafting and reconstructs context from older retained ledger groups."
+    },
+    "file:server/changes/persistence.ts": {
+      "name": "persistence.ts",
+      "type": "file",
+      "summary": "Persists Changes ledger records and content-addressed blobs with atomic writes and filesystem checks."
+    },
+    "file:server/changes/project.test.ts": {
+      "name": "project.test.ts",
+      "type": "file",
+      "summary": "Checks that Git base lookup selects the requested path when the tree output also returns adjacent paths."
+    },
+    "file:server/changes/project.ts": {
+      "name": "project.ts",
+      "type": "file",
+      "summary": "Discovers canonical Git project identities, reads HEAD and base or working entries, and verifies whether paths can carry edit evidence."
+    },
+    "file:server/changes/scanRuntime.test.ts": {
+      "name": "scanRuntime.test.ts",
+      "type": "file",
+      "summary": "Tests review generation invalidation, project isolation, frozen selection precision and coalesced scanning."
+    },
+    "file:server/changes/scanRuntime.ts": {
+      "name": "scanRuntime.ts",
+      "type": "file",
+      "summary": "Coordinates scoped Git and ledger scans, serving immutable review generations that invalidate when the observed changes or ownership moves."
+    },
+    "file:server/changes/writers.test.ts": {
+      "name": "writers.test.ts",
+      "type": "file",
+      "summary": "Tests writer registration, execution handoff, delayed evidence, uncertain stops and startup reconciliation."
+    },
+    "file:server/changes/writers.ts": {
+      "name": "writers.ts",
+      "type": "file",
+      "summary": "Tracks source-control writers and their executions from dispatch through handoff, completion or reconciled stop."
+    },
+    "file:server/index.ts": {
+      "name": "index.ts",
+      "type": "file",
+      "summary": "Starts the local Node HTTP and WebSocket server, wiring API routes and per-connection voice session orchestration."
+    },
+    "file:server/sourceControlGate.test.ts": {
+      "name": "sourceControlGate.test.ts",
+      "type": "file",
+      "summary": "Checks the default Git-backed source-control mode and verifies that opting out preserves basic thread and socket behavior."
+    },
+    "file:server/threads/lifecycle.lease.test.ts": {
+      "name": "lifecycle.lease.test.ts",
+      "type": "file",
+      "summary": "Exercises thread lifecycle behavior when source-control ledger lease ownership cannot be acquired."
+    },
+    "file:server/threads/lifecycle.ts": {
+      "name": "lifecycle.ts",
+      "type": "file",
+      "summary": "Coordinates durable thread completion, startup recovery and deletion previews across native harness sessions and Changes."
+    },
+    "file:shared/changes.ts": {
+      "name": "changes.ts",
+      "type": "file",
+      "summary": "Defines server and desktop Changes data types and helpers for grouping review components and counting affected files."
+    },
+    "file:web/changes/api.ts": {
+      "name": "api.ts",
+      "type": "file",
+      "summary": "Wraps the renderer's local Changes HTTP requests and exposes structured errors to the review UI."
+    },
+    "file:web/changes/list.ts": {
+      "name": "list.ts",
+      "type": "file",
+      "summary": "Renders Changes writer groups, selectable components, file labels and inline diff hunks."
+    },
+    "file:web/changes/main.ts": {
+      "name": "main.ts",
+      "type": "file",
+      "summary": "Drives the Changes window, refreshing review and job status, reconciling user selection, drafting messages and submitting commits."
+    },
+    "file:web/changes/review.test.ts": {
+      "name": "review.test.ts",
+      "type": "file",
+      "summary": "Tests exact selection preservation, scoped bulk toggles and explicit prerequisite or Other ticks across Changes refreshes."
+    },
+    "file:web/changes/review.ts": {
+      "name": "review.ts",
+      "type": "file",
+      "summary": "Keeps review selection and commit-message draft state consistent across scope changes and refreshed component generations."
+    },
+    "file:shared/pointing.ts": {
+      "name": "pointing.ts",
+      "type": "file",
+      "summary": "Uses language-specific pointing words, timestamped cursor samples and several resolution strategies to infer what the user meant during speech."
+    },
+    "file:shared/protocol.test.ts": {
+      "name": "protocol.test.ts",
+      "type": "file",
+      "summary": "Tests validity and compatibility of thread-lifecycle messages accepted by the shared client protocol."
+    },
+    "file:shared/protocol.ts": {
+      "name": "protocol.ts",
+      "type": "file",
+      "summary": "Defines the voice WebSocket wire messages and validates client input at the boundary before it reaches server session handling."
+    },
+    "file:shared/speech.test.ts": {
+      "name": "speech.test.ts",
+      "type": "file",
+      "summary": "Checks how speech helpers distinguish words and plausible utterances from blank, punctuation-only and no-speech results."
+    },
+    "file:shared/speech.ts": {
+      "name": "speech.ts",
+      "type": "file",
+      "summary": "Recognizes meaningful transcripts and known no-speech annotations returned by speech recognizers."
+    },
+    "file:web/audio/ptt.test.ts": {
+      "name": "ptt.test.ts",
+      "type": "file",
+      "summary": "Exercises hold-to-talk timing and cancellation for keyboard shortcuts, modifier clicks and editable targets."
+    },
+    "file:web/audio/ptt.ts": {
+      "name": "ptt.ts",
+      "type": "file",
+      "summary": "Binds push-to-talk to configurable shortcuts, suppressing it in typing contexts and distinguishing holds from shortcut chords."
+    },
+    "file:web/chat/annotations.test.ts": {
+      "name": "annotations.test.ts",
+      "type": "file",
+      "summary": "Checks annotation validation and retention across submitted and queued text, thread and drawing feedback."
+    },
+    "file:web/chat/costView.test.ts": {
+      "name": "costView.test.ts",
+      "type": "file",
+      "summary": "Checks cost formatting, background-task totals and separate subscription or on-device savings."
+    },
+    "file:web/chat/costView.ts": {
+      "name": "costView.ts",
+      "type": "file",
+      "summary": "Formats chat cost and savings from server telemetry and renders a breakdown per turn and provider."
+    },
+    "file:web/chat/main.ts": {
+      "name": "main.ts",
+      "type": "file",
+      "summary": "Drives the chat sidebar's voice and text interactions, capturing and playing audio, dispatching feedback, and rendering streamed responses, settings and diagnostics."
+    },
+    "file:web/chat/promptView.test.ts": {
+      "name": "promptView.test.ts",
+      "type": "file",
+      "summary": "Checks the developer inspector's prompt copy, ordered message display and usage detail formatting."
+    },
+    "file:web/chat/promptView.ts": {
+      "name": "promptView.ts",
+      "type": "file",
+      "summary": "Renders model-call prompts, responses and token usage in the chat diagnostics UI."
+    },
+    "file:web/chat/queue.test.ts": {
+      "name": "queue.test.ts",
+      "type": "file",
+      "summary": "Checks queued feedback time shifting and audio reassembly, including pointer, click and highlight timing."
+    },
+    "file:web/chat/queue.ts": {
+      "name": "queue.ts",
+      "type": "file",
+      "summary": "Rebases queued feedback timing, reassembles buffered PCM and groups related feedback by its inferred anchor."
+    },
+    "file:web/common.ts": {
+      "name": "common.ts",
+      "type": "file",
+      "summary": "Provides renderer helpers for connecting to the server with status updates and accessing required DOM elements."
+    },
+    "file:web/cursor/colors.test.ts": {
+      "name": "colors.test.ts",
+      "type": "file",
+      "summary": "Checks CSS tone parsing and contrast-aware cursor palette selection."
+    },
+    "file:web/cursor/colors.ts": {
+      "name": "colors.ts",
+      "type": "file",
+      "summary": "Defines pointing and voice-state palettes and selects visible overlay colors based on inspected page contrast."
+    },
+    "file:web/cursor/commentOverlay.test.ts": {
+      "name": "commentOverlay.test.ts",
+      "type": "file",
+      "summary": "Checks inline comment dictation insertion and placement of bubbles around their elements."
+    },
+    "file:web/cursor/commentOverlay.ts": {
+      "name": "commentOverlay.ts",
+      "type": "file",
+      "summary": "Places an inline feedback editor near the selected element and merges typed or dictated text at the active selection."
+    },
+    "file:web/cursor/details.test.ts": {
+      "name": "details.test.ts",
+      "type": "file",
+      "summary": "Tests short selectors, structural DOM paths and selection of meaningful element attributes."
+    },
+    "file:web/cursor/details.ts": {
+      "name": "details.ts",
+      "type": "file",
+      "summary": "Captures bounded selector, DOM ancestry, attribute, text and style details for a pointed-at page element."
+    },
+    "file:web/cursor/dom.test.ts": {
+      "name": "dom.test.ts",
+      "type": "file",
+      "summary": "Checks stable CSS paths and how DOM descriptions choose meaningful targets and containers."
+    },
+    "file:web/cursor/dom.ts": {
+      "name": "dom.ts",
+      "type": "file",
+      "summary": "Finds a meaningful target under the inspected pointer and describes it, its accessible label and its enclosing DOM context."
+    },
+    "file:web/cursor/drawingGeometry.ts": {
+      "name": "drawingGeometry.ts",
+      "type": "file",
+      "summary": "Computes stroke geometry, hit-testing, selection bounds and translation for captured drawing annotations."
+    },
+    "file:web/cursor/drawingOverlay.ts": {
+      "name": "drawingOverlay.ts",
+      "type": "file",
+      "summary": "Manages the drawing canvas and its controls, including stroke creation and editing, screenshot background and annotation submission."
+    },
+    "file:web/cursor/drawingPickers.ts": {
+      "name": "drawingPickers.ts",
+      "type": "file",
+      "summary": "Builds the drawing overlay's color, stroke width and line style controls."
+    },
+    "file:web/cursor/drawingPreview.ts": {
+      "name": "drawingPreview.ts",
+      "type": "file",
+      "summary": "Opens a read-only preview of the submitted drawing attachment and tracks its visibility in the renderer."
+    },
+    "file:server/adapters/claudeParse.test.ts": {
+      "name": "claudeParse.test.ts",
+      "type": "file",
+      "summary": "Exercises incremental extraction of Claude router fields, estimates, spoken lines and narration across fragmented JSON, escapes and partial values."
+    },
+    "file:server/adapters/claudeParse.ts": {
+      "name": "claudeParse.ts",
+      "type": "file",
+      "summary": "Parses streamed router JSON and separates the solver's spoken line from detailed text while preserving incomplete tokens between incoming chunks."
+    },
+    "file:server/adapters/harnessThread.test.ts": {
+      "name": "harnessThread.test.ts",
+      "type": "file",
+      "summary": "Checks continuation identity, process release, handoff coordination and the configuration pinned to each native harness session."
+    },
+    "file:server/adapters/openRouterStt.test.ts": {
+      "name": "openRouterStt.test.ts",
+      "type": "file",
+      "summary": "Verifies the OpenRouter speech adapter's WAV payload, word timestamps, model selection and empty-input and error behavior."
+    },
+    "file:server/adapters/openRouterStt.ts": {
+      "name": "openRouterStt.ts",
+      "type": "file",
+      "summary": "Buffers microphone PCM until commit, wraps it as WAV and requests a timestamped Whisper transcript through OpenRouter."
+    },
+    "file:server/adapters/sessionInfo.test.ts": {
+      "name": "sessionInfo.test.ts",
+      "type": "file",
+      "summary": "Tests shell quoting for terminal resume commands and rules for exposing starting, reserved and active harness sessions."
+    },
+    "file:server/adapters/sessionInfo.ts": {
+      "name": "sessionInfo.ts",
+      "type": "file",
+      "summary": "Formats provider-aware terminal resume commands and exposes active native session metadata in the UI."
+    },
+    "file:server/adapters/types.ts": {
+      "name": "types.ts",
+      "type": "file",
+      "summary": "Defines the adapter contracts for speech recognition, synthesis, routing, solver calls and persistent coding harness sessions."
+    },
+    "file:server/adapters/voiceCues.ts": {
+      "name": "voiceCues.ts",
+      "type": "file",
+      "summary": "Provides English acting cues for Fish Audio and gates their use to the spoken parts of replies on that engine."
+    },
+    "file:server/browserPage.ts": {
+      "name": "browserPage.ts",
+      "type": "file",
+      "summary": "Tracks the Electron browser pane's current URL and lets voice notices check whether the user is still on the originating page."
+    },
+    "file:server/centralSession.test.ts": {
+      "name": "centralSession.test.ts",
+      "type": "file",
+      "summary": "Checks publication and selection of central and background native sessions, including reset and visibility rules."
+    },
+    "file:server/centralSession.ts": {
+      "name": "centralSession.ts",
+      "type": "file",
+      "summary": "Manages the native coding harness session for the central conversation and keeps finished background tasks available for follow-up."
+    },
+    "file:server/connection.ts": {
+      "name": "connection.ts",
+      "type": "file",
+      "summary": "Provides a typed WebSocket connection cache that disposes replaced entries and releases resources on disconnect."
+    },
+    "file:server/conversation.ts": {
+      "name": "conversation.ts",
+      "type": "file",
+      "summary": "Stores process-wide chat history and prepares bounded replay text and recent drawing context for new model sessions."
+    },
+    "file:server/cost.test.ts": {
+      "name": "cost.test.ts",
+      "type": "file",
+      "summary": "Tests voice and model cost calculations, including prompt-size tiers, fast models and complete-turn totals."
+    },
+    "file:server/cost.ts": {
+      "name": "cost.ts",
+      "type": "file",
+      "summary": "Computes per-call and per-turn costs from model token counts, speech duration, synthesized characters and billing metadata."
+    },
+    "file:server/drawing.test.ts": {
+      "name": "drawing.test.ts",
+      "type": "file",
+      "summary": "Tests drawing ingestion and bounded image retention across turn previews, central follow-ups and per-element threads."
+    },
+    "file:server/orchestrators/chat.test.ts": {
+      "name": "chat.test.ts",
+      "type": "file",
+      "summary": "Exercises spoken acknowledgments, progress lines, navigation-aware replies and background completion in chat mode."
+    },
+    "file:server/orchestrators/cursorOnly.test.ts": {
+      "name": "cursorOnly.test.ts",
+      "type": "file",
+      "summary": "Verifies dictation and pointing events on release, including missing audio timestamps, provider failures and cancellation."
+    },
+    "file:server/orchestrators/cursorOnly.ts": {
+      "name": "cursorOnly.ts",
+      "type": "file",
+      "summary": "Runs speech recognition and cursor matching for dictation without invoking routing, the solver or synthesis."
+    },
+    "file:server/orchestrators/deps.ts": {
+      "name": "deps.ts",
+      "type": "file",
+      "summary": "Connects the orchestration layer's injected interfaces to real speech, router and solver adapters."
+    },
+    "file:server/orchestrators/fakes.ts": {
+      "name": "fakes.ts",
+      "type": "file",
+      "summary": "Provides configurable fake recognition, synthesis and model responses for deterministic tests and key-free development."
+    },
+    "file:server/orchestrators/fillers.ts": {
+      "name": "fillers.ts",
+      "type": "file",
+      "summary": "Schedules short progress lines while a foreground solver request is running and coordinates stopping them when the answer is ready."
+    },
+    "file:server/orchestrators/handoff.test.ts": {
+      "name": "handoff.test.ts",
+      "type": "file",
+      "summary": "Verifies that underestimated work can move from the foreground into a background job while preserving its native request and reporting the result once."
+    },
+    "file:server/orchestrators/jobs.ts": {
+      "name": "jobs.ts",
+      "type": "file",
+      "summary": "Tracks and cancels background solver requests, then delivers their results and optional speech through the connection channel."
+    },
+    "file:server/orchestrators/language.test.ts": {
+      "name": "language.test.ts",
+      "type": "file",
+      "summary": "Checks language selection across configured languages, recognition hints, router decisions and per-language settings."
+    },
+    "file:server/orchestrators/memory.test.ts": {
+      "name": "memory.test.ts",
+      "type": "file",
+      "summary": "Tests how chat history reaches the router and solver, and how reset or stateless modes affect replay."
+    },
+    "file:web/cursor/drawingSpeech.ts": {
+      "name": "drawingSpeech.ts",
+      "type": "file",
+      "summary": "Tracks dictated phrases in drawing feedback and associates them with numbered strokes using explicit choices or recording timing."
+    },
+    "file:web/cursor/drawingSpeechPanel.ts": {
+      "name": "drawingSpeechPanel.ts",
+      "type": "file",
+      "summary": "Renders editable phrase-to-mark links beside a drawing and lets users select or revise the linked strokes."
+    },
+    "file:web/cursor/historyNav.test.ts": {
+      "name": "historyNav.test.ts",
+      "type": "file",
+      "summary": "Verifies swipe direction, travel thresholds, history availability, scroll ownership and momentum handling."
+    },
+    "file:web/cursor/historyNav.ts": {
+      "name": "historyNav.ts",
+      "type": "file",
+      "summary": "Installs browser back and forward gestures that respect horizontal page scrolling and show a navigation indicator."
+    },
+    "file:web/cursor/inlineForm.ts": {
+      "name": "inlineForm.ts",
+      "type": "file",
+      "summary": "Shares a comment and thread input component that routes dictation to the active field and submits or queues feedback."
+    },
+    "file:web/cursor/markdown.test.ts": {
+      "name": "markdown.test.ts",
+      "type": "file",
+      "summary": "Tests inline formatting, links, code, list and table parsing, and the treatment of literal delimiters."
+    },
+    "file:web/cursor/markdown.ts": {
+      "name": "markdown.ts",
+      "type": "file",
+      "summary": "Parses the Markdown subset used in assistant replies and renders it as DOM nodes for the page overlays."
+    },
+    "file:web/cursor/orbColor.ts": {
+      "name": "orbColor.ts",
+      "type": "file",
+      "summary": "Mixes and resamples color stops in linear color space for the assistant's orb animations."
+    },
+    "file:web/cursor/overlay.ts": {
+      "name": "overlay.ts",
+      "type": "file",
+      "summary": "Displays captured pointing samples and resolved element highlights on the page."
+    },
+    "file:web/cursor/pageBridge.test.ts": {
+      "name": "pageBridge.test.ts",
+      "type": "file",
+      "summary": "Tests scoped page actions and the merging and clock alignment of event batches crossing the Electron bridge."
+    },
+    "file:web/cursor/pageBridge.ts": {
+      "name": "pageBridge.ts",
+      "type": "file",
+      "summary": "Validates page-originating actions and adapts remote page samples and events to the chat renderer's time base."
+    },
+    "file:web/cursor/pageContext.test.ts": {
+      "name": "pageContext.test.ts",
+      "type": "file",
+      "summary": "Covers click grouping, drag filtering, highlight merging and bounded selection text in page context capture."
+    },
+    "file:web/cursor/pageContext.ts": {
+      "name": "pageContext.ts",
+      "type": "file",
+      "summary": "Records clicks and selections during a turn, grouping repeated clicks and preserving the selection that existed before recording."
+    },
+    "file:web/cursor/panelDrag.ts": {
+      "name": "panelDrag.ts",
+      "type": "file",
+      "summary": "Adds drag handling to an in-page panel and reports moves so its position can be retained."
+    },
+    "file:web/cursor/particlesOrb.ts": {
+      "name": "particlesOrb.ts",
+      "type": "file",
+      "summary": "Renders the particle-style assistant orb with color and motion that respond to voice state."
+    },
+    "file:web/cursor/plasmaOrb.ts": {
+      "name": "plasmaOrb.ts",
+      "type": "file",
+      "summary": "Renders a WebGL plasma orb with a shared palette and transitions between listening, thinking and speaking."
+    },
+    "file:web/cursor/pulseOrb.ts": {
+      "name": "pulseOrb.ts",
+      "type": "file",
+      "summary": "Implements the CSS-based pulse orb and smoothly changes its motion and palette as voice activity changes."
+    },
+    "file:web/cursor/reactInfo.test.ts": {
+      "name": "reactInfo.test.ts",
+      "type": "file",
+      "summary": "Tests React 18 and 19 element metadata extraction, production-name handling and serialization of the inspector."
+    },
+    "file:web/cursor/reactInfo.ts": {
+      "name": "reactInfo.ts",
+      "type": "file",
+      "summary": "Reads React Fiber metadata from a DOM element to identify component lineage, props and available development source locations."
+    },
+    "file:web/cursor/sampler.ts": {
+      "name": "sampler.ts",
+      "type": "file",
+      "summary": "Samples the element under the pointer at a regular cadence and records its position, labels and DOM path for timed speech matching."
+    },
+    "file:web/cursor/session.test.ts": {
+      "name": "session.test.ts",
+      "type": "file",
+      "summary": "Checks cursor recording serialization, time conversion, target labels and compatibility with older click and highlight records."
+    },
+    "file:web/cursor/session.ts": {
+      "name": "session.ts",
+      "type": "file",
+      "summary": "Serializes, validates and reloads cursor session samples, pointing labels and page events with relative timestamps."
+    },
+    "file:web/cursor/threadLayout.ts": {
+      "name": "threadLayout.ts",
+      "type": "file",
+      "summary": "Computes viewport-constrained thread panel positions and tail offsets relative to their element markers."
+    },
+    "file:web/cursor/threadOverlay.test.ts": {
+      "name": "threadOverlay.test.ts",
+      "type": "file",
+      "summary": "Tests thread anchor matching, panel positioning and the confirmation UI for deleting queued feedback or threads with changes."
+    },
+    "file:web/cursor/threadOverlay.ts": {
+      "name": "threadOverlay.ts",
+      "type": "file",
+      "summary": "Finds thread anchors in live page content and renders their markers, panels and delete confirmations."
+    },
+    "file:web/cursor/threadPanel.ts": {
+      "name": "threadPanel.ts",
+      "type": "file",
+      "summary": "Renders draggable element-thread panels with messages, feedback fields, activity states and user actions."
+    },
+    "file:web/sessionBadge.ts": {
+      "name": "sessionBadge.ts",
+      "type": "file",
+      "summary": "Renders native session status and contextual controls for copying its ID or terminal resume command."
+    },
+    "file:server/orchestrators/orchestrators.test.ts": {
+      "name": "orchestrators.test.ts",
+      "type": "file",
+      "summary": "Tests end-to-end orchestration with injected adapters, covering speech ordering, typed comments, silent turns and cancellation."
+    },
+    "file:server/orchestrators/pipeline.ts": {
+      "name": "pipeline.ts",
+      "type": "file",
+      "summary": "Coordinates transcription and pointing, routes voice or typed requests, and hands off solver work while streaming text and speech to the client."
+    },
+    "file:server/orchestrators/shared.ts": {
+      "name": "shared.ts",
+      "type": "file",
+      "summary": "Lazily opens a per-turn speech recognizer, buffering audio until the stream is ready and forwarding partial transcripts."
+    },
+    "file:server/orchestrators/trace.ts": {
+      "name": "trace.ts",
+      "type": "file",
+      "summary": "Pairs model prompts and responses by call ID, annotates billing and optionally records traces on disk."
+    },
+    "file:server/orchestrators/turnBase.ts": {
+      "name": "turnBase.ts",
+      "type": "file",
+      "summary": "Manages shared turn lifecycle, cancellation and timeouts, pointing resolution, and ordered output of text and audio segments."
+    },
+    "file:server/orchestrators/types.ts": {
+      "name": "types.ts",
+      "type": "file",
+      "summary": "Defines how orchestrators receive turns and dependencies, register audio and cancel handlers, and publish connection-level output."
+    },
+    "file:server/session.test.ts": {
+      "name": "session.test.ts",
+      "type": "file",
+      "summary": "Exercises the WebSocket session's thread snapshots, native release, resume behavior and cost attribution."
+    },
+    "file:server/session.ts": {
+      "name": "session.ts",
+      "type": "file",
+      "summary": "Translates WebSocket messages and binary audio into active turn handlers and manages thread, resume and playback bookkeeping for the connection."
+    },
+    "file:server/sessionResume.test.ts": {
+      "name": "sessionResume.test.ts",
+      "type": "file",
+      "summary": "Verifies that terminal resume waits for the requested native session to release and reports unrelated IDs or release failures."
+    },
+    "file:server/sessionResume.ts": {
+      "name": "sessionResume.ts",
+      "type": "file",
+      "summary": "Releases the matching central or element-thread harness for terminal resume and waits for the active writer to close."
+    },
+    "file:server/threads/floor.test.ts": {
+      "name": "floor.test.ts",
+      "type": "file",
+      "summary": "Checks that spoken notices serialize, yield to an active turn and follow priority, cancellation and silent-mode rules."
+    },
+    "file:server/threads/floor.ts": {
+      "name": "floor.ts",
+      "type": "file",
+      "summary": "Queues thread announcements on a shared speaking floor and yields that audio channel when a live turn starts."
+    },
+    "file:server/threads/lifecycle.test.ts": {
+      "name": "lifecycle.test.ts",
+      "type": "file",
+      "summary": "Exercises thread deletion, reset and quit coordination with persisted state and source-control handoffs."
+    },
+    "file:server/threads/persist.test.ts": {
+      "name": "persist.test.ts",
+      "type": "file",
+      "summary": "Verifies that thread messages, anchors and interrupted work survive restarts and that invalid saved records are ignored."
+    },
+    "file:server/threads/persist.ts": {
+      "name": "persist.ts",
+      "type": "file",
+      "summary": "Reads and writes the on-disk thread snapshots used to restore state when a project reopens."
+    },
+    "file:server/threads/pipeline.test.ts": {
+      "name": "pipeline.test.ts",
+      "type": "file",
+      "summary": "Checks how the voice pipeline creates, clarifies, follows up on, corrects and announces element threads."
+    },
+    "file:server/threads/policy.test.ts": {
+      "name": "policy.test.ts",
+      "type": "file",
+      "summary": "Tests focus selection and multilingual completion, reminder and reconciliation text for thread notices."
+    },
+    "file:server/threads/policy.ts": {
+      "name": "policy.ts",
+      "type": "file",
+      "summary": "Chooses how thread activity is announced based on focus, concurrent work, page context and language."
+    },
+    "file:server/threads/runner.test.ts": {
+      "name": "runner.test.ts",
+      "type": "file",
+      "summary": "Tests per-thread execution queues, corrections, cancellation, overlapping file edits and completion announcements."
+    },
+    "file:server/threads/runner.ts": {
+      "name": "runner.ts",
+      "type": "file",
+      "summary": "Serializes requests inside a persistent element-thread harness, manages corrections and interruptions, and coordinates result announcements and edit reconciliation."
+    },
+    "file:server/threads/store.ts": {
+      "name": "store.ts",
+      "type": "file",
+      "summary": "Owns element-thread records, exposes snapshots and events, and saves thread state for restoration across launches."
+    },
+    "file:server/threads/turn.test.ts": {
+      "name": "turn.test.ts",
+      "type": "file",
+      "summary": "Tests how spoken, typed and pinned-panel feedback selects an existing thread, starts a new one or stays in the central conversation."
+    },
+    "file:server/threads/turn.ts": {
+      "name": "turn.ts",
+      "type": "file",
+      "summary": "Builds element anchors and thread briefs for the router, then decides which thread or conversation should receive the request."
+    },
+    "file:shared/config.test.ts": {
+      "name": "config.test.ts",
+      "type": "file",
+      "summary": "Checks task timeout validation and compatibility with saved configuration made before the timeout fields existed."
+    },
+    "file:shared/config.ts": {
+      "name": "config.ts",
+      "type": "file",
+      "summary": "Defines run settings, speech engine and model catalogs, language support, harness choices and validation defaults shared by client and server."
+    },
+    "file:shared/threads.ts": {
+      "name": "threads.ts",
+      "type": "file",
+      "summary": "Defines thread records, anchors, activity and notice state shared across the server and UI, plus display title and page URL helpers."
+    },
+    "file:scripts/bench-tts.ts": {
+      "name": "bench-tts.ts",
+      "type": "file",
+      "summary": "Benchmarks the configured TTS adapters across repeated utterances and reports latency percentiles and related measurements."
+    },
+    "file:server/adapters/engineHost.test.ts": {
+      "name": "engineHost.test.ts",
+      "type": "file",
+      "summary": "Exercises helper startup, readiness, shutdown, process crashes and retry through the local speech engine host."
+    },
+    "file:server/adapters/engineHost.ts": {
+      "name": "engineHost.ts",
+      "type": "file",
+      "summary": "Manages one helper process per local speech engine and reports startup, readiness, failures and stop state."
+    },
+    "file:server/adapters/fishTts.test.ts": {
+      "name": "fishTts.test.ts",
+      "type": "file",
+      "summary": "Checks OpenRouter Fish Audio request styling, voice selection and resampling, including clipping and failed requests."
+    },
+    "file:server/adapters/fishTts.ts": {
+      "name": "fishTts.ts",
+      "type": "file",
+      "summary": "Sends sentence-level synthesis requests to Fish Audio through OpenRouter and resamples the returned PCM to Vizzo's playback rate."
+    },
+    "file:server/adapters/localStt.test.ts": {
+      "name": "localStt.test.ts",
+      "type": "file",
+      "summary": "Tests WhisperKit confidence scoring across candidate languages and how recognition handles silence."
+    },
+    "file:server/adapters/localStt.ts": {
+      "name": "localStt.ts",
+      "type": "file",
+      "summary": "Adapts installed on-device recognizers to the common STT interface and handles model startup, helper communication and language selection."
+    },
+    "file:server/adapters/localTts.test.ts": {
+      "name": "localTts.test.ts",
+      "type": "file",
+      "summary": "Checks local synthesis engine discovery and the clause heuristics used to split long sentences."
+    },
+    "file:server/adapters/localTts.ts": {
+      "name": "localTts.ts",
+      "type": "file",
+      "summary": "Adapts installed local TTS models to the streaming synthesis interface using Python helpers and framed audio."
+    },
+    "file:server/adapters/macTts.test.ts": {
+      "name": "macTts.test.ts",
+      "type": "file",
+      "summary": "Tests sentence splitting and checks the macOS helper's streaming audio and first-byte timing when available."
+    },
+    "file:server/adapters/macTts.ts": {
+      "name": "macTts.ts",
+      "type": "file",
+      "summary": "Builds and manages the Swift macOS text-to-speech helper and exposes it through the common streaming interface."
+    },
+    "file:server/adapters/openaiTts.test.ts": {
+      "name": "openaiTts.test.ts",
+      "type": "file",
+      "summary": "Verifies that sentence requests can finish out of order while audio remains ordered and aligned to 16-bit samples."
+    },
+    "file:server/adapters/openaiTts.ts": {
+      "name": "openaiTts.ts",
+      "type": "file",
+      "summary": "Wraps the OpenAI speech endpoint in the streaming TTS interface and requests PCM per sentence."
+    },
+    "file:server/adapters/pcmResample.test.ts": {
+      "name": "pcmResample.test.ts",
+      "type": "file",
+      "summary": "Verifies PCM output length, matching-rate pass-through and invariance to input chunk boundaries."
+    },
+    "file:server/adapters/pcmResample.ts": {
+      "name": "pcmResample.ts",
+      "type": "file",
+      "summary": "Implements a stateful streaming PCM16 resampler that preserves interpolation across chunk boundaries."
+    },
+    "file:server/adapters/sentenceTts.ts": {
+      "name": "sentenceTts.ts",
+      "type": "file",
+      "summary": "Turns per-sentence synthesis requests into an ordered PCM stream with buffering, timing marks and cancellation."
+    },
+    "file:server/adapters/sentences.ts": {
+      "name": "sentences.ts",
+      "type": "file",
+      "summary": "Splits streamed text into complete sentences or clauses while keeping remaining text for subsequent input."
+    },
+    "file:server/paths.ts": {
+      "name": "paths.ts",
+      "type": "file",
+      "summary": "Resolves server assets and writable speech model and environment directories for development and packaged Electron builds."
+    },
+    "file:server/results.ts": {
+      "name": "results.ts",
+      "type": "file",
+      "summary": "Appends per-turn run records to dated JSONL traces, with separate naming for chat and benchmark sessions."
+    },
+    "file:server/speechEngines.test.ts": {
+      "name": "speechEngines.test.ts",
+      "type": "file",
+      "summary": "Checks persisted model normalization and the mapping from selected speech options to local engines."
+    },
+    "file:server/speechEngines.ts": {
+      "name": "speechEngines.ts",
+      "type": "file",
+      "summary": "Persists speech selections and starts or stops the corresponding local engines while exposing process and readiness state."
+    },
+    "file:server/speechInstall.test.ts": {
+      "name": "speechInstall.test.ts",
+      "type": "file",
+      "summary": "Exercises the installer queue, prerequisite consent, progress reporting and detection of incomplete installations."
+    },
+    "file:server/speechInstall.ts": {
+      "name": "speechInstall.ts",
+      "type": "file",
+      "summary": "Queues local speech model installation and removal, checks prerequisites and reports download, process and disk progress."
+    },
+    "file:server/ttsVoices.test.ts": {
+      "name": "ttsVoices.test.ts",
+      "type": "file",
+      "summary": "Checks voice menus for local models, including installation-aware Piper listing and default ranking."
+    },
+    "file:server/ttsVoices.ts": {
+      "name": "ttsVoices.ts",
+      "type": "file",
+      "summary": "Builds available voice catalogs for system and local speech engines from presets and installed model files."
+    },
+    "file:electron/cookies.test.ts": {
+      "name": "cookies.test.ts",
+      "type": "file",
+      "summary": "Verifies browser cookie import and normalization across domain, expiry, SameSite, secure and browser-specific formats."
+    },
+    "file:electron/cookies.ts": {
+      "name": "cookies.ts",
+      "type": "file",
+      "summary": "Reads cookies from supported local browser profiles and normalizes them for import into Electron's browsing session."
+    },
+    "file:electron/instructions.test.ts": {
+      "name": "instructions.test.ts",
+      "type": "file",
+      "summary": "Checks that global and project instructions persist, that project aliases share a canonical key and that invalid legacy fields are ignored."
+    },
+    "file:electron/instructions.ts": {
+      "name": "instructions.ts",
+      "type": "file",
+      "summary": "Reads, validates and edits global and project-scoped instructions keyed by canonical project folders."
+    },
+    "file:electron/main.ts": {
+      "name": "main.ts",
+      "type": "file",
+      "summary": "Owns Electron startup, browser and sidebar views, IPC and permission boundaries, settings windows and the per-project server process."
+    },
+    "file:electron/permissions.ts": {
+      "name": "permissions.ts",
+      "type": "file",
+      "summary": "Reports microphone, disk and browser credential permission state to the app without opening permission prompts during status checks."
+    },
+    "file:electron/rename.test.ts": {
+      "name": "rename.test.ts",
+      "type": "file",
+      "summary": "Tests migration of the application's old data directory and recovery of encrypted preferences under former app names."
+    },
+    "file:electron/rename.ts": {
+      "name": "rename.ts",
+      "type": "file",
+      "summary": "Migrates data from former app names and locates or cleans up their Keychain entries."
+    },
+    "file:electron/secrets.test.ts": {
+      "name": "secrets.test.ts",
+      "type": "file",
+      "summary": "Checks secure storage round trips, migration of plaintext keys, unavailable encryption and invalid ciphertext behavior."
+    },
+    "file:electron/secrets.ts": {
+      "name": "secrets.ts",
+      "type": "file",
+      "summary": "Separates readable settings from encrypted API keys and provides compatible decryption for command-line development tools."
+    },
+    "file:electron/settings.test.ts": {
+      "name": "settings.test.ts",
+      "type": "file",
+      "summary": "Checks valid settings and environment keys, cleared-value handling, legacy preferences and permission descriptions."
+    },
+    "file:electron/settings.ts": {
+      "name": "settings.ts",
+      "type": "file",
+      "summary": "Resolves the desktop settings file, validates supported environment fields and loads saved configuration into standalone server tools."
+    },
+    "file:electron/shellPath.test.ts": {
+      "name": "shellPath.test.ts",
+      "type": "file",
+      "summary": "Tests command lookup paths inherited from a login shell and graceful fallback when the shell is unavailable."
+    },
+    "file:electron/shellPath.ts": {
+      "name": "shellPath.ts",
+      "type": "file",
+      "summary": "Combines Electron's existing path with the login-shell path so installed coding harness commands can be located."
+    },
+    "file:electron/uninstall.test.ts": {
+      "name": "uninstall.test.ts",
+      "type": "file",
+      "summary": "Verifies path selection for cleanup in development and packaged builds and rejects broad or unsafe root paths."
+    },
+    "file:electron/uninstall.ts": {
+      "name": "uninstall.ts",
+      "type": "file",
+      "summary": "Computes the exact existing paths and bundle identifiers used by the app's uninstall flow."
+    },
+    "file:electron/webServer.test.ts": {
+      "name": "webServer.test.ts",
+      "type": "file",
+      "summary": "Exercises local static-file serving and HTTP and WebSocket forwarding, including unavailable upstream and out-of-root paths."
+    },
+    "file:electron/webServer.ts": {
+      "name": "webServer.ts",
+      "type": "file",
+      "summary": "Serves the built sidebar UI from a local port and proxies its API and WebSocket traffic to the active project server."
+    },
+    "file:scripts/probe-eleven-tts.ts": {
+      "name": "probe-eleven-tts.ts",
+      "type": "file",
+      "summary": "Profiles ElevenLabs streaming synthesis with sample inputs and reports timing observations."
+    },
+    "file:scripts/probe-scribe.ts": {
+      "name": "probe-scribe.ts",
+      "type": "file",
+      "summary": "Streams sample or fixture audio to Scribe and measures how chunking and commit affect transcript timing."
+    },
+    "file:server/cli.ts": {
+      "name": "cli.ts",
+      "type": "file",
+      "summary": "Starts the standalone development server with desktop settings, project selection and optional fake vendor adapters."
+    },
+    "file:shared/changesPreferences.ts": {
+      "name": "changesPreferences.ts",
+      "type": "file",
+      "summary": "Normalizes source-control preferences and validates model-tier timeouts for generated commit messages."
+    },
+    "file:shared/instructions.ts": {
+      "name": "instructions.ts",
+      "type": "file",
+      "summary": "Defines the shared shape of global and per-project instructions, snapshots, edits, and the Electron bridge used by Settings."
+    },
+    "file:shared/languages.test.ts": {
+      "name": "languages.test.ts",
+      "type": "file",
+      "summary": "Tests speech language normalization, multilingual pointing vocabulary, and language selection rules for different STT capabilities."
+    },
+    "file:shared/languages.ts": {
+      "name": "languages.ts",
+      "type": "file",
+      "summary": "Catalogs speech languages, normalizes provider language identifiers, and supplies editable default pointing vocabularies."
+    },
+    "file:shared/sessionResume.ts": {
+      "name": "sessionResume.ts",
+      "type": "file",
+      "summary": "Calls the session release and continue endpoints so either the chat sidebar or isolated-page bridge can hand off a saved native session."
+    },
+    "file:web/chat/attention.ts": {
+      "name": "attention.ts",
+      "type": "file",
+      "summary": "Displays setup problems in the chat sidebar and links to the Settings section where the user can resolve each one."
+    },
+    "file:web/chat/combo.test.ts": {
+      "name": "combo.test.ts",
+      "type": "file",
+      "summary": "Tests case-insensitive substring filtering and when the suggestion list should show every option."
+    },
+    "file:web/chat/combo.ts": {
+      "name": "combo.ts",
+      "type": "file",
+      "summary": "Implements an editable DOM suggestion list whose popup aligns with input fields inside the offset Electron chat view."
+    },
+    "file:web/chat/logic.test.ts": {
+      "name": "logic.test.ts",
+      "type": "file",
+      "summary": "Tests chat presentation helpers for timing, decisions, playback, thread grouping, and speech engine status."
+    },
+    "file:web/chat/logic.ts": {
+      "name": "logic.ts",
+      "type": "file",
+      "summary": "Formats chat estimates, router badges, spoken and detailed replies, background jobs, and thread groups while tracking pending playback."
+    },
+    "file:web/chat/settings.test.ts": {
+      "name": "settings.test.ts",
+      "type": "file",
+      "summary": "Verifies defaults and migration for trace capture, solver-session display, and independently stored source-control preferences."
+    },
+    "file:web/chat/settings.ts": {
+      "name": "settings.ts",
+      "type": "file",
+      "summary": "Normalizes persisted chat settings and saves only the keys owned by the sidebar or Settings window, including speech language and source-control preferences."
+    },
+    "file:web/settings/attention.test.ts": {
+      "name": "attention.test.ts",
+      "type": "file",
+      "summary": "Checks setup diagnostics for missing harnesses or keys, speech engine readiness, and required macOS permissions."
+    },
+    "file:web/settings/attention.ts": {
+      "name": "attention.ts",
+      "type": "file",
+      "summary": "Builds the shared setup diagnostics shown in the Settings Dashboard and chat sidebar from provider, speech, permission, and key status."
+    },
+    "file:web/settings/instructions.test.ts": {
+      "name": "instructions.test.ts",
+      "type": "file",
+      "summary": "Verifies multiline edits, clearing, and race-safe loading and retry when switching project folders."
+    },
+    "file:web/settings/instructions.ts": {
+      "name": "instructions.ts",
+      "type": "file",
+      "summary": "Binds the global and project instruction editors to the preferences bridge while tracking the folder and unsaved edits across asynchronous updates."
+    },
+    "file:web/settings/languageView.ts": {
+      "name": "languageView.ts",
+      "type": "file",
+      "summary": "Renders capability-aware speech language pickers and tabbed editors for each language's pointing words."
+    },
+    "file:web/settings/main.ts": {
+      "name": "main.ts",
+      "type": "file",
+      "summary": "Bootstraps Electron Settings, connects its sections to preferences, permissions, cookies, secrets, and voice-server APIs, and presents their current status on the Dashboard."
+    },
+    "file:web/settings/speechInstall.test.ts": {
+      "name": "speechInstall.test.ts",
+      "type": "file",
+      "summary": "Verifies that the speech model installer asks only for missing-uv consent and retries once with explicit approval."
+    },
+    "file:web/settings/speechInstall.ts": {
+      "name": "speechInstall.ts",
+      "type": "file",
+      "summary": "Runs a speech model installation request and offers a confirmation before retrying when the required uv installer is missing."
+    },
+    "file:web/settings/speechModels.test.ts": {
+      "name": "speechModels.test.ts",
+      "type": "file",
+      "summary": "Tests speech model row coverage, credential and language warnings, and installation and selection states."
+    },
+    "file:web/settings/speechModels.ts": {
+      "name": "speechModels.ts",
+      "type": "file",
+      "summary": "Defines the API and on-device speech model rows and computes their availability, warnings, and installation controls independently of the DOM."
+    },
+    "file:web/settings/speechView.ts": {
+      "name": "speechView.ts",
+      "type": "file",
+      "summary": "Renders speech model choices and configuration fields, updating installation and readiness state in place while the user edits."
+    },
+    "file:scripts/bench-harness.ts": {
+      "name": "bench-harness.ts",
+      "type": "file",
+      "summary": "Compares warm and cold model-role requests and reports router, filler, and solver latency marks for the chosen tiers."
+    },
+    "file:scripts/smoke-claude.ts": {
+      "name": "smoke-claude.ts",
+      "type": "file",
+      "summary": "Runs live model-tier smoke checks for routing, streamed progress lines, and a delegated solver turn."
+    },
+    "file:scripts/smoke-sessions.ts": {
+      "name": "smoke-sessions.ts",
+      "type": "file",
+      "summary": "Exercises native harness session creation, interruption, resume, fork, and terminal takeover with real harness clients."
+    },
+    "file:server/adapters/claude.test.ts": {
+      "name": "claude.test.ts",
+      "type": "file",
+      "summary": "Uses fake agents and threads to test role prompts, pointing context, streaming classification, and solver response handling."
+    },
+    "file:server/adapters/claude.ts": {
+      "name": "claude.ts",
+      "type": "file",
+      "summary": "Builds router, progress, and solver prompts and dispatches them through the chosen API, warm agent, or saved native session while parsing streamed responses."
+    },
+    "file:server/adapters/claudeCli.ts": {
+      "name": "claudeCli.ts",
+      "type": "file",
+      "summary": "Streams headless Claude Code and Grok CLI messages over stdin and stdout, with support for warm processes and persistent sessions."
+    },
+    "file:server/adapters/claudeEditEvents.test.ts": {
+      "name": "claudeEditEvents.test.ts",
+      "type": "file",
+      "summary": "Checks recorded Claude Code edit evidence for creates, exact encoding and line endings, and cases with ambiguous prior content."
+    },
+    "file:server/adapters/claudeEditEvents.ts": {
+      "name": "claudeEditEvents.ts",
+      "type": "file",
+      "summary": "Normalizes recorded Claude Code tool events into edit batches only when before and after content can be established."
+    },
+    "file:server/adapters/codexEditEvents.test.ts": {
+      "name": "codexEditEvents.test.ts",
+      "type": "file",
+      "summary": "Verifies Codex edit batch identity, exact text and deletion handling, and filtering of incomplete or repeated native notifications."
+    },
+    "file:server/adapters/codexEditEvents.ts": {
+      "name": "codexEditEvents.ts",
+      "type": "file",
+      "summary": "Decodes completed Codex file-change notifications into canonical edit batches with native IDs and precise content evidence."
+    },
+    "file:server/adapters/drawing.fixture.ts": {
+      "name": "drawing.fixture.ts",
+      "type": "file",
+      "summary": "Supplies a representative drawing attachment used by the model serialization and native transport tests."
+    },
+    "file:server/adapters/drawing.test.ts": {
+      "name": "drawing.test.ts",
+      "type": "file",
+      "summary": "Tests drawing attachment payloads, vision support enforcement, prompt geometry, and inspection redaction across providers."
+    },
+    "file:server/adapters/drawing.ts": {
+      "name": "drawing.ts",
+      "type": "file",
+      "summary": "Converts a marked-up screenshot and its geometry into provider-specific multimodal inputs and removes echoed image bytes from inspection data."
+    },
+    "file:server/adapters/drawingRpc.test.ts": {
+      "name": "drawingRpc.test.ts",
+      "type": "file",
+      "summary": "Tests that supported native RPC harnesses receive drawings and that unsupported models fail before silently omitting the image."
+    },
+    "file:server/adapters/harnessThread.ts": {
+      "name": "harnessThread.ts",
+      "type": "file",
+      "summary": "Maintains a native harness conversation across requests, controls its lifecycle and concurrency, and exposes resumable session references."
+    },
+    "file:server/adapters/harnesses.test.ts": {
+      "name": "harnesses.test.ts",
+      "type": "file",
+      "summary": "Asserts native CLI flag, model, prompt, tool-permission, and session contract construction across the supported harnesses."
+    },
+    "file:server/adapters/harnesses.ts": {
+      "name": "harnesses.ts",
+      "type": "file",
+      "summary": "Implements the supported coding-agent harness transports behind a shared agent interface, including session lifecycle, response streaming, and edit attribution."
+    },
+    "file:server/adapters/llmApi.test.ts": {
+      "name": "llmApi.test.ts",
+      "type": "file",
+      "summary": "Exercises direct model API routing with simulated provider streams, reasoning settings, usage accounting, errors, and multimodal inputs."
+    },
+    "file:server/adapters/llmApi.ts": {
+      "name": "llmApi.ts",
+      "type": "file",
+      "summary": "Adapts streaming Chat Completions and Anthropic messages to the same results used by the fast-tier harness roles."
+    },
+    "file:server/adapters/opencodeEditEvents.test.ts": {
+      "name": "opencodeEditEvents.test.ts",
+      "type": "file",
+      "summary": "Tests OpenCode attribution for completed tool parts, exact before and after contents, reconnect identity, and unsupported changes."
+    },
+    "file:server/adapters/opencodeEditEvents.ts": {
+      "name": "opencodeEditEvents.ts",
+      "type": "file",
+      "summary": "Interprets completed OpenCode edit and patch tool outputs as exact file changes when their metadata supports attribution."
+    },
+    "file:server/adapters/rpcEditEvents.test.ts": {
+      "name": "rpcEditEvents.test.ts",
+      "type": "file",
+      "summary": "Tests OhMyPi RPC update and deletion evidence and verifies that ambiguous Pi and move results remain unattributed."
+    },
+    "file:server/adapters/rpcEditEvents.ts": {
+      "name": "rpcEditEvents.ts",
+      "type": "file",
+      "summary": "Parses RPC harness tool-result evidence and records why a provider or event cannot support exact file attribution."
+    },
+    "file:server/adapters/stopSettlement.test.ts": {
+      "name": "stopSettlement.test.ts",
+      "type": "file",
+      "summary": "Exercises how native harness stops, timeouts, late edit events, and lingering child processes affect settlement."
+    },
+    "file:server/adapters/voiceCues.test.ts": {
+      "name": "voiceCues.test.ts",
+      "type": "file",
+      "summary": "Checks when English Drama 3 expressiveness cues enter router, progress, and solver prompts."
+    },
+    "file:server/adapters/warmPool.test.ts": {
+      "name": "warmPool.test.ts",
+      "type": "file",
+      "summary": "Runs fake CLI agents to test prewarming, replenishment, cold starts, and reconfiguration when tier choices change."
+    },
+    "file:server/adapters/warmPool.ts": {
+      "name": "warmPool.ts",
+      "type": "file",
+      "summary": "Keeps prestarted coding agents for each model role, reconfigures pools on tier changes, and hands dedicated agents to persistent sessions."
+    },
+    "file:server/gitContext.test.ts": {
+      "name": "gitContext.test.ts",
+      "type": "file",
+      "summary": "Uses a disposable Git repository to test solver context for status, recent commits, and changed-file statistics."
+    },
+    "file:server/gitContext.ts": {
+      "name": "gitContext.ts",
+      "type": "file",
+      "summary": "Collects bounded, read-only Git status, history, and diff statistics to give the solver project context."
+    },
+    "file:server/instructions.test.ts": {
+      "name": "instructions.test.ts",
+      "type": "file",
+      "summary": "Verifies instruction composition across harnesses, prompt inspection, live edits, and separation between project folders."
+    },
+    "file:server/instructions.ts": {
+      "name": "instructions.ts",
+      "type": "file",
+      "summary": "Reads saved global and project instructions at solver dispatch and appends their labeled sections and precedence rules to the prompt."
+    },
+    "file:server/llmProviders.ts": {
+      "name": "llmProviders.ts",
+      "type": "file",
+      "summary": "Discovers installed coding harnesses and available provider model choices for Settings, including cached scans and parsed CLI listings."
+    },
+    "file:server/llmSelection.test.ts": {
+      "name": "llmSelection.test.ts",
+      "type": "file",
+      "summary": "Tests first-run model selection and fallback to defaults offered by an installed harness."
+    },
+    "file:server/llmSelection.ts": {
+      "name": "llmSelection.ts",
+      "type": "file",
+      "summary": "Persists the chosen model tiers, migrates older capability settings, picks first-run defaults, and warms the saved choices."
+    },
+    "file:server/llmSelectionMigration.test.ts": {
+      "name": "llmSelectionMigration.test.ts",
+      "type": "file",
+      "summary": "Verifies the one-time switch-default migration, preserved user choices, and persistence of its dismissible notice."
+    },
+    "file:server/prices.ts": {
+      "name": "prices.ts",
+      "type": "file",
+      "summary": "Loads a model pricing catalog and resolves model metadata and token costs for provider requests."
+    },
+    "file:server/project.test.ts": {
+      "name": "project.test.ts",
+      "type": "file",
+      "summary": "Checks project-folder validation, restrictions on served demo assets, and the integrity of source references in the demo page."
+    },
+    "file:server/project.ts": {
+      "name": "project.ts",
+      "type": "file",
+      "summary": "Tracks the selected project folder, serves approved demo files, transpiles demo TypeScript, and watches for project changes."
+    },
+    "file:scripts/theme-css.ts": {
+      "name": "theme-css.ts",
+      "type": "file",
+      "summary": "Generates the Electron shell's theme stylesheet from the shared TypeScript color tokens."
+    },
+    "file:shared/theme.test.ts": {
+      "name": "theme.test.ts",
+      "type": "file",
+      "summary": "Checks theme-token parity, CSS selector and prefix output, color conversion, and stylesheet use of shared tokens."
+    },
+    "file:shared/theme.ts": {
+      "name": "theme.ts",
+      "type": "file",
+      "summary": "Defines Vizzo's shared color tokens and emits CSS variables for light and dark themes across the desktop surfaces."
+    },
+    "file:vite.config.ts": {
+      "name": "vite.config.ts",
+      "type": "file",
+      "summary": "Configures Vite's multi-page web build and development proxy to the voice server."
+    },
+    "file:web/audio/capture-worklet.ts": {
+      "name": "capture-worklet.ts",
+      "type": "file",
+      "summary": "Captures microphone samples in an AudioWorklet and emits framed PCM with timing and pre-roll support."
+    },
+    "file:web/audio/capture.ts": {
+      "name": "capture.ts",
+      "type": "file",
+      "summary": "Connects the microphone capture graph to the chat turn and forwards PCM frames with the estimated first-sample time."
+    },
+    "file:web/audio/context.ts": {
+      "name": "context.ts",
+      "type": "file",
+      "summary": "Shares the Web Audio context and microphone stream and provides snapshots for translating audio clock times."
+    },
+    "file:web/audio/dsp.test.ts": {
+      "name": "dsp.test.ts",
+      "type": "file",
+      "summary": "Covers little-endian PCM conversions, downmixing, framing, resampling, and anti-aliasing behavior."
+    },
+    "file:web/audio/dsp.ts": {
+      "name": "dsp.ts",
+      "type": "file",
+      "summary": "Provides the shared 24 kHz audio pipeline's PCM conversion, channel mixing, silence detection, resampling, and fixed-size framing."
+    },
+    "file:web/audio/level.ts": {
+      "name": "level.ts",
+      "type": "file",
+      "summary": "Opens a microphone level tap that reports measured audio amplitude for the chat meter and voice-activity gate."
+    },
+    "file:web/audio/player.ts": {
+      "name": "player.ts",
+      "type": "file",
+      "summary": "Feeds streamed PCM segments to the player worklet and reports a segment's first audible playback time to the caller."
+    },
+    "file:web/audio/timing.test.ts": {
+      "name": "timing.test.ts",
+      "type": "file",
+      "summary": "Checks conversion between the audio context and performance clocks, latency correction, and missing timestamp fallback."
+    },
+    "file:web/audio/timing.ts": {
+      "name": "timing.ts",
+      "type": "file",
+      "summary": "Converts browser audio capture, rendering, and output times to the performance clock with latency and timestamp fallbacks."
+    },
+    "file:web/audio/vad.test.ts": {
+      "name": "vad.test.ts",
+      "type": "file",
+      "summary": "Checks voice-activity attack, silence hang time, barge-in, manual disarming, and short-noise filtering."
+    },
+    "file:web/audio/vad.ts": {
+      "name": "vad.ts",
+      "type": "file",
+      "summary": "Implements the pure voice-activity state machine that uses level thresholds, attack duration, and silence hang time to start and stop turns."
+    },
+    "file:web/chat/alwaysListen.ts": {
+      "name": "alwaysListen.ts",
+      "type": "file",
+      "summary": "Wires the microphone level tap, adjustable meter, and voice activity gate into the chat sidebar's always-listen behavior."
+    },
+    "file:web/chat/meter.test.ts": {
+      "name": "meter.test.ts",
+      "type": "file",
+      "summary": "Checks dB conversion, threshold clamping, graph-position mapping, and formatted levels for the interactive meter."
+    },
+    "file:web/chat/meter.ts": {
+      "name": "meter.ts",
+      "type": "file",
+      "summary": "Draws recent microphone levels and maps a draggable dB threshold to the linear RMS value used by the voice gate."
+    },
+    "file:scripts/smoke-chat.ts": {
+      "name": "smoke-chat.ts",
+      "type": "file",
+      "summary": "Replays multiple WAV inputs over the live voice WebSocket to check that conversation context carries across turns."
+    },
+    "file:scripts/smoke-e2e.ts": {
+      "name": "smoke-e2e.ts",
+      "type": "file",
+      "summary": "Starts a voice server and replays timed audio and cursor inputs through the WebSocket pipeline, reporting latency marks with real or fake adapters."
+    },
+    "file:scripts/smoke-scribe.ts": {
+      "name": "smoke-scribe.ts",
+      "type": "file",
+      "summary": "Replays a WAV recording through Scribe Realtime and prints transcript words, timestamps, and latency marks."
+    },
+    "file:scripts/smoke-tts.ts": {
+      "name": "smoke-tts.ts",
+      "type": "file",
+      "summary": "Feeds incremental text to ElevenLabs models and records resulting WAV samples and first-byte latency for each transport."
+    },
+    "file:server/adapters/elevenTts.test.ts": {
+      "name": "elevenTts.test.ts",
+      "type": "file",
+      "summary": "Tests ElevenLabs text chunking, streamed PCM framing, lifecycle, and error handling with fake sockets and responses."
+    },
+    "file:server/adapters/elevenTts.ts": {
+      "name": "elevenTts.ts",
+      "type": "file",
+      "summary": "Streams text to ElevenLabs over WebSocket or HTTP, batching words and maintaining PCM boundaries while tracking first audio and completion."
+    },
+    "file:server/adapters/scribe.test.ts": {
+      "name": "scribe.test.ts",
+      "type": "file",
+      "summary": "Tests Scribe stream setup, framing, partial and committed results, word timing, and cancellation against a fake WebSocket."
+    },
+    "file:server/adapters/scribe.ts": {
+      "name": "scribe.ts",
+      "type": "file",
+      "summary": "Streams PCM to ElevenLabs Scribe Realtime, joins partial and committed transcript segments, and reports timestamped words for pointing."
+    },
+    "file:server/clock.ts": {
+      "name": "clock.ts",
+      "type": "file",
+      "summary": "Supplies the server's monotonic timestamp source for run timing and WebSocket clock synchronization."
+    },
+    "file:server/wav.test.ts": {
+      "name": "wav.test.ts",
+      "type": "file",
+      "summary": "Tests PCM16 WAV parsing and round trips, including RIFF padding, unsupported formats, and a bundled smoke recording."
+    },
+    "file:server/wav.ts": {
+      "name": "wav.ts",
+      "type": "file",
+      "summary": "Reads and writes PCM16 WAV data for benchmarks, replay, and captured audio output."
+    },
+    "file:shared/clock.test.ts": {
+      "name": "clock.test.ts",
+      "type": "file",
+      "summary": "Tests clock offset selection from the lowest-round-trip sample and empty-sample handling."
+    },
+    "file:shared/clock.ts": {
+      "name": "clock.ts",
+      "type": "file",
+      "summary": "Chooses a WebSocket clock offset from the lowest-round-trip sample and translates timestamps between server and client time."
+    },
+    "file:shared/marks.ts": {
+      "name": "marks.ts",
+      "type": "file",
+      "summary": "Defines voice pipeline timing marks and derives comparable metrics from the recorded client and server events."
+    },
+    "file:web/ws.ts": {
+      "name": "ws.ts",
+      "type": "file",
+      "summary": "Wraps the browser's voice WebSocket, dispatches typed control and binary PCM frames, and synchronizes its clock with the server."
+    },
+    "document:deep-dive/interruption-behavior-2026-11-16.md": {
+      "name": "interruption-behavior-2026-11-16.md",
+      "type": "document",
+      "summary": "Explains observed voice interruptions and distinguishes when the app cuts spoken output, cancels ongoing work or queues another request."
+    },
+    "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md": {
+      "name": "trace-default-and-dmg-layout-2026-11-27.md",
+      "type": "document",
+      "summary": "Walks through default-on trace capture settings and the versioned macOS installer background and layout tooling."
+    },
+    "document:deep-dive/vizzo-codebase-2026-11-27.md": {
+      "name": "vizzo-codebase-2026-11-27.md",
+      "type": "document",
+      "summary": "Introduces Vizzo's Electron and server structure through its pointing pipeline, streaming output and separate lifetimes for different kinds of work."
+    },
+    "document:docs/API-NOTES.md": {
+      "name": "API-NOTES.md",
+      "type": "document",
+      "summary": "Records vendor API contracts, model and voice options, pricing notes and dated verification results for the speech and model adapters."
+    },
+    "document:docs/ARCHITECTURE.md": {
+      "name": "ARCHITECTURE.md",
+      "type": "document",
+      "summary": "Describes Vizzo's process boundaries, voice protocol and adapters, pointing and timing rules, harness sessions, diagnostics and annotations."
+    },
+    "document:docs/BENCH-claude-backends.md": {
+      "name": "BENCH-claude-backends.md",
+      "type": "document",
+      "summary": "Records latency measurements for Claude API calls and command-line harnesses across routing, progress and end-to-end work."
+    },
+    "document:docs/BENCH-tts.md": {
+      "name": "BENCH-tts.md",
+      "type": "document",
+      "summary": "Records standalone and end-to-end speech synthesis latency for ElevenLabs and on-device macOS voices."
+    },
+    "document:docs/PLAN-agent-capabilities-and-debugging.md": {
+      "name": "PLAN-agent-capabilities-and-debugging.md",
+      "type": "document",
+      "summary": "Documents decisions and implementation work for native agent instructions, session continuity, request context and full-path debugging."
+    },
+    "document:docs/PLAN-drawing.md": {
+      "name": "PLAN-drawing.md",
+      "type": "document",
+      "summary": "Describes the drawing feedback feature, shared attachment contract, voice linkage and validation strategy."
+    },
+    "document:docs/PLAN-source-control.md": {
+      "name": "PLAN-source-control.md",
+      "type": "document",
+      "summary": "Documents source-control design for thread-owned edits, change review, exact attribution, commit publication and thread deletion."
+    },
+    "document:docs/PLAN-threads.md": {
+      "name": "PLAN-threads.md",
+      "type": "document",
+      "summary": "Describes how element-anchored threads persist feedback and work across the server and inspected page."
+    },
+    "document:docs/PRD.md": {
+      "name": "PRD.md",
+      "type": "document",
+      "summary": "Defines Vizzo's product goals, voice and pointing flow, interaction requirements and success criteria."
+    },
+    "document:docs/README.md": {
+      "name": "README.md",
+      "type": "document",
+      "summary": "Introduces Vizzo, development commands, desktop controls, drawing feedback and the documentation index."
+    },
+    "document:docs/TASKS.md": {
+      "name": "TASKS.md",
+      "type": "document",
+      "summary": "Preserves the original implementation milestones, dependency graph and verification plan for the voice and pointing product."
+    },
+    "file:electron/shell/divider.html": {
+      "name": "divider.html",
+      "type": "file",
+      "summary": "Provides the desktop's narrow drag surface for resizing adjacent Electron views."
+    },
+    "file:electron/shell/folder.html": {
+      "name": "folder.html",
+      "type": "file",
+      "summary": "Provides desktop sidebar controls to open settings and toggle the chat view."
+    },
+    "file:electron/shell/gate.html": {
+      "name": "gate.html",
+      "type": "file",
+      "summary": "Presents the project-folder chooser before normal project-backed interaction is available."
+    },
+    "file:electron/shell/index.html": {
+      "name": "index.html",
+      "type": "file",
+      "summary": "Provides the desktop browser toolbar with navigation, page address, microphone, feedback modes, queue and Changes controls."
+    },
+    "file:electron/shell/thread-panel.html": {
+      "name": "thread-panel.html",
+      "type": "file",
+      "summary": "Provides the sandboxed view shell and styles for the element thread editor."
+    },
+    "file:electron/shell/tooltip.html": {
+      "name": "tooltip.html",
+      "type": "file",
+      "summary": "Provides the lightweight Electron view that draws a tooltip above the desktop panes."
+    },
+    "file:scripts/build-dmg-background.sh": {
+      "name": "build-dmg-background.sh",
+      "type": "file",
+      "summary": "Generates normal and HiDPI macOS disk-image artwork from the Swift drawing script for electron-builder packaging."
+    },
+    "file:scripts/build-icon.sh": {
+      "name": "build-icon.sh",
+      "type": "file",
+      "summary": "Combines macOS icon renders into the app's Finder icon and fills the renderer favicon from the same source design."
+    },
+    "file:scripts/build-native.sh": {
+      "name": "build-native.sh",
+      "type": "file",
+      "summary": "Compiles the Swift speech helpers into content-hashed build outputs used in the packaged desktop app."
+    },
+    "file:scripts/ensure-uv.sh": {
+      "name": "ensure-uv.sh",
+      "type": "file",
+      "summary": "Makes the uv package runner available to an authorized local speech setup and shares that logic between installers."
+    },
+    "file:scripts/publish-tap.sh": {
+      "name": "publish-tap.sh",
+      "type": "file",
+      "summary": "Publishes a built macOS disk image and updates the associated Homebrew cask version and checksum."
+    },
+    "file:scripts/release.sh": {
+      "name": "release.sh",
+      "type": "file",
+      "summary": "Bumps the version, verifies the project, packages the macOS disk image and restores the prior version if the build fails."
+    },
+    "file:scripts/setup-local-stt.sh": {
+      "name": "setup-local-stt.sh",
+      "type": "file",
+      "summary": "Installs optional local speech recognition environments and model assets for the chosen engines."
+    },
+    "file:scripts/setup-local-tts.sh": {
+      "name": "setup-local-tts.sh",
+      "type": "file",
+      "summary": "Installs optional local speech synthesis environments and downloads the selected models and voice presets."
+    },
+    "document:server/adapters/__fixtures__/claude-edit-events.md": {
+      "name": "claude-edit-events.md",
+      "type": "document",
+      "summary": "Documents captured Claude Code edit events used to establish the adapter's evidence handling assumptions."
+    },
+    "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json": {
+      "name": "codex-0.170.0-edit-events.json",
+      "type": "config",
+      "summary": "Stores captured Codex edit evidence for edge cases including batches, file creation, moves, partial writes and cancellation."
+    },
+    "config:server/adapters/__fixtures__/omp-move-target.json": {
+      "name": "omp-move-target.json",
+      "type": "config",
+      "summary": "Stores OhMyPi RPC events for moves onto an existing file and a dangling symlink."
+    },
+    "config:server/adapters/__fixtures__/omp-rpc-edits.json": {
+      "name": "omp-rpc-edits.json",
+      "type": "config",
+      "summary": "Stores OhMyPi RPC write and hashline edit events with boot and reconnect records for adapter tests."
+    },
+    "config:server/adapters/__fixtures__/omp-symlink.json": {
+      "name": "omp-symlink.json",
+      "type": "config",
+      "summary": "Stores OhMyPi RPC events showing how symlink file and directory operations report lexical paths and referent bytes."
+    },
+    "config:server/adapters/__fixtures__/opencodeEditEvents.json": {
+      "name": "opencodeEditEvents.json",
+      "type": "config",
+      "summary": "Stores OpenCode event-stream captures for deterministic edit operations across test sessions."
+    },
+    "config:server/adapters/__fixtures__/pi-rpc-edits.json": {
+      "name": "pi-rpc-edits.json",
+      "type": "config",
+      "summary": "Stores Pi RPC tool events and reconnect snapshots covering line-ending differences, new files and overwrites."
+    },
+    "document:server/prompts/fillers.md": {
+      "name": "fillers.md",
+      "type": "document",
+      "summary": "Defines the model prompt and output conventions for short spoken progress lines during foreground work."
+    },
+    "document:server/prompts/router.md": {
+      "name": "router.md",
+      "type": "document",
+      "summary": "Specifies how the routing model should classify requests, interpret pointing context and return structured intent, timing and spoken text."
+    },
+    "document:server/prompts/solver.md": {
+      "name": "solver.md",
+      "type": "document",
+      "summary": "Defines how the coding model should use captured web context, conversation history and drawing attachments, and return spoken and detailed replies."
+    },
+    "file:web/changes.html": {
+      "name": "changes.html",
+      "type": "file",
+      "summary": "Defines the Changes window markup used to inspect edits and manage source-control actions."
+    },
+    "file:web/chat.html": {
+      "name": "chat.html",
+      "type": "file",
+      "summary": "Defines the voice chat sidebar markup for recording, conversation output and status."
+    },
+    "file:web/settings.html": {
+      "name": "settings.html",
+      "type": "file",
+      "summary": "Defines the Settings window markup for speech engines, models, permissions and desktop preferences."
+    },
+    "file:docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg": {
+      "name": "iOS-27-Icon-Templates-Photoshop-Illustrator.dmg",
+      "type": "file",
+      "summary": "Stores the disk-image resource with Photoshop and Illustrator icon templates used as a branding reference."
+    },
+    "document:docs/branding/vizzo branding.txt": {
+      "name": "vizzo branding.txt",
+      "type": "document",
+      "summary": "Records the gradient stops and representative colors for the Vizzo logo and its background."
+    },
+    "file:docs/branding/vizzo-logo.af": {
+      "name": "vizzo-logo.af",
+      "type": "file",
+      "summary": "Stores the editable Affinity source for the Vizzo logo."
+    },
+    "config:docs/branding/vizzo.icon/icon.json": {
+      "name": "icon.json",
+      "type": "config",
+      "summary": "Defines the Icon Composer layer, color, and appearance configuration for Vizzo's macOS app icon."
+    },
+    "config:docs/report-data/bench-claude-backends.json": {
+      "name": "bench-claude-backends.json",
+      "type": "config",
+      "summary": "Stores measured model backend benchmark results used in the harness comparison report."
+    },
+    "config:docs/report-data/bench-tts.json": {
+      "name": "bench-tts.json",
+      "type": "config",
+      "summary": "Stores recorded TTS benchmark data for comparing local and API speech models."
+    },
+    "file:electron/changes-preload.ts": {
+      "name": "changes-preload.ts",
+      "type": "file",
+      "summary": "Exposes the shared, narrowly scoped Changes bridge to the Electron Changes renderer through context isolation."
+    },
+    "file:fixtures/smoke/bench-question.wav": {
+      "name": "bench-question.wav",
+      "type": "file",
+      "summary": "Provides a recorded question for repeatable, timed voice benchmarks."
+    },
+    "file:fixtures/smoke/hello.wav": {
+      "name": "hello.wav",
+      "type": "file",
+      "summary": "Provides the PCM WAV utterance replayed by speech and end-to-end smoke tests."
+    },
+    "config:package.json": {
+      "name": "package.json",
+      "type": "config",
+      "summary": "Defines Vizzo's desktop development and verification commands, dependencies, and electron-builder application and DMG packaging settings."
+    },
+    "file:scripts/after-pack.cjs": {
+      "name": "after-pack.cjs",
+      "type": "file",
+      "summary": "Replaces the generated macOS icon with the bundled high-resolution ICNS before app signing."
+    },
+    "file:scripts/dmg-background.swift": {
+      "name": "dmg-background.swift",
+      "type": "file",
+      "summary": "Renders the install disk image's 1× and Retina drag-to-Applications artwork at the Finder icon positions defined for packaging."
+    },
+    "file:scripts/ensure-uv.test.ts": {
+      "name": "ensure-uv.test.ts",
+      "type": "file",
+      "summary": "Checks uv discovery and consent-controlled installation using isolated command fixtures."
+    },
+    "file:scripts/icon-compose.swift": {
+      "name": "icon-compose.swift",
+      "type": "file",
+      "summary": "Scales Icon Composer artwork to the macOS icon grid and writes PNGs with the platform-style shadow."
+    },
+    "file:scripts/smoke-changes-electron.cjs": {
+      "name": "smoke-changes-electron.cjs",
+      "type": "file",
+      "summary": "Exercises the real desktop shell and sandboxed preload wiring for Changes windows using a disposable server and document."
+    },
+    "file:scripts/smoke-changes-ui.cjs": {
+      "name": "smoke-changes-ui.cjs",
+      "type": "file",
+      "summary": "Tests the built Changes renderer against local HTTP and WebSocket fixtures in an isolated Electron window."
+    },
+    "file:scripts/smoke-delete-quit.cjs": {
+      "name": "smoke-delete-quit.cjs",
+      "type": "file",
+      "summary": "Tests recovery of a blocked background commit after the voice utility persists its journal and quits."
+    },
+    "file:scripts/smoke-drawing.cjs": {
+      "name": "smoke-drawing.cjs",
+      "type": "file",
+      "summary": "Exercises the drawing overlay with real pointer events and the sandboxed preload, without using speech or model services."
+    },
+    "file:scripts/smoke-feedback.cjs": {
+      "name": "smoke-feedback.cjs",
+      "type": "file",
+      "summary": "Verifies typed feedback through the real chat renderer and IPC bridge when microphone permission has been denied."
+    },
+    "file:scripts/smoke-markdown.cjs": {
+      "name": "smoke-markdown.cjs",
+      "type": "file",
+      "summary": "Verifies streamed, final-only, and background-job Markdown rendering in the real chat sidebar."
+    },
+    "file:scripts/smoke-marker-overflow.cjs": {
+      "name": "smoke-marker-overflow.cjs",
+      "type": "file",
+      "summary": "Checks that offscreen drawing markers from the real page preload leave page dimensions unchanged."
+    },
+    "file:scripts/smoke-panel-drag.cjs": {
+      "name": "smoke-panel-drag.cjs",
+      "type": "file",
+      "summary": "Exercises native pointer dragging of page panels in the sandboxed preload, including geometry updates during the gesture."
+    },
+    "file:scripts/smoke-reset-confirm.cjs": {
+      "name": "smoke-reset-confirm.cjs",
+      "type": "file",
+      "summary": "Tests confirmation and impact reporting before starting a new conversation that would delete threads or stop active work."
+    },
+    "file:scripts/smoke-session-badges.cjs": {
+      "name": "smoke-session-badges.cjs",
+      "type": "file",
+      "summary": "Exercises session badge behavior, isolated thread panels, preferences updates, and native clipboard handling end to end."
+    },
+    "file:scripts/smoke-settings.cjs": {
+      "name": "smoke-settings.cjs",
+      "type": "file",
+      "summary": "Starts the real Settings renderer with isolated preferences and local API fixtures to test its setup screens and updates."
+    },
+    "file:scripts/smoke-thread-stop.cjs": {
+      "name": "smoke-thread-stop.cjs",
+      "type": "file",
+      "summary": "Checks stopping active threads from the real sandboxed panel and chat UI with controlled server responses."
+    },
+    "file:scripts/smoke-transcript.cjs": {
+      "name": "smoke-transcript.cjs",
+      "type": "file",
+      "summary": "Tests real chat transcript rendering when streaming segments or partial events arrive after a final transcription."
+    },
+    "file:scripts/wait-port.mjs": {
+      "name": "wait-port.mjs",
+      "type": "file",
+      "summary": "Waits for the development server's TCP port before the dependent startup command proceeds."
+    },
+    "file:server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl": {
+      "name": "claude-edit-events-v2.1.327.jsonl",
+      "type": "file",
+      "summary": "Stores recorded Claude Code stream events for verifying native edit attribution against representative tool results."
+    },
+    "file:server/adapters/__fixtures__/fake-claude-session.mjs": {
+      "name": "fake-claude-session.mjs",
+      "type": "file",
+      "summary": "Emulates a persistent Claude stream-json session for deterministic harness tests."
+    },
+    "file:server/adapters/__fixtures__/fake-claude.mjs": {
+      "name": "fake-claude.mjs",
+      "type": "file",
+      "summary": "Emulates a one-shot Claude stream-json worker used to test prewarming and request handling."
+    },
+    "file:server/adapters/__fixtures__/fake-codex-session.mjs": {
+      "name": "fake-codex-session.mjs",
+      "type": "file",
+      "summary": "Emulates the Codex app-server session and turn lifecycle over JSON-RPC in harness tests."
+    },
+    "file:server/adapters/__fixtures__/fake-settlement.mjs": {
+      "name": "fake-settlement.mjs",
+      "type": "file",
+      "summary": "Produces controlled harness events and child-process behavior for testing cancellation and native settlement."
+    },
+    "file:tools/localstt/server.py": {
+      "name": "server.py",
+      "type": "file",
+      "summary": "Runs a persistent local speech recognizer for Parakeet, Moonshine, or Rumble, accepting framed PCM and returning partial and final transcripts."
+    },
+    "file:tools/localtts/server.py": {
+      "name": "server.py",
+      "type": "file",
+      "summary": "Keeps a Kokoro, Piper, or ZONOS3 model warm and returns resampled PCM for line-delimited speech synthesis requests."
+    },
+    "file:tools/macstt/main.swift": {
+      "name": "main.swift",
+      "type": "file",
+      "summary": "Streams audio through macOS SpeechAnalyzer and emits partial text and final word timing over the local speech-helper protocol."
+    },
+    "file:tools/mactts/main.swift": {
+      "name": "main.swift",
+      "type": "file",
+      "summary": "Keeps AVSpeechSynthesizer available for local voice requests and streams framed PCM while supporting voice enumeration."
+    },
+    "file:tools/memfoot/main.swift": {
+      "name": "main.swift",
+      "type": "file",
+      "summary": "Reports macOS process physical memory footprints, including Metal allocations, for selected process IDs."
+    },
+    "config:tsconfig.json": {
+      "name": "tsconfig.json",
+      "type": "config",
+      "summary": "Sets the TypeScript compiler options and source scope used by Vizzo's type-checking command."
+    },
+    "file:vitest.config.ts": {
+      "name": "vitest.config.ts",
+      "type": "file",
+      "summary": "Configures Vitest for Vizzo's unit test suite."
+    },
+    "file:web/audio/player-worklet.ts": {
+      "name": "player-worklet.ts",
+      "type": "file",
+      "summary": "Queues and renders PCM segments in an AudioWorklet and signals when a segment produces its first audible sample."
+    },
+    "file:web/changes/changes.css": {
+      "name": "changes.css",
+      "type": "file",
+      "summary": "Styles the Changes renderer's file and revision controls, diff content, and status states."
+    },
+    "file:web/chat/chat.css": {
+      "name": "chat.css",
+      "type": "file",
+      "summary": "Styles the voice sidebar, including conversation turns, threads, background jobs, composer, and microphone level meter."
+    },
+    "file:web/public/style.css": {
+      "name": "style.css",
+      "type": "file",
+      "summary": "Styles shared renderer elements using the color variables injected at build and development time."
+    },
+    "file:web/settings/settings.css": {
+      "name": "settings.css",
+      "type": "file",
+      "summary": "Styles the Settings sections, model rows, Dashboard diagnostics, and controls."
+    }
+  },
+  "totalNodes": 418,
+  "totalEdges": 4446
+}

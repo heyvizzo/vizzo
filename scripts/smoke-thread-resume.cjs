@@ -118,7 +118,7 @@ async function preview(state, reason) {
   await until(() => previews().length === count + 1, `preview requested for ${state}`);
   assert.deepEqual(previews().at(-1).threadIds, [thread.threadId]);
   reply(previews().at(-1), state, reason);
-  await until(() => node('.th-delete-actions .th-danger'), `${state} choices are ready`);
+  await until(() => node('.th-delete-actions .th-danger:not([data-choice=force])'), `${state} choices are ready`);
 }
 const draft = text => inspect('.th-panel textarea', 'function(text){this.value=text;this.dispatchEvent(new Event("input",{bubbles:true}));this.focus();this.setSelectionRange(2,5)}', [text]);
 const fieldState = () => inspect('.th-panel textarea', 'function(){return {value:this.value,start:this.selectionStart,end:this.selectionEnd,focused:this.getRootNode().activeElement===this}}');
@@ -251,12 +251,14 @@ async function main() {
   // A late response for an abandoned preview cannot replace the current dialog.
   await click('.th-trash');
   await until(() => previews().length === 5, 'preview awaiting reply');
+  assert.deepEqual(await choices(), ['Cancel', 'Force delete']);
+  assert.equal(await focused(), 'Cancel');
   await pressKey('Escape');
   await click('.th-trash');
   await until(() => previews().length === 6, 'new preview awaiting reply');
   reply(previews()[4], 'working');
   reply(previews()[5], 'complete');
-  await until(() => node('.th-delete-actions .th-danger'), 'new preview ready');
+  await until(() => node('.th-delete-actions [data-choice=commit]'), 'new preview ready');
   assert.deepEqual(await choices(), matrix[1][2]);
   assert.equal(await focused(), 'Commit and delete');
   await pressKey('Enter');
@@ -407,6 +409,16 @@ async function main() {
   await until(() => node('.th-marker.faded'), 'target removed from the document');
   assert(panelHost.view.getVisible(), 'thread remains open if its element disappears');
   assert.deepEqual(panelHost.view.getBounds(), lastPosition);
+  await click('.th-trash');
+  await until(() => previews().length === 7, 'preview started before force delete');
+  send({ type: 'error', source: 'session', requestId: previews().at(-1).requestId, message: 'Git review failed.' });
+  await until(() => inspect('.th-confirm', 'function(){return this.textContent.includes("Git review failed.")}'), 'preview error shown');
+  assert.deepEqual(await choices(), ['Cancel', 'Force delete']);
+  assert.equal(await focused(), 'Cancel');
+  await click('.th-delete-actions [data-choice=force]');
+  await until(() => deletes().length === 2, 'force deletion sent from panel');
+  assert.equal(deletes().at(-1).mode, 'force');
+  assert.equal(deletes().at(-1).threadId, thread.threadId);
   send({ type: 'thread.removed', threadId: thread.threadId });
   await until(() => !panelHost.view.getVisible(), 'deleting the thread dismisses its panel');
   omitTarget = false;

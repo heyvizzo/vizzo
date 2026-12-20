@@ -3,7 +3,7 @@ import { isDrawingAnnotation, type DrawingAnnotation } from "./annotations.ts";
 // Binary frames carry PCM16 mono 24 kHz audio for the active turn; text frames are JSON.
 import type { LlmChoice, RunConfig } from "./config.ts";
 import type { MarkName, Metrics } from "./marks.ts";
-import type { ThreadDeleteChoice, ThreadDeletePreview, ThreadInfo, ThreadSay } from "./threads.ts";
+import { isThreadDeleteMode, type ThreadDeleteChoice, type ThreadDeletePreview, type ThreadInfo, type ThreadSay } from "./threads.ts";
 import type { HarnessSessionInfo } from "./harnessSession.ts";
 import type { ChangesStatus } from "./changes.ts";
 
@@ -449,7 +449,7 @@ function object(value: unknown): value is Record<string, unknown> {
 }
 
 function deleteChoice(value: unknown): value is ThreadDeleteChoice {
-  return object(value) && identifier(value.threadId) && (value.mode === "commit" || value.mode === "keep");
+  return object(value) && identifier(value.threadId) && isThreadDeleteMode(value.mode);
 }
 
 function uniqueIds(value: unknown): value is string[] {

@@ -1,0 +1,3563 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/cursor/drawingSpeech.ts",
+      "type": "file",
+      "name": "drawingSpeech.ts",
+      "filePath": "web/cursor/drawingSpeech.ts",
+      "summary": "Tracks dictated phrases in drawing feedback and associates them with numbered strokes using explicit choices or recording timing.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/drawingSpeech.ts:alignWords",
+      "type": "function",
+      "name": "alignWords",
+      "filePath": "web/cursor/drawingSpeech.ts",
+      "summary": "Implements the `alignWords` operation using `text`, `words`, `origin`, `clipEnd`.",
+      "lineRange": [
+        40,
+        65
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/drawingSpeech.ts:createDrawingSpeech",
+      "type": "function",
+      "name": "createDrawingSpeech",
+      "filePath": "web/cursor/drawingSpeech.ts",
+      "summary": "Tracks inserted dictation ranges, derives phrase links from stroke and word times and retains manually edited associations.",
+      "lineRange": [
+        75,
+        274
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/drawingSpeechPanel.ts",
+      "type": "file",
+      "name": "drawingSpeechPanel.ts",
+      "filePath": "web/cursor/drawingSpeechPanel.ts",
+      "summary": "Renders editable phrase-to-mark links beside a drawing and lets users select or revise the linked strokes.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/cursor/drawingSpeechPanel.ts:createDrawingSpeechPanel",
+      "type": "function",
+      "name": "createDrawingSpeechPanel",
+      "filePath": "web/cursor/drawingSpeechPanel.ts",
+      "summary": "Creates drawing speech panel using `opts`.",
+      "lineRange": [
+        74,
+        196
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/historyNav.test.ts",
+      "type": "file",
+      "name": "historyNav.test.ts",
+      "filePath": "web/cursor/historyNav.test.ts",
+      "summary": "Verifies swipe direction, travel thresholds, history availability, scroll ownership and momentum handling.",
+      "tags": [
+        "test",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/historyNav.ts",
+      "type": "file",
+      "name": "historyNav.ts",
+      "filePath": "web/cursor/historyNav.ts",
+      "summary": "Installs browser back and forward gestures that respect horizontal page scrolling and show a navigation indicator.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/cursor/historyNav.ts:createSwipeTracker",
+      "type": "function",
+      "name": "createSwipeTracker",
+      "filePath": "web/cursor/historyNav.ts",
+      "summary": "Creates swipe tracker.",
+      "lineRange": [
+        43,
+        88
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/historyNav.ts:buttonDir",
+      "type": "function",
+      "name": "buttonDir",
+      "filePath": "web/cursor/historyNav.ts",
+      "summary": "Implements the `buttonDir` operation using `button`.",
+      "lineRange": [
+        91,
+        93
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/historyNav.ts:canScrollX",
+      "type": "function",
+      "name": "canScrollX",
+      "filePath": "web/cursor/historyNav.ts",
+      "summary": "Implements the `canScrollX` operation using `path`, `dx`.",
+      "lineRange": [
+        98,
+        113
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/historyNav.ts:createArrow",
+      "type": "function",
+      "name": "createArrow",
+      "filePath": "web/cursor/historyNav.ts",
+      "summary": "Creates arrow.",
+      "lineRange": [
+        124,
+        160
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/historyNav.ts:installHistoryNav",
+      "type": "function",
+      "name": "installHistoryNav",
+      "filePath": "web/cursor/historyNav.ts",
+      "summary": "Installs history nav using `{ go, can }`.",
+      "lineRange": [
+        171,
+        194
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/cursor/inlineForm.ts",
+      "type": "file",
+      "name": "inlineForm.ts",
+      "filePath": "web/cursor/inlineForm.ts",
+      "summary": "Shares a comment and thread input component that routes dictation to the active field and submits or queues feedback.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/inlineForm.ts:insertAtCaret",
+      "type": "function",
+      "name": "insertAtCaret",
+      "filePath": "web/cursor/inlineForm.ts",
+      "summary": "Implements the `insertAtCaret` operation using `value`, `start`, `end`, `text`.",
+      "lineRange": [
+        56,
+        65
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/inlineForm.ts:createFormHub",
+      "type": "function",
+      "name": "createFormHub",
+      "filePath": "web/cursor/inlineForm.ts",
+      "summary": "Creates form hub using `opts`.",
+      "lineRange": [
+        156,
+        422
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/cursor/markdown.test.ts",
+      "type": "file",
+      "name": "markdown.test.ts",
+      "filePath": "web/cursor/markdown.test.ts",
+      "summary": "Tests inline formatting, links, code, list and table parsing, and the treatment of literal delimiters.",
+      "tags": [
+        "test",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/markdown.ts",
+      "type": "file",
+      "name": "markdown.ts",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Parses the Markdown subset used in assistant replies and renders it as DOM nodes for the page overlays.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/markdown.ts:splitRow",
+      "type": "function",
+      "name": "splitRow",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Implements the `splitRow` operation using `line`.",
+      "lineRange": [
+        42,
+        58
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/markdown.ts:parseMarkdown",
+      "type": "function",
+      "name": "parseMarkdown",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Parses markdown using `src`.",
+      "lineRange": [
+        60,
+        62
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/markdown.ts:parseBlocks",
+      "type": "function",
+      "name": "parseBlocks",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Parses blocks using `lines`.",
+      "lineRange": [
+        64,
+        124
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/cursor/markdown.ts:parseList",
+      "type": "function",
+      "name": "parseList",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Parses list using `lines`, `start`, `out`.",
+      "lineRange": [
+        127,
+        162
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/markdown.ts:parseInline",
+      "type": "function",
+      "name": "parseInline",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Parses inline using `src`.",
+      "lineRange": [
+        168,
+        244
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/cursor/markdown.ts:readLink",
+      "type": "function",
+      "name": "readLink",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Reads link using `src`, `at`.",
+      "lineRange": [
+        247,
+        261
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/markdown.ts:readDelimited",
+      "type": "function",
+      "name": "readDelimited",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Reads delimited using `src`, `at`, `delim`.",
+      "lineRange": [
+        264,
+        296
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/markdown.ts:inlineNodes",
+      "type": "function",
+      "name": "inlineNodes",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Implements the `inlineNodes` operation using `doc`, `nodes`.",
+      "lineRange": [
+        306,
+        321
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/markdown.ts:blockNodes",
+      "type": "function",
+      "name": "blockNodes",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Implements the `blockNodes` operation using `doc`, `blocks`.",
+      "lineRange": [
+        323,
+        362
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/markdown.ts:renderMarkdown",
+      "type": "function",
+      "name": "renderMarkdown",
+      "filePath": "web/cursor/markdown.ts",
+      "summary": "Renders markdown using `src`, `doc`.",
+      "lineRange": [
+        365,
+        369
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/cursor/orbColor.ts",
+      "type": "file",
+      "name": "orbColor.ts",
+      "filePath": "web/cursor/orbColor.ts",
+      "summary": "Mixes and resamples color stops in linear color space for the assistant's orb animations.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/orbColor.ts:hexToRgb",
+      "type": "function",
+      "name": "hexToRgb",
+      "filePath": "web/cursor/orbColor.ts",
+      "summary": "Implements the `hexToRgb` operation using `hex`.",
+      "lineRange": [
+        6,
+        11
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/orbColor.ts:mixRgb",
+      "type": "function",
+      "name": "mixRgb",
+      "filePath": "web/cursor/orbColor.ts",
+      "summary": "Implements the `mixRgb` operation using `a`, `b`, `t`.",
+      "lineRange": [
+        17,
+        18
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/orbColor.ts:atStops",
+      "type": "function",
+      "name": "atStops",
+      "filePath": "web/cursor/orbColor.ts",
+      "summary": "Implements the `atStops` operation using `stops`, `t`.",
+      "lineRange": [
+        23,
+        28
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/orbColor.ts:resample",
+      "type": "function",
+      "name": "resample",
+      "filePath": "web/cursor/orbColor.ts",
+      "summary": "Implements the `resample` operation using `colors`, `n`.",
+      "lineRange": [
+        31,
+        35
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/cursor/overlay.ts",
+      "type": "file",
+      "name": "overlay.ts",
+      "filePath": "web/cursor/overlay.ts",
+      "summary": "Displays captured pointing samples and resolved element highlights on the page.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/cursor/overlay.ts:findPath",
+      "type": "function",
+      "name": "findPath",
+      "filePath": "web/cursor/overlay.ts",
+      "summary": "Implements the `findPath` operation using `path`.",
+      "lineRange": [
+        8,
+        15
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/overlay.ts:renderOverlay",
+      "type": "function",
+      "name": "renderOverlay",
+      "filePath": "web/cursor/overlay.ts",
+      "summary": "Renders overlay using `layer`, `scroller`, `targets`, `labels`.",
+      "lineRange": [
+        45,
+        153
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/cursor/overlay.ts:renderHover",
+      "type": "function",
+      "name": "renderHover",
+      "filePath": "web/cursor/overlay.ts",
+      "summary": "Renders hover using `layer`, `scroller`, `el`, `container`.",
+      "lineRange": [
+        173,
+        189
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/cursor/pageBridge.test.ts",
+      "type": "file",
+      "name": "pageBridge.test.ts",
+      "filePath": "web/cursor/pageBridge.test.ts",
+      "summary": "Tests scoped page actions and the merging and clock alignment of event batches crossing the Electron bridge.",
+      "tags": [
+        "test",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/pageBridge.ts",
+      "type": "file",
+      "name": "pageBridge.ts",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Validates page-originating actions and adapts remote page samples and events to the chat renderer's time base.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/pageBridge.ts:isPageCommentAction",
+      "type": "function",
+      "name": "isPageCommentAction",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Checks whether is page comment action using `m`.",
+      "lineRange": [
+        138,
+        150
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageBridge.ts:isPageThreadAction",
+      "type": "function",
+      "name": "isPageThreadAction",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Checks whether is page thread action using `m`.",
+      "lineRange": [
+        174,
+        181
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageBridge.ts:isPageConfirmAction",
+      "type": "function",
+      "name": "isPageConfirmAction",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Checks whether is page confirm action using `m`.",
+      "lineRange": [
+        189,
+        192
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageBridge.ts:isPagePanelAction",
+      "type": "function",
+      "name": "isPagePanelAction",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Checks whether is page panel action using `m`.",
+      "lineRange": [
+        203,
+        206
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageBridge.ts:isPageHeldAction",
+      "type": "function",
+      "name": "isPageHeldAction",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Checks whether is page held action using `m`.",
+      "lineRange": [
+        214,
+        217
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageBridge.ts:isPageOrbAction",
+      "type": "function",
+      "name": "isPageOrbAction",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Checks whether is page orb action using `m`.",
+      "lineRange": [
+        219,
+        223
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageBridge.ts:shiftSamples",
+      "type": "function",
+      "name": "shiftSamples",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Implements the `shiftSamples` operation using `samples`, `dt`.",
+      "lineRange": [
+        246,
+        248
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageBridge.ts:shiftPageEvents",
+      "type": "function",
+      "name": "shiftPageEvents",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Implements the `shiftPageEvents` operation using `ev`, `dt`.",
+      "lineRange": [
+        250,
+        256
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageBridge.ts:mergePageEvents",
+      "type": "function",
+      "name": "mergePageEvents",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Joins click and highlight events in timestamp order while retaining the initial selection.",
+      "lineRange": [
+        259,
+        265
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageBridge.ts:createRemotePage",
+      "type": "function",
+      "name": "createRemotePage",
+      "filePath": "web/cursor/pageBridge.ts",
+      "summary": "Exposes the isolated page preload to the sidebar as a remote source of timed samples and page events.",
+      "lineRange": [
+        282,
+        327
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/cursor/pageContext.test.ts",
+      "type": "file",
+      "name": "pageContext.test.ts",
+      "filePath": "web/cursor/pageContext.test.ts",
+      "summary": "Covers click grouping, drag filtering, highlight merging and bounded selection text in page context capture.",
+      "tags": [
+        "test",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/pageContext.ts",
+      "type": "file",
+      "name": "pageContext.ts",
+      "filePath": "web/cursor/pageContext.ts",
+      "summary": "Records clicks and selections during a turn, grouping repeated clicks and preserving the selection that existed before recording.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/pageContext.ts:isDrag",
+      "type": "function",
+      "name": "isDrag",
+      "filePath": "web/cursor/pageContext.ts",
+      "summary": "Checks whether is drag using `down`, `up`, `px`.",
+      "lineRange": [
+        24,
+        26
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageContext.ts:clickKind",
+      "type": "function",
+      "name": "clickKind",
+      "filePath": "web/cursor/pageContext.ts",
+      "summary": "Implements the `clickKind` operation using `count`.",
+      "lineRange": [
+        28,
+        30
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageContext.ts:addClick",
+      "type": "function",
+      "name": "addClick",
+      "filePath": "web/cursor/pageContext.ts",
+      "summary": "Implements the `addClick` operation using `list`, `c`, `groupMs`, `groupPx`.",
+      "lineRange": [
+        40,
+        57
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageContext.ts:cleanSelection",
+      "type": "function",
+      "name": "cleanSelection",
+      "filePath": "web/cursor/pageContext.ts",
+      "summary": "Implements the `cleanSelection` operation using `text`, `max`.",
+      "lineRange": [
+        60,
+        63
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageContext.ts:addHighlight",
+      "type": "function",
+      "name": "addHighlight",
+      "filePath": "web/cursor/pageContext.ts",
+      "summary": "Implements the `addHighlight` operation using `list`, `h`, `span`, `mergeMs`.",
+      "lineRange": [
+        76,
+        91
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageContext.ts:elementOf",
+      "type": "function",
+      "name": "elementOf",
+      "filePath": "web/cursor/pageContext.ts",
+      "summary": "Implements the `elementOf` operation using `node`.",
+      "lineRange": [
+        96,
+        99
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pageContext.ts:createPageContextRecorder",
+      "type": "function",
+      "name": "createPageContextRecorder",
+      "filePath": "web/cursor/pageContext.ts",
+      "summary": "Creates page context recorder using `root`, `opts`.",
+      "lineRange": [
+        135,
+        318
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/panelDrag.ts",
+      "type": "file",
+      "name": "panelDrag.ts",
+      "filePath": "web/cursor/panelDrag.ts",
+      "summary": "Adds drag handling to an in-page panel and reports moves so its position can be retained.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/panelDrag.ts:enablePanelDrag",
+      "type": "function",
+      "name": "enablePanelDrag",
+      "filePath": "web/cursor/panelDrag.ts",
+      "summary": "Implements the `enablePanelDrag` operation using `root`, `headerSelector`, `move`, `surface`.",
+      "lineRange": [
+        2,
+        37
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/cursor/particlesOrb.ts",
+      "type": "file",
+      "name": "particlesOrb.ts",
+      "filePath": "web/cursor/particlesOrb.ts",
+      "summary": "Renders the particle-style assistant orb with color and motion that respond to voice state.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/particlesOrb.ts:stateEnergy",
+      "type": "function",
+      "name": "stateEnergy",
+      "filePath": "web/cursor/particlesOrb.ts",
+      "summary": "Implements the `stateEnergy` operation using `state`, `t`.",
+      "lineRange": [
+        88,
+        97
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/particlesOrb.ts:updateWeights",
+      "type": "function",
+      "name": "updateWeights",
+      "filePath": "web/cursor/particlesOrb.ts",
+      "summary": "Implements the `updateWeights` operation using `w`, `state`, `dt`.",
+      "lineRange": [
+        102,
+        112
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/particlesOrb.ts:mountParticlesOrb",
+      "type": "function",
+      "name": "mountParticlesOrb",
+      "filePath": "web/cursor/particlesOrb.ts",
+      "summary": "Implements the `mountParticlesOrb` operation through `document.createElement`, `canvas.setAttribute`, `canvas.getContext`.",
+      "lineRange": [
+        162,
+        383
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/cursor/plasmaOrb.ts",
+      "type": "file",
+      "name": "plasmaOrb.ts",
+      "filePath": "web/cursor/plasmaOrb.ts",
+      "summary": "Renders a WebGL plasma orb with a shared palette and transitions between listening, thinking and speaking.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/plasmaOrb.ts:stateEnergy",
+      "type": "function",
+      "name": "stateEnergy",
+      "filePath": "web/cursor/plasmaOrb.ts",
+      "summary": "Implements the `stateEnergy` operation using `state`, `t`.",
+      "lineRange": [
+        66,
+        75
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/plasmaOrb.ts:updateWeights",
+      "type": "function",
+      "name": "updateWeights",
+      "filePath": "web/cursor/plasmaOrb.ts",
+      "summary": "Implements the `updateWeights` operation using `w`, `state`, `dt`.",
+      "lineRange": [
+        80,
+        90
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/plasmaOrb.ts:mountPlasmaOrb",
+      "type": "function",
+      "name": "mountPlasmaOrb",
+      "filePath": "web/cursor/plasmaOrb.ts",
+      "summary": "Implements the `mountPlasmaOrb` operation through `div`, `el.setAttribute`, `el.style.setProperty`.",
+      "lineRange": [
+        142,
+        284
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/pulseOrb.ts",
+      "type": "file",
+      "name": "pulseOrb.ts",
+      "filePath": "web/cursor/pulseOrb.ts",
+      "summary": "Implements the CSS-based pulse orb and smoothly changes its motion and palette as voice activity changes.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/pulseOrb.ts:stateEnergy",
+      "type": "function",
+      "name": "stateEnergy",
+      "filePath": "web/cursor/pulseOrb.ts",
+      "summary": "Implements the `stateEnergy` operation using `state`, `t`.",
+      "lineRange": [
+        51,
+        60
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pulseOrb.ts:updateWeights",
+      "type": "function",
+      "name": "updateWeights",
+      "filePath": "web/cursor/pulseOrb.ts",
+      "summary": "Implements the `updateWeights` operation using `w`, `state`, `dt`.",
+      "lineRange": [
+        65,
+        75
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/pulseOrb.ts:mountPulseOrb",
+      "type": "function",
+      "name": "mountPulseOrb",
+      "filePath": "web/cursor/pulseOrb.ts",
+      "summary": "Implements the `mountPulseOrb` operation through `registerProperties`, `document.createElement`, `el.setAttribute`.",
+      "lineRange": [
+        194,
+        279
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/reactInfo.test.ts",
+      "type": "file",
+      "name": "reactInfo.test.ts",
+      "filePath": "web/cursor/reactInfo.test.ts",
+      "summary": "Tests React 18 and 19 element metadata extraction, production-name handling and serialization of the inspector.",
+      "tags": [
+        "test",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/cursor/reactInfo.test.ts:page",
+      "type": "function",
+      "name": "page",
+      "filePath": "web/cursor/reactInfo.test.ts",
+      "summary": "Implements the `page` operation using `hostExtra`.",
+      "lineRange": [
+        6,
+        19
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/cursor/reactInfo.ts",
+      "type": "file",
+      "name": "reactInfo.ts",
+      "filePath": "web/cursor/reactInfo.ts",
+      "summary": "Reads React Fiber metadata from a DOM element to identify component lineage, props and available development source locations.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/cursor/reactInfo.ts:reactInfo",
+      "type": "function",
+      "name": "reactInfo",
+      "filePath": "web/cursor/reactInfo.ts",
+      "summary": "Implements the `reactInfo` operation using `el`.",
+      "lineRange": [
+        7,
+        81
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/sampler.ts",
+      "type": "file",
+      "name": "sampler.ts",
+      "filePath": "web/cursor/sampler.ts",
+      "summary": "Samples the element under the pointer at a regular cadence and records its position, labels and DOM path for timed speech matching.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:web/cursor/sampler.ts:Sampler",
+      "type": "class",
+      "name": "Sampler",
+      "filePath": "web/cursor/sampler.ts",
+      "summary": "Encapsulates sampler behavior and exposes `constructor`, `start`, `stop`, `refreshDetails`.",
+      "lineRange": [
+        11,
+        114
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/session.test.ts",
+      "type": "file",
+      "name": "session.test.ts",
+      "filePath": "web/cursor/session.test.ts",
+      "summary": "Checks cursor recording serialization, time conversion, target labels and compatibility with older click and highlight records.",
+      "tags": [
+        "test",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/session.ts",
+      "type": "file",
+      "name": "session.ts",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Serializes, validates and reloads cursor session samples, pointing labels and page events with relative timestamps.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/session.ts:sessionEvents",
+      "type": "function",
+      "name": "sessionEvents",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Implements the `sessionEvents` operation using `s`.",
+      "lineRange": [
+        76,
+        78
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:shiftEvents",
+      "type": "function",
+      "name": "shiftEvents",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Implements the `shiftEvents` operation using `ev`, `dt`.",
+      "lineRange": [
+        81,
+        87
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:toRelativeSamples",
+      "type": "function",
+      "name": "toRelativeSamples",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Implements the `toRelativeSamples` operation using `samples`, `tAudioStart`, `from`, `to`.",
+      "lineRange": [
+        90,
+        92
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:labelsFor",
+      "type": "function",
+      "name": "labelsFor",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Implements the `labelsFor` operation using `words`, `existing`, `languages`.",
+      "lineRange": [
+        98,
+        109
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:toCursorFile",
+      "type": "function",
+      "name": "toCursorFile",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Implements the `toCursorFile` operation using `s`.",
+      "lineRange": [
+        111,
+        118
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:toLabelsFile",
+      "type": "function",
+      "name": "toLabelsFile",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Implements the `toLabelsFile` operation using `s`.",
+      "lineRange": [
+        120,
+        122
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:toClick",
+      "type": "function",
+      "name": "toClick",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Implements the `toClick` operation using `v`.",
+      "lineRange": [
+        145,
+        151
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:parseCursorFile",
+      "type": "function",
+      "name": "parseCursorFile",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Parses cursor file using `text`.",
+      "lineRange": [
+        170,
+        185
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:pageFields",
+      "type": "function",
+      "name": "pageFields",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Implements the `pageFields` operation using `v`.",
+      "lineRange": [
+        191,
+        202
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:parseLabelsFile",
+      "type": "function",
+      "name": "parseLabelsFile",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Parses labels file using `text`.",
+      "lineRange": [
+        204,
+        217
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:sessionsFromFiles",
+      "type": "function",
+      "name": "sessionsFromFiles",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Implements the `sessionsFromFiles` operation using `files`.",
+      "lineRange": [
+        224,
+        260
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/session.ts:nextSessionId",
+      "type": "function",
+      "name": "nextSessionId",
+      "filePath": "web/cursor/session.ts",
+      "summary": "Implements the `nextSessionId` operation using `existing`.",
+      "lineRange": [
+        263,
+        270
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/cursor/threadLayout.ts",
+      "type": "file",
+      "name": "threadLayout.ts",
+      "filePath": "web/cursor/threadLayout.ts",
+      "summary": "Computes viewport-constrained thread panel positions and tail offsets relative to their element markers.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/cursor/threadLayout.ts:markerPoint",
+      "type": "function",
+      "name": "markerPoint",
+      "filePath": "web/cursor/threadLayout.ts",
+      "summary": "Implements the `markerPoint` operation using `a`, `live`.",
+      "lineRange": [
+        28,
+        37
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/threadLayout.ts:panelPosition",
+      "type": "function",
+      "name": "panelPosition",
+      "filePath": "web/cursor/threadLayout.ts",
+      "summary": "Implements the `panelPosition` operation using `mx`, `my`, `height`, `view`.",
+      "lineRange": [
+        45,
+        53
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/threadLayout.ts:tailOffset",
+      "type": "function",
+      "name": "tailOffset",
+      "filePath": "web/cursor/threadLayout.ts",
+      "summary": "Implements the `tailOffset` operation using `right`, `x`, `width`.",
+      "lineRange": [
+        56,
+        58
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/cursor/threadOverlay.test.ts",
+      "type": "file",
+      "name": "threadOverlay.test.ts",
+      "filePath": "web/cursor/threadOverlay.test.ts",
+      "summary": "Tests thread anchor matching, panel positioning and the confirmation UI for deleting queued feedback or threads with changes.",
+      "tags": [
+        "test",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/cursor/threadOverlay.ts",
+      "type": "file",
+      "name": "threadOverlay.ts",
+      "filePath": "web/cursor/threadOverlay.ts",
+      "summary": "Finds thread anchors in live page content and renders their markers, panels and delete confirmations.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/threadOverlay.ts:textMatches",
+      "type": "function",
+      "name": "textMatches",
+      "filePath": "web/cursor/threadOverlay.ts",
+      "summary": "Implements the `textMatches` operation using `elText`, `ariaLabel`, `a`.",
+      "lineRange": [
+        266,
+        272
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/threadOverlay.ts:orbPoint",
+      "type": "function",
+      "name": "orbPoint",
+      "filePath": "web/cursor/threadOverlay.ts",
+      "summary": "Implements the `orbPoint` operation using `pos`, `vw`, `vh`.",
+      "lineRange": [
+        292,
+        296
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/threadOverlay.ts:resolveAnchor",
+      "type": "function",
+      "name": "resolveAnchor",
+      "filePath": "web/cursor/threadOverlay.ts",
+      "summary": "Locates the rendered element associated with an anchor, using its saved selectors and labels.",
+      "lineRange": [
+        298,
+        310
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/threadOverlay.ts:createThreadOverlay",
+      "type": "function",
+      "name": "createThreadOverlay",
+      "filePath": "web/cursor/threadOverlay.ts",
+      "summary": "Mounts marker and panel UI and tracks the DOM elements associated with thread anchors.",
+      "lineRange": [
+        327,
+        866
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/cursor/threadPanel.ts",
+      "type": "file",
+      "name": "threadPanel.ts",
+      "filePath": "web/cursor/threadPanel.ts",
+      "summary": "Renders draggable element-thread panels with messages, feedback fields, activity states and user actions.",
+      "tags": [
+        "implementation",
+        "web",
+        "cursor",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/cursor/threadPanel.ts:deleteConfirmation",
+      "type": "function",
+      "name": "deleteConfirmation",
+      "filePath": "web/cursor/threadPanel.ts",
+      "summary": "Implements the `deleteConfirmation` operation using `preview`.",
+      "lineRange": [
+        39,
+        47
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/cursor/threadPanel.ts:createThreadPanels",
+      "type": "function",
+      "name": "createThreadPanels",
+      "filePath": "web/cursor/threadPanel.ts",
+      "summary": "Manages per-thread panels with replies, work status and inline feedback controls.",
+      "lineRange": [
+        84,
+        754
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/sessionBadge.ts",
+      "type": "file",
+      "name": "sessionBadge.ts",
+      "filePath": "web/sessionBadge.ts",
+      "summary": "Renders native session status and contextual controls for copying its ID or terminal resume command.",
+      "tags": [
+        "implementation",
+        "web",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/sessionBadge.ts:sessionBadge",
+      "type": "function",
+      "name": "sessionBadge",
+      "filePath": "web/sessionBadge.ts",
+      "summary": "Implements the `sessionBadge` operation using `session`, `copy`, `overlay`.",
+      "lineRange": [
+        20,
+        54
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/sessionBadge.ts:sessionActions",
+      "type": "function",
+      "name": "sessionActions",
+      "filePath": "web/sessionBadge.ts",
+      "summary": "Implements the `sessionActions` operation using `session`, `copy`, `resume`, `overlay`.",
+      "lineRange": [
+        57,
+        86
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/cursor/drawingSpeech.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/drawingSpeech.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/drawingSpeech.ts",
+      "target": "function:web/cursor/drawingSpeech.ts:alignWords",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/drawingSpeech.ts",
+      "target": "function:web/cursor/drawingSpeech.ts:createDrawingSpeech",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/drawingSpeech.ts",
+      "target": "function:web/cursor/drawingSpeech.ts:createDrawingSpeech",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/drawingSpeechPanel.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/drawingSpeechPanel.ts",
+      "target": "function:web/cursor/drawingSpeechPanel.ts:createDrawingSpeechPanel",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/drawingSpeechPanel.ts",
+      "target": "function:web/cursor/drawingSpeechPanel.ts:createDrawingSpeechPanel",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/historyNav.test.ts",
+      "target": "file:web/cursor/historyNav.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/historyNav.ts",
+      "target": "file:web/cursor/historyNav.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/historyNav.ts",
+      "target": "function:web/cursor/historyNav.ts:createSwipeTracker",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/historyNav.ts",
+      "target": "function:web/cursor/historyNav.ts:createSwipeTracker",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/historyNav.ts",
+      "target": "function:web/cursor/historyNav.ts:buttonDir",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/historyNav.ts",
+      "target": "function:web/cursor/historyNav.ts:buttonDir",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/historyNav.ts",
+      "target": "function:web/cursor/historyNav.ts:canScrollX",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/historyNav.ts",
+      "target": "function:web/cursor/historyNav.ts:createArrow",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/historyNav.ts",
+      "target": "function:web/cursor/historyNav.ts:installHistoryNav",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/historyNav.ts",
+      "target": "function:web/cursor/historyNav.ts:installHistoryNav",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/historyNav.ts:installHistoryNav",
+      "target": "function:web/cursor/historyNav.ts:buttonDir",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/historyNav.ts:installHistoryNav",
+      "target": "function:web/cursor/historyNav.ts:createSwipeTracker",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/historyNav.ts:installHistoryNav",
+      "target": "function:web/cursor/historyNav.ts:createArrow",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/historyNav.ts:installHistoryNav",
+      "target": "function:web/cursor/historyNav.ts:canScrollX",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/inlineForm.ts",
+      "target": "file:shared/hotkeys.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/inlineForm.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/inlineForm.ts",
+      "target": "file:web/audio/ptt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/inlineForm.ts",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/inlineForm.ts",
+      "target": "function:web/cursor/inlineForm.ts:insertAtCaret",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/inlineForm.ts",
+      "target": "function:web/cursor/inlineForm.ts:insertAtCaret",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/inlineForm.ts",
+      "target": "function:web/cursor/inlineForm.ts:createFormHub",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/inlineForm.ts",
+      "target": "function:web/cursor/inlineForm.ts:createFormHub",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/inlineForm.ts:createFormHub",
+      "target": "function:web/audio/ptt.ts:createTalkKey",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.test.ts",
+      "target": "file:web/cursor/markdown.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "file:web/cursor/markdown.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:splitRow",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:parseMarkdown",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:parseMarkdown",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:parseBlocks",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:parseList",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:parseInline",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:parseInline",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:readLink",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:readDelimited",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:inlineNodes",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:blockNodes",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:renderMarkdown",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/markdown.ts",
+      "target": "function:web/cursor/markdown.ts:renderMarkdown",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:parseMarkdown",
+      "target": "function:web/cursor/markdown.ts:parseBlocks",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:parseBlocks",
+      "target": "function:web/cursor/markdown.ts:parseInline",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:parseBlocks",
+      "target": "function:web/cursor/markdown.ts:parseBlocks",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:parseBlocks",
+      "target": "function:web/cursor/markdown.ts:parseList",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:parseBlocks",
+      "target": "function:web/cursor/markdown.ts:splitRow",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:parseList",
+      "target": "function:web/cursor/markdown.ts:parseBlocks",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:parseInline",
+      "target": "function:web/cursor/markdown.ts:readLink",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:parseInline",
+      "target": "function:web/cursor/markdown.ts:parseInline",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:parseInline",
+      "target": "function:web/cursor/markdown.ts:readDelimited",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:inlineNodes",
+      "target": "function:web/cursor/markdown.ts:inlineNodes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:blockNodes",
+      "target": "function:web/cursor/markdown.ts:inlineNodes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:blockNodes",
+      "target": "function:web/cursor/markdown.ts:blockNodes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:renderMarkdown",
+      "target": "function:web/cursor/markdown.ts:blockNodes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/markdown.ts:renderMarkdown",
+      "target": "function:web/cursor/markdown.ts:parseMarkdown",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/orbColor.ts",
+      "target": "function:web/cursor/orbColor.ts:hexToRgb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/orbColor.ts",
+      "target": "function:web/cursor/orbColor.ts:hexToRgb",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/orbColor.ts",
+      "target": "function:web/cursor/orbColor.ts:mixRgb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/orbColor.ts",
+      "target": "function:web/cursor/orbColor.ts:mixRgb",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/orbColor.ts",
+      "target": "function:web/cursor/orbColor.ts:atStops",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/orbColor.ts",
+      "target": "function:web/cursor/orbColor.ts:atStops",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/orbColor.ts",
+      "target": "function:web/cursor/orbColor.ts:resample",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/orbColor.ts",
+      "target": "function:web/cursor/orbColor.ts:resample",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/orbColor.ts:atStops",
+      "target": "function:web/cursor/orbColor.ts:mixRgb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/orbColor.ts:resample",
+      "target": "function:web/cursor/orbColor.ts:atStops",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/overlay.ts",
+      "target": "file:shared/pointing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/overlay.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/overlay.ts",
+      "target": "file:web/cursor/colors.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/overlay.ts",
+      "target": "file:web/cursor/session.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/overlay.ts",
+      "target": "function:web/cursor/overlay.ts:findPath",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/overlay.ts",
+      "target": "function:web/cursor/overlay.ts:findPath",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/overlay.ts",
+      "target": "function:web/cursor/overlay.ts:renderOverlay",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/overlay.ts",
+      "target": "function:web/cursor/overlay.ts:renderOverlay",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/overlay.ts",
+      "target": "function:web/cursor/overlay.ts:renderHover",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/overlay.ts",
+      "target": "function:web/cursor/overlay.ts:renderHover",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/overlay.ts:renderOverlay",
+      "target": "function:web/cursor/overlay.ts:findPath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/overlay.ts:renderOverlay",
+      "target": "function:shared/pointing.ts:clickVerb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.test.ts",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "file:web/cursor/pageBridge.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "file:shared/harnessSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPageCommentAction",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPageCommentAction",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPageThreadAction",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPageThreadAction",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPageConfirmAction",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPageConfirmAction",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPagePanelAction",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPagePanelAction",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPageHeldAction",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPageHeldAction",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPageOrbAction",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:isPageOrbAction",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:shiftSamples",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:shiftSamples",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:shiftPageEvents",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:shiftPageEvents",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:mergePageEvents",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:mergePageEvents",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:createRemotePage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageBridge.ts",
+      "target": "function:web/cursor/pageBridge.ts:createRemotePage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/pageBridge.ts:isPageCommentAction",
+      "target": "function:shared/annotations.ts:isDrawingAnnotation",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/pageBridge.ts:createRemotePage",
+      "target": "function:web/cursor/pageBridge.ts:shiftSamples",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/pageBridge.ts:createRemotePage",
+      "target": "function:web/cursor/pageBridge.ts:shiftPageEvents",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.test.ts",
+      "target": "file:web/cursor/pageContext.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "file:web/cursor/pageContext.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "file:shared/clickCoords.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "file:shared/theme.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "file:web/cursor/colors.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "file:web/cursor/dom.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:isDrag",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:isDrag",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:clickKind",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:clickKind",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:addClick",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:addClick",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:cleanSelection",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:cleanSelection",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:addHighlight",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:addHighlight",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:elementOf",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:elementOf",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:createPageContextRecorder",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pageContext.ts",
+      "target": "function:web/cursor/pageContext.ts:createPageContextRecorder",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/pageContext.ts:addClick",
+      "target": "function:web/cursor/pageContext.ts:clickKind",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/panelDrag.ts",
+      "target": "function:web/cursor/panelDrag.ts:enablePanelDrag",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/panelDrag.ts",
+      "target": "function:web/cursor/panelDrag.ts:enablePanelDrag",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/particlesOrb.ts",
+      "target": "file:web/cursor/colors.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/particlesOrb.ts",
+      "target": "function:web/cursor/particlesOrb.ts:stateEnergy",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/particlesOrb.ts",
+      "target": "function:web/cursor/particlesOrb.ts:updateWeights",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/particlesOrb.ts",
+      "target": "function:web/cursor/particlesOrb.ts:mountParticlesOrb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/particlesOrb.ts",
+      "target": "function:web/cursor/particlesOrb.ts:mountParticlesOrb",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/plasmaOrb.ts",
+      "target": "file:web/cursor/colors.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/plasmaOrb.ts",
+      "target": "file:web/cursor/orbColor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/plasmaOrb.ts",
+      "target": "function:web/cursor/plasmaOrb.ts:stateEnergy",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/plasmaOrb.ts",
+      "target": "function:web/cursor/plasmaOrb.ts:updateWeights",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/plasmaOrb.ts",
+      "target": "function:web/cursor/plasmaOrb.ts:mountPlasmaOrb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/plasmaOrb.ts",
+      "target": "function:web/cursor/plasmaOrb.ts:mountPlasmaOrb",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pulseOrb.ts",
+      "target": "file:web/cursor/colors.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pulseOrb.ts",
+      "target": "file:web/cursor/orbColor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pulseOrb.ts",
+      "target": "function:web/cursor/pulseOrb.ts:stateEnergy",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pulseOrb.ts",
+      "target": "function:web/cursor/pulseOrb.ts:updateWeights",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pulseOrb.ts",
+      "target": "function:web/cursor/pulseOrb.ts:mountPulseOrb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/pulseOrb.ts",
+      "target": "function:web/cursor/pulseOrb.ts:mountPulseOrb",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/reactInfo.test.ts",
+      "target": "file:web/cursor/reactInfo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/reactInfo.ts",
+      "target": "file:web/cursor/reactInfo.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/reactInfo.test.ts",
+      "target": "function:web/cursor/reactInfo.test.ts:page",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/reactInfo.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/reactInfo.ts",
+      "target": "function:web/cursor/reactInfo.ts:reactInfo",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/reactInfo.ts",
+      "target": "function:web/cursor/reactInfo.ts:reactInfo",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/sampler.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/sampler.ts",
+      "target": "file:web/cursor/details.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/sampler.ts",
+      "target": "file:web/cursor/dom.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/sampler.ts",
+      "target": "class:web/cursor/sampler.ts:Sampler",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/sampler.ts",
+      "target": "class:web/cursor/sampler.ts:Sampler",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.test.ts",
+      "target": "file:web/cursor/session.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "file:web/cursor/session.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "file:shared/pointing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "file:web/cursor/pageContext.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:sessionEvents",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:sessionEvents",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:shiftEvents",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:shiftEvents",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:toRelativeSamples",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:toRelativeSamples",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:labelsFor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:labelsFor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:toCursorFile",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:toCursorFile",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:toLabelsFile",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:toLabelsFile",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:toClick",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:toClick",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:parseCursorFile",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:parseCursorFile",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:pageFields",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:parseLabelsFile",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:parseLabelsFile",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:sessionsFromFiles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:sessionsFromFiles",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:nextSessionId",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/session.ts",
+      "target": "function:web/cursor/session.ts:nextSessionId",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/session.ts:labelsFor",
+      "target": "function:shared/pointing.ts:isPointingWord",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/session.ts:labelsFor",
+      "target": "function:shared/pointing.ts:normalizeWord",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/session.ts:toClick",
+      "target": "function:web/cursor/pageContext.ts:clickKind",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/session.ts:parseCursorFile",
+      "target": "function:web/cursor/session.ts:pageFields",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/session.ts:sessionsFromFiles",
+      "target": "function:web/cursor/session.ts:parseCursorFile",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/session.ts:sessionsFromFiles",
+      "target": "function:web/cursor/session.ts:parseLabelsFile",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/session.ts:sessionsFromFiles",
+      "target": "function:web/cursor/session.ts:labelsFor",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/session.ts:sessionsFromFiles",
+      "target": "function:web/cursor/session.ts:sessionEvents",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadLayout.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadLayout.ts",
+      "target": "file:web/cursor/colors.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadLayout.ts",
+      "target": "function:web/cursor/threadLayout.ts:markerPoint",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadLayout.ts",
+      "target": "function:web/cursor/threadLayout.ts:markerPoint",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadLayout.ts",
+      "target": "function:web/cursor/threadLayout.ts:panelPosition",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadLayout.ts",
+      "target": "function:web/cursor/threadLayout.ts:panelPosition",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadLayout.ts",
+      "target": "function:web/cursor/threadLayout.ts:tailOffset",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadLayout.ts",
+      "target": "function:web/cursor/threadLayout.ts:tailOffset",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/threadLayout.ts:panelPosition",
+      "target": "function:web/cursor/threadLayout.ts:tailOffset",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.test.ts",
+      "target": "file:web/cursor/threadOverlay.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/cursor/threadOverlay.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:shared/anchor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:shared/cues.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:shared/harnessSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/common.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/cursor/colors.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/cursor/drawingPreview.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/cursor/inlineForm.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/cursor/markdown.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/cursor/plasmaOrb.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/cursor/threadLayout.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/cursor/threadPanel.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "file:web/sessionBadge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "function:web/cursor/threadOverlay.ts:textMatches",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "function:web/cursor/threadOverlay.ts:textMatches",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "function:web/cursor/threadOverlay.ts:orbPoint",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "function:web/cursor/threadOverlay.ts:orbPoint",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "function:web/cursor/threadOverlay.ts:resolveAnchor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "function:web/cursor/threadOverlay.ts:resolveAnchor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "function:web/cursor/threadOverlay.ts:createThreadOverlay",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadOverlay.ts",
+      "target": "function:web/cursor/threadOverlay.ts:createThreadOverlay",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/threadOverlay.ts:createThreadOverlay",
+      "target": "function:web/cursor/threadPanel.ts:createThreadPanels",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/cursor/threadOverlay.ts:createThreadOverlay",
+      "target": "function:web/cursor/plasmaOrb.ts:mountPlasmaOrb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:shared/cues.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:shared/harnessSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:web/common.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:web/cursor/drawingPreview.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:web/cursor/inlineForm.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:web/cursor/markdown.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:web/cursor/panelDrag.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:web/cursor/threadLayout.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "file:web/sessionBadge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "function:web/cursor/threadPanel.ts:deleteConfirmation",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "function:web/cursor/threadPanel.ts:deleteConfirmation",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "function:web/cursor/threadPanel.ts:createThreadPanels",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/cursor/threadPanel.ts",
+      "target": "function:web/cursor/threadPanel.ts:createThreadPanels",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/sessionBadge.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/sessionBadge.ts",
+      "target": "file:shared/harnessSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/sessionBadge.ts",
+      "target": "function:web/sessionBadge.ts:sessionBadge",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/sessionBadge.ts",
+      "target": "function:web/sessionBadge.ts:sessionBadge",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/sessionBadge.ts",
+      "target": "function:web/sessionBadge.ts:sessionActions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/sessionBadge.ts",
+      "target": "function:web/sessionBadge.ts:sessionActions",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/sessionBadge.ts:sessionActions",
+      "target": "function:web/sessionBadge.ts:sessionBadge",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

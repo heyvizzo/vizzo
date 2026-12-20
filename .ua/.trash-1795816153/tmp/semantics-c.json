@@ -1,0 +1,315 @@
+{
+  "shared/instructions.ts": "Defines the shared shape of global and per-project instructions, snapshots, edits, and the Electron bridge used by Settings.",
+  "shared/languages.test.ts": "Tests speech language normalization, multilingual pointing vocabulary, and language selection rules for different STT capabilities.",
+  "shared/languages.ts": {
+    "summary": "Catalogs speech languages, normalizes provider language identifiers, and supplies editable default pointing vocabularies.",
+    "tags": [
+      "speech-to-text",
+      "internationalization",
+      "pointing"
+    ],
+    "symbols": {
+      "languageCode": "Normalizes a speech provider's language code, locale, or name to a supported code.",
+      "parsePointingWords": "Converts a settings textarea into a list of pointing terms.",
+      "pointingWordsFor": "Returns a language's custom pointing terms when present and its default list otherwise."
+    }
+  },
+  "shared/sessionResume.ts": "Calls the session release and continue endpoints so either the chat sidebar or isolated-page bridge can hand off a saved native session.",
+  "web/chat/attention.ts": "Displays setup problems in the chat sidebar and links to the Settings section where the user can resolve each one.",
+  "web/chat/combo.test.ts": "Tests case-insensitive substring filtering and when the suggestion list should show every option.",
+  "web/chat/combo.ts": "Implements an editable DOM suggestion list whose popup aligns with input fields inside the offset Electron chat view.",
+  "web/chat/logic.test.ts": "Tests chat presentation helpers for timing, decisions, playback, thread grouping, and speech engine status.",
+  "web/chat/logic.ts": "Formats chat estimates, router badges, spoken and detailed replies, background jobs, and thread groups while tracking pending playback.",
+  "web/chat/settings.test.ts": "Verifies defaults and migration for trace capture, solver-session display, and independently stored source-control preferences.",
+  "web/chat/settings.ts": {
+    "summary": "Normalizes persisted chat settings and saves only the keys owned by the sidebar or Settings window, including speech language and source-control preferences.",
+    "tags": [
+      "settings",
+      "renderer",
+      "persistence"
+    ],
+    "symbols": {
+      "normalizeSettings": "Validates old or partial persisted settings and populates the chat defaults.",
+      "saveSettingsKeys": "Sends only the keys owned by the calling renderer to the settings bridge.",
+      "languageConfig": "Builds the turn's speech language and pointing-word options from the chosen model and user settings."
+    }
+  },
+  "web/settings/attention.test.ts": "Checks setup diagnostics for missing harnesses or keys, speech engine readiness, and required macOS permissions.",
+  "web/settings/attention.ts": "Builds the shared setup diagnostics shown in the Settings Dashboard and chat sidebar from provider, speech, permission, and key status.",
+  "web/settings/instructions.test.ts": "Verifies multiline edits, clearing, and race-safe loading and retry when switching project folders.",
+  "web/settings/instructions.ts": "Binds the global and project instruction editors to the preferences bridge while tracking the folder and unsaved edits across asynchronous updates.",
+  "web/settings/languageView.ts": "Renders capability-aware speech language pickers and tabbed editors for each language's pointing words.",
+  "web/settings/main.ts": {
+    "summary": "Bootstraps Electron Settings, connects its sections to preferences, permissions, cookies, secrets, and voice-server APIs, and presents their current status on the Dashboard.",
+    "tags": [
+      "settings",
+      "renderer",
+      "entry-point"
+    ],
+    "complexity": "complex"
+  },
+  "web/settings/speechInstall.test.ts": "Verifies that the speech model installer asks only for missing-uv consent and retries once with explicit approval.",
+  "web/settings/speechInstall.ts": "Runs a speech model installation request and offers a confirmation before retrying when the required uv installer is missing.",
+  "web/settings/speechModels.test.ts": "Tests speech model row coverage, credential and language warnings, and installation and selection states.",
+  "web/settings/speechModels.ts": "Defines the API and on-device speech model rows and computes their availability, warnings, and installation controls independently of the DOM.",
+  "web/settings/speechView.ts": "Renders speech model choices and configuration fields, updating installation and readiness state in place while the user edits.",
+  "scripts/bench-harness.ts": "Compares warm and cold model-role requests and reports router, filler, and solver latency marks for the chosen tiers.",
+  "scripts/smoke-claude.ts": "Runs live model-tier smoke checks for routing, streamed progress lines, and a delegated solver turn.",
+  "scripts/smoke-sessions.ts": "Exercises native harness session creation, interruption, resume, fork, and terminal takeover with real harness clients.",
+  "server/adapters/claude.test.ts": "Uses fake agents and threads to test role prompts, pointing context, streaming classification, and solver response handling.",
+  "server/adapters/claude.ts": {
+    "summary": "Builds router, progress, and solver prompts and dispatches them through the chosen API, warm agent, or saved native session while parsing streamed responses.",
+    "tags": [
+      "model-adapter",
+      "prompts",
+      "streaming"
+    ],
+    "complexity": "complex",
+    "symbols": {
+      "extractJsonObject": "Extracts the JSON object used for a streamed model decision.",
+      "formatPointingForPrompt": "Formats resolved spoken references and element metadata for the model prompt.",
+      "harnessPromptInfo": "Builds inspector information for the prompt sent through a coding-agent harness.",
+      "rolePromptParts": "Assembles the system prompt sections for a model role."
+    }
+  },
+  "server/adapters/claudeCli.ts": "Streams headless Claude Code and Grok CLI messages over stdin and stdout, with support for warm processes and persistent sessions.",
+  "server/adapters/claudeEditEvents.test.ts": "Checks recorded Claude Code edit evidence for creates, exact encoding and line endings, and cases with ambiguous prior content.",
+  "server/adapters/claudeEditEvents.ts": "Normalizes recorded Claude Code tool events into edit batches only when before and after content can be established.",
+  "server/adapters/codexEditEvents.test.ts": "Verifies Codex edit batch identity, exact text and deletion handling, and filtering of incomplete or repeated native notifications.",
+  "server/adapters/codexEditEvents.ts": "Decodes completed Codex file-change notifications into canonical edit batches with native IDs and precise content evidence.",
+  "server/adapters/drawing.fixture.ts": "Supplies a representative drawing attachment used by the model serialization and native transport tests.",
+  "server/adapters/drawing.test.ts": "Tests drawing attachment payloads, vision support enforcement, prompt geometry, and inspection redaction across providers.",
+  "server/adapters/drawing.ts": {
+    "summary": "Converts a marked-up screenshot and its geometry into provider-specific multimodal inputs and removes echoed image bytes from inspection data.",
+    "tags": [
+      "drawing",
+      "multimodal",
+      "serialization"
+    ],
+    "symbols": {
+      "drawingContext": "Formats screenshot geometry and drawing references as text for the model.",
+      "assertDrawingVision": "Rejects a drawing request when the selected model has no confirmed vision support.",
+      "redactImagePayloads": "Recursively removes image payloads from diagnostic data while preserving its text and structure."
+    }
+  },
+  "server/adapters/drawingRpc.test.ts": "Tests that supported native RPC harnesses receive drawings and that unsupported models fail before silently omitting the image.",
+  "server/adapters/harnessThread.ts": {
+    "summary": "Maintains a native harness conversation across requests, controls its lifecycle and concurrency, and exposes resumable session references.",
+    "tags": [
+      "model-adapter",
+      "sessions",
+      "lifecycle"
+    ],
+    "symbols": {
+      "openHarnessThread": "Acquires an agent and creates a persistent thread using the requested new, resume, or fork session mode.",
+      "liveHarnessSessions": "Reports the native references currently held by active harness threads."
+    }
+  },
+  "server/adapters/harnesses.test.ts": "Asserts native CLI flag, model, prompt, tool-permission, and session contract construction across the supported harnesses.",
+  "server/adapters/harnesses.ts": {
+    "summary": "Implements the supported coding-agent harness transports behind a shared agent interface, including session lifecycle, response streaming, and edit attribution.",
+    "tags": [
+      "model-adapter",
+      "sessions",
+      "cli"
+    ],
+    "complexity": "complex",
+    "symbols": {
+      "HarnessTurn": "Coordinates a single native harness turn, including caller completion and confirmation that the native work has settled.",
+      "harnessBin": "Finds the executable for a supported coding harness.",
+      "SessionUnavailableError": "Signals that a native session reference can no longer be opened.",
+      "projectRelative": "Normalizes an edited file path relative to the project.",
+      "FilesTouched": "Collects touched paths reported during a harness turn."
+    }
+  },
+  "server/adapters/llmApi.test.ts": "Exercises direct model API routing with simulated provider streams, reasoning settings, usage accounting, errors, and multimodal inputs.",
+  "server/adapters/llmApi.ts": "Adapts streaming Chat Completions and Anthropic messages to the same results used by the fast-tier harness roles.",
+  "server/adapters/opencodeEditEvents.test.ts": "Tests OpenCode attribution for completed tool parts, exact before and after contents, reconnect identity, and unsupported changes.",
+  "server/adapters/opencodeEditEvents.ts": "Interprets completed OpenCode edit and patch tool outputs as exact file changes when their metadata supports attribution.",
+  "server/adapters/rpcEditEvents.test.ts": "Tests OhMyPi RPC update and deletion evidence and verifies that ambiguous Pi and move results remain unattributed.",
+  "server/adapters/rpcEditEvents.ts": "Parses RPC harness tool-result evidence and records why a provider or event cannot support exact file attribution.",
+  "server/adapters/stopSettlement.test.ts": "Exercises how native harness stops, timeouts, late edit events, and lingering child processes affect settlement.",
+  "server/adapters/voiceCues.test.ts": "Checks when English Drama 3 expressiveness cues enter router, progress, and solver prompts.",
+  "server/adapters/warmPool.test.ts": "Runs fake CLI agents to test prewarming, replenishment, cold starts, and reconfiguration when tier choices change.",
+  "server/adapters/warmPool.ts": {
+    "summary": "Keeps prestarted coding agents for each model role, reconfigures pools on tier changes, and hands dedicated agents to persistent sessions.",
+    "tags": [
+      "model-adapter",
+      "agent-pool",
+      "sessions"
+    ],
+    "symbols": {
+      "configureWarm": "Reconciles active pools with the current tier selections and starts agents for newly selected harnesses.",
+      "harnessRequest": "Uses a ready agent when possible and starts a request directly when no matching pool is available.",
+      "takeSessionAgent": "Takes an agent dedicated to a new or resumed session outside the normal one-request pool lifecycle."
+    }
+  },
+  "server/gitContext.test.ts": "Uses a disposable Git repository to test solver context for status, recent commits, and changed-file statistics.",
+  "server/gitContext.ts": "Collects bounded, read-only Git status, history, and diff statistics to give the solver project context.",
+  "server/instructions.test.ts": "Verifies instruction composition across harnesses, prompt inspection, live edits, and separation between project folders.",
+  "server/instructions.ts": "Reads saved global and project instructions at solver dispatch and appends their labeled sections and precedence rules to the prompt.",
+  "server/llmProviders.ts": "Discovers installed coding harnesses and available provider model choices for Settings, including cached scans and parsed CLI listings.",
+  "server/llmSelection.test.ts": "Tests first-run model selection and fallback to defaults offered by an installed harness.",
+  "server/llmSelection.ts": "Persists the chosen model tiers, migrates older capability settings, picks first-run defaults, and warms the saved choices.",
+  "server/llmSelectionMigration.test.ts": "Verifies the one-time switch-default migration, preserved user choices, and persistence of its dismissible notice.",
+  "server/prices.ts": "Loads a model pricing catalog and resolves model metadata and token costs for provider requests.",
+  "server/project.test.ts": "Checks project-folder validation, restrictions on served demo assets, and the integrity of source references in the demo page.",
+  "server/project.ts": "Tracks the selected project folder, serves approved demo files, transpiles demo TypeScript, and watches for project changes.",
+  "scripts/theme-css.ts": "Generates the Electron shell's theme stylesheet from the shared TypeScript color tokens.",
+  "shared/theme.test.ts": "Checks theme-token parity, CSS selector and prefix output, color conversion, and stylesheet use of shared tokens.",
+  "shared/theme.ts": "Defines Vizzo's shared color tokens and emits CSS variables for light and dark themes across the desktop surfaces.",
+  "vite.config.ts": "Configures Vite's multi-page web build and development proxy to the voice server.",
+  "web/audio/capture-worklet.ts": "Captures microphone samples in an AudioWorklet and emits framed PCM with timing and pre-roll support.",
+  "web/audio/capture.ts": "Connects the microphone capture graph to the chat turn and forwards PCM frames with the estimated first-sample time.",
+  "web/audio/context.ts": "Shares the Web Audio context and microphone stream and provides snapshots for translating audio clock times.",
+  "web/audio/dsp.test.ts": "Covers little-endian PCM conversions, downmixing, framing, resampling, and anti-aliasing behavior.",
+  "web/audio/dsp.ts": {
+    "summary": "Provides the shared 24 kHz audio pipeline's PCM conversion, channel mixing, silence detection, resampling, and fixed-size framing.",
+    "tags": [
+      "audio",
+      "dsp",
+      "pcm"
+    ],
+    "symbols": {
+      "firstNonSilent": "Finds the first sample above the playback silence threshold.",
+      "Resampler": "Converts streaming sample rates using a windowed-sinc filter while retaining cross-block state.",
+      "Framer": "Collects samples into the fixed-size frames used by the voice pipeline."
+    }
+  },
+  "web/audio/level.ts": "Opens a microphone level tap that reports measured audio amplitude for the chat meter and voice-activity gate.",
+  "web/audio/player.ts": "Feeds streamed PCM segments to the player worklet and reports a segment's first audible playback time to the caller.",
+  "web/audio/timing.test.ts": "Checks conversion between the audio context and performance clocks, latency correction, and missing timestamp fallback.",
+  "web/audio/timing.ts": "Converts browser audio capture, rendering, and output times to the performance clock with latency and timestamp fallbacks.",
+  "web/audio/vad.test.ts": "Checks voice-activity attack, silence hang time, barge-in, manual disarming, and short-noise filtering.",
+  "web/audio/vad.ts": "Implements the pure voice-activity state machine that uses level thresholds, attack duration, and silence hang time to start and stop turns.",
+  "web/chat/alwaysListen.ts": "Wires the microphone level tap, adjustable meter, and voice activity gate into the chat sidebar's always-listen behavior.",
+  "web/chat/meter.test.ts": "Checks dB conversion, threshold clamping, graph-position mapping, and formatted levels for the interactive meter.",
+  "web/chat/meter.ts": "Draws recent microphone levels and maps a draggable dB threshold to the linear RMS value used by the voice gate.",
+  "scripts/smoke-chat.ts": "Replays multiple WAV inputs over the live voice WebSocket to check that conversation context carries across turns.",
+  "scripts/smoke-e2e.ts": "Starts a voice server and replays timed audio and cursor inputs through the WebSocket pipeline, reporting latency marks with real or fake adapters.",
+  "scripts/smoke-scribe.ts": "Replays a WAV recording through Scribe Realtime and prints transcript words, timestamps, and latency marks.",
+  "scripts/smoke-tts.ts": "Feeds incremental text to ElevenLabs models and records resulting WAV samples and first-byte latency for each transport.",
+  "server/adapters/elevenTts.test.ts": "Tests ElevenLabs text chunking, streamed PCM framing, lifecycle, and error handling with fake sockets and responses.",
+  "server/adapters/elevenTts.ts": {
+    "summary": "Streams text to ElevenLabs over WebSocket or HTTP, batching words and maintaining PCM boundaries while tracking first audio and completion.",
+    "tags": [
+      "text-to-speech",
+      "elevenlabs",
+      "streaming"
+    ],
+    "symbols": {
+      "Pcm16Carry": "Preserves an incomplete PCM16 sample byte across incoming chunks.",
+      "WordChunker": "Buffers text until it can send complete word chunks to the TTS service.",
+      "createOpenTtsWs": "Creates the streaming ElevenLabs WebSocket adapter with configurable transport dependencies.",
+      "createOpenTtsHttp": "Creates the ElevenLabs HTTP streaming fallback used by TTS requests."
+    }
+  },
+  "server/adapters/scribe.test.ts": "Tests Scribe stream setup, framing, partial and committed results, word timing, and cancellation against a fake WebSocket.",
+  "server/adapters/scribe.ts": {
+    "summary": "Streams PCM to ElevenLabs Scribe Realtime, joins partial and committed transcript segments, and reports timestamped words for pointing.",
+    "tags": [
+      "speech-to-text",
+      "elevenlabs",
+      "streaming"
+    ],
+    "symbols": {
+      "buildScribeUrl": "Builds the Scribe WebSocket URL with audio format, model, and transcription options.",
+      "filterWords": "Keeps timestamped speech tokens usable by the pointing pipeline.",
+      "createOpenScribe": "Creates a Scribe stream opener around an injectable WebSocket factory."
+    }
+  },
+  "server/clock.ts": "Supplies the server's monotonic timestamp source for run timing and WebSocket clock synchronization.",
+  "server/wav.test.ts": "Tests PCM16 WAV parsing and round trips, including RIFF padding, unsupported formats, and a bundled smoke recording.",
+  "server/wav.ts": "Reads and writes PCM16 WAV data for benchmarks, replay, and captured audio output.",
+  "shared/clock.test.ts": "Tests clock offset selection from the lowest-round-trip sample and empty-sample handling.",
+  "shared/clock.ts": "Chooses a WebSocket clock offset from the lowest-round-trip sample and translates timestamps between server and client time.",
+  "shared/marks.ts": "Defines voice pipeline timing marks and derives comparable metrics from the recorded client and server events.",
+  "web/ws.ts": {
+    "summary": "Wraps the browser's voice WebSocket, dispatches typed control and binary PCM frames, and synchronizes its clock with the server.",
+    "tags": [
+      "websocket",
+      "audio",
+      "protocol"
+    ],
+    "symbols": {
+      "LabSocket": "Owns the renderer WebSocket connection and routes protocol messages while maintaining its clock offset."
+    }
+  },
+  "docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg": {
+    "summary": "Stores the disk-image resource with Photoshop and Illustrator icon templates used as a branding reference.",
+    "tags": [
+      "branding",
+      "design-asset",
+      "dmg"
+    ],
+    "complexity": "simple"
+  },
+  "docs/branding/vizzo branding.txt": "Records the gradient stops and representative colors for the Vizzo logo and its background.",
+  "docs/branding/vizzo-logo.af": {
+    "summary": "Stores the editable Affinity source for the Vizzo logo.",
+    "tags": [
+      "branding",
+      "design-asset",
+      "logo"
+    ],
+    "complexity": "simple"
+  },
+  "docs/branding/vizzo.icon/icon.json": "Defines the Icon Composer layer, color, and appearance configuration for Vizzo's macOS app icon.",
+  "docs/report-data/bench-claude-backends.json": "Stores measured model backend benchmark results used in the harness comparison report.",
+  "docs/report-data/bench-tts.json": "Stores recorded TTS benchmark data for comparing local and API speech models.",
+  "electron/changes-preload.ts": "Exposes the shared, narrowly scoped Changes bridge to the Electron Changes renderer through context isolation.",
+  "fixtures/smoke/bench-question.wav": {
+    "summary": "Provides a recorded question for repeatable, timed voice benchmarks.",
+    "tags": [
+      "audio-fixture",
+      "benchmark",
+      "wav"
+    ],
+    "complexity": "simple"
+  },
+  "fixtures/smoke/hello.wav": {
+    "summary": "Provides the PCM WAV utterance replayed by speech and end-to-end smoke tests.",
+    "tags": [
+      "audio-fixture",
+      "smoke-test",
+      "wav"
+    ],
+    "complexity": "simple"
+  },
+  "package.json": "Defines Vizzo's desktop development and verification commands, dependencies, and electron-builder application and DMG packaging settings.",
+  "scripts/after-pack.cjs": "Replaces the generated macOS icon with the bundled high-resolution ICNS before app signing.",
+  "scripts/dmg-background.swift": "Renders the install disk image's 1× and Retina drag-to-Applications artwork at the Finder icon positions defined for packaging.",
+  "scripts/ensure-uv.test.ts": "Checks uv discovery and consent-controlled installation using isolated command fixtures.",
+  "scripts/icon-compose.swift": "Scales Icon Composer artwork to the macOS icon grid and writes PNGs with the platform-style shadow.",
+  "scripts/smoke-changes-electron.cjs": "Exercises the real desktop shell and sandboxed preload wiring for Changes windows using a disposable server and document.",
+  "scripts/smoke-changes-ui.cjs": "Tests the built Changes renderer against local HTTP and WebSocket fixtures in an isolated Electron window.",
+  "scripts/smoke-delete-quit.cjs": "Tests recovery of a blocked background commit after the voice utility persists its journal and quits.",
+  "scripts/smoke-drawing.cjs": "Exercises the drawing overlay with real pointer events and the sandboxed preload, without using speech or model services.",
+  "scripts/smoke-feedback.cjs": "Verifies typed feedback through the real chat renderer and IPC bridge when microphone permission has been denied.",
+  "scripts/smoke-markdown.cjs": "Verifies streamed, final-only, and background-job Markdown rendering in the real chat sidebar.",
+  "scripts/smoke-marker-overflow.cjs": "Checks that offscreen drawing markers from the real page preload leave page dimensions unchanged.",
+  "scripts/smoke-panel-drag.cjs": "Exercises native pointer dragging of page panels in the sandboxed preload, including geometry updates during the gesture.",
+  "scripts/smoke-reset-confirm.cjs": "Tests confirmation and impact reporting before starting a new conversation that would delete threads or stop active work.",
+  "scripts/smoke-session-badges.cjs": "Exercises session badge behavior, isolated thread panels, preferences updates, and native clipboard handling end to end.",
+  "scripts/smoke-settings.cjs": "Starts the real Settings renderer with isolated preferences and local API fixtures to test its setup screens and updates.",
+  "scripts/smoke-thread-stop.cjs": "Checks stopping active threads from the real sandboxed panel and chat UI with controlled server responses.",
+  "scripts/smoke-transcript.cjs": "Tests real chat transcript rendering when streaming segments or partial events arrive after a final transcription.",
+  "scripts/wait-port.mjs": "Waits for the development server's TCP port before the dependent startup command proceeds.",
+  "server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl": "Stores recorded Claude Code stream events for verifying native edit attribution against representative tool results.",
+  "server/adapters/__fixtures__/fake-claude-session.mjs": "Emulates a persistent Claude stream-json session for deterministic harness tests.",
+  "server/adapters/__fixtures__/fake-claude.mjs": "Emulates a one-shot Claude stream-json worker used to test prewarming and request handling.",
+  "server/adapters/__fixtures__/fake-codex-session.mjs": "Emulates the Codex app-server session and turn lifecycle over JSON-RPC in harness tests.",
+  "server/adapters/__fixtures__/fake-settlement.mjs": "Produces controlled harness events and child-process behavior for testing cancellation and native settlement.",
+  "tools/localstt/server.py": "Runs a persistent local speech recognizer for Parakeet, Moonshine, or Rumble, accepting framed PCM and returning partial and final transcripts.",
+  "tools/localtts/server.py": "Keeps a Kokoro, Piper, or ZONOS3 model warm and returns resampled PCM for line-delimited speech synthesis requests.",
+  "tools/macstt/main.swift": "Streams audio through macOS SpeechAnalyzer and emits partial text and final word timing over the local speech-helper protocol.",
+  "tools/mactts/main.swift": "Keeps AVSpeechSynthesizer available for local voice requests and streams framed PCM while supporting voice enumeration.",
+  "tools/memfoot/main.swift": "Reports macOS process physical memory footprints, including Metal allocations, for selected process IDs.",
+  "tsconfig.json": "Sets the TypeScript compiler options and source scope used by Vizzo's type-checking command.",
+  "vitest.config.ts": "Configures Vitest for Vizzo's unit test suite.",
+  "web/audio/player-worklet.ts": "Queues and renders PCM segments in an AudioWorklet and signals when a segment produces its first audible sample.",
+  "web/changes/changes.css": "Styles the Changes renderer's file and revision controls, diff content, and status states.",
+  "web/chat/chat.css": "Styles the voice sidebar, including conversation turns, threads, background jobs, composer, and microphone level meter.",
+  "web/public/style.css": "Styles shared renderer elements using the color variables injected at build and development time.",
+  "web/settings/settings.css": "Styles the Settings sections, model rows, Dashboard diagnostics, and controls."
+}

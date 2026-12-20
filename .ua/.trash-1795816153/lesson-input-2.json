@@ -1,0 +1,34 @@
+[
+  {
+    "filePath": "shared/protocol.ts",
+    "tourOrder": 3
+  },
+  {
+    "filePath": "server/index.ts",
+    "tourOrder": 4
+  },
+  {
+    "filePath": "server/session.ts",
+    "tourOrder": 4
+  },
+  {
+    "filePath": "server/orchestrators/pipeline.ts",
+    "tourOrder": 4
+  },
+  {
+    "filePath": "server/adapters/claude.ts",
+    "tourOrder": 5
+  },
+  {
+    "filePath": "server/adapters/warmPool.ts",
+    "tourOrder": 5
+  },
+  {
+    "filePath": "server/adapters/harnesses.ts",
+    "tourOrder": 5
+  },
+  {
+    "filePath": "server/threads/store.ts",
+    "tourOrder": 6
+  }
+]

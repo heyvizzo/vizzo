@@ -1,0 +1,388 @@
+{
+  "nodes": [
+    {
+      "id": "document:deep-dive/interruption-behavior-2026-11-16.md",
+      "type": "document",
+      "name": "interruption-behavior-2026-11-16.md",
+      "filePath": "deep-dive/interruption-behavior-2026-11-16.md",
+      "summary": "Explains observed voice interruptions and distinguishes when the app cuts spoken output, cancels ongoing work or queues another request.",
+      "tags": [
+        "documentation",
+        "deep-dive",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "type": "document",
+      "name": "trace-default-and-dmg-layout-2026-11-27.md",
+      "filePath": "deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "summary": "Walks through default-on trace capture settings and the versioned macOS installer background and layout tooling.",
+      "tags": [
+        "documentation",
+        "deep-dive",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "type": "document",
+      "name": "vizzo-codebase-2026-11-27.md",
+      "filePath": "deep-dive/vizzo-codebase-2026-11-27.md",
+      "summary": "Introduces Vizzo's Electron and server structure through its pointing pipeline, streaming output and separate lifetimes for different kinds of work.",
+      "tags": [
+        "documentation",
+        "deep-dive",
+        "markdown"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:deep-dive/interruption-behavior-2026-11-16.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "document:docs/ARCHITECTURE.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:electron/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "config:package.json",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:scripts/build-dmg-background.sh",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:scripts/dmg-background.swift",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:scripts/release.sh",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/index.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/orchestrators/trace.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/session.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/threads/runner.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/traceStore.test.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/traceStore.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:web/chat/settings.test.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:web/chat/settings.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:web/settings/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "document:docs/ARCHITECTURE.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:electron/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:electron/page-preload.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:electron/server-entry.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:electron/threadPanel.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "config:package.json",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:scripts/build-native.sh",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/changes/changesService.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/changes/commitTransaction.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/changes/components.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/index.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/orchestrators/deps.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/orchestrators/turnBase.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/results.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/session.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/speechEngines.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/threads/persist.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/threads/runner.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/threads/turn.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/traceStore.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:shared/pointing.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:vite.config.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:web/cursor/sampler.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:web/settings/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:web/ws.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    }
+  ]
+}

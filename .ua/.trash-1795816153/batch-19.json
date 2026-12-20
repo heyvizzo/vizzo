@@ -1,0 +1,103 @@
+{
+  "nodes": [
+    {
+      "id": "document:server/adapters/__fixtures__/claude-edit-events.md",
+      "type": "document",
+      "name": "claude-edit-events.md",
+      "filePath": "server/adapters/__fixtures__/claude-edit-events.md",
+      "summary": "Documents captured Claude Code edit events used to establish the adapter's evidence handling assumptions.",
+      "tags": [
+        "documentation",
+        "server",
+        "adapters",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+      "type": "config",
+      "name": "codex-0.170.0-edit-events.json",
+      "filePath": "server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+      "summary": "Stores captured Codex edit evidence for edge cases including batches, file creation, moves, partial writes and cancellation.",
+      "tags": [
+        "configuration",
+        "server",
+        "adapters",
+        "json"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:server/adapters/__fixtures__/omp-move-target.json",
+      "type": "config",
+      "name": "omp-move-target.json",
+      "filePath": "server/adapters/__fixtures__/omp-move-target.json",
+      "summary": "Stores OhMyPi RPC events for moves onto an existing file and a dangling symlink.",
+      "tags": [
+        "configuration",
+        "server",
+        "adapters",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:server/adapters/__fixtures__/omp-rpc-edits.json",
+      "type": "config",
+      "name": "omp-rpc-edits.json",
+      "filePath": "server/adapters/__fixtures__/omp-rpc-edits.json",
+      "summary": "Stores OhMyPi RPC write and hashline edit events with boot and reconnect records for adapter tests.",
+      "tags": [
+        "configuration",
+        "server",
+        "adapters",
+        "json"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:server/adapters/__fixtures__/omp-symlink.json",
+      "type": "config",
+      "name": "omp-symlink.json",
+      "filePath": "server/adapters/__fixtures__/omp-symlink.json",
+      "summary": "Stores OhMyPi RPC events showing how symlink file and directory operations report lexical paths and referent bytes.",
+      "tags": [
+        "configuration",
+        "server",
+        "adapters",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:server/adapters/__fixtures__/opencodeEditEvents.json",
+      "type": "config",
+      "name": "opencodeEditEvents.json",
+      "filePath": "server/adapters/__fixtures__/opencodeEditEvents.json",
+      "summary": "Stores OpenCode event-stream captures for deterministic edit operations across test sessions.",
+      "tags": [
+        "configuration",
+        "server",
+        "adapters",
+        "json"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:server/adapters/__fixtures__/pi-rpc-edits.json",
+      "type": "config",
+      "name": "pi-rpc-edits.json",
+      "filePath": "server/adapters/__fixtures__/pi-rpc-edits.json",
+      "summary": "Stores Pi RPC tool events and reconnect snapshots covering line-ending differences, new files and overwrites.",
+      "tags": [
+        "configuration",
+        "server",
+        "adapters",
+        "json"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

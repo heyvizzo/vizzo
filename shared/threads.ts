@@ -13,7 +13,12 @@ import type { HarnessSessionInfo } from "./harnessSession.ts";
  */
 export type ThreadState = "running" | "pending" | "idle" | "failed" | "queued";
 
-export type ThreadDeleteMode = "commit" | "keep";
+/** Force keeps edits uncommitted and skips Git review. It is never a preview default. */
+export type ThreadDeleteMode = "commit" | "keep" | "force";
+
+export function isThreadDeleteMode(value: unknown): value is ThreadDeleteMode {
+  return value === "commit" || value === "keep" || value === "force";
+}
 
 export interface ThreadDeleteChoice {
   threadId: string;
@@ -24,7 +29,7 @@ export interface ThreadDeletePreview {
   threadId: string;
   state: "none" | "complete" | "incomplete" | "working";
   reason?: string;
-  defaultMode: ThreadDeleteMode;
+  defaultMode: "commit" | "keep";
   owned?: boolean;
   willCommit?: boolean;
 }

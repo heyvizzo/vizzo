@@ -1,0 +1,4591 @@
+{
+  "scriptCompleted": true,
+  "directoryGroups": {
+    "electron": [
+      "file:electron/page-preload.ts",
+      "file:electron/pageReload.ts",
+      "file:electron/panel-preload.ts",
+      "file:electron/preload.ts",
+      "file:electron/threadPanel.ts",
+      "file:electron/tooltip.ts",
+      "file:electron/server-entry.ts",
+      "file:electron/cookies.test.ts",
+      "file:electron/cookies.ts",
+      "file:electron/instructions.test.ts",
+      "file:electron/instructions.ts",
+      "file:electron/main.ts",
+      "file:electron/permissions.ts",
+      "file:electron/rename.test.ts",
+      "file:electron/rename.ts",
+      "file:electron/secrets.test.ts",
+      "file:electron/secrets.ts",
+      "file:electron/settings.test.ts",
+      "file:electron/settings.ts",
+      "file:electron/shellPath.test.ts",
+      "file:electron/shellPath.ts",
+      "file:electron/uninstall.test.ts",
+      "file:electron/uninstall.ts",
+      "file:electron/webServer.test.ts",
+      "file:electron/webServer.ts",
+      "file:electron/shell/divider.html",
+      "file:electron/shell/folder.html",
+      "file:electron/shell/gate.html",
+      "file:electron/shell/index.html",
+      "file:electron/shell/thread-panel.html",
+      "file:electron/shell/tooltip.html",
+      "file:electron/changes-preload.ts"
+    ],
+    "scripts": [
+      "file:scripts/smoke-thread-resume.cjs",
+      "file:scripts/smoke-delete-quit-seed.ts",
+      "file:scripts/smoke-source-control.ts",
+      "file:scripts/bench-tts.ts",
+      "file:scripts/probe-eleven-tts.ts",
+      "file:scripts/probe-scribe.ts",
+      "file:scripts/bench-harness.ts",
+      "file:scripts/smoke-claude.ts",
+      "file:scripts/smoke-sessions.ts",
+      "file:scripts/theme-css.ts",
+      "file:scripts/smoke-chat.ts",
+      "file:scripts/smoke-e2e.ts",
+      "file:scripts/smoke-scribe.ts",
+      "file:scripts/smoke-tts.ts",
+      "file:scripts/build-dmg-background.sh",
+      "file:scripts/build-icon.sh",
+      "file:scripts/build-native.sh",
+      "file:scripts/ensure-uv.sh",
+      "file:scripts/publish-tap.sh",
+      "file:scripts/release.sh",
+      "file:scripts/setup-local-stt.sh",
+      "file:scripts/setup-local-tts.sh",
+      "file:scripts/after-pack.cjs",
+      "file:scripts/dmg-background.swift",
+      "file:scripts/ensure-uv.test.ts",
+      "file:scripts/icon-compose.swift",
+      "file:scripts/smoke-changes-electron.cjs",
+      "file:scripts/smoke-changes-ui.cjs",
+      "file:scripts/smoke-delete-quit.cjs",
+      "file:scripts/smoke-drawing.cjs",
+      "file:scripts/smoke-feedback.cjs",
+      "file:scripts/smoke-markdown.cjs",
+      "file:scripts/smoke-marker-overflow.cjs",
+      "file:scripts/smoke-panel-drag.cjs",
+      "file:scripts/smoke-reset-confirm.cjs",
+      "file:scripts/smoke-session-badges.cjs",
+      "file:scripts/smoke-settings.cjs",
+      "file:scripts/smoke-thread-stop.cjs",
+      "file:scripts/smoke-transcript.cjs",
+      "file:scripts/wait-port.mjs"
+    ],
+    "server": [
+      "file:server/memory.test.ts",
+      "file:server/memory.ts",
+      "file:server/orchestrators/segmentOutput.test.ts",
+      "file:server/traceStore.test.ts",
+      "file:server/traceStore.ts",
+      "file:server/activity.ts",
+      "file:server/adapters/nativeProcess.test.ts",
+      "file:server/adapters/nativeProcess.ts",
+      "file:server/changes/annotations.ts",
+      "file:server/changes/chain.ts",
+      "file:server/changes/changesService.test.ts",
+      "file:server/changes/changesService.ts",
+      "file:server/changes/commitOwnership.test.ts",
+      "file:server/changes/commitOwnership.ts",
+      "file:server/changes/commitRecovery.test.ts",
+      "file:server/changes/commitRecovery.ts",
+      "file:server/changes/commitSeparately.ts",
+      "file:server/changes/commitTransaction.test.ts",
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/components.test.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/deleteFlows.ts",
+      "file:server/changes/entries.ts",
+      "file:server/changes/evidence.ts",
+      "file:server/changes/gitPublication.test.ts",
+      "file:server/changes/gitPublication.ts",
+      "file:server/changes/gitScan.test.ts",
+      "file:server/changes/gitScan.ts",
+      "file:server/changes/gitTree.test.ts",
+      "file:server/changes/gitTree.ts",
+      "file:server/changes/http.test.ts",
+      "file:server/changes/http.ts",
+      "file:server/changes/ledger.test.ts",
+      "file:server/changes/ledger.ts",
+      "file:server/changes/ledgerLease.test.ts",
+      "file:server/changes/ledgerLease.ts",
+      "file:server/changes/ledgerWorker.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/lineDiff.ts",
+      "file:server/changes/message.ts",
+      "file:server/changes/messageContext.ts",
+      "file:server/changes/persistence.ts",
+      "file:server/changes/project.test.ts",
+      "file:server/changes/project.ts",
+      "file:server/changes/scanRuntime.test.ts",
+      "file:server/changes/scanRuntime.ts",
+      "file:server/changes/writers.test.ts",
+      "file:server/changes/writers.ts",
+      "file:server/index.ts",
+      "file:server/sourceControlGate.test.ts",
+      "file:server/threads/lifecycle.lease.test.ts",
+      "file:server/threads/lifecycle.ts",
+      "file:server/adapters/claudeParse.test.ts",
+      "file:server/adapters/claudeParse.ts",
+      "file:server/adapters/harnessThread.test.ts",
+      "file:server/adapters/openRouterStt.test.ts",
+      "file:server/adapters/openRouterStt.ts",
+      "file:server/adapters/sessionInfo.test.ts",
+      "file:server/adapters/sessionInfo.ts",
+      "file:server/adapters/types.ts",
+      "file:server/adapters/voiceCues.ts",
+      "file:server/browserPage.ts",
+      "file:server/centralSession.test.ts",
+      "file:server/centralSession.ts",
+      "file:server/connection.ts",
+      "file:server/conversation.ts",
+      "file:server/cost.test.ts",
+      "file:server/cost.ts",
+      "file:server/drawing.test.ts",
+      "file:server/orchestrators/chat.test.ts",
+      "file:server/orchestrators/cursorOnly.test.ts",
+      "file:server/orchestrators/cursorOnly.ts",
+      "file:server/orchestrators/deps.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/orchestrators/fillers.ts",
+      "file:server/orchestrators/handoff.test.ts",
+      "file:server/orchestrators/jobs.ts",
+      "file:server/orchestrators/language.test.ts",
+      "file:server/orchestrators/memory.test.ts",
+      "file:server/orchestrators/orchestrators.test.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/orchestrators/shared.ts",
+      "file:server/orchestrators/trace.ts",
+      "file:server/orchestrators/turnBase.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/session.test.ts",
+      "file:server/session.ts",
+      "file:server/sessionResume.test.ts",
+      "file:server/sessionResume.ts",
+      "file:server/threads/floor.test.ts",
+      "file:server/threads/floor.ts",
+      "file:server/threads/lifecycle.test.ts",
+      "file:server/threads/persist.test.ts",
+      "file:server/threads/persist.ts",
+      "file:server/threads/pipeline.test.ts",
+      "file:server/threads/policy.test.ts",
+      "file:server/threads/policy.ts",
+      "file:server/threads/runner.test.ts",
+      "file:server/threads/runner.ts",
+      "file:server/threads/store.ts",
+      "file:server/threads/turn.test.ts",
+      "file:server/threads/turn.ts",
+      "file:server/adapters/engineHost.test.ts",
+      "file:server/adapters/engineHost.ts",
+      "file:server/adapters/fishTts.test.ts",
+      "file:server/adapters/fishTts.ts",
+      "file:server/adapters/localStt.test.ts",
+      "file:server/adapters/localStt.ts",
+      "file:server/adapters/localTts.test.ts",
+      "file:server/adapters/localTts.ts",
+      "file:server/adapters/macTts.test.ts",
+      "file:server/adapters/macTts.ts",
+      "file:server/adapters/openaiTts.test.ts",
+      "file:server/adapters/openaiTts.ts",
+      "file:server/adapters/pcmResample.test.ts",
+      "file:server/adapters/pcmResample.ts",
+      "file:server/adapters/sentenceTts.ts",
+      "file:server/adapters/sentences.ts",
+      "file:server/paths.ts",
+      "file:server/results.ts",
+      "file:server/speechEngines.test.ts",
+      "file:server/speechEngines.ts",
+      "file:server/speechInstall.test.ts",
+      "file:server/speechInstall.ts",
+      "file:server/ttsVoices.test.ts",
+      "file:server/ttsVoices.ts",
+      "file:server/cli.ts",
+      "file:server/adapters/claude.test.ts",
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/claudeCli.ts",
+      "file:server/adapters/claudeEditEvents.test.ts",
+      "file:server/adapters/claudeEditEvents.ts",
+      "file:server/adapters/codexEditEvents.test.ts",
+      "file:server/adapters/codexEditEvents.ts",
+      "file:server/adapters/drawing.fixture.ts",
+      "file:server/adapters/drawing.test.ts",
+      "file:server/adapters/drawing.ts",
+      "file:server/adapters/drawingRpc.test.ts",
+      "file:server/adapters/harnessThread.ts",
+      "file:server/adapters/harnesses.test.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/llmApi.test.ts",
+      "file:server/adapters/llmApi.ts",
+      "file:server/adapters/opencodeEditEvents.test.ts",
+      "file:server/adapters/opencodeEditEvents.ts",
+      "file:server/adapters/rpcEditEvents.test.ts",
+      "file:server/adapters/rpcEditEvents.ts",
+      "file:server/adapters/stopSettlement.test.ts",
+      "file:server/adapters/voiceCues.test.ts",
+      "file:server/adapters/warmPool.test.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/gitContext.test.ts",
+      "file:server/gitContext.ts",
+      "file:server/instructions.test.ts",
+      "file:server/instructions.ts",
+      "file:server/llmProviders.ts",
+      "file:server/llmSelection.test.ts",
+      "file:server/llmSelection.ts",
+      "file:server/llmSelectionMigration.test.ts",
+      "file:server/prices.ts",
+      "file:server/project.test.ts",
+      "file:server/project.ts",
+      "file:server/adapters/elevenTts.test.ts",
+      "file:server/adapters/elevenTts.ts",
+      "file:server/adapters/scribe.test.ts",
+      "file:server/adapters/scribe.ts",
+      "file:server/clock.ts",
+      "file:server/wav.test.ts",
+      "file:server/wav.ts",
+      "document:server/adapters/__fixtures__/claude-edit-events.md",
+      "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+      "config:server/adapters/__fixtures__/omp-move-target.json",
+      "config:server/adapters/__fixtures__/omp-rpc-edits.json",
+      "config:server/adapters/__fixtures__/omp-symlink.json",
+      "config:server/adapters/__fixtures__/opencodeEditEvents.json",
+      "config:server/adapters/__fixtures__/pi-rpc-edits.json",
+      "document:server/prompts/fillers.md",
+      "document:server/prompts/router.md",
+      "document:server/prompts/solver.md",
+      "file:server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl",
+      "file:server/adapters/__fixtures__/fake-claude-session.mjs",
+      "file:server/adapters/__fixtures__/fake-claude.mjs",
+      "file:server/adapters/__fixtures__/fake-codex-session.mjs",
+      "file:server/adapters/__fixtures__/fake-settlement.mjs"
+    ],
+    "shared": [
+      "file:shared/anchor.test.ts",
+      "file:shared/anchor.ts",
+      "file:shared/annotations.test.ts",
+      "file:shared/annotations.ts",
+      "file:shared/clickCoords.test.ts",
+      "file:shared/clickCoords.ts",
+      "file:shared/comment.test.ts",
+      "file:shared/comment.ts",
+      "file:shared/cues.test.ts",
+      "file:shared/cues.ts",
+      "file:shared/elementDetails.test.ts",
+      "file:shared/elementDetails.ts",
+      "file:shared/harnessSession.ts",
+      "file:shared/hotkeys.test.ts",
+      "file:shared/hotkeys.ts",
+      "file:shared/pointing.test.ts",
+      "file:shared/changes.ts",
+      "file:shared/pointing.ts",
+      "file:shared/protocol.test.ts",
+      "file:shared/protocol.ts",
+      "file:shared/speech.test.ts",
+      "file:shared/speech.ts",
+      "file:shared/config.test.ts",
+      "file:shared/config.ts",
+      "file:shared/threads.ts",
+      "file:shared/changesPreferences.ts",
+      "file:shared/instructions.ts",
+      "file:shared/languages.test.ts",
+      "file:shared/languages.ts",
+      "file:shared/sessionResume.ts",
+      "file:shared/theme.test.ts",
+      "file:shared/theme.ts",
+      "file:shared/clock.test.ts",
+      "file:shared/clock.ts",
+      "file:shared/marks.ts"
+    ],
+    "web": [
+      "file:web/changes/api.ts",
+      "file:web/changes/list.ts",
+      "file:web/changes/main.ts",
+      "file:web/changes/review.test.ts",
+      "file:web/changes/review.ts",
+      "file:web/audio/ptt.test.ts",
+      "file:web/audio/ptt.ts",
+      "file:web/chat/annotations.test.ts",
+      "file:web/chat/costView.test.ts",
+      "file:web/chat/costView.ts",
+      "file:web/chat/main.ts",
+      "file:web/chat/promptView.test.ts",
+      "file:web/chat/promptView.ts",
+      "file:web/chat/queue.test.ts",
+      "file:web/chat/queue.ts",
+      "file:web/common.ts",
+      "file:web/cursor/colors.test.ts",
+      "file:web/cursor/colors.ts",
+      "file:web/cursor/commentOverlay.test.ts",
+      "file:web/cursor/commentOverlay.ts",
+      "file:web/cursor/details.test.ts",
+      "file:web/cursor/details.ts",
+      "file:web/cursor/dom.test.ts",
+      "file:web/cursor/dom.ts",
+      "file:web/cursor/drawingGeometry.ts",
+      "file:web/cursor/drawingOverlay.ts",
+      "file:web/cursor/drawingPickers.ts",
+      "file:web/cursor/drawingPreview.ts",
+      "file:web/cursor/drawingSpeech.ts",
+      "file:web/cursor/drawingSpeechPanel.ts",
+      "file:web/cursor/historyNav.test.ts",
+      "file:web/cursor/historyNav.ts",
+      "file:web/cursor/inlineForm.ts",
+      "file:web/cursor/markdown.test.ts",
+      "file:web/cursor/markdown.ts",
+      "file:web/cursor/orbColor.ts",
+      "file:web/cursor/overlay.ts",
+      "file:web/cursor/pageBridge.test.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/cursor/pageContext.test.ts",
+      "file:web/cursor/pageContext.ts",
+      "file:web/cursor/panelDrag.ts",
+      "file:web/cursor/particlesOrb.ts",
+      "file:web/cursor/plasmaOrb.ts",
+      "file:web/cursor/pulseOrb.ts",
+      "file:web/cursor/reactInfo.test.ts",
+      "file:web/cursor/reactInfo.ts",
+      "file:web/cursor/sampler.ts",
+      "file:web/cursor/session.test.ts",
+      "file:web/cursor/session.ts",
+      "file:web/cursor/threadLayout.ts",
+      "file:web/cursor/threadOverlay.test.ts",
+      "file:web/cursor/threadOverlay.ts",
+      "file:web/cursor/threadPanel.ts",
+      "file:web/sessionBadge.ts",
+      "file:web/chat/attention.ts",
+      "file:web/chat/combo.test.ts",
+      "file:web/chat/combo.ts",
+      "file:web/chat/logic.test.ts",
+      "file:web/chat/logic.ts",
+      "file:web/chat/settings.test.ts",
+      "file:web/chat/settings.ts",
+      "file:web/settings/attention.test.ts",
+      "file:web/settings/attention.ts",
+      "file:web/settings/instructions.test.ts",
+      "file:web/settings/instructions.ts",
+      "file:web/settings/languageView.ts",
+      "file:web/settings/main.ts",
+      "file:web/settings/speechInstall.test.ts",
+      "file:web/settings/speechInstall.ts",
+      "file:web/settings/speechModels.test.ts",
+      "file:web/settings/speechModels.ts",
+      "file:web/settings/speechView.ts",
+      "file:web/audio/capture-worklet.ts",
+      "file:web/audio/capture.ts",
+      "file:web/audio/context.ts",
+      "file:web/audio/dsp.test.ts",
+      "file:web/audio/dsp.ts",
+      "file:web/audio/level.ts",
+      "file:web/audio/player.ts",
+      "file:web/audio/timing.test.ts",
+      "file:web/audio/timing.ts",
+      "file:web/audio/vad.test.ts",
+      "file:web/audio/vad.ts",
+      "file:web/chat/alwaysListen.ts",
+      "file:web/chat/meter.test.ts",
+      "file:web/chat/meter.ts",
+      "file:web/ws.ts",
+      "file:web/changes.html",
+      "file:web/chat.html",
+      "file:web/settings.html",
+      "file:web/audio/player-worklet.ts",
+      "file:web/changes/changes.css",
+      "file:web/chat/chat.css",
+      "file:web/public/style.css",
+      "file:web/settings/settings.css"
+    ],
+    "(root)": [
+      "file:vite.config.ts",
+      "config:package.json",
+      "config:tsconfig.json",
+      "file:vitest.config.ts"
+    ],
+    "deep-dive": [
+      "document:deep-dive/interruption-behavior-2026-11-16.md",
+      "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "document:deep-dive/vizzo-codebase-2026-11-27.md"
+    ],
+    "docs": [
+      "document:docs/API-NOTES.md",
+      "document:docs/ARCHITECTURE.md",
+      "document:docs/BENCH-claude-backends.md",
+      "document:docs/BENCH-tts.md",
+      "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "document:docs/PLAN-drawing.md",
+      "document:docs/PLAN-source-control.md",
+      "document:docs/PLAN-threads.md",
+      "document:docs/PRD.md",
+      "document:docs/README.md",
+      "document:docs/TASKS.md",
+      "file:docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg",
+      "document:docs/branding/vizzo branding.txt",
+      "file:docs/branding/vizzo-logo.af",
+      "config:docs/branding/vizzo.icon/icon.json",
+      "config:docs/report-data/bench-claude-backends.json",
+      "config:docs/report-data/bench-tts.json"
+    ],
+    "fixtures": [
+      "file:fixtures/smoke/bench-question.wav",
+      "file:fixtures/smoke/hello.wav"
+    ],
+    "tools": [
+      "file:tools/localstt/server.py",
+      "file:tools/localtts/server.py",
+      "file:tools/macstt/main.swift",
+      "file:tools/mactts/main.swift",
+      "file:tools/memfoot/main.swift"
+    ]
+  },
+  "nodeTypeGroups": {
+    "file": [
+      "file:electron/page-preload.ts",
+      "file:electron/pageReload.ts",
+      "file:electron/panel-preload.ts",
+      "file:electron/preload.ts",
+      "file:electron/threadPanel.ts",
+      "file:electron/tooltip.ts",
+      "file:scripts/smoke-thread-resume.cjs",
+      "file:server/memory.test.ts",
+      "file:server/memory.ts",
+      "file:server/orchestrators/segmentOutput.test.ts",
+      "file:server/traceStore.test.ts",
+      "file:server/traceStore.ts",
+      "file:shared/anchor.test.ts",
+      "file:shared/anchor.ts",
+      "file:shared/annotations.test.ts",
+      "file:shared/annotations.ts",
+      "file:shared/clickCoords.test.ts",
+      "file:shared/clickCoords.ts",
+      "file:shared/comment.test.ts",
+      "file:shared/comment.ts",
+      "file:shared/cues.test.ts",
+      "file:shared/cues.ts",
+      "file:shared/elementDetails.test.ts",
+      "file:shared/elementDetails.ts",
+      "file:shared/harnessSession.ts",
+      "file:shared/hotkeys.test.ts",
+      "file:shared/hotkeys.ts",
+      "file:shared/pointing.test.ts",
+      "file:electron/server-entry.ts",
+      "file:scripts/smoke-delete-quit-seed.ts",
+      "file:scripts/smoke-source-control.ts",
+      "file:server/activity.ts",
+      "file:server/adapters/nativeProcess.test.ts",
+      "file:server/adapters/nativeProcess.ts",
+      "file:server/changes/annotations.ts",
+      "file:server/changes/chain.ts",
+      "file:server/changes/changesService.test.ts",
+      "file:server/changes/changesService.ts",
+      "file:server/changes/commitOwnership.test.ts",
+      "file:server/changes/commitOwnership.ts",
+      "file:server/changes/commitRecovery.test.ts",
+      "file:server/changes/commitRecovery.ts",
+      "file:server/changes/commitSeparately.ts",
+      "file:server/changes/commitTransaction.test.ts",
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/components.test.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/deleteFlows.ts",
+      "file:server/changes/entries.ts",
+      "file:server/changes/evidence.ts",
+      "file:server/changes/gitPublication.test.ts",
+      "file:server/changes/gitPublication.ts",
+      "file:server/changes/gitScan.test.ts",
+      "file:server/changes/gitScan.ts",
+      "file:server/changes/gitTree.test.ts",
+      "file:server/changes/gitTree.ts",
+      "file:server/changes/http.test.ts",
+      "file:server/changes/http.ts",
+      "file:server/changes/ledger.test.ts",
+      "file:server/changes/ledger.ts",
+      "file:server/changes/ledgerLease.test.ts",
+      "file:server/changes/ledgerLease.ts",
+      "file:server/changes/ledgerWorker.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/lineDiff.ts",
+      "file:server/changes/message.ts",
+      "file:server/changes/messageContext.ts",
+      "file:server/changes/persistence.ts",
+      "file:server/changes/project.test.ts",
+      "file:server/changes/project.ts",
+      "file:server/changes/scanRuntime.test.ts",
+      "file:server/changes/scanRuntime.ts",
+      "file:server/changes/writers.test.ts",
+      "file:server/changes/writers.ts",
+      "file:server/index.ts",
+      "file:server/sourceControlGate.test.ts",
+      "file:server/threads/lifecycle.lease.test.ts",
+      "file:server/threads/lifecycle.ts",
+      "file:shared/changes.ts",
+      "file:web/changes/api.ts",
+      "file:web/changes/list.ts",
+      "file:web/changes/main.ts",
+      "file:web/changes/review.test.ts",
+      "file:web/changes/review.ts",
+      "file:shared/pointing.ts",
+      "file:shared/protocol.test.ts",
+      "file:shared/protocol.ts",
+      "file:shared/speech.test.ts",
+      "file:shared/speech.ts",
+      "file:web/audio/ptt.test.ts",
+      "file:web/audio/ptt.ts",
+      "file:web/chat/annotations.test.ts",
+      "file:web/chat/costView.test.ts",
+      "file:web/chat/costView.ts",
+      "file:web/chat/main.ts",
+      "file:web/chat/promptView.test.ts",
+      "file:web/chat/promptView.ts",
+      "file:web/chat/queue.test.ts",
+      "file:web/chat/queue.ts",
+      "file:web/common.ts",
+      "file:web/cursor/colors.test.ts",
+      "file:web/cursor/colors.ts",
+      "file:web/cursor/commentOverlay.test.ts",
+      "file:web/cursor/commentOverlay.ts",
+      "file:web/cursor/details.test.ts",
+      "file:web/cursor/details.ts",
+      "file:web/cursor/dom.test.ts",
+      "file:web/cursor/dom.ts",
+      "file:web/cursor/drawingGeometry.ts",
+      "file:web/cursor/drawingOverlay.ts",
+      "file:web/cursor/drawingPickers.ts",
+      "file:web/cursor/drawingPreview.ts",
+      "file:server/adapters/claudeParse.test.ts",
+      "file:server/adapters/claudeParse.ts",
+      "file:server/adapters/harnessThread.test.ts",
+      "file:server/adapters/openRouterStt.test.ts",
+      "file:server/adapters/openRouterStt.ts",
+      "file:server/adapters/sessionInfo.test.ts",
+      "file:server/adapters/sessionInfo.ts",
+      "file:server/adapters/types.ts",
+      "file:server/adapters/voiceCues.ts",
+      "file:server/browserPage.ts",
+      "file:server/centralSession.test.ts",
+      "file:server/centralSession.ts",
+      "file:server/connection.ts",
+      "file:server/conversation.ts",
+      "file:server/cost.test.ts",
+      "file:server/cost.ts",
+      "file:server/drawing.test.ts",
+      "file:server/orchestrators/chat.test.ts",
+      "file:server/orchestrators/cursorOnly.test.ts",
+      "file:server/orchestrators/cursorOnly.ts",
+      "file:server/orchestrators/deps.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/orchestrators/fillers.ts",
+      "file:server/orchestrators/handoff.test.ts",
+      "file:server/orchestrators/jobs.ts",
+      "file:server/orchestrators/language.test.ts",
+      "file:server/orchestrators/memory.test.ts",
+      "file:web/cursor/drawingSpeech.ts",
+      "file:web/cursor/drawingSpeechPanel.ts",
+      "file:web/cursor/historyNav.test.ts",
+      "file:web/cursor/historyNav.ts",
+      "file:web/cursor/inlineForm.ts",
+      "file:web/cursor/markdown.test.ts",
+      "file:web/cursor/markdown.ts",
+      "file:web/cursor/orbColor.ts",
+      "file:web/cursor/overlay.ts",
+      "file:web/cursor/pageBridge.test.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/cursor/pageContext.test.ts",
+      "file:web/cursor/pageContext.ts",
+      "file:web/cursor/panelDrag.ts",
+      "file:web/cursor/particlesOrb.ts",
+      "file:web/cursor/plasmaOrb.ts",
+      "file:web/cursor/pulseOrb.ts",
+      "file:web/cursor/reactInfo.test.ts",
+      "file:web/cursor/reactInfo.ts",
+      "file:web/cursor/sampler.ts",
+      "file:web/cursor/session.test.ts",
+      "file:web/cursor/session.ts",
+      "file:web/cursor/threadLayout.ts",
+      "file:web/cursor/threadOverlay.test.ts",
+      "file:web/cursor/threadOverlay.ts",
+      "file:web/cursor/threadPanel.ts",
+      "file:web/sessionBadge.ts",
+      "file:server/orchestrators/orchestrators.test.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/orchestrators/shared.ts",
+      "file:server/orchestrators/trace.ts",
+      "file:server/orchestrators/turnBase.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/session.test.ts",
+      "file:server/session.ts",
+      "file:server/sessionResume.test.ts",
+      "file:server/sessionResume.ts",
+      "file:server/threads/floor.test.ts",
+      "file:server/threads/floor.ts",
+      "file:server/threads/lifecycle.test.ts",
+      "file:server/threads/persist.test.ts",
+      "file:server/threads/persist.ts",
+      "file:server/threads/pipeline.test.ts",
+      "file:server/threads/policy.test.ts",
+      "file:server/threads/policy.ts",
+      "file:server/threads/runner.test.ts",
+      "file:server/threads/runner.ts",
+      "file:server/threads/store.ts",
+      "file:server/threads/turn.test.ts",
+      "file:server/threads/turn.ts",
+      "file:shared/config.test.ts",
+      "file:shared/config.ts",
+      "file:shared/threads.ts",
+      "file:scripts/bench-tts.ts",
+      "file:server/adapters/engineHost.test.ts",
+      "file:server/adapters/engineHost.ts",
+      "file:server/adapters/fishTts.test.ts",
+      "file:server/adapters/fishTts.ts",
+      "file:server/adapters/localStt.test.ts",
+      "file:server/adapters/localStt.ts",
+      "file:server/adapters/localTts.test.ts",
+      "file:server/adapters/localTts.ts",
+      "file:server/adapters/macTts.test.ts",
+      "file:server/adapters/macTts.ts",
+      "file:server/adapters/openaiTts.test.ts",
+      "file:server/adapters/openaiTts.ts",
+      "file:server/adapters/pcmResample.test.ts",
+      "file:server/adapters/pcmResample.ts",
+      "file:server/adapters/sentenceTts.ts",
+      "file:server/adapters/sentences.ts",
+      "file:server/paths.ts",
+      "file:server/results.ts",
+      "file:server/speechEngines.test.ts",
+      "file:server/speechEngines.ts",
+      "file:server/speechInstall.test.ts",
+      "file:server/speechInstall.ts",
+      "file:server/ttsVoices.test.ts",
+      "file:server/ttsVoices.ts",
+      "file:electron/cookies.test.ts",
+      "file:electron/cookies.ts",
+      "file:electron/instructions.test.ts",
+      "file:electron/instructions.ts",
+      "file:electron/main.ts",
+      "file:electron/permissions.ts",
+      "file:electron/rename.test.ts",
+      "file:electron/rename.ts",
+      "file:electron/secrets.test.ts",
+      "file:electron/secrets.ts",
+      "file:electron/settings.test.ts",
+      "file:electron/settings.ts",
+      "file:electron/shellPath.test.ts",
+      "file:electron/shellPath.ts",
+      "file:electron/uninstall.test.ts",
+      "file:electron/uninstall.ts",
+      "file:electron/webServer.test.ts",
+      "file:electron/webServer.ts",
+      "file:scripts/probe-eleven-tts.ts",
+      "file:scripts/probe-scribe.ts",
+      "file:server/cli.ts",
+      "file:shared/changesPreferences.ts",
+      "file:shared/instructions.ts",
+      "file:shared/languages.test.ts",
+      "file:shared/languages.ts",
+      "file:shared/sessionResume.ts",
+      "file:web/chat/attention.ts",
+      "file:web/chat/combo.test.ts",
+      "file:web/chat/combo.ts",
+      "file:web/chat/logic.test.ts",
+      "file:web/chat/logic.ts",
+      "file:web/chat/settings.test.ts",
+      "file:web/chat/settings.ts",
+      "file:web/settings/attention.test.ts",
+      "file:web/settings/attention.ts",
+      "file:web/settings/instructions.test.ts",
+      "file:web/settings/instructions.ts",
+      "file:web/settings/languageView.ts",
+      "file:web/settings/main.ts",
+      "file:web/settings/speechInstall.test.ts",
+      "file:web/settings/speechInstall.ts",
+      "file:web/settings/speechModels.test.ts",
+      "file:web/settings/speechModels.ts",
+      "file:web/settings/speechView.ts",
+      "file:scripts/bench-harness.ts",
+      "file:scripts/smoke-claude.ts",
+      "file:scripts/smoke-sessions.ts",
+      "file:server/adapters/claude.test.ts",
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/claudeCli.ts",
+      "file:server/adapters/claudeEditEvents.test.ts",
+      "file:server/adapters/claudeEditEvents.ts",
+      "file:server/adapters/codexEditEvents.test.ts",
+      "file:server/adapters/codexEditEvents.ts",
+      "file:server/adapters/drawing.fixture.ts",
+      "file:server/adapters/drawing.test.ts",
+      "file:server/adapters/drawing.ts",
+      "file:server/adapters/drawingRpc.test.ts",
+      "file:server/adapters/harnessThread.ts",
+      "file:server/adapters/harnesses.test.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/llmApi.test.ts",
+      "file:server/adapters/llmApi.ts",
+      "file:server/adapters/opencodeEditEvents.test.ts",
+      "file:server/adapters/opencodeEditEvents.ts",
+      "file:server/adapters/rpcEditEvents.test.ts",
+      "file:server/adapters/rpcEditEvents.ts",
+      "file:server/adapters/stopSettlement.test.ts",
+      "file:server/adapters/voiceCues.test.ts",
+      "file:server/adapters/warmPool.test.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/gitContext.test.ts",
+      "file:server/gitContext.ts",
+      "file:server/instructions.test.ts",
+      "file:server/instructions.ts",
+      "file:server/llmProviders.ts",
+      "file:server/llmSelection.test.ts",
+      "file:server/llmSelection.ts",
+      "file:server/llmSelectionMigration.test.ts",
+      "file:server/prices.ts",
+      "file:server/project.test.ts",
+      "file:server/project.ts",
+      "file:scripts/theme-css.ts",
+      "file:shared/theme.test.ts",
+      "file:shared/theme.ts",
+      "file:vite.config.ts",
+      "file:web/audio/capture-worklet.ts",
+      "file:web/audio/capture.ts",
+      "file:web/audio/context.ts",
+      "file:web/audio/dsp.test.ts",
+      "file:web/audio/dsp.ts",
+      "file:web/audio/level.ts",
+      "file:web/audio/player.ts",
+      "file:web/audio/timing.test.ts",
+      "file:web/audio/timing.ts",
+      "file:web/audio/vad.test.ts",
+      "file:web/audio/vad.ts",
+      "file:web/chat/alwaysListen.ts",
+      "file:web/chat/meter.test.ts",
+      "file:web/chat/meter.ts",
+      "file:scripts/smoke-chat.ts",
+      "file:scripts/smoke-e2e.ts",
+      "file:scripts/smoke-scribe.ts",
+      "file:scripts/smoke-tts.ts",
+      "file:server/adapters/elevenTts.test.ts",
+      "file:server/adapters/elevenTts.ts",
+      "file:server/adapters/scribe.test.ts",
+      "file:server/adapters/scribe.ts",
+      "file:server/clock.ts",
+      "file:server/wav.test.ts",
+      "file:server/wav.ts",
+      "file:shared/clock.test.ts",
+      "file:shared/clock.ts",
+      "file:shared/marks.ts",
+      "file:web/ws.ts",
+      "file:electron/shell/divider.html",
+      "file:electron/shell/folder.html",
+      "file:electron/shell/gate.html",
+      "file:electron/shell/index.html",
+      "file:electron/shell/thread-panel.html",
+      "file:electron/shell/tooltip.html",
+      "file:scripts/build-dmg-background.sh",
+      "file:scripts/build-icon.sh",
+      "file:scripts/build-native.sh",
+      "file:scripts/ensure-uv.sh",
+      "file:scripts/publish-tap.sh",
+      "file:scripts/release.sh",
+      "file:scripts/setup-local-stt.sh",
+      "file:scripts/setup-local-tts.sh",
+      "file:web/changes.html",
+      "file:web/chat.html",
+      "file:web/settings.html",
+      "file:docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg",
+      "file:docs/branding/vizzo-logo.af",
+      "file:electron/changes-preload.ts",
+      "file:fixtures/smoke/bench-question.wav",
+      "file:fixtures/smoke/hello.wav",
+      "file:scripts/after-pack.cjs",
+      "file:scripts/dmg-background.swift",
+      "file:scripts/ensure-uv.test.ts",
+      "file:scripts/icon-compose.swift",
+      "file:scripts/smoke-changes-electron.cjs",
+      "file:scripts/smoke-changes-ui.cjs",
+      "file:scripts/smoke-delete-quit.cjs",
+      "file:scripts/smoke-drawing.cjs",
+      "file:scripts/smoke-feedback.cjs",
+      "file:scripts/smoke-markdown.cjs",
+      "file:scripts/smoke-marker-overflow.cjs",
+      "file:scripts/smoke-panel-drag.cjs",
+      "file:scripts/smoke-reset-confirm.cjs",
+      "file:scripts/smoke-session-badges.cjs",
+      "file:scripts/smoke-settings.cjs",
+      "file:scripts/smoke-thread-stop.cjs",
+      "file:scripts/smoke-transcript.cjs",
+      "file:scripts/wait-port.mjs",
+      "file:server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl",
+      "file:server/adapters/__fixtures__/fake-claude-session.mjs",
+      "file:server/adapters/__fixtures__/fake-claude.mjs",
+      "file:server/adapters/__fixtures__/fake-codex-session.mjs",
+      "file:server/adapters/__fixtures__/fake-settlement.mjs",
+      "file:tools/localstt/server.py",
+      "file:tools/localtts/server.py",
+      "file:tools/macstt/main.swift",
+      "file:tools/mactts/main.swift",
+      "file:tools/memfoot/main.swift",
+      "file:vitest.config.ts",
+      "file:web/audio/player-worklet.ts",
+      "file:web/changes/changes.css",
+      "file:web/chat/chat.css",
+      "file:web/public/style.css",
+      "file:web/settings/settings.css"
+    ],
+    "document": [
+      "document:deep-dive/interruption-behavior-2026-11-16.md",
+      "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "document:docs/API-NOTES.md",
+      "document:docs/ARCHITECTURE.md",
+      "document:docs/BENCH-claude-backends.md",
+      "document:docs/BENCH-tts.md",
+      "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "document:docs/PLAN-drawing.md",
+      "document:docs/PLAN-source-control.md",
+      "document:docs/PLAN-threads.md",
+      "document:docs/PRD.md",
+      "document:docs/README.md",
+      "document:docs/TASKS.md",
+      "document:server/adapters/__fixtures__/claude-edit-events.md",
+      "document:server/prompts/fillers.md",
+      "document:server/prompts/router.md",
+      "document:server/prompts/solver.md",
+      "document:docs/branding/vizzo branding.txt"
+    ],
+    "config": [
+      "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+      "config:server/adapters/__fixtures__/omp-move-target.json",
+      "config:server/adapters/__fixtures__/omp-rpc-edits.json",
+      "config:server/adapters/__fixtures__/omp-symlink.json",
+      "config:server/adapters/__fixtures__/opencodeEditEvents.json",
+      "config:server/adapters/__fixtures__/pi-rpc-edits.json",
+      "config:docs/branding/vizzo.icon/icon.json",
+      "config:docs/report-data/bench-claude-backends.json",
+      "config:docs/report-data/bench-tts.json",
+      "config:package.json",
+      "config:tsconfig.json"
+    ]
+  },
+  "fileFanIn": {
+    "file:electron/page-preload.ts": 0,
+    "file:electron/pageReload.ts": 3,
+    "file:electron/panel-preload.ts": 0,
+    "file:electron/preload.ts": 0,
+    "file:electron/threadPanel.ts": 3,
+    "file:electron/tooltip.ts": 2,
+    "file:scripts/smoke-thread-resume.cjs": 0,
+    "file:server/memory.test.ts": 0,
+    "file:server/memory.ts": 2,
+    "file:server/orchestrators/segmentOutput.test.ts": 0,
+    "file:server/traceStore.test.ts": 0,
+    "file:server/traceStore.ts": 2,
+    "file:shared/anchor.test.ts": 0,
+    "file:shared/anchor.ts": 7,
+    "file:shared/annotations.test.ts": 0,
+    "file:shared/annotations.ts": 29,
+    "file:shared/clickCoords.test.ts": 0,
+    "file:shared/clickCoords.ts": 4,
+    "file:shared/comment.test.ts": 0,
+    "file:shared/comment.ts": 3,
+    "file:shared/cues.test.ts": 0,
+    "file:shared/cues.ts": 5,
+    "file:shared/elementDetails.test.ts": 0,
+    "file:shared/elementDetails.ts": 2,
+    "file:shared/harnessSession.ts": 8,
+    "file:shared/hotkeys.test.ts": 0,
+    "file:shared/hotkeys.ts": 12,
+    "file:shared/pointing.test.ts": 0,
+    "file:electron/server-entry.ts": 0,
+    "file:scripts/smoke-delete-quit-seed.ts": 0,
+    "file:scripts/smoke-source-control.ts": 0,
+    "file:server/activity.ts": 9,
+    "file:server/adapters/nativeProcess.test.ts": 0,
+    "file:server/adapters/nativeProcess.ts": 6,
+    "file:server/changes/annotations.ts": 3,
+    "file:server/changes/chain.ts": 3,
+    "file:server/changes/changesService.test.ts": 0,
+    "file:server/changes/changesService.ts": 12,
+    "file:server/changes/commitOwnership.test.ts": 0,
+    "file:server/changes/commitOwnership.ts": 4,
+    "file:server/changes/commitRecovery.test.ts": 0,
+    "file:server/changes/commitRecovery.ts": 4,
+    "file:server/changes/commitSeparately.ts": 1,
+    "file:server/changes/commitTransaction.test.ts": 0,
+    "file:server/changes/commitTransaction.ts": 13,
+    "file:server/changes/components.test.ts": 0,
+    "file:server/changes/components.ts": 10,
+    "file:server/changes/deleteFlows.ts": 3,
+    "file:server/changes/entries.ts": 9,
+    "file:server/changes/evidence.ts": 10,
+    "file:server/changes/gitPublication.test.ts": 0,
+    "file:server/changes/gitPublication.ts": 8,
+    "file:server/changes/gitScan.test.ts": 0,
+    "file:server/changes/gitScan.ts": 5,
+    "file:server/changes/gitTree.test.ts": 0,
+    "file:server/changes/gitTree.ts": 10,
+    "file:server/changes/http.test.ts": 0,
+    "file:server/changes/http.ts": 3,
+    "file:server/changes/ledger.test.ts": 0,
+    "file:server/changes/ledger.ts": 8,
+    "file:server/changes/ledgerLease.test.ts": 0,
+    "file:server/changes/ledgerLease.ts": 5,
+    "file:server/changes/ledgerWorker.ts": 0,
+    "file:server/changes/ledgerWorkerClient.ts": 15,
+    "file:server/changes/lineDiff.ts": 5,
+    "file:server/changes/message.ts": 2,
+    "file:server/changes/messageContext.ts": 5,
+    "file:server/changes/persistence.ts": 6,
+    "file:server/changes/project.test.ts": 0,
+    "file:server/changes/project.ts": 13,
+    "file:server/changes/scanRuntime.test.ts": 0,
+    "file:server/changes/scanRuntime.ts": 7,
+    "file:server/changes/writers.test.ts": 0,
+    "file:server/changes/writers.ts": 22,
+    "file:server/index.ts": 7,
+    "file:server/sourceControlGate.test.ts": 0,
+    "file:server/threads/lifecycle.lease.test.ts": 0,
+    "file:server/threads/lifecycle.ts": 7,
+    "file:shared/changes.ts": 18,
+    "file:web/changes/api.ts": 2,
+    "file:web/changes/list.ts": 1,
+    "file:web/changes/main.ts": 0,
+    "file:web/changes/review.test.ts": 0,
+    "file:web/changes/review.ts": 3,
+    "file:shared/pointing.ts": 11,
+    "file:shared/protocol.test.ts": 0,
+    "file:shared/protocol.ts": 87,
+    "file:shared/speech.test.ts": 0,
+    "file:shared/speech.ts": 3,
+    "file:web/audio/ptt.test.ts": 0,
+    "file:web/audio/ptt.ts": 6,
+    "file:web/chat/annotations.test.ts": 0,
+    "file:web/chat/costView.test.ts": 0,
+    "file:web/chat/costView.ts": 3,
+    "file:web/chat/main.ts": 0,
+    "file:web/chat/promptView.test.ts": 0,
+    "file:web/chat/promptView.ts": 2,
+    "file:web/chat/queue.test.ts": 0,
+    "file:web/chat/queue.ts": 3,
+    "file:web/common.ts": 3,
+    "file:web/cursor/colors.test.ts": 0,
+    "file:web/cursor/colors.ts": 11,
+    "file:web/cursor/commentOverlay.test.ts": 0,
+    "file:web/cursor/commentOverlay.ts": 3,
+    "file:web/cursor/details.test.ts": 0,
+    "file:web/cursor/details.ts": 2,
+    "file:web/cursor/dom.test.ts": 0,
+    "file:web/cursor/dom.ts": 5,
+    "file:web/cursor/drawingGeometry.ts": 1,
+    "file:web/cursor/drawingOverlay.ts": 1,
+    "file:web/cursor/drawingPickers.ts": 1,
+    "file:web/cursor/drawingPreview.ts": 5,
+    "file:server/adapters/claudeParse.test.ts": 0,
+    "file:server/adapters/claudeParse.ts": 3,
+    "file:server/adapters/harnessThread.test.ts": 0,
+    "file:server/adapters/openRouterStt.test.ts": 0,
+    "file:server/adapters/openRouterStt.ts": 3,
+    "file:server/adapters/sessionInfo.test.ts": 0,
+    "file:server/adapters/sessionInfo.ts": 8,
+    "file:server/adapters/types.ts": 36,
+    "file:server/adapters/voiceCues.ts": 5,
+    "file:server/browserPage.ts": 7,
+    "file:server/centralSession.test.ts": 0,
+    "file:server/centralSession.ts": 8,
+    "file:server/connection.ts": 9,
+    "file:server/conversation.ts": 17,
+    "file:server/cost.test.ts": 0,
+    "file:server/cost.ts": 8,
+    "file:server/drawing.test.ts": 0,
+    "file:server/orchestrators/chat.test.ts": 0,
+    "file:server/orchestrators/cursorOnly.test.ts": 0,
+    "file:server/orchestrators/cursorOnly.ts": 2,
+    "file:server/orchestrators/deps.ts": 3,
+    "file:server/orchestrators/fakes.ts": 10,
+    "file:server/orchestrators/fillers.ts": 1,
+    "file:server/orchestrators/handoff.test.ts": 0,
+    "file:server/orchestrators/jobs.ts": 6,
+    "file:server/orchestrators/language.test.ts": 0,
+    "file:server/orchestrators/memory.test.ts": 0,
+    "file:web/cursor/drawingSpeech.ts": 1,
+    "file:web/cursor/drawingSpeechPanel.ts": 1,
+    "file:web/cursor/historyNav.test.ts": 0,
+    "file:web/cursor/historyNav.ts": 2,
+    "file:web/cursor/inlineForm.ts": 7,
+    "file:web/cursor/markdown.test.ts": 0,
+    "file:web/cursor/markdown.ts": 4,
+    "file:web/cursor/orbColor.ts": 2,
+    "file:web/cursor/overlay.ts": 2,
+    "file:web/cursor/pageBridge.test.ts": 0,
+    "file:web/cursor/pageBridge.ts": 12,
+    "file:web/cursor/pageContext.test.ts": 0,
+    "file:web/cursor/pageContext.ts": 3,
+    "file:web/cursor/panelDrag.ts": 2,
+    "file:web/cursor/particlesOrb.ts": 0,
+    "file:web/cursor/plasmaOrb.ts": 1,
+    "file:web/cursor/pulseOrb.ts": 0,
+    "file:web/cursor/reactInfo.test.ts": 0,
+    "file:web/cursor/reactInfo.ts": 2,
+    "file:web/cursor/sampler.ts": 1,
+    "file:web/cursor/session.test.ts": 0,
+    "file:web/cursor/session.ts": 2,
+    "file:web/cursor/threadLayout.ts": 4,
+    "file:web/cursor/threadOverlay.test.ts": 0,
+    "file:web/cursor/threadOverlay.ts": 5,
+    "file:web/cursor/threadPanel.ts": 3,
+    "file:web/sessionBadge.ts": 3,
+    "file:server/orchestrators/orchestrators.test.ts": 0,
+    "file:server/orchestrators/pipeline.ts": 9,
+    "file:server/orchestrators/shared.ts": 1,
+    "file:server/orchestrators/trace.ts": 4,
+    "file:server/orchestrators/turnBase.ts": 5,
+    "file:server/orchestrators/types.ts": 22,
+    "file:server/session.test.ts": 0,
+    "file:server/session.ts": 4,
+    "file:server/sessionResume.test.ts": 0,
+    "file:server/sessionResume.ts": 1,
+    "file:server/threads/floor.test.ts": 0,
+    "file:server/threads/floor.ts": 7,
+    "file:server/threads/lifecycle.test.ts": 0,
+    "file:server/threads/persist.test.ts": 0,
+    "file:server/threads/persist.ts": 7,
+    "file:server/threads/pipeline.test.ts": 0,
+    "file:server/threads/policy.test.ts": 0,
+    "file:server/threads/policy.ts": 5,
+    "file:server/threads/runner.test.ts": 0,
+    "file:server/threads/runner.ts": 7,
+    "file:server/threads/store.ts": 24,
+    "file:server/threads/turn.test.ts": 0,
+    "file:server/threads/turn.ts": 2,
+    "file:shared/config.test.ts": 0,
+    "file:shared/config.ts": 81,
+    "file:shared/threads.ts": 32,
+    "file:scripts/bench-tts.ts": 0,
+    "file:server/adapters/engineHost.test.ts": 0,
+    "file:server/adapters/engineHost.ts": 3,
+    "file:server/adapters/fishTts.test.ts": 0,
+    "file:server/adapters/fishTts.ts": 3,
+    "file:server/adapters/localStt.test.ts": 0,
+    "file:server/adapters/localStt.ts": 4,
+    "file:server/adapters/localTts.test.ts": 0,
+    "file:server/adapters/localTts.ts": 6,
+    "file:server/adapters/macTts.test.ts": 0,
+    "file:server/adapters/macTts.ts": 1,
+    "file:server/adapters/openaiTts.test.ts": 0,
+    "file:server/adapters/openaiTts.ts": 4,
+    "file:server/adapters/pcmResample.test.ts": 0,
+    "file:server/adapters/pcmResample.ts": 2,
+    "file:server/adapters/sentenceTts.ts": 2,
+    "file:server/adapters/sentences.ts": 4,
+    "file:server/paths.ts": 8,
+    "file:server/results.ts": 1,
+    "file:server/speechEngines.test.ts": 0,
+    "file:server/speechEngines.ts": 2,
+    "file:server/speechInstall.test.ts": 0,
+    "file:server/speechInstall.ts": 3,
+    "file:server/ttsVoices.test.ts": 0,
+    "file:server/ttsVoices.ts": 2,
+    "file:electron/cookies.test.ts": 0,
+    "file:electron/cookies.ts": 2,
+    "file:electron/instructions.test.ts": 0,
+    "file:electron/instructions.ts": 3,
+    "file:electron/main.ts": 0,
+    "file:electron/permissions.ts": 2,
+    "file:electron/rename.test.ts": 0,
+    "file:electron/rename.ts": 2,
+    "file:electron/secrets.test.ts": 0,
+    "file:electron/secrets.ts": 5,
+    "file:electron/settings.test.ts": 0,
+    "file:electron/settings.ts": 17,
+    "file:electron/shellPath.test.ts": 0,
+    "file:electron/shellPath.ts": 2,
+    "file:electron/uninstall.test.ts": 0,
+    "file:electron/uninstall.ts": 2,
+    "file:electron/webServer.test.ts": 0,
+    "file:electron/webServer.ts": 3,
+    "file:scripts/probe-eleven-tts.ts": 0,
+    "file:scripts/probe-scribe.ts": 0,
+    "file:server/cli.ts": 0,
+    "file:shared/changesPreferences.ts": 5,
+    "file:shared/instructions.ts": 5,
+    "file:shared/languages.test.ts": 0,
+    "file:shared/languages.ts": 10,
+    "file:shared/sessionResume.ts": 3,
+    "file:web/chat/attention.ts": 1,
+    "file:web/chat/combo.test.ts": 0,
+    "file:web/chat/combo.ts": 2,
+    "file:web/chat/logic.test.ts": 0,
+    "file:web/chat/logic.ts": 4,
+    "file:web/chat/settings.test.ts": 0,
+    "file:web/chat/settings.ts": 5,
+    "file:web/settings/attention.test.ts": 0,
+    "file:web/settings/attention.ts": 6,
+    "file:web/settings/instructions.test.ts": 0,
+    "file:web/settings/instructions.ts": 2,
+    "file:web/settings/languageView.ts": 2,
+    "file:web/settings/main.ts": 0,
+    "file:web/settings/speechInstall.test.ts": 0,
+    "file:web/settings/speechInstall.ts": 2,
+    "file:web/settings/speechModels.test.ts": 0,
+    "file:web/settings/speechModels.ts": 4,
+    "file:web/settings/speechView.ts": 1,
+    "file:scripts/bench-harness.ts": 0,
+    "file:scripts/smoke-claude.ts": 0,
+    "file:scripts/smoke-sessions.ts": 0,
+    "file:server/adapters/claude.test.ts": 0,
+    "file:server/adapters/claude.ts": 13,
+    "file:server/adapters/claudeCli.ts": 5,
+    "file:server/adapters/claudeEditEvents.test.ts": 0,
+    "file:server/adapters/claudeEditEvents.ts": 2,
+    "file:server/adapters/codexEditEvents.test.ts": 0,
+    "file:server/adapters/codexEditEvents.ts": 2,
+    "file:server/adapters/drawing.fixture.ts": 4,
+    "file:server/adapters/drawing.test.ts": 0,
+    "file:server/adapters/drawing.ts": 7,
+    "file:server/adapters/drawingRpc.test.ts": 0,
+    "file:server/adapters/harnessThread.ts": 4,
+    "file:server/adapters/harnesses.test.ts": 0,
+    "file:server/adapters/harnesses.ts": 23,
+    "file:server/adapters/llmApi.test.ts": 0,
+    "file:server/adapters/llmApi.ts": 4,
+    "file:server/adapters/opencodeEditEvents.test.ts": 0,
+    "file:server/adapters/opencodeEditEvents.ts": 2,
+    "file:server/adapters/rpcEditEvents.test.ts": 0,
+    "file:server/adapters/rpcEditEvents.ts": 2,
+    "file:server/adapters/stopSettlement.test.ts": 0,
+    "file:server/adapters/voiceCues.test.ts": 0,
+    "file:server/adapters/warmPool.test.ts": 0,
+    "file:server/adapters/warmPool.ts": 16,
+    "file:server/gitContext.test.ts": 0,
+    "file:server/gitContext.ts": 2,
+    "file:server/instructions.test.ts": 0,
+    "file:server/instructions.ts": 2,
+    "file:server/llmProviders.ts": 2,
+    "file:server/llmSelection.test.ts": 0,
+    "file:server/llmSelection.ts": 7,
+    "file:server/llmSelectionMigration.test.ts": 0,
+    "file:server/prices.ts": 8,
+    "file:server/project.test.ts": 0,
+    "file:server/project.ts": 17,
+    "file:scripts/theme-css.ts": 0,
+    "file:shared/theme.test.ts": 0,
+    "file:shared/theme.ts": 8,
+    "file:vite.config.ts": 0,
+    "file:web/audio/capture-worklet.ts": 0,
+    "file:web/audio/capture.ts": 1,
+    "file:web/audio/context.ts": 4,
+    "file:web/audio/dsp.test.ts": 0,
+    "file:web/audio/dsp.ts": 4,
+    "file:web/audio/level.ts": 1,
+    "file:web/audio/player.ts": 1,
+    "file:web/audio/timing.test.ts": 0,
+    "file:web/audio/timing.ts": 4,
+    "file:web/audio/vad.test.ts": 0,
+    "file:web/audio/vad.ts": 4,
+    "file:web/chat/alwaysListen.ts": 1,
+    "file:web/chat/meter.test.ts": 0,
+    "file:web/chat/meter.ts": 3,
+    "file:scripts/smoke-chat.ts": 0,
+    "file:scripts/smoke-e2e.ts": 0,
+    "file:scripts/smoke-scribe.ts": 0,
+    "file:scripts/smoke-tts.ts": 0,
+    "file:server/adapters/elevenTts.test.ts": 0,
+    "file:server/adapters/elevenTts.ts": 4,
+    "file:server/adapters/scribe.test.ts": 0,
+    "file:server/adapters/scribe.ts": 3,
+    "file:server/clock.ts": 10,
+    "file:server/wav.test.ts": 0,
+    "file:server/wav.ts": 5,
+    "file:shared/clock.test.ts": 0,
+    "file:shared/clock.ts": 4,
+    "file:shared/marks.ts": 10,
+    "file:web/ws.ts": 1,
+    "document:deep-dive/interruption-behavior-2026-11-16.md": 0,
+    "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md": 0,
+    "document:deep-dive/vizzo-codebase-2026-11-27.md": 0,
+    "document:docs/API-NOTES.md": 0,
+    "document:docs/ARCHITECTURE.md": 0,
+    "document:docs/BENCH-claude-backends.md": 0,
+    "document:docs/BENCH-tts.md": 0,
+    "document:docs/PLAN-agent-capabilities-and-debugging.md": 0,
+    "document:docs/PLAN-drawing.md": 0,
+    "document:docs/PLAN-source-control.md": 0,
+    "document:docs/PLAN-threads.md": 0,
+    "document:docs/PRD.md": 0,
+    "document:docs/README.md": 0,
+    "document:docs/TASKS.md": 0,
+    "file:electron/shell/divider.html": 0,
+    "file:electron/shell/folder.html": 0,
+    "file:electron/shell/gate.html": 0,
+    "file:electron/shell/index.html": 0,
+    "file:electron/shell/thread-panel.html": 0,
+    "file:electron/shell/tooltip.html": 0,
+    "file:scripts/build-dmg-background.sh": 0,
+    "file:scripts/build-icon.sh": 0,
+    "file:scripts/build-native.sh": 0,
+    "file:scripts/ensure-uv.sh": 0,
+    "file:scripts/publish-tap.sh": 0,
+    "file:scripts/release.sh": 0,
+    "file:scripts/setup-local-stt.sh": 0,
+    "file:scripts/setup-local-tts.sh": 0,
+    "document:server/adapters/__fixtures__/claude-edit-events.md": 0,
+    "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json": 1,
+    "config:server/adapters/__fixtures__/omp-move-target.json": 1,
+    "config:server/adapters/__fixtures__/omp-rpc-edits.json": 1,
+    "config:server/adapters/__fixtures__/omp-symlink.json": 1,
+    "config:server/adapters/__fixtures__/opencodeEditEvents.json": 1,
+    "config:server/adapters/__fixtures__/pi-rpc-edits.json": 1,
+    "document:server/prompts/fillers.md": 0,
+    "document:server/prompts/router.md": 0,
+    "document:server/prompts/solver.md": 0,
+    "file:web/changes.html": 0,
+    "file:web/chat.html": 0,
+    "file:web/settings.html": 0,
+    "file:docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg": 0,
+    "document:docs/branding/vizzo branding.txt": 0,
+    "file:docs/branding/vizzo-logo.af": 0,
+    "config:docs/branding/vizzo.icon/icon.json": 0,
+    "config:docs/report-data/bench-claude-backends.json": 0,
+    "config:docs/report-data/bench-tts.json": 0,
+    "file:electron/changes-preload.ts": 0,
+    "file:fixtures/smoke/bench-question.wav": 0,
+    "file:fixtures/smoke/hello.wav": 0,
+    "config:package.json": 0,
+    "file:scripts/after-pack.cjs": 0,
+    "file:scripts/dmg-background.swift": 0,
+    "file:scripts/ensure-uv.test.ts": 0,
+    "file:scripts/icon-compose.swift": 0,
+    "file:scripts/smoke-changes-electron.cjs": 0,
+    "file:scripts/smoke-changes-ui.cjs": 0,
+    "file:scripts/smoke-delete-quit.cjs": 0,
+    "file:scripts/smoke-drawing.cjs": 0,
+    "file:scripts/smoke-feedback.cjs": 0,
+    "file:scripts/smoke-markdown.cjs": 0,
+    "file:scripts/smoke-marker-overflow.cjs": 0,
+    "file:scripts/smoke-panel-drag.cjs": 0,
+    "file:scripts/smoke-reset-confirm.cjs": 0,
+    "file:scripts/smoke-session-badges.cjs": 0,
+    "file:scripts/smoke-settings.cjs": 0,
+    "file:scripts/smoke-thread-stop.cjs": 0,
+    "file:scripts/smoke-transcript.cjs": 0,
+    "file:scripts/wait-port.mjs": 0,
+    "file:server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl": 0,
+    "file:server/adapters/__fixtures__/fake-claude-session.mjs": 0,
+    "file:server/adapters/__fixtures__/fake-claude.mjs": 0,
+    "file:server/adapters/__fixtures__/fake-codex-session.mjs": 0,
+    "file:server/adapters/__fixtures__/fake-settlement.mjs": 0,
+    "file:tools/localstt/server.py": 0,
+    "file:tools/localtts/server.py": 0,
+    "file:tools/macstt/main.swift": 0,
+    "file:tools/mactts/main.swift": 0,
+    "file:tools/memfoot/main.swift": 0,
+    "config:tsconfig.json": 0,
+    "file:vitest.config.ts": 0,
+    "file:web/audio/player-worklet.ts": 0,
+    "file:web/changes/changes.css": 1,
+    "file:web/chat/chat.css": 1,
+    "file:web/public/style.css": 0,
+    "file:web/settings/settings.css": 1
+  },
+  "fileFanOut": {
+    "file:electron/page-preload.ts": 16,
+    "file:electron/pageReload.ts": 3,
+    "file:electron/panel-preload.ts": 12,
+    "file:electron/preload.ts": 3,
+    "file:electron/threadPanel.ts": 4,
+    "file:electron/tooltip.ts": 0,
+    "file:scripts/smoke-thread-resume.cjs": 2,
+    "file:server/memory.test.ts": 1,
+    "file:server/memory.ts": 2,
+    "file:server/orchestrators/segmentOutput.test.ts": 2,
+    "file:server/traceStore.test.ts": 2,
+    "file:server/traceStore.ts": 1,
+    "file:shared/anchor.test.ts": 3,
+    "file:shared/anchor.ts": 4,
+    "file:shared/annotations.test.ts": 1,
+    "file:shared/annotations.ts": 1,
+    "file:shared/clickCoords.test.ts": 1,
+    "file:shared/clickCoords.ts": 1,
+    "file:shared/comment.test.ts": 3,
+    "file:shared/comment.ts": 1,
+    "file:shared/cues.test.ts": 1,
+    "file:shared/cues.ts": 0,
+    "file:shared/elementDetails.test.ts": 2,
+    "file:shared/elementDetails.ts": 1,
+    "file:shared/harnessSession.ts": 1,
+    "file:shared/hotkeys.test.ts": 1,
+    "file:shared/hotkeys.ts": 0,
+    "file:shared/pointing.test.ts": 3,
+    "file:electron/server-entry.ts": 15,
+    "file:scripts/smoke-delete-quit-seed.ts": 4,
+    "file:scripts/smoke-source-control.ts": 4,
+    "file:server/activity.ts": 0,
+    "file:server/adapters/nativeProcess.test.ts": 3,
+    "file:server/adapters/nativeProcess.ts": 0,
+    "file:server/changes/annotations.ts": 2,
+    "file:server/changes/chain.ts": 4,
+    "file:server/changes/changesService.test.ts": 9,
+    "file:server/changes/changesService.ts": 17,
+    "file:server/changes/commitOwnership.test.ts": 6,
+    "file:server/changes/commitOwnership.ts": 8,
+    "file:server/changes/commitRecovery.test.ts": 3,
+    "file:server/changes/commitRecovery.ts": 2,
+    "file:server/changes/commitSeparately.ts": 5,
+    "file:server/changes/commitTransaction.test.ts": 3,
+    "file:server/changes/commitTransaction.ts": 2,
+    "file:server/changes/components.test.ts": 5,
+    "file:server/changes/components.ts": 5,
+    "file:server/changes/deleteFlows.ts": 12,
+    "file:server/changes/entries.ts": 0,
+    "file:server/changes/evidence.ts": 1,
+    "file:server/changes/gitPublication.test.ts": 1,
+    "file:server/changes/gitPublication.ts": 0,
+    "file:server/changes/gitScan.test.ts": 1,
+    "file:server/changes/gitScan.ts": 0,
+    "file:server/changes/gitTree.test.ts": 1,
+    "file:server/changes/gitTree.ts": 0,
+    "file:server/changes/http.test.ts": 17,
+    "file:server/changes/http.ts": 10,
+    "file:server/changes/ledger.test.ts": 6,
+    "file:server/changes/ledger.ts": 13,
+    "file:server/changes/ledgerLease.test.ts": 1,
+    "file:server/changes/ledgerLease.ts": 0,
+    "file:server/changes/ledgerWorker.ts": 5,
+    "file:server/changes/ledgerWorkerClient.ts": 8,
+    "file:server/changes/lineDiff.ts": 0,
+    "file:server/changes/message.ts": 8,
+    "file:server/changes/messageContext.ts": 1,
+    "file:server/changes/persistence.ts": 5,
+    "file:server/changes/project.test.ts": 1,
+    "file:server/changes/project.ts": 2,
+    "file:server/changes/scanRuntime.test.ts": 8,
+    "file:server/changes/scanRuntime.ts": 9,
+    "file:server/changes/writers.test.ts": 5,
+    "file:server/changes/writers.ts": 6,
+    "file:server/index.ts": 11,
+    "file:server/sourceControlGate.test.ts": 4,
+    "file:server/threads/lifecycle.lease.test.ts": 6,
+    "file:server/threads/lifecycle.ts": 6,
+    "file:shared/changes.ts": 0,
+    "file:web/changes/api.ts": 1,
+    "file:web/changes/list.ts": 3,
+    "file:web/changes/main.ts": 6,
+    "file:web/changes/review.test.ts": 2,
+    "file:web/changes/review.ts": 1,
+    "file:shared/pointing.ts": 3,
+    "file:shared/protocol.test.ts": 1,
+    "file:shared/protocol.ts": 6,
+    "file:shared/speech.test.ts": 1,
+    "file:shared/speech.ts": 0,
+    "file:web/audio/ptt.test.ts": 2,
+    "file:web/audio/ptt.ts": 1,
+    "file:web/chat/annotations.test.ts": 5,
+    "file:web/chat/costView.test.ts": 1,
+    "file:web/chat/costView.ts": 1,
+    "file:web/chat/main.ts": 35,
+    "file:web/chat/promptView.test.ts": 2,
+    "file:web/chat/promptView.ts": 2,
+    "file:web/chat/queue.test.ts": 1,
+    "file:web/chat/queue.ts": 5,
+    "file:web/common.ts": 1,
+    "file:web/cursor/colors.test.ts": 1,
+    "file:web/cursor/colors.ts": 1,
+    "file:web/cursor/commentOverlay.test.ts": 2,
+    "file:web/cursor/commentOverlay.ts": 4,
+    "file:web/cursor/details.test.ts": 2,
+    "file:web/cursor/details.ts": 2,
+    "file:web/cursor/dom.test.ts": 1,
+    "file:web/cursor/dom.ts": 0,
+    "file:web/cursor/drawingGeometry.ts": 1,
+    "file:web/cursor/drawingOverlay.ts": 9,
+    "file:web/cursor/drawingPickers.ts": 1,
+    "file:web/cursor/drawingPreview.ts": 1,
+    "file:server/adapters/claudeParse.test.ts": 1,
+    "file:server/adapters/claudeParse.ts": 1,
+    "file:server/adapters/harnessThread.test.ts": 12,
+    "file:server/adapters/openRouterStt.test.ts": 1,
+    "file:server/adapters/openRouterStt.ts": 3,
+    "file:server/adapters/sessionInfo.test.ts": 4,
+    "file:server/adapters/sessionInfo.ts": 5,
+    "file:server/adapters/types.ts": 8,
+    "file:server/adapters/voiceCues.ts": 0,
+    "file:server/browserPage.ts": 1,
+    "file:server/centralSession.test.ts": 8,
+    "file:server/centralSession.ts": 7,
+    "file:server/connection.ts": 1,
+    "file:server/conversation.ts": 4,
+    "file:server/cost.test.ts": 3,
+    "file:server/cost.ts": 3,
+    "file:server/drawing.test.ts": 12,
+    "file:server/orchestrators/chat.test.ts": 9,
+    "file:server/orchestrators/cursorOnly.test.ts": 6,
+    "file:server/orchestrators/cursorOnly.ts": 7,
+    "file:server/orchestrators/deps.ts": 12,
+    "file:server/orchestrators/fakes.ts": 4,
+    "file:server/orchestrators/fillers.ts": 1,
+    "file:server/orchestrators/handoff.test.ts": 13,
+    "file:server/orchestrators/jobs.ts": 14,
+    "file:server/orchestrators/language.test.ts": 5,
+    "file:server/orchestrators/memory.test.ts": 8,
+    "file:web/cursor/drawingSpeech.ts": 2,
+    "file:web/cursor/drawingSpeechPanel.ts": 1,
+    "file:web/cursor/historyNav.test.ts": 1,
+    "file:web/cursor/historyNav.ts": 0,
+    "file:web/cursor/inlineForm.ts": 4,
+    "file:web/cursor/markdown.test.ts": 1,
+    "file:web/cursor/markdown.ts": 0,
+    "file:web/cursor/orbColor.ts": 0,
+    "file:web/cursor/overlay.ts": 4,
+    "file:web/cursor/pageBridge.test.ts": 2,
+    "file:web/cursor/pageBridge.ts": 4,
+    "file:web/cursor/pageContext.test.ts": 2,
+    "file:web/cursor/pageContext.ts": 5,
+    "file:web/cursor/panelDrag.ts": 0,
+    "file:web/cursor/particlesOrb.ts": 1,
+    "file:web/cursor/plasmaOrb.ts": 2,
+    "file:web/cursor/pulseOrb.ts": 2,
+    "file:web/cursor/reactInfo.test.ts": 1,
+    "file:web/cursor/reactInfo.ts": 1,
+    "file:web/cursor/sampler.ts": 3,
+    "file:web/cursor/session.test.ts": 2,
+    "file:web/cursor/session.ts": 3,
+    "file:web/cursor/threadLayout.ts": 2,
+    "file:web/cursor/threadOverlay.test.ts": 1,
+    "file:web/cursor/threadOverlay.ts": 15,
+    "file:web/cursor/threadPanel.ts": 11,
+    "file:web/sessionBadge.ts": 2,
+    "file:server/orchestrators/orchestrators.test.ts": 7,
+    "file:server/orchestrators/pipeline.ts": 24,
+    "file:server/orchestrators/shared.ts": 4,
+    "file:server/orchestrators/trace.ts": 3,
+    "file:server/orchestrators/turnBase.ts": 8,
+    "file:server/orchestrators/types.ts": 5,
+    "file:server/session.test.ts": 10,
+    "file:server/session.ts": 23,
+    "file:server/sessionResume.test.ts": 6,
+    "file:server/sessionResume.ts": 2,
+    "file:server/threads/floor.test.ts": 3,
+    "file:server/threads/floor.ts": 6,
+    "file:server/threads/lifecycle.test.ts": 5,
+    "file:server/threads/persist.test.ts": 9,
+    "file:server/threads/persist.ts": 3,
+    "file:server/threads/pipeline.test.ts": 11,
+    "file:server/threads/policy.test.ts": 1,
+    "file:server/threads/policy.ts": 1,
+    "file:server/threads/runner.test.ts": 10,
+    "file:server/threads/runner.ts": 22,
+    "file:server/threads/store.ts": 10,
+    "file:server/threads/turn.test.ts": 4,
+    "file:server/threads/turn.ts": 6,
+    "file:shared/config.test.ts": 1,
+    "file:shared/config.ts": 1,
+    "file:shared/threads.ts": 3,
+    "file:scripts/bench-tts.ts": 7,
+    "file:server/adapters/engineHost.test.ts": 1,
+    "file:server/adapters/engineHost.ts": 1,
+    "file:server/adapters/fishTts.test.ts": 1,
+    "file:server/adapters/fishTts.ts": 4,
+    "file:server/adapters/localStt.test.ts": 3,
+    "file:server/adapters/localStt.ts": 5,
+    "file:server/adapters/localTts.test.ts": 3,
+    "file:server/adapters/localTts.ts": 5,
+    "file:server/adapters/macTts.test.ts": 1,
+    "file:server/adapters/macTts.ts": 4,
+    "file:server/adapters/openaiTts.test.ts": 1,
+    "file:server/adapters/openaiTts.ts": 2,
+    "file:server/adapters/pcmResample.test.ts": 1,
+    "file:server/adapters/pcmResample.ts": 0,
+    "file:server/adapters/sentenceTts.ts": 3,
+    "file:server/adapters/sentences.ts": 0,
+    "file:server/paths.ts": 0,
+    "file:server/results.ts": 2,
+    "file:server/speechEngines.test.ts": 2,
+    "file:server/speechEngines.ts": 4,
+    "file:server/speechInstall.test.ts": 1,
+    "file:server/speechInstall.ts": 5,
+    "file:server/ttsVoices.test.ts": 1,
+    "file:server/ttsVoices.ts": 3,
+    "file:electron/cookies.test.ts": 1,
+    "file:electron/cookies.ts": 0,
+    "file:electron/instructions.test.ts": 1,
+    "file:electron/instructions.ts": 1,
+    "file:electron/main.ts": 19,
+    "file:electron/permissions.ts": 0,
+    "file:electron/rename.test.ts": 2,
+    "file:electron/rename.ts": 1,
+    "file:electron/secrets.test.ts": 2,
+    "file:electron/secrets.ts": 0,
+    "file:electron/settings.test.ts": 2,
+    "file:electron/settings.ts": 2,
+    "file:electron/shellPath.test.ts": 1,
+    "file:electron/shellPath.ts": 0,
+    "file:electron/uninstall.test.ts": 1,
+    "file:electron/uninstall.ts": 0,
+    "file:electron/webServer.test.ts": 1,
+    "file:electron/webServer.ts": 0,
+    "file:scripts/probe-eleven-tts.ts": 1,
+    "file:scripts/probe-scribe.ts": 1,
+    "file:server/cli.ts": 3,
+    "file:shared/changesPreferences.ts": 1,
+    "file:shared/instructions.ts": 0,
+    "file:shared/languages.test.ts": 3,
+    "file:shared/languages.ts": 0,
+    "file:shared/sessionResume.ts": 0,
+    "file:web/chat/attention.ts": 2,
+    "file:web/chat/combo.test.ts": 1,
+    "file:web/chat/combo.ts": 0,
+    "file:web/chat/logic.test.ts": 2,
+    "file:web/chat/logic.ts": 4,
+    "file:web/chat/settings.test.ts": 1,
+    "file:web/chat/settings.ts": 7,
+    "file:web/settings/attention.test.ts": 1,
+    "file:web/settings/attention.ts": 3,
+    "file:web/settings/instructions.test.ts": 2,
+    "file:web/settings/instructions.ts": 1,
+    "file:web/settings/languageView.ts": 3,
+    "file:web/settings/main.ts": 13,
+    "file:web/settings/speechInstall.test.ts": 1,
+    "file:web/settings/speechInstall.ts": 1,
+    "file:web/settings/speechModels.test.ts": 2,
+    "file:web/settings/speechModels.ts": 3,
+    "file:web/settings/speechView.ts": 8,
+    "file:scripts/bench-harness.ts": 7,
+    "file:scripts/smoke-claude.ts": 8,
+    "file:scripts/smoke-sessions.ts": 7,
+    "file:server/adapters/claude.test.ts": 8,
+    "file:server/adapters/claude.ts": 18,
+    "file:server/adapters/claudeCli.ts": 2,
+    "file:server/adapters/claudeEditEvents.test.ts": 1,
+    "file:server/adapters/claudeEditEvents.ts": 0,
+    "file:server/adapters/codexEditEvents.test.ts": 2,
+    "file:server/adapters/codexEditEvents.ts": 0,
+    "file:server/adapters/drawing.fixture.ts": 1,
+    "file:server/adapters/drawing.test.ts": 7,
+    "file:server/adapters/drawing.ts": 1,
+    "file:server/adapters/drawingRpc.test.ts": 2,
+    "file:server/adapters/harnessThread.ts": 8,
+    "file:server/adapters/harnesses.test.ts": 3,
+    "file:server/adapters/harnesses.ts": 12,
+    "file:server/adapters/llmApi.test.ts": 8,
+    "file:server/adapters/llmApi.ts": 7,
+    "file:server/adapters/opencodeEditEvents.test.ts": 2,
+    "file:server/adapters/opencodeEditEvents.ts": 0,
+    "file:server/adapters/rpcEditEvents.test.ts": 5,
+    "file:server/adapters/rpcEditEvents.ts": 0,
+    "file:server/adapters/stopSettlement.test.ts": 7,
+    "file:server/adapters/voiceCues.test.ts": 2,
+    "file:server/adapters/warmPool.test.ts": 3,
+    "file:server/adapters/warmPool.ts": 5,
+    "file:server/gitContext.test.ts": 1,
+    "file:server/gitContext.ts": 0,
+    "file:server/instructions.test.ts": 4,
+    "file:server/instructions.ts": 3,
+    "file:server/llmProviders.ts": 4,
+    "file:server/llmSelection.test.ts": 2,
+    "file:server/llmSelection.ts": 2,
+    "file:server/llmSelectionMigration.test.ts": 1,
+    "file:server/prices.ts": 1,
+    "file:server/project.test.ts": 1,
+    "file:server/project.ts": 0,
+    "file:scripts/theme-css.ts": 1,
+    "file:shared/theme.test.ts": 1,
+    "file:shared/theme.ts": 0,
+    "file:vite.config.ts": 1,
+    "file:web/audio/capture-worklet.ts": 1,
+    "file:web/audio/capture.ts": 2,
+    "file:web/audio/context.ts": 1,
+    "file:web/audio/dsp.test.ts": 1,
+    "file:web/audio/dsp.ts": 0,
+    "file:web/audio/level.ts": 2,
+    "file:web/audio/player.ts": 4,
+    "file:web/audio/timing.test.ts": 1,
+    "file:web/audio/timing.ts": 0,
+    "file:web/audio/vad.test.ts": 1,
+    "file:web/audio/vad.ts": 0,
+    "file:web/chat/alwaysListen.ts": 3,
+    "file:web/chat/meter.test.ts": 1,
+    "file:web/chat/meter.ts": 1,
+    "file:scripts/smoke-chat.ts": 5,
+    "file:scripts/smoke-e2e.ts": 8,
+    "file:scripts/smoke-scribe.ts": 5,
+    "file:scripts/smoke-tts.ts": 5,
+    "file:server/adapters/elevenTts.test.ts": 2,
+    "file:server/adapters/elevenTts.ts": 2,
+    "file:server/adapters/scribe.test.ts": 2,
+    "file:server/adapters/scribe.ts": 3,
+    "file:server/clock.ts": 1,
+    "file:server/wav.test.ts": 1,
+    "file:server/wav.ts": 0,
+    "file:shared/clock.test.ts": 1,
+    "file:shared/clock.ts": 0,
+    "file:shared/marks.ts": 0,
+    "file:web/ws.ts": 2,
+    "document:deep-dive/interruption-behavior-2026-11-16.md": 0,
+    "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md": 0,
+    "document:deep-dive/vizzo-codebase-2026-11-27.md": 0,
+    "document:docs/API-NOTES.md": 0,
+    "document:docs/ARCHITECTURE.md": 0,
+    "document:docs/BENCH-claude-backends.md": 0,
+    "document:docs/BENCH-tts.md": 0,
+    "document:docs/PLAN-agent-capabilities-and-debugging.md": 0,
+    "document:docs/PLAN-drawing.md": 0,
+    "document:docs/PLAN-source-control.md": 0,
+    "document:docs/PLAN-threads.md": 0,
+    "document:docs/PRD.md": 0,
+    "document:docs/README.md": 0,
+    "document:docs/TASKS.md": 0,
+    "file:electron/shell/divider.html": 0,
+    "file:electron/shell/folder.html": 0,
+    "file:electron/shell/gate.html": 0,
+    "file:electron/shell/index.html": 0,
+    "file:electron/shell/thread-panel.html": 0,
+    "file:electron/shell/tooltip.html": 0,
+    "file:scripts/build-dmg-background.sh": 0,
+    "file:scripts/build-icon.sh": 0,
+    "file:scripts/build-native.sh": 0,
+    "file:scripts/ensure-uv.sh": 0,
+    "file:scripts/publish-tap.sh": 0,
+    "file:scripts/release.sh": 0,
+    "file:scripts/setup-local-stt.sh": 0,
+    "file:scripts/setup-local-tts.sh": 0,
+    "document:server/adapters/__fixtures__/claude-edit-events.md": 0,
+    "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json": 0,
+    "config:server/adapters/__fixtures__/omp-move-target.json": 0,
+    "config:server/adapters/__fixtures__/omp-rpc-edits.json": 0,
+    "config:server/adapters/__fixtures__/omp-symlink.json": 0,
+    "config:server/adapters/__fixtures__/opencodeEditEvents.json": 0,
+    "config:server/adapters/__fixtures__/pi-rpc-edits.json": 0,
+    "document:server/prompts/fillers.md": 0,
+    "document:server/prompts/router.md": 0,
+    "document:server/prompts/solver.md": 0,
+    "file:web/changes.html": 0,
+    "file:web/chat.html": 0,
+    "file:web/settings.html": 0,
+    "file:docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg": 0,
+    "document:docs/branding/vizzo branding.txt": 0,
+    "file:docs/branding/vizzo-logo.af": 0,
+    "config:docs/branding/vizzo.icon/icon.json": 0,
+    "config:docs/report-data/bench-claude-backends.json": 0,
+    "config:docs/report-data/bench-tts.json": 0,
+    "file:electron/changes-preload.ts": 0,
+    "file:fixtures/smoke/bench-question.wav": 0,
+    "file:fixtures/smoke/hello.wav": 0,
+    "config:package.json": 0,
+    "file:scripts/after-pack.cjs": 0,
+    "file:scripts/dmg-background.swift": 0,
+    "file:scripts/ensure-uv.test.ts": 0,
+    "file:scripts/icon-compose.swift": 0,
+    "file:scripts/smoke-changes-electron.cjs": 0,
+    "file:scripts/smoke-changes-ui.cjs": 0,
+    "file:scripts/smoke-delete-quit.cjs": 0,
+    "file:scripts/smoke-drawing.cjs": 0,
+    "file:scripts/smoke-feedback.cjs": 0,
+    "file:scripts/smoke-markdown.cjs": 0,
+    "file:scripts/smoke-marker-overflow.cjs": 0,
+    "file:scripts/smoke-panel-drag.cjs": 0,
+    "file:scripts/smoke-reset-confirm.cjs": 0,
+    "file:scripts/smoke-session-badges.cjs": 0,
+    "file:scripts/smoke-settings.cjs": 0,
+    "file:scripts/smoke-thread-stop.cjs": 0,
+    "file:scripts/smoke-transcript.cjs": 0,
+    "file:scripts/wait-port.mjs": 0,
+    "file:server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl": 0,
+    "file:server/adapters/__fixtures__/fake-claude-session.mjs": 0,
+    "file:server/adapters/__fixtures__/fake-claude.mjs": 0,
+    "file:server/adapters/__fixtures__/fake-codex-session.mjs": 0,
+    "file:server/adapters/__fixtures__/fake-settlement.mjs": 0,
+    "file:tools/localstt/server.py": 0,
+    "file:tools/localtts/server.py": 0,
+    "file:tools/macstt/main.swift": 0,
+    "file:tools/mactts/main.swift": 0,
+    "file:tools/memfoot/main.swift": 0,
+    "config:tsconfig.json": 0,
+    "file:vitest.config.ts": 0,
+    "file:web/audio/player-worklet.ts": 0,
+    "file:web/changes/changes.css": 0,
+    "file:web/chat/chat.css": 0,
+    "file:web/public/style.css": 0,
+    "file:web/settings/settings.css": 0
+  },
+  "importsFrom": {
+    "file:electron/page-preload.ts": [
+      "file:electron/pageReload.ts",
+      "file:electron/tooltip.ts",
+      "file:shared/hotkeys.ts",
+      "file:shared/protocol.ts",
+      "file:web/audio/ptt.ts",
+      "file:web/cursor/colors.ts",
+      "file:web/cursor/commentOverlay.ts",
+      "file:web/cursor/drawingOverlay.ts",
+      "file:web/cursor/historyNav.ts",
+      "file:web/cursor/inlineForm.ts",
+      "file:web/cursor/overlay.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/cursor/pageContext.ts",
+      "file:web/cursor/reactInfo.ts",
+      "file:web/cursor/sampler.ts",
+      "file:web/cursor/threadOverlay.ts"
+    ],
+    "file:electron/pageReload.ts": [
+      "file:shared/hotkeys.ts",
+      "file:web/cursor/commentOverlay.ts",
+      "file:web/cursor/threadPanel.ts"
+    ],
+    "file:electron/panel-preload.ts": [
+      "file:electron/threadPanel.ts",
+      "file:electron/tooltip.ts",
+      "file:shared/hotkeys.ts",
+      "file:shared/threads.ts",
+      "file:web/audio/ptt.ts",
+      "file:web/cursor/colors.ts",
+      "file:web/cursor/drawingPreview.ts",
+      "file:web/cursor/inlineForm.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/cursor/threadLayout.ts",
+      "file:web/cursor/threadOverlay.ts",
+      "file:web/cursor/threadPanel.ts"
+    ],
+    "file:electron/preload.ts": [
+      "file:shared/changes.ts",
+      "file:shared/hotkeys.ts",
+      "file:web/audio/ptt.ts"
+    ],
+    "file:electron/threadPanel.ts": [
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/cursor/threadLayout.ts"
+    ],
+    "file:scripts/smoke-thread-resume.cjs": [
+      "file:electron/pageReload.ts",
+      "file:electron/threadPanel.ts"
+    ],
+    "file:server/memory.test.ts": [
+      "file:server/memory.ts"
+    ],
+    "file:server/memory.ts": [
+      "file:server/threads/store.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/orchestrators/segmentOutput.test.ts": [
+      "file:server/orchestrators/turnBase.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/traceStore.test.ts": [
+      "file:server/orchestrators/trace.ts",
+      "file:server/traceStore.ts"
+    ],
+    "file:server/traceStore.ts": [
+      "file:shared/protocol.ts"
+    ],
+    "file:shared/anchor.test.ts": [
+      "file:shared/anchor.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:shared/anchor.ts": [
+      "file:shared/annotations.ts",
+      "file:shared/pointing.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:shared/annotations.test.ts": [
+      "file:shared/annotations.ts"
+    ],
+    "file:shared/annotations.ts": [
+      "file:shared/protocol.ts"
+    ],
+    "file:shared/clickCoords.test.ts": [
+      "file:shared/clickCoords.ts"
+    ],
+    "file:shared/clickCoords.ts": [
+      "file:shared/protocol.ts"
+    ],
+    "file:shared/comment.test.ts": [
+      "file:shared/comment.ts",
+      "file:shared/pointing.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:shared/comment.ts": [
+      "file:shared/protocol.ts"
+    ],
+    "file:shared/cues.test.ts": [
+      "file:shared/cues.ts"
+    ],
+    "file:shared/elementDetails.test.ts": [
+      "file:shared/elementDetails.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:shared/elementDetails.ts": [
+      "file:shared/protocol.ts"
+    ],
+    "file:shared/harnessSession.ts": [
+      "file:shared/config.ts"
+    ],
+    "file:shared/hotkeys.test.ts": [
+      "file:shared/hotkeys.ts"
+    ],
+    "file:shared/pointing.test.ts": [
+      "file:shared/clickCoords.ts",
+      "file:shared/pointing.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:electron/server-entry.ts": [
+      "file:electron/settings.ts",
+      "file:server/activity.ts",
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/browserPage.ts",
+      "file:server/changes/changesService.ts",
+      "file:server/changes/http.ts",
+      "file:server/index.ts",
+      "file:server/llmSelection.ts",
+      "file:server/prices.ts",
+      "file:server/project.ts",
+      "file:server/speechEngines.ts",
+      "file:server/threads/lifecycle.ts",
+      "file:server/threads/persist.ts",
+      "file:shared/changes.ts"
+    ],
+    "file:scripts/smoke-delete-quit-seed.ts": [
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/writers.ts",
+      "file:server/project.ts",
+      "file:server/threads/store.ts"
+    ],
+    "file:scripts/smoke-source-control.ts": [
+      "file:server/changes/changesService.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/writers.ts"
+    ],
+    "file:server/adapters/nativeProcess.test.ts": [
+      "file:server/adapters/nativeProcess.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/writers.ts"
+    ],
+    "file:server/changes/annotations.ts": [
+      "file:server/changes/entries.ts",
+      "file:server/changes/lineDiff.ts"
+    ],
+    "file:server/changes/chain.ts": [
+      "file:server/changes/annotations.ts",
+      "file:server/changes/entries.ts",
+      "file:server/changes/evidence.ts",
+      "file:server/changes/lineDiff.ts"
+    ],
+    "file:server/changes/changesService.test.ts": [
+      "file:server/activity.ts",
+      "file:server/changes/changesService.ts",
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/deleteFlows.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/scanRuntime.ts",
+      "file:server/changes/writers.ts",
+      "file:server/threads/persist.ts"
+    ],
+    "file:server/changes/changesService.ts": [
+      "file:server/changes/commitOwnership.ts",
+      "file:server/changes/commitRecovery.ts",
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/deleteFlows.ts",
+      "file:server/changes/entries.ts",
+      "file:server/changes/evidence.ts",
+      "file:server/changes/gitPublication.ts",
+      "file:server/changes/gitTree.ts",
+      "file:server/changes/ledger.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/messageContext.ts",
+      "file:server/changes/project.ts",
+      "file:server/changes/scanRuntime.ts",
+      "file:server/changes/writers.ts",
+      "file:server/threads/store.ts",
+      "file:shared/changes.ts"
+    ],
+    "file:server/changes/commitOwnership.test.ts": [
+      "file:server/changes/chain.ts",
+      "file:server/changes/commitOwnership.ts",
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/entries.ts",
+      "file:server/changes/gitTree.ts",
+      "file:server/changes/persistence.ts"
+    ],
+    "file:server/changes/commitOwnership.ts": [
+      "file:server/changes/annotations.ts",
+      "file:server/changes/chain.ts",
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/entries.ts",
+      "file:server/changes/gitScan.ts",
+      "file:server/changes/gitTree.ts",
+      "file:server/changes/lineDiff.ts",
+      "file:server/changes/persistence.ts"
+    ],
+    "file:server/changes/commitRecovery.test.ts": [
+      "file:server/changes/commitRecovery.ts",
+      "file:server/changes/gitPublication.ts",
+      "file:server/changes/gitTree.ts"
+    ],
+    "file:server/changes/commitRecovery.ts": [
+      "file:server/changes/gitPublication.ts",
+      "file:server/changes/gitTree.ts"
+    ],
+    "file:server/changes/commitSeparately.ts": [
+      "file:server/changes/changesService.ts",
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/scanRuntime.ts",
+      "file:shared/changes.ts"
+    ],
+    "file:server/changes/commitTransaction.test.ts": [
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/gitPublication.ts",
+      "file:server/changes/gitTree.ts"
+    ],
+    "file:server/changes/commitTransaction.ts": [
+      "file:server/changes/gitPublication.ts",
+      "file:server/changes/gitTree.ts"
+    ],
+    "file:server/changes/components.test.ts": [
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/gitScan.ts",
+      "file:server/changes/gitTree.ts",
+      "file:shared/changes.ts"
+    ],
+    "file:server/changes/components.ts": [
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/gitScan.ts",
+      "file:server/changes/gitTree.ts",
+      "file:shared/changes.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/changes/deleteFlows.ts": [
+      "file:electron/settings.ts",
+      "file:server/activity.ts",
+      "file:server/changes/changesService.ts",
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/ledger.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/message.ts",
+      "file:server/changes/messageContext.ts",
+      "file:server/changes/project.ts",
+      "file:server/changes/scanRuntime.ts",
+      "file:server/changes/writers.ts"
+    ],
+    "file:server/changes/evidence.ts": [
+      "file:server/changes/lineDiff.ts"
+    ],
+    "file:server/changes/gitPublication.test.ts": [
+      "file:server/changes/gitPublication.ts"
+    ],
+    "file:server/changes/gitScan.test.ts": [
+      "file:server/changes/gitScan.ts"
+    ],
+    "file:server/changes/gitTree.test.ts": [
+      "file:server/changes/gitTree.ts"
+    ],
+    "file:server/changes/http.test.ts": [
+      "file:electron/webServer.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/changes/changesService.ts",
+      "file:server/changes/gitPublication.ts",
+      "file:server/changes/http.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/writers.ts",
+      "file:server/index.ts",
+      "file:server/llmSelection.ts",
+      "file:server/threads/lifecycle.ts",
+      "file:server/threads/store.ts",
+      "file:shared/changes.ts",
+      "file:shared/changesPreferences.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/changes/http.ts": [
+      "file:electron/settings.ts",
+      "file:server/activity.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/changes/changesService.ts",
+      "file:server/changes/commitSeparately.ts",
+      "file:server/changes/ledger.ts",
+      "file:server/changes/message.ts",
+      "file:server/changes/project.ts",
+      "file:server/changes/scanRuntime.ts",
+      "file:shared/changes.ts"
+    ],
+    "file:server/changes/ledger.test.ts": [
+      "file:server/changes/evidence.ts",
+      "file:server/changes/ledger.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/lineDiff.ts",
+      "file:server/changes/persistence.ts",
+      "file:server/changes/project.ts"
+    ],
+    "file:server/changes/ledger.ts": [
+      "file:server/adapters/nativeProcess.ts",
+      "file:server/changes/annotations.ts",
+      "file:server/changes/chain.ts",
+      "file:server/changes/commitOwnership.ts",
+      "file:server/changes/commitRecovery.ts",
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/entries.ts",
+      "file:server/changes/evidence.ts",
+      "file:server/changes/messageContext.ts",
+      "file:server/changes/persistence.ts",
+      "file:server/changes/project.ts",
+      "file:server/changes/writers.ts"
+    ],
+    "file:server/changes/ledgerLease.test.ts": [
+      "file:server/changes/persistence.ts"
+    ],
+    "file:server/changes/ledgerWorker.ts": [
+      "file:server/changes/ledger.ts",
+      "file:server/changes/ledgerLease.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/persistence.ts",
+      "file:server/changes/project.ts"
+    ],
+    "file:server/changes/ledgerWorkerClient.ts": [
+      "file:server/changes/commitOwnership.ts",
+      "file:server/changes/commitRecovery.ts",
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/evidence.ts",
+      "file:server/changes/ledger.ts",
+      "file:server/changes/ledgerLease.ts",
+      "file:server/changes/project.ts",
+      "file:server/changes/writers.ts"
+    ],
+    "file:server/changes/message.ts": [
+      "file:server/adapters/llmApi.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/messageContext.ts",
+      "file:server/changes/scanRuntime.ts",
+      "file:server/llmSelection.ts",
+      "file:shared/changes.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/changes/messageContext.ts": [
+      "file:shared/threads.ts"
+    ],
+    "file:server/changes/persistence.ts": [
+      "file:server/changes/entries.ts",
+      "file:server/changes/evidence.ts",
+      "file:server/changes/ledgerLease.ts",
+      "file:server/changes/project.ts",
+      "file:server/threads/persist.ts"
+    ],
+    "file:server/changes/project.test.ts": [
+      "file:server/changes/project.ts"
+    ],
+    "file:server/changes/project.ts": [
+      "file:server/changes/entries.ts",
+      "file:server/changes/evidence.ts"
+    ],
+    "file:server/changes/scanRuntime.test.ts": [
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/evidence.ts",
+      "file:server/changes/ledger.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/project.ts",
+      "file:server/changes/scanRuntime.ts",
+      "file:shared/changes.ts"
+    ],
+    "file:server/changes/scanRuntime.ts": [
+      "file:server/changes/commitTransaction.ts",
+      "file:server/changes/components.ts",
+      "file:server/changes/entries.ts",
+      "file:server/changes/gitPublication.ts",
+      "file:server/changes/gitScan.ts",
+      "file:server/changes/ledger.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/project.ts",
+      "file:shared/changes.ts"
+    ],
+    "file:server/changes/writers.test.ts": [
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/nativeProcess.ts",
+      "file:server/changes/ledgerLease.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/writers.ts"
+    ],
+    "file:server/changes/writers.ts": [
+      "file:server/adapters/nativeProcess.ts",
+      "file:server/changes/evidence.ts",
+      "file:server/changes/ledgerLease.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/project.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/index.ts": [
+      "file:electron/settings.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/changes/changesService.ts",
+      "file:server/changes/http.ts",
+      "file:server/memory.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/project.ts",
+      "file:server/session.ts",
+      "file:server/threads/store.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/sourceControlGate.test.ts": [
+      "file:server/changes/changesService.ts",
+      "file:server/index.ts",
+      "file:server/threads/store.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/threads/lifecycle.lease.test.ts": [
+      "file:server/changes/changesService.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/writers.ts",
+      "file:server/threads/lifecycle.ts",
+      "file:server/threads/persist.ts",
+      "file:server/threads/store.ts"
+    ],
+    "file:server/threads/lifecycle.ts": [
+      "file:server/changes/changesService.ts",
+      "file:server/changes/deleteFlows.ts",
+      "file:server/changes/messageContext.ts",
+      "file:server/changes/project.ts",
+      "file:server/threads/store.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:web/changes/api.ts": [
+      "file:shared/changes.ts"
+    ],
+    "file:web/changes/list.ts": [
+      "file:shared/changes.ts",
+      "file:web/changes/api.ts",
+      "file:web/changes/review.ts"
+    ],
+    "file:web/changes/main.ts": [
+      "file:shared/changes.ts",
+      "file:shared/protocol.ts",
+      "file:web/changes/api.ts",
+      "file:web/changes/changes.css",
+      "file:web/changes/list.ts",
+      "file:web/changes/review.ts"
+    ],
+    "file:web/changes/review.test.ts": [
+      "file:shared/changes.ts",
+      "file:web/changes/review.ts"
+    ],
+    "file:web/changes/review.ts": [
+      "file:shared/changes.ts"
+    ],
+    "file:shared/pointing.ts": [
+      "file:shared/clickCoords.ts",
+      "file:shared/languages.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:shared/protocol.test.ts": [
+      "file:shared/protocol.ts"
+    ],
+    "file:shared/protocol.ts": [
+      "file:shared/annotations.ts",
+      "file:shared/changes.ts",
+      "file:shared/config.ts",
+      "file:shared/harnessSession.ts",
+      "file:shared/marks.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:shared/speech.test.ts": [
+      "file:shared/speech.ts"
+    ],
+    "file:web/audio/ptt.test.ts": [
+      "file:shared/hotkeys.ts",
+      "file:web/audio/ptt.ts"
+    ],
+    "file:web/audio/ptt.ts": [
+      "file:shared/hotkeys.ts"
+    ],
+    "file:web/chat/annotations.test.ts": [
+      "file:shared/anchor.ts",
+      "file:shared/annotations.ts",
+      "file:web/chat/queue.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/cursor/threadOverlay.ts"
+    ],
+    "file:web/chat/costView.test.ts": [
+      "file:web/chat/costView.ts"
+    ],
+    "file:web/chat/costView.ts": [
+      "file:shared/protocol.ts"
+    ],
+    "file:web/chat/main.ts": [
+      "file:shared/anchor.ts",
+      "file:shared/annotations.ts",
+      "file:shared/comment.ts",
+      "file:shared/config.ts",
+      "file:shared/cues.ts",
+      "file:shared/harnessSession.ts",
+      "file:shared/hotkeys.ts",
+      "file:shared/pointing.ts",
+      "file:shared/protocol.ts",
+      "file:shared/sessionResume.ts",
+      "file:shared/speech.ts",
+      "file:shared/theme.ts",
+      "file:shared/threads.ts",
+      "file:web/audio/capture.ts",
+      "file:web/audio/context.ts",
+      "file:web/audio/player.ts",
+      "file:web/audio/ptt.ts",
+      "file:web/audio/vad.ts",
+      "file:web/chat/alwaysListen.ts",
+      "file:web/chat/attention.ts",
+      "file:web/chat/chat.css",
+      "file:web/chat/costView.ts",
+      "file:web/chat/logic.ts",
+      "file:web/chat/promptView.ts",
+      "file:web/chat/queue.ts",
+      "file:web/chat/settings.ts",
+      "file:web/common.ts",
+      "file:web/cursor/colors.ts",
+      "file:web/cursor/drawingPreview.ts",
+      "file:web/cursor/inlineForm.ts",
+      "file:web/cursor/markdown.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/cursor/threadOverlay.ts",
+      "file:web/sessionBadge.ts",
+      "file:web/settings/attention.ts"
+    ],
+    "file:web/chat/promptView.test.ts": [
+      "file:shared/protocol.ts",
+      "file:web/chat/promptView.ts"
+    ],
+    "file:web/chat/promptView.ts": [
+      "file:shared/protocol.ts",
+      "file:web/chat/costView.ts"
+    ],
+    "file:web/chat/queue.test.ts": [
+      "file:web/chat/queue.ts"
+    ],
+    "file:web/chat/queue.ts": [
+      "file:shared/anchor.ts",
+      "file:shared/annotations.ts",
+      "file:shared/pointing.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:web/common.ts": [
+      "file:web/ws.ts"
+    ],
+    "file:web/cursor/colors.test.ts": [
+      "file:web/cursor/colors.ts"
+    ],
+    "file:web/cursor/colors.ts": [
+      "file:shared/theme.ts"
+    ],
+    "file:web/cursor/commentOverlay.test.ts": [
+      "file:web/cursor/commentOverlay.ts",
+      "file:web/cursor/pageBridge.ts"
+    ],
+    "file:web/cursor/commentOverlay.ts": [
+      "file:shared/protocol.ts",
+      "file:web/cursor/inlineForm.ts",
+      "file:web/cursor/overlay.ts",
+      "file:web/cursor/panelDrag.ts"
+    ],
+    "file:web/cursor/details.test.ts": [
+      "file:web/cursor/details.ts",
+      "file:web/cursor/dom.ts"
+    ],
+    "file:web/cursor/details.ts": [
+      "file:shared/protocol.ts",
+      "file:web/cursor/dom.ts"
+    ],
+    "file:web/cursor/dom.test.ts": [
+      "file:web/cursor/dom.ts"
+    ],
+    "file:web/cursor/drawingGeometry.ts": [
+      "file:shared/annotations.ts"
+    ],
+    "file:web/cursor/drawingOverlay.ts": [
+      "file:shared/anchor.ts",
+      "file:shared/annotations.ts",
+      "file:shared/protocol.ts",
+      "file:web/cursor/drawingGeometry.ts",
+      "file:web/cursor/drawingPickers.ts",
+      "file:web/cursor/drawingPreview.ts",
+      "file:web/cursor/drawingSpeech.ts",
+      "file:web/cursor/drawingSpeechPanel.ts",
+      "file:web/cursor/inlineForm.ts"
+    ],
+    "file:web/cursor/drawingPickers.ts": [
+      "file:shared/annotations.ts"
+    ],
+    "file:web/cursor/drawingPreview.ts": [
+      "file:shared/annotations.ts"
+    ],
+    "file:server/adapters/claudeParse.test.ts": [
+      "file:server/adapters/claudeParse.ts"
+    ],
+    "file:server/adapters/claudeParse.ts": [
+      "file:server/adapters/types.ts"
+    ],
+    "file:server/adapters/harnessThread.test.ts": [
+      "file:server/adapters/drawing.fixture.ts",
+      "file:server/adapters/harnessThread.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/sessionInfo.ts",
+      "file:server/adapters/types.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/centralSession.ts",
+      "file:server/changes/writers.ts",
+      "file:server/conversation.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/adapters/openRouterStt.test.ts": [
+      "file:server/adapters/openRouterStt.ts"
+    ],
+    "file:server/adapters/openRouterStt.ts": [
+      "file:server/adapters/types.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/adapters/sessionInfo.test.ts": [
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/sessionInfo.ts",
+      "file:server/adapters/types.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/sessionInfo.ts": [
+      "file:server/adapters/claudeCli.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/types.ts",
+      "file:shared/config.ts",
+      "file:shared/harnessSession.ts"
+    ],
+    "file:server/adapters/types.ts": [
+      "file:server/adapters/harnesses.ts",
+      "file:server/changes/writers.ts",
+      "file:server/clock.ts",
+      "file:server/conversation.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/browserPage.ts": [
+      "file:shared/threads.ts"
+    ],
+    "file:server/centralSession.test.ts": [
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/sessionInfo.ts",
+      "file:server/adapters/types.ts",
+      "file:server/centralSession.ts",
+      "file:server/conversation.ts",
+      "file:server/threads/floor.ts",
+      "file:server/threads/store.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/centralSession.ts": [
+      "file:server/adapters/sessionInfo.ts",
+      "file:server/adapters/types.ts",
+      "file:server/changes/writers.ts",
+      "file:server/conversation.ts",
+      "file:server/project.ts",
+      "file:server/threads/store.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/connection.ts": [
+      "file:server/orchestrators/types.ts"
+    ],
+    "file:server/conversation.ts": [
+      "file:server/adapters/drawing.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/cost.test.ts": [
+      "file:server/cost.ts",
+      "file:server/prices.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/cost.ts": [
+      "file:server/prices.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/drawing.test.ts": [
+      "file:server/adapters/drawing.fixture.ts",
+      "file:server/connection.ts",
+      "file:server/conversation.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/session.ts",
+      "file:server/threads/runner.ts",
+      "file:server/threads/store.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/orchestrators/chat.test.ts": [
+      "file:server/browserPage.ts",
+      "file:server/connection.ts",
+      "file:server/conversation.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/orchestrators/jobs.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/orchestrators/cursorOnly.test.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/connection.ts",
+      "file:server/orchestrators/cursorOnly.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/orchestrators/cursorOnly.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/cost.ts",
+      "file:server/orchestrators/deps.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/config.ts",
+      "file:shared/pointing.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/orchestrators/deps.ts": [
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/elevenTts.ts",
+      "file:server/adapters/fishTts.ts",
+      "file:server/adapters/harnessThread.ts",
+      "file:server/adapters/localStt.ts",
+      "file:server/adapters/localTts.ts",
+      "file:server/adapters/openRouterStt.ts",
+      "file:server/adapters/openaiTts.ts",
+      "file:server/adapters/scribe.ts",
+      "file:server/adapters/types.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/orchestrators/fakes.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/clock.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/orchestrators/fillers.ts": [
+      "file:server/orchestrators/turnBase.ts"
+    ],
+    "file:server/orchestrators/handoff.test.ts": [
+      "file:server/browserPage.ts",
+      "file:server/centralSession.ts",
+      "file:server/connection.ts",
+      "file:server/conversation.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/orchestrators/jobs.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/session.ts",
+      "file:server/threads/store.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/orchestrators/jobs.ts": [
+      "file:server/activity.ts",
+      "file:server/adapters/sessionInfo.ts",
+      "file:server/adapters/types.ts",
+      "file:server/adapters/voiceCues.ts",
+      "file:server/centralSession.ts",
+      "file:server/changes/writers.ts",
+      "file:server/conversation.ts",
+      "file:server/cost.ts",
+      "file:server/orchestrators/trace.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/project.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/orchestrators/language.test.ts": [
+      "file:server/adapters/claudeParse.ts",
+      "file:server/connection.ts",
+      "file:server/orchestrators/turnBase.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/orchestrators/memory.test.ts": [
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/types.ts",
+      "file:server/connection.ts",
+      "file:server/conversation.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/config.ts"
+    ],
+    "file:web/cursor/drawingSpeech.ts": [
+      "file:shared/annotations.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:web/cursor/drawingSpeechPanel.ts": [
+      "file:shared/annotations.ts"
+    ],
+    "file:web/cursor/historyNav.test.ts": [
+      "file:web/cursor/historyNav.ts"
+    ],
+    "file:web/cursor/inlineForm.ts": [
+      "file:shared/hotkeys.ts",
+      "file:shared/protocol.ts",
+      "file:web/audio/ptt.ts",
+      "file:web/cursor/pageBridge.ts"
+    ],
+    "file:web/cursor/markdown.test.ts": [
+      "file:web/cursor/markdown.ts"
+    ],
+    "file:web/cursor/overlay.ts": [
+      "file:shared/pointing.ts",
+      "file:shared/protocol.ts",
+      "file:web/cursor/colors.ts",
+      "file:web/cursor/session.ts"
+    ],
+    "file:web/cursor/pageBridge.test.ts": [
+      "file:shared/protocol.ts",
+      "file:web/cursor/pageBridge.ts"
+    ],
+    "file:web/cursor/pageBridge.ts": [
+      "file:shared/annotations.ts",
+      "file:shared/harnessSession.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:web/cursor/pageContext.test.ts": [
+      "file:shared/protocol.ts",
+      "file:web/cursor/pageContext.ts"
+    ],
+    "file:web/cursor/pageContext.ts": [
+      "file:shared/clickCoords.ts",
+      "file:shared/protocol.ts",
+      "file:shared/theme.ts",
+      "file:web/cursor/colors.ts",
+      "file:web/cursor/dom.ts"
+    ],
+    "file:web/cursor/particlesOrb.ts": [
+      "file:web/cursor/colors.ts"
+    ],
+    "file:web/cursor/plasmaOrb.ts": [
+      "file:web/cursor/colors.ts",
+      "file:web/cursor/orbColor.ts"
+    ],
+    "file:web/cursor/pulseOrb.ts": [
+      "file:web/cursor/colors.ts",
+      "file:web/cursor/orbColor.ts"
+    ],
+    "file:web/cursor/reactInfo.test.ts": [
+      "file:web/cursor/reactInfo.ts"
+    ],
+    "file:web/cursor/reactInfo.ts": [
+      "file:shared/protocol.ts"
+    ],
+    "file:web/cursor/sampler.ts": [
+      "file:shared/protocol.ts",
+      "file:web/cursor/details.ts",
+      "file:web/cursor/dom.ts"
+    ],
+    "file:web/cursor/session.test.ts": [
+      "file:shared/protocol.ts",
+      "file:web/cursor/session.ts"
+    ],
+    "file:web/cursor/session.ts": [
+      "file:shared/pointing.ts",
+      "file:shared/protocol.ts",
+      "file:web/cursor/pageContext.ts"
+    ],
+    "file:web/cursor/threadLayout.ts": [
+      "file:shared/threads.ts",
+      "file:web/cursor/colors.ts"
+    ],
+    "file:web/cursor/threadOverlay.test.ts": [
+      "file:web/cursor/threadOverlay.ts"
+    ],
+    "file:web/cursor/threadOverlay.ts": [
+      "file:shared/anchor.ts",
+      "file:shared/cues.ts",
+      "file:shared/harnessSession.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts",
+      "file:web/common.ts",
+      "file:web/cursor/colors.ts",
+      "file:web/cursor/drawingPreview.ts",
+      "file:web/cursor/inlineForm.ts",
+      "file:web/cursor/markdown.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/cursor/plasmaOrb.ts",
+      "file:web/cursor/threadLayout.ts",
+      "file:web/cursor/threadPanel.ts",
+      "file:web/sessionBadge.ts"
+    ],
+    "file:web/cursor/threadPanel.ts": [
+      "file:shared/cues.ts",
+      "file:shared/harnessSession.ts",
+      "file:shared/threads.ts",
+      "file:web/common.ts",
+      "file:web/cursor/drawingPreview.ts",
+      "file:web/cursor/inlineForm.ts",
+      "file:web/cursor/markdown.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/cursor/panelDrag.ts",
+      "file:web/cursor/threadLayout.ts",
+      "file:web/sessionBadge.ts"
+    ],
+    "file:web/sessionBadge.ts": [
+      "file:shared/config.ts",
+      "file:shared/harnessSession.ts"
+    ],
+    "file:server/orchestrators/orchestrators.test.ts": [
+      "file:server/connection.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/config.ts",
+      "file:shared/marks.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/orchestrators/pipeline.ts": [
+      "file:server/adapters/sessionInfo.ts",
+      "file:server/adapters/types.ts",
+      "file:server/adapters/voiceCues.ts",
+      "file:server/browserPage.ts",
+      "file:server/centralSession.ts",
+      "file:server/changes/writers.ts",
+      "file:server/conversation.ts",
+      "file:server/cost.ts",
+      "file:server/orchestrators/deps.ts",
+      "file:server/orchestrators/fillers.ts",
+      "file:server/orchestrators/jobs.ts",
+      "file:server/orchestrators/shared.ts",
+      "file:server/orchestrators/trace.ts",
+      "file:server/orchestrators/turnBase.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/project.ts",
+      "file:server/threads/policy.ts",
+      "file:server/threads/runner.ts",
+      "file:server/threads/store.ts",
+      "file:server/threads/turn.ts",
+      "file:shared/comment.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts",
+      "file:shared/speech.ts"
+    ],
+    "file:server/orchestrators/shared.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/orchestrators/turnBase.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/orchestrators/trace.ts": [
+      "file:server/cost.ts",
+      "file:server/traceStore.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/orchestrators/turnBase.ts": [
+      "file:server/browserPage.ts",
+      "file:server/clock.ts",
+      "file:server/orchestrators/types.ts",
+      "file:shared/config.ts",
+      "file:shared/elementDetails.ts",
+      "file:shared/marks.ts",
+      "file:shared/pointing.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/orchestrators/types.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/clock.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/session.test.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/changes/writers.ts",
+      "file:server/conversation.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/session.ts",
+      "file:server/sessionResume.ts",
+      "file:server/threads/store.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/session.ts": [
+      "file:server/activity.ts",
+      "file:server/adapters/sessionInfo.ts",
+      "file:server/centralSession.ts",
+      "file:server/changes/changesService.ts",
+      "file:server/clock.ts",
+      "file:server/connection.ts",
+      "file:server/conversation.ts",
+      "file:server/cost.ts",
+      "file:server/orchestrators/cursorOnly.ts",
+      "file:server/orchestrators/deps.ts",
+      "file:server/orchestrators/jobs.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/results.ts",
+      "file:server/threads/floor.ts",
+      "file:server/threads/lifecycle.ts",
+      "file:server/threads/runner.ts",
+      "file:server/threads/store.ts",
+      "file:shared/annotations.ts",
+      "file:shared/clock.ts",
+      "file:shared/config.ts",
+      "file:shared/marks.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/sessionResume.test.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/centralSession.ts",
+      "file:server/conversation.ts",
+      "file:server/index.ts",
+      "file:server/threads/store.ts",
+      "file:shared/sessionResume.ts"
+    ],
+    "file:server/sessionResume.ts": [
+      "file:server/centralSession.ts",
+      "file:server/threads/store.ts"
+    ],
+    "file:server/threads/floor.test.ts": [
+      "file:server/threads/floor.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/threads/floor.ts": [
+      "file:server/orchestrators/jobs.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/threads/policy.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/threads/lifecycle.test.ts": [
+      "file:server/project.ts",
+      "file:server/threads/lifecycle.ts",
+      "file:server/threads/persist.ts",
+      "file:server/threads/store.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/threads/persist.test.ts": [
+      "file:server/activity.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/types.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/threads/persist.ts",
+      "file:server/threads/runner.ts",
+      "file:server/threads/store.ts",
+      "file:shared/config.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/threads/persist.ts": [
+      "file:server/adapters/harnesses.ts",
+      "file:shared/config.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/threads/pipeline.test.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/connection.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/threads/floor.ts",
+      "file:server/threads/runner.ts",
+      "file:server/threads/store.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/threads/policy.test.ts": [
+      "file:server/threads/policy.ts"
+    ],
+    "file:server/threads/policy.ts": [
+      "file:shared/threads.ts"
+    ],
+    "file:server/threads/runner.test.ts": [
+      "file:server/activity.ts",
+      "file:server/browserPage.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/threads/floor.ts",
+      "file:server/threads/lifecycle.ts",
+      "file:server/threads/runner.ts",
+      "file:server/threads/store.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/threads/runner.ts": [
+      "file:server/activity.ts",
+      "file:server/adapters/drawing.ts",
+      "file:server/adapters/sessionInfo.ts",
+      "file:server/adapters/voiceCues.ts",
+      "file:server/browserPage.ts",
+      "file:server/changes/writers.ts",
+      "file:server/clock.ts",
+      "file:server/conversation.ts",
+      "file:server/cost.ts",
+      "file:server/orchestrators/jobs.ts",
+      "file:server/orchestrators/trace.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/project.ts",
+      "file:server/threads/floor.ts",
+      "file:server/threads/lifecycle.ts",
+      "file:server/threads/policy.ts",
+      "file:server/threads/store.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts",
+      "file:shared/cues.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/threads/store.ts": [
+      "file:server/adapters/drawing.ts",
+      "file:server/adapters/types.ts",
+      "file:server/conversation.ts",
+      "file:server/project.ts",
+      "file:server/threads/floor.ts",
+      "file:server/threads/persist.ts",
+      "file:server/threads/policy.ts",
+      "file:server/threads/runner.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/threads/turn.test.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/threads/store.ts",
+      "file:server/threads/turn.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/threads/turn.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/orchestrators/types.ts",
+      "file:server/threads/store.ts",
+      "file:shared/anchor.ts",
+      "file:shared/config.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:shared/config.test.ts": [
+      "file:shared/config.ts"
+    ],
+    "file:shared/config.ts": [
+      "file:shared/languages.ts"
+    ],
+    "file:shared/threads.ts": [
+      "file:shared/annotations.ts",
+      "file:shared/harnessSession.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:scripts/bench-tts.ts": [
+      "file:electron/settings.ts",
+      "file:server/adapters/elevenTts.ts",
+      "file:server/adapters/fishTts.ts",
+      "file:server/adapters/localTts.ts",
+      "file:server/adapters/openaiTts.ts",
+      "file:server/speechInstall.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/engineHost.test.ts": [
+      "file:server/adapters/engineHost.ts"
+    ],
+    "file:server/adapters/engineHost.ts": [
+      "file:shared/protocol.ts"
+    ],
+    "file:server/adapters/fishTts.test.ts": [
+      "file:server/adapters/fishTts.ts"
+    ],
+    "file:server/adapters/fishTts.ts": [
+      "file:server/adapters/pcmResample.ts",
+      "file:server/adapters/sentenceTts.ts",
+      "file:server/adapters/types.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/localStt.test.ts": [
+      "file:server/adapters/localStt.ts",
+      "file:server/speechInstall.ts",
+      "file:shared/languages.ts"
+    ],
+    "file:server/adapters/localStt.ts": [
+      "file:server/adapters/engineHost.ts",
+      "file:server/adapters/openRouterStt.ts",
+      "file:server/adapters/types.ts",
+      "file:server/paths.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/adapters/localTts.test.ts": [
+      "file:server/adapters/localTts.ts",
+      "file:server/adapters/sentences.ts",
+      "file:server/paths.ts"
+    ],
+    "file:server/adapters/localTts.ts": [
+      "file:server/adapters/engineHost.ts",
+      "file:server/adapters/sentences.ts",
+      "file:server/adapters/types.ts",
+      "file:server/paths.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/macTts.test.ts": [
+      "file:server/adapters/macTts.ts"
+    ],
+    "file:server/adapters/macTts.ts": [
+      "file:server/adapters/localTts.ts",
+      "file:server/adapters/sentences.ts",
+      "file:server/adapters/types.ts",
+      "file:server/paths.ts"
+    ],
+    "file:server/adapters/openaiTts.test.ts": [
+      "file:server/adapters/openaiTts.ts"
+    ],
+    "file:server/adapters/openaiTts.ts": [
+      "file:server/adapters/sentenceTts.ts",
+      "file:server/adapters/types.ts"
+    ],
+    "file:server/adapters/pcmResample.test.ts": [
+      "file:server/adapters/pcmResample.ts"
+    ],
+    "file:server/adapters/sentenceTts.ts": [
+      "file:server/adapters/sentences.ts",
+      "file:server/adapters/types.ts",
+      "file:server/clock.ts"
+    ],
+    "file:server/results.ts": [
+      "file:server/paths.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/speechEngines.test.ts": [
+      "file:server/speechEngines.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/speechEngines.ts": [
+      "file:server/adapters/localStt.ts",
+      "file:server/adapters/localTts.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/speechInstall.test.ts": [
+      "file:server/speechInstall.ts"
+    ],
+    "file:server/speechInstall.ts": [
+      "file:server/adapters/localStt.ts",
+      "file:server/adapters/localTts.ts",
+      "file:server/paths.ts",
+      "file:server/ttsVoices.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/ttsVoices.test.ts": [
+      "file:server/ttsVoices.ts"
+    ],
+    "file:server/ttsVoices.ts": [
+      "file:server/adapters/openaiTts.ts",
+      "file:server/paths.ts",
+      "file:shared/languages.ts"
+    ],
+    "file:electron/cookies.test.ts": [
+      "file:electron/cookies.ts"
+    ],
+    "file:electron/instructions.test.ts": [
+      "file:electron/instructions.ts"
+    ],
+    "file:electron/instructions.ts": [
+      "file:shared/instructions.ts"
+    ],
+    "file:electron/main.ts": [
+      "file:electron/cookies.ts",
+      "file:electron/instructions.ts",
+      "file:electron/pageReload.ts",
+      "file:electron/permissions.ts",
+      "file:electron/rename.ts",
+      "file:electron/secrets.ts",
+      "file:electron/settings.ts",
+      "file:electron/shellPath.ts",
+      "file:electron/threadPanel.ts",
+      "file:electron/uninstall.ts",
+      "file:electron/webServer.ts",
+      "file:shared/changes.ts",
+      "file:shared/changesPreferences.ts",
+      "file:shared/hotkeys.ts",
+      "file:shared/instructions.ts",
+      "file:shared/sessionResume.ts",
+      "file:shared/theme.ts",
+      "file:web/cursor/pageBridge.ts",
+      "file:web/settings/attention.ts"
+    ],
+    "file:electron/rename.test.ts": [
+      "file:electron/rename.ts",
+      "file:electron/secrets.ts"
+    ],
+    "file:electron/rename.ts": [
+      "file:electron/secrets.ts"
+    ],
+    "file:electron/secrets.test.ts": [
+      "file:electron/secrets.ts",
+      "file:electron/settings.ts"
+    ],
+    "file:electron/settings.test.ts": [
+      "file:electron/permissions.ts",
+      "file:electron/settings.ts"
+    ],
+    "file:electron/settings.ts": [
+      "file:electron/secrets.ts",
+      "file:shared/changesPreferences.ts"
+    ],
+    "file:electron/shellPath.test.ts": [
+      "file:electron/shellPath.ts"
+    ],
+    "file:electron/uninstall.test.ts": [
+      "file:electron/uninstall.ts"
+    ],
+    "file:electron/webServer.test.ts": [
+      "file:electron/webServer.ts"
+    ],
+    "file:scripts/probe-eleven-tts.ts": [
+      "file:electron/settings.ts"
+    ],
+    "file:scripts/probe-scribe.ts": [
+      "file:electron/settings.ts"
+    ],
+    "file:server/cli.ts": [
+      "file:electron/settings.ts",
+      "file:server/index.ts",
+      "file:server/project.ts"
+    ],
+    "file:shared/changesPreferences.ts": [
+      "file:shared/config.ts"
+    ],
+    "file:shared/languages.test.ts": [
+      "file:shared/config.ts",
+      "file:shared/languages.ts",
+      "file:shared/pointing.ts"
+    ],
+    "file:web/chat/attention.ts": [
+      "file:shared/config.ts",
+      "file:web/settings/attention.ts"
+    ],
+    "file:web/chat/combo.test.ts": [
+      "file:web/chat/combo.ts"
+    ],
+    "file:web/chat/logic.test.ts": [
+      "file:shared/threads.ts",
+      "file:web/chat/logic.ts"
+    ],
+    "file:web/chat/logic.ts": [
+      "file:shared/config.ts",
+      "file:shared/languages.ts",
+      "file:shared/protocol.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:web/chat/settings.test.ts": [
+      "file:web/chat/settings.ts"
+    ],
+    "file:web/chat/settings.ts": [
+      "file:shared/changesPreferences.ts",
+      "file:shared/config.ts",
+      "file:shared/hotkeys.ts",
+      "file:shared/languages.ts",
+      "file:web/audio/vad.ts",
+      "file:web/chat/meter.ts",
+      "file:web/cursor/pageBridge.ts"
+    ],
+    "file:web/settings/attention.test.ts": [
+      "file:web/settings/attention.ts"
+    ],
+    "file:web/settings/attention.ts": [
+      "file:shared/config.ts",
+      "file:shared/protocol.ts",
+      "file:web/settings/speechModels.ts"
+    ],
+    "file:web/settings/instructions.test.ts": [
+      "file:shared/instructions.ts",
+      "file:web/settings/instructions.ts"
+    ],
+    "file:web/settings/instructions.ts": [
+      "file:shared/instructions.ts"
+    ],
+    "file:web/settings/languageView.ts": [
+      "file:shared/config.ts",
+      "file:shared/languages.ts",
+      "file:web/chat/settings.ts"
+    ],
+    "file:web/settings/main.ts": [
+      "file:shared/changesPreferences.ts",
+      "file:shared/config.ts",
+      "file:shared/hotkeys.ts",
+      "file:shared/instructions.ts",
+      "file:shared/languages.ts",
+      "file:web/chat/combo.ts",
+      "file:web/chat/settings.ts",
+      "file:web/settings/attention.ts",
+      "file:web/settings/instructions.ts",
+      "file:web/settings/languageView.ts",
+      "file:web/settings/settings.css",
+      "file:web/settings/speechModels.ts",
+      "file:web/settings/speechView.ts"
+    ],
+    "file:web/settings/speechInstall.test.ts": [
+      "file:web/settings/speechInstall.ts"
+    ],
+    "file:web/settings/speechInstall.ts": [
+      "file:shared/protocol.ts"
+    ],
+    "file:web/settings/speechModels.test.ts": [
+      "file:shared/protocol.ts",
+      "file:web/settings/speechModels.ts"
+    ],
+    "file:web/settings/speechModels.ts": [
+      "file:shared/config.ts",
+      "file:shared/protocol.ts",
+      "file:web/chat/logic.ts"
+    ],
+    "file:web/settings/speechView.ts": [
+      "file:shared/config.ts",
+      "file:shared/protocol.ts",
+      "file:web/chat/logic.ts",
+      "file:web/chat/settings.ts",
+      "file:web/settings/attention.ts",
+      "file:web/settings/languageView.ts",
+      "file:web/settings/speechInstall.ts",
+      "file:web/settings/speechModels.ts"
+    ],
+    "file:scripts/bench-harness.ts": [
+      "file:electron/settings.ts",
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/llmSelection.ts",
+      "file:server/prices.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:scripts/smoke-claude.ts": [
+      "file:electron/settings.ts",
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/conversation.ts",
+      "file:server/llmSelection.ts",
+      "file:shared/config.ts",
+      "file:shared/marks.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:scripts/smoke-sessions.ts": [
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/harnessThread.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/types.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/project.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/claude.test.ts": [
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/types.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/project.ts",
+      "file:shared/config.ts",
+      "file:shared/marks.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/adapters/claude.ts": [
+      "file:server/adapters/claudeCli.ts",
+      "file:server/adapters/claudeParse.ts",
+      "file:server/adapters/drawing.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/llmApi.ts",
+      "file:server/adapters/types.ts",
+      "file:server/adapters/voiceCues.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/conversation.ts",
+      "file:server/gitContext.ts",
+      "file:server/instructions.ts",
+      "file:server/paths.ts",
+      "file:server/project.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts",
+      "file:shared/languages.ts",
+      "file:shared/pointing.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/adapters/claudeCli.ts": [
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/nativeProcess.ts"
+    ],
+    "file:server/adapters/claudeEditEvents.test.ts": [
+      "file:server/adapters/claudeEditEvents.ts"
+    ],
+    "file:server/adapters/codexEditEvents.test.ts": [
+      "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+      "file:server/adapters/codexEditEvents.ts"
+    ],
+    "file:server/adapters/drawing.fixture.ts": [
+      "file:shared/annotations.ts"
+    ],
+    "file:server/adapters/drawing.test.ts": [
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/drawing.fixture.ts",
+      "file:server/adapters/drawing.ts",
+      "file:server/adapters/llmApi.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/adapters/drawing.ts": [
+      "file:shared/annotations.ts"
+    ],
+    "file:server/adapters/drawingRpc.test.ts": [
+      "file:server/adapters/drawing.fixture.ts",
+      "file:server/adapters/harnesses.ts"
+    ],
+    "file:server/adapters/harnessThread.ts": [
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/types.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/changes/writers.ts",
+      "file:server/project.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts",
+      "file:shared/threads.ts"
+    ],
+    "file:server/adapters/harnesses.test.ts": [
+      "file:server/adapters/harnesses.ts",
+      "file:server/llmProviders.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/harnesses.ts": [
+      "file:server/adapters/claudeCli.ts",
+      "file:server/adapters/claudeEditEvents.ts",
+      "file:server/adapters/codexEditEvents.ts",
+      "file:server/adapters/drawing.ts",
+      "file:server/adapters/nativeProcess.ts",
+      "file:server/adapters/opencodeEditEvents.ts",
+      "file:server/adapters/rpcEditEvents.ts",
+      "file:server/changes/evidence.ts",
+      "file:server/changes/writers.ts",
+      "file:server/prices.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/llmApi.test.ts": [
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/llmApi.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/llmProviders.ts",
+      "file:server/prices.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/adapters/llmApi.ts": [
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/drawing.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/cost.ts",
+      "file:server/prices.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/opencodeEditEvents.test.ts": [
+      "config:server/adapters/__fixtures__/opencodeEditEvents.json",
+      "file:server/adapters/opencodeEditEvents.ts"
+    ],
+    "file:server/adapters/rpcEditEvents.test.ts": [
+      "config:server/adapters/__fixtures__/omp-move-target.json",
+      "config:server/adapters/__fixtures__/omp-rpc-edits.json",
+      "config:server/adapters/__fixtures__/omp-symlink.json",
+      "config:server/adapters/__fixtures__/pi-rpc-edits.json",
+      "file:server/adapters/rpcEditEvents.ts"
+    ],
+    "file:server/adapters/stopSettlement.test.ts": [
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/harnessThread.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:server/changes/ledgerWorkerClient.ts",
+      "file:server/changes/writers.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/voiceCues.test.ts": [
+      "file:server/adapters/claude.ts",
+      "file:server/adapters/voiceCues.ts"
+    ],
+    "file:server/adapters/warmPool.test.ts": [
+      "file:server/adapters/harnesses.ts",
+      "file:server/adapters/warmPool.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/warmPool.ts": [
+      "file:server/adapters/claudeCli.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/changes/writers.ts",
+      "file:shared/annotations.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/gitContext.test.ts": [
+      "file:server/gitContext.ts"
+    ],
+    "file:server/instructions.test.ts": [
+      "file:server/adapters/claude.ts",
+      "file:server/instructions.ts",
+      "file:server/project.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/instructions.ts": [
+      "file:electron/instructions.ts",
+      "file:electron/settings.ts",
+      "file:server/project.ts"
+    ],
+    "file:server/llmProviders.ts": [
+      "file:server/adapters/claudeCli.ts",
+      "file:server/adapters/harnesses.ts",
+      "file:server/prices.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/llmSelection.test.ts": [
+      "file:server/llmSelection.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/llmSelection.ts": [
+      "file:server/adapters/warmPool.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/llmSelectionMigration.test.ts": [
+      "file:server/llmSelection.ts"
+    ],
+    "file:server/prices.ts": [
+      "file:shared/config.ts"
+    ],
+    "file:server/project.test.ts": [
+      "file:server/project.ts"
+    ],
+    "file:scripts/theme-css.ts": [
+      "file:shared/theme.ts"
+    ],
+    "file:shared/theme.test.ts": [
+      "file:shared/theme.ts"
+    ],
+    "file:vite.config.ts": [
+      "file:shared/theme.ts"
+    ],
+    "file:web/audio/capture-worklet.ts": [
+      "file:web/audio/dsp.ts"
+    ],
+    "file:web/audio/capture.ts": [
+      "file:web/audio/context.ts",
+      "file:web/audio/timing.ts"
+    ],
+    "file:web/audio/context.ts": [
+      "file:web/audio/timing.ts"
+    ],
+    "file:web/audio/dsp.test.ts": [
+      "file:web/audio/dsp.ts"
+    ],
+    "file:web/audio/level.ts": [
+      "file:web/audio/context.ts",
+      "file:web/audio/dsp.ts"
+    ],
+    "file:web/audio/player.ts": [
+      "file:shared/protocol.ts",
+      "file:web/audio/context.ts",
+      "file:web/audio/dsp.ts",
+      "file:web/audio/timing.ts"
+    ],
+    "file:web/audio/timing.test.ts": [
+      "file:web/audio/timing.ts"
+    ],
+    "file:web/audio/vad.test.ts": [
+      "file:web/audio/vad.ts"
+    ],
+    "file:web/chat/alwaysListen.ts": [
+      "file:web/audio/level.ts",
+      "file:web/audio/vad.ts",
+      "file:web/chat/meter.ts"
+    ],
+    "file:web/chat/meter.test.ts": [
+      "file:web/chat/meter.ts"
+    ],
+    "file:web/chat/meter.ts": [
+      "file:shared/theme.ts"
+    ],
+    "file:scripts/smoke-chat.ts": [
+      "file:electron/settings.ts",
+      "file:server/index.ts",
+      "file:server/wav.ts",
+      "file:shared/config.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:scripts/smoke-e2e.ts": [
+      "file:server/index.ts",
+      "file:server/orchestrators/fakes.ts",
+      "file:server/orchestrators/pipeline.ts",
+      "file:server/wav.ts",
+      "file:shared/clock.ts",
+      "file:shared/config.ts",
+      "file:shared/marks.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:scripts/smoke-scribe.ts": [
+      "file:electron/settings.ts",
+      "file:server/adapters/scribe.ts",
+      "file:server/clock.ts",
+      "file:server/wav.ts",
+      "file:shared/marks.ts"
+    ],
+    "file:scripts/smoke-tts.ts": [
+      "file:electron/settings.ts",
+      "file:server/adapters/elevenTts.ts",
+      "file:server/clock.ts",
+      "file:server/wav.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/elevenTts.test.ts": [
+      "file:server/adapters/elevenTts.ts",
+      "file:server/adapters/types.ts"
+    ],
+    "file:server/adapters/elevenTts.ts": [
+      "file:server/adapters/types.ts",
+      "file:shared/config.ts"
+    ],
+    "file:server/adapters/scribe.test.ts": [
+      "file:server/adapters/scribe.ts",
+      "file:shared/marks.ts"
+    ],
+    "file:server/adapters/scribe.ts": [
+      "file:server/adapters/types.ts",
+      "file:server/clock.ts",
+      "file:shared/protocol.ts"
+    ],
+    "file:server/clock.ts": [
+      "file:shared/marks.ts"
+    ],
+    "file:server/wav.test.ts": [
+      "file:server/wav.ts"
+    ],
+    "file:shared/clock.test.ts": [
+      "file:shared/clock.ts"
+    ],
+    "file:web/ws.ts": [
+      "file:shared/clock.ts",
+      "file:shared/protocol.ts"
+    ]
+  },
+  "crossCategoryEdges": [
+    {
+      "fromType": "file",
+      "toType": "document",
+      "edgeType": "depends_on",
+      "count": 3
+    },
+    {
+      "fromType": "file",
+      "toType": "config",
+      "edgeType": "imports",
+      "count": 6
+    },
+    {
+      "fromType": "document",
+      "toType": "file",
+      "edgeType": "documents",
+      "count": 147
+    },
+    {
+      "fromType": "document",
+      "toType": "config",
+      "edgeType": "documents",
+      "count": 5
+    },
+    {
+      "fromType": "config",
+      "toType": "file",
+      "edgeType": "configures",
+      "count": 15
+    }
+  ],
+  "nonCodeLinks": [
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "document:server/prompts/router.md",
+      "type": "depends_on"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "document:server/prompts/solver.md",
+      "type": "depends_on"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "document:server/prompts/fillers.md",
+      "type": "depends_on"
+    },
+    {
+      "source": "file:server/adapters/codexEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+      "type": "imports"
+    },
+    {
+      "source": "file:server/adapters/opencodeEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/opencodeEditEvents.json",
+      "type": "imports"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/omp-move-target.json",
+      "type": "imports"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/omp-rpc-edits.json",
+      "type": "imports"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/omp-symlink.json",
+      "type": "imports"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/pi-rpc-edits.json",
+      "type": "imports"
+    },
+    {
+      "source": "document:deep-dive/interruption-behavior-2026-11-16.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:electron/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "config:package.json",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:scripts/build-dmg-background.sh",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:scripts/dmg-background.swift",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:scripts/release.sh",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/index.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/orchestrators/trace.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/session.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/threads/runner.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/traceStore.test.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:server/traceStore.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:web/chat/settings.test.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:web/chat/settings.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "target": "file:web/settings/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:electron/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:electron/page-preload.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:electron/server-entry.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:electron/threadPanel.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "config:package.json",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:scripts/build-native.sh",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/changes/changesService.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/changes/commitTransaction.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/changes/components.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/index.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/orchestrators/deps.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/orchestrators/turnBase.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/results.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/session.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/speechEngines.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/threads/persist.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/threads/runner.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/threads/turn.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:server/traceStore.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:shared/pointing.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:vite.config.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:web/cursor/sampler.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:web/settings/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:deep-dive/vizzo-codebase-2026-11-27.md",
+      "target": "file:web/ws.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:scripts/probe-eleven-tts.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:scripts/probe-scribe.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:server/adapters/claude.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:server/adapters/fishTts.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:server/adapters/llmApi.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:server/adapters/localStt.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:shared/config.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:tools/localstt/server.py",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:tools/localtts/server.py",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:tools/macstt/main.swift",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:scripts/smoke-drawing.cjs",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/adapters/macTts.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/adapters/types.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/centralSession.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/conversation.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/cost.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/index.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/llmProviders.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/llmSelection.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/orchestrators/deps.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/prices.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/session.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/threads/policy.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/traceStore.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/annotations.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/config.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/languages.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/marks.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/pointing.test.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/pointing.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/protocol.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:tools/mactts/main.swift",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:web/cursor/dom.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:web/cursor/pageContext.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/BENCH-claude-backends.md",
+      "target": "config:docs/report-data/bench-claude-backends.json",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/BENCH-tts.md",
+      "target": "config:docs/report-data/bench-tts.json",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:electron/instructions.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/adapters/claude.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/adapters/harnessThread.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/conversation.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/instructions.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/orchestrators/trace.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/threads/runner.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:shared/config.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:shared/instructions.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:shared/protocol.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:shared/threads.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/chat/promptView.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/chat/settings.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/settings.html",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/settings/instructions.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/settings/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:electron/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:electron/page-preload.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:electron/preload.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:shared/annotations.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:web/cursor/drawingOverlay.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:electron/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:electron/server-entry.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:electron/shell/index.html",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/activity.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/adapters/claude.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/adapters/harnessThread.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/changes/writers.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/instructions.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/session.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/threads/runner.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/threads/store.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:shared/changes.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:shared/protocol.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:vite.config.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:web/changes.html",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:web/cursor/threadOverlay.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:server/activity.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:server/adapters/harnessThread.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:server/adapters/types.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:server/threads/persist.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:shared/anchor.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:shared/protocol.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:shared/threads.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:fixtures/smoke/hello.wav",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "config:package.json",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:server/adapters/claude.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:server/adapters/elevenTts.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:server/adapters/scribe.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:server/results.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:server/session.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:shared/config.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:shared/marks.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:shared/pointing.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:shared/protocol.ts",
+      "type": "documents"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:web/ws.ts",
+      "type": "documents"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/main.ts",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/preload.ts",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/page-preload.ts",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/panel-preload.ts",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/changes-preload.ts",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/build-native.sh",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/release.sh",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/setup-local-tts.sh",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/setup-local-stt.sh",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/build-icon.sh",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/build-dmg-background.sh",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/after-pack.cjs",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/theme-css.ts",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/server-entry.ts",
+      "type": "configures"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:server/changes/ledgerWorker.ts",
+      "type": "configures"
+    }
+  ],
+  "intraGroupDensity": {
+    "electron": {
+      "internalEdges": 29,
+      "totalEdges": 104,
+      "density": 0.27884615384615385
+    },
+    "scripts": {
+      "internalEdges": 0,
+      "totalEdges": 65,
+      "density": 0
+    },
+    "server": {
+      "internalEdges": 586,
+      "totalEdges": 808,
+      "density": 0.7252475247524752
+    },
+    "shared": {
+      "internalEdges": 46,
+      "totalEdges": 347,
+      "density": 0.13256484149855907
+    },
+    "web": {
+      "internalEdges": 138,
+      "totalEdges": 268,
+      "density": 0.5149253731343284
+    },
+    "(root)": {
+      "internalEdges": 0,
+      "totalEdges": 1,
+      "density": 0
+    },
+    "deep-dive": {
+      "internalEdges": 0,
+      "totalEdges": 0,
+      "density": 0
+    },
+    "docs": {
+      "internalEdges": 0,
+      "totalEdges": 0,
+      "density": 0
+    },
+    "fixtures": {
+      "internalEdges": 0,
+      "totalEdges": 0,
+      "density": 0
+    },
+    "tools": {
+      "internalEdges": 0,
+      "totalEdges": 0,
+      "density": 0
+    }
+  },
+  "interGroupImports": [
+    {
+      "from": "server",
+      "to": "shared",
+      "count": 163
+    },
+    {
+      "from": "web",
+      "to": "shared",
+      "count": 103
+    },
+    {
+      "from": "scripts",
+      "to": "server",
+      "count": 39
+    },
+    {
+      "from": "electron",
+      "to": "web",
+      "count": 27
+    },
+    {
+      "from": "electron",
+      "to": "shared",
+      "count": 18
+    },
+    {
+      "from": "scripts",
+      "to": "shared",
+      "count": 16
+    },
+    {
+      "from": "electron",
+      "to": "server",
+      "count": 13
+    },
+    {
+      "from": "scripts",
+      "to": "electron",
+      "count": 10
+    },
+    {
+      "from": "server",
+      "to": "electron",
+      "count": 7
+    },
+    {
+      "from": "(root)",
+      "to": "shared",
+      "count": 1
+    }
+  ],
+  "dependencyDirection": [
+    {
+      "dependent": "server",
+      "dependsOn": "shared"
+    },
+    {
+      "dependent": "web",
+      "dependsOn": "shared"
+    },
+    {
+      "dependent": "scripts",
+      "dependsOn": "server"
+    },
+    {
+      "dependent": "electron",
+      "dependsOn": "web"
+    },
+    {
+      "dependent": "electron",
+      "dependsOn": "shared"
+    },
+    {
+      "dependent": "scripts",
+      "dependsOn": "shared"
+    },
+    {
+      "dependent": "electron",
+      "dependsOn": "server"
+    },
+    {
+      "dependent": "scripts",
+      "dependsOn": "electron"
+    },
+    {
+      "dependent": "(root)",
+      "dependsOn": "shared"
+    }
+  ],
+  "patternMatches": {
+    "electron": "entry",
+    "scripts": "entry",
+    "server": "service",
+    "shared": "types",
+    "web": "ui",
+    "(root)": "config",
+    "deep-dive": "documentation",
+    "docs": "documentation",
+    "fixtures": "test",
+    "tools": "utility"
+  },
+  "deploymentTopology": {
+    "hasDockerfile": false,
+    "hasCompose": false,
+    "hasK8s": false,
+    "hasTerraform": false,
+    "hasCI": false,
+    "infraFiles": []
+  },
+  "dataPipeline": {
+    "schemaFiles": [],
+    "migrationFiles": [],
+    "dataModelFiles": [],
+    "apiHandlerFiles": []
+  },
+  "docCoverage": {
+    "groupsWithDocs": 9,
+    "totalGroups": 10,
+    "coverageRatio": 0.9,
+    "undocumentedGroups": [
+      "deep-dive"
+    ]
+  },
+  "fileStats": {
+    "totalFileNodes": 418,
+    "filesPerGroup": {
+      "electron": 32,
+      "scripts": 40,
+      "server": 184,
+      "shared": 35,
+      "web": 96,
+      "(root)": 4,
+      "deep-dive": 3,
+      "docs": 17,
+      "fixtures": 2,
+      "tools": 5
+    },
+    "nodeTypeCounts": {
+      "file": 388,
+      "document": 19,
+      "config": 11
+    }
+  }
+}

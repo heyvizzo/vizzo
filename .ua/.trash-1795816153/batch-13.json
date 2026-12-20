@@ -1,0 +1,1923 @@
+{
+  "nodes": [
+    {
+      "id": "file:scripts/theme-css.ts",
+      "type": "file",
+      "name": "theme-css.ts",
+      "filePath": "scripts/theme-css.ts",
+      "summary": "Generates the Electron shell's theme stylesheet from the shared TypeScript color tokens.",
+      "tags": [
+        "implementation",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/theme.test.ts",
+      "type": "file",
+      "name": "theme.test.ts",
+      "filePath": "shared/theme.test.ts",
+      "summary": "Checks theme-token parity, CSS selector and prefix output, color conversion, and stylesheet use of shared tokens.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/theme.ts",
+      "type": "file",
+      "name": "theme.ts",
+      "filePath": "shared/theme.ts",
+      "summary": "Defines Vizzo's shared color tokens and emits CSS variables for light and dark themes across the desktop surfaces.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:shared/theme.ts:themeCss",
+      "type": "function",
+      "name": "themeCss",
+      "filePath": "shared/theme.ts",
+      "summary": "Implements the `themeCss` operation through `decls`, `derived`.",
+      "lineRange": [
+        89,
+        97
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/theme.ts:withAlpha",
+      "type": "function",
+      "name": "withAlpha",
+      "filePath": "shared/theme.ts",
+      "summary": "Implements the `withAlpha` operation using `hex`, `alpha`.",
+      "lineRange": [
+        100,
+        103
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:vite.config.ts",
+      "type": "file",
+      "name": "vite.config.ts",
+      "filePath": "vite.config.ts",
+      "summary": "Configures Vite's multi-page web build and development proxy to the voice server.",
+      "tags": [
+        "implementation",
+        "project",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/audio/capture-worklet.ts",
+      "type": "file",
+      "name": "capture-worklet.ts",
+      "filePath": "web/audio/capture-worklet.ts",
+      "summary": "Captures microphone samples in an AudioWorklet and emits framed PCM with timing and pre-roll support.",
+      "tags": [
+        "implementation",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:web/audio/capture-worklet.ts:CaptureProcessor",
+      "type": "class",
+      "name": "CaptureProcessor",
+      "filePath": "web/audio/capture-worklet.ts",
+      "summary": "Encapsulates capture processor behavior and exposes `constructor`, `process`, `emit`, `remember`.",
+      "lineRange": [
+        22,
+        95
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/audio/capture.ts",
+      "type": "file",
+      "name": "capture.ts",
+      "filePath": "web/audio/capture.ts",
+      "summary": "Connects the microphone capture graph to the chat turn and forwards PCM frames with the estimated first-sample time.",
+      "tags": [
+        "implementation",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/audio/capture.ts:getGraph",
+      "type": "function",
+      "name": "getGraph",
+      "filePath": "web/audio/capture.ts",
+      "summary": "Implements the `getGraph` operation through `(async () => {\n    const [ctx, stream] = await Promise.all([getAudioContext(), getMicStream()]);\n    const src = ctx.createMediaStreamSource(stream);\n    const node = new AudioWorkletNode(ctx, \"capture\", { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [1] });\n    src.connect(node);\n    node.connect(ctx.destination);\n    // Chrome reports the capture pipeline latency (s) in the track settings; other browsers: assume 0.\n    const settings = stream.getAudioTracks()[0]?.getSettings() as (MediaTrackSettings & { latency?: number }) | undefined;\n    const inputLatency = typeof settings?.latency === \"number\" ? settings.latency : 0;\n    return { ctx, node, inputLatency };\n  })().catch`, `(async () => {\n    const [ctx, stream] = await Promise.all([getAudioContext(), getMicStream()]);\n    const src = ctx.createMediaStreamSource(stream);\n    const node = new AudioWorkletNode(ctx, \"capture\", { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [1] });\n    src.connect(node);\n    node.connect(ctx.destination);\n    // Chrome reports the capture pipeline latency (s) in the track settings; other browsers: assume 0.\n    const settings = stream.getAudioTracks()[0]?.getSettings() as (MediaTrackSettings & { latency?: number }) | undefined;\n    const inputLatency = typeof settings?.latency === \"number\" ? settings.latency : 0;\n    return { ctx, node, inputLatency };\n  })`, `Promise.all`.",
+      "lineRange": [
+        30,
+        46
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/capture.ts:warmCapture",
+      "type": "function",
+      "name": "warmCapture",
+      "filePath": "web/audio/capture.ts",
+      "summary": "Implements the `warmCapture` operation through `getGraph`.",
+      "lineRange": [
+        49,
+        51
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/capture.ts:startCapture",
+      "type": "function",
+      "name": "startCapture",
+      "filePath": "web/audio/capture.ts",
+      "summary": "Starts capture using `opts`.",
+      "lineRange": [
+        62,
+        101
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/audio/context.ts",
+      "type": "file",
+      "name": "context.ts",
+      "filePath": "web/audio/context.ts",
+      "summary": "Shares the Web Audio context and microphone stream and provides snapshots for translating audio clock times.",
+      "tags": [
+        "implementation",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/audio/context.ts:getAudioContext",
+      "type": "function",
+      "name": "getAudioContext",
+      "filePath": "web/audio/context.ts",
+      "summary": "Implements the `getAudioContext` operation through `(async () => {\n    const ctx = new AudioContext({ latencyHint: \"interactive\" });\n    await Promise.all([ctx.audioWorklet.addModule(captureWorkletUrl), ctx.audioWorklet.addModule(playerWorkletUrl)]);\n    return ctx;\n  })().catch`, `(async () => {\n    const ctx = new AudioContext({ latencyHint: \"interactive\" });\n    await Promise.all([ctx.audioWorklet.addModule(captureWorkletUrl), ctx.audioWorklet.addModule(playerWorkletUrl)]);\n    return ctx;\n  })`, `Promise.all`.",
+      "lineRange": [
+        12,
+        25
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/context.ts:getMicStream",
+      "type": "function",
+      "name": "getMicStream",
+      "filePath": "web/audio/context.ts",
+      "summary": "Implements the `getMicStream` operation through `navigator.mediaDevices\n    .getUserMedia({\n      audio: { echoCancellation: true, noiseSuppression: false, autoGainControl: false, channelCount: { ideal: 1 } },\n    })\n    .catch`, `navigator.mediaDevices\n    .getUserMedia`, `micPromise.then`.",
+      "lineRange": [
+        35,
+        51
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/context.ts:warmUpAudio",
+      "type": "function",
+      "name": "warmUpAudio",
+      "filePath": "web/audio/context.ts",
+      "summary": "Implements the `warmUpAudio` operation through `Promise.all`, `getAudioContext`, `getMicStream`.",
+      "lineRange": [
+        54,
+        56
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/context.ts:clockSnapshot",
+      "type": "function",
+      "name": "clockSnapshot",
+      "filePath": "web/audio/context.ts",
+      "summary": "Implements the `clockSnapshot` operation using `ctx`.",
+      "lineRange": [
+        59,
+        68
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/audio/dsp.test.ts",
+      "type": "file",
+      "name": "dsp.test.ts",
+      "filePath": "web/audio/dsp.test.ts",
+      "summary": "Covers little-endian PCM conversions, downmixing, framing, resampling, and anti-aliasing behavior.",
+      "tags": [
+        "test",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/audio/dsp.ts",
+      "type": "file",
+      "name": "dsp.ts",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Provides the shared 24 kHz audio pipeline's PCM conversion, channel mixing, silence detection, resampling, and fixed-size framing.",
+      "tags": [
+        "audio",
+        "dsp",
+        "pcm"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/audio/dsp.ts:floatToPcm16",
+      "type": "function",
+      "name": "floatToPcm16",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Implements the `floatToPcm16` operation using `input`, `out`.",
+      "lineRange": [
+        12,
+        18
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/dsp.ts:pcm16ToFloat",
+      "type": "function",
+      "name": "pcm16ToFloat",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Implements the `pcm16ToFloat` operation using `input`, `out`.",
+      "lineRange": [
+        20,
+        23
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/dsp.ts:bytesToPcm16",
+      "type": "function",
+      "name": "bytesToPcm16",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Implements the `bytesToPcm16` operation using `buf`.",
+      "lineRange": [
+        26,
+        33
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/dsp.ts:rmsOf",
+      "type": "function",
+      "name": "rmsOf",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Implements the `rmsOf` operation using `samples`.",
+      "lineRange": [
+        38,
+        47
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/dsp.ts:downmix",
+      "type": "function",
+      "name": "downmix",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Implements the `downmix` operation using `channels`, `out`.",
+      "lineRange": [
+        50,
+        64
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/dsp.ts:firstNonSilent",
+      "type": "function",
+      "name": "firstNonSilent",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Finds the first sample above the playback silence threshold.",
+      "lineRange": [
+        67,
+        71
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/dsp.ts:resample",
+      "type": "function",
+      "name": "resample",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Implements the `resample` operation using `input`, `inRate`, `outRate`.",
+      "lineRange": [
+        207,
+        216
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/dsp.ts:toFrames",
+      "type": "function",
+      "name": "toFrames",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Implements the `toFrames` operation using `samples`, `frameSize`.",
+      "lineRange": [
+        257,
+        263
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:web/audio/dsp.ts:Resampler",
+      "type": "class",
+      "name": "Resampler",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Converts streaming sample rates using a windowed-sinc filter while retaining cross-block state.",
+      "lineRange": [
+        82,
+        189
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:web/audio/dsp.ts:Framer",
+      "type": "class",
+      "name": "Framer",
+      "filePath": "web/audio/dsp.ts",
+      "summary": "Collects samples into the fixed-size frames used by the voice pipeline.",
+      "lineRange": [
+        221,
+        254
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/audio/level.ts",
+      "type": "file",
+      "name": "level.ts",
+      "filePath": "web/audio/level.ts",
+      "summary": "Opens a microphone level tap that reports measured audio amplitude for the chat meter and voice-activity gate.",
+      "tags": [
+        "implementation",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/level.ts:openLevelTap",
+      "type": "function",
+      "name": "openLevelTap",
+      "filePath": "web/audio/level.ts",
+      "summary": "Opens level tap using `onLevel`.",
+      "lineRange": [
+        14,
+        47
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/audio/player.ts",
+      "type": "file",
+      "name": "player.ts",
+      "filePath": "web/audio/player.ts",
+      "summary": "Feeds streamed PCM segments to the player worklet and reports a segment's first audible playback time to the caller.",
+      "tags": [
+        "implementation",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/audio/player.ts:createPlayer",
+      "type": "function",
+      "name": "createPlayer",
+      "filePath": "web/audio/player.ts",
+      "summary": "Creates player through `getAudioContext`, `node.connect`, `pending.get`.",
+      "lineRange": [
+        28,
+        82
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/audio/timing.test.ts",
+      "type": "file",
+      "name": "timing.test.ts",
+      "filePath": "web/audio/timing.test.ts",
+      "summary": "Checks conversion between the audio context and performance clocks, latency correction, and missing timestamp fallback.",
+      "tags": [
+        "test",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/audio/timing.ts",
+      "type": "file",
+      "name": "timing.ts",
+      "filePath": "web/audio/timing.ts",
+      "summary": "Converts browser audio capture, rendering, and output times to the performance clock with latency and timestamp fallbacks.",
+      "tags": [
+        "implementation",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/timing.ts:outputPerfTime",
+      "type": "function",
+      "name": "outputPerfTime",
+      "filePath": "web/audio/timing.ts",
+      "summary": "Implements the `outputPerfTime` operation using `t`, `s`.",
+      "lineRange": [
+        31,
+        34
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/timing.ts:renderPerfTime",
+      "type": "function",
+      "name": "renderPerfTime",
+      "filePath": "web/audio/timing.ts",
+      "summary": "Renders perf time using `t`, `s`.",
+      "lineRange": [
+        37,
+        40
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/timing.ts:capturePerfTime",
+      "type": "function",
+      "name": "capturePerfTime",
+      "filePath": "web/audio/timing.ts",
+      "summary": "Implements the `capturePerfTime` operation using `t`, `s`, `inputLatency`, `notAfter`.",
+      "lineRange": [
+        47,
+        49
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/audio/vad.test.ts",
+      "type": "file",
+      "name": "vad.test.ts",
+      "filePath": "web/audio/vad.test.ts",
+      "summary": "Checks voice-activity attack, silence hang time, barge-in, manual disarming, and short-noise filtering.",
+      "tags": [
+        "test",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/audio/vad.ts",
+      "type": "file",
+      "name": "vad.ts",
+      "filePath": "web/audio/vad.ts",
+      "summary": "Implements the pure voice-activity state machine that uses level thresholds, attack duration, and silence hang time to start and stop turns.",
+      "tags": [
+        "implementation",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/audio/vad.ts:clampHangMs",
+      "type": "function",
+      "name": "clampHangMs",
+      "filePath": "web/audio/vad.ts",
+      "summary": "Implements the `clampHangMs` operation using `ms`.",
+      "lineRange": [
+        15,
+        18
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/vad.ts:autoSpeechTooShort",
+      "type": "function",
+      "name": "autoSpeechTooShort",
+      "filePath": "web/audio/vad.ts",
+      "summary": "Implements the `autoSpeechTooShort` operation using `speechMs`.",
+      "lineRange": [
+        26,
+        28
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/vad.ts:attackMs",
+      "type": "function",
+      "name": "attackMs",
+      "filePath": "web/audio/vad.ts",
+      "summary": "Implements the `attackMs` operation using `turnInFlight`.",
+      "lineRange": [
+        47,
+        49
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/vad.ts:createVad",
+      "type": "function",
+      "name": "createVad",
+      "filePath": "web/audio/vad.ts",
+      "summary": "Creates vad.",
+      "lineRange": [
+        61,
+        63
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/audio/vad.ts:stepVad",
+      "type": "function",
+      "name": "stepVad",
+      "filePath": "web/audio/vad.ts",
+      "summary": "Implements the `stepVad` operation using `v`, `level`, `threshold`, `now`.",
+      "lineRange": [
+        72,
+        122
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/audio/vad.ts:disarmVad",
+      "type": "function",
+      "name": "disarmVad",
+      "filePath": "web/audio/vad.ts",
+      "summary": "Implements the `disarmVad` operation using `v`.",
+      "lineRange": [
+        125,
+        130
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/chat/alwaysListen.ts",
+      "type": "file",
+      "name": "alwaysListen.ts",
+      "filePath": "web/chat/alwaysListen.ts",
+      "summary": "Wires the microphone level tap, adjustable meter, and voice activity gate into the chat sidebar's always-listen behavior.",
+      "tags": [
+        "implementation",
+        "web",
+        "chat",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/chat/alwaysListen.ts:mountAlwaysListen",
+      "type": "function",
+      "name": "mountAlwaysListen",
+      "filePath": "web/chat/alwaysListen.ts",
+      "summary": "Implements the `mountAlwaysListen` operation using `opts`.",
+      "lineRange": [
+        15,
+        208
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/chat/meter.test.ts",
+      "type": "file",
+      "name": "meter.test.ts",
+      "filePath": "web/chat/meter.test.ts",
+      "summary": "Checks dB conversion, threshold clamping, graph-position mapping, and formatted levels for the interactive meter.",
+      "tags": [
+        "test",
+        "web",
+        "chat",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/chat/meter.ts",
+      "type": "file",
+      "name": "meter.ts",
+      "filePath": "web/chat/meter.ts",
+      "summary": "Draws recent microphone levels and maps a draggable dB threshold to the linear RMS value used by the voice gate.",
+      "tags": [
+        "implementation",
+        "web",
+        "chat",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/chat/meter.ts:rmsToDb",
+      "type": "function",
+      "name": "rmsToDb",
+      "filePath": "web/chat/meter.ts",
+      "summary": "Implements the `rmsToDb` operation using `rms`.",
+      "lineRange": [
+        17,
+        19
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/meter.ts:dbToRms",
+      "type": "function",
+      "name": "dbToRms",
+      "filePath": "web/chat/meter.ts",
+      "summary": "Implements the `dbToRms` operation using `db`.",
+      "lineRange": [
+        21,
+        23
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/meter.ts:clampDb",
+      "type": "function",
+      "name": "clampDb",
+      "filePath": "web/chat/meter.ts",
+      "summary": "Implements the `clampDb` operation using `db`.",
+      "lineRange": [
+        25,
+        27
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/meter.ts:clampThreshold",
+      "type": "function",
+      "name": "clampThreshold",
+      "filePath": "web/chat/meter.ts",
+      "summary": "Implements the `clampThreshold` operation using `rms`.",
+      "lineRange": [
+        30,
+        33
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/meter.ts:dbToPos",
+      "type": "function",
+      "name": "dbToPos",
+      "filePath": "web/chat/meter.ts",
+      "summary": "Implements the `dbToPos` operation using `db`.",
+      "lineRange": [
+        38,
+        42
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/meter.ts:posToDb",
+      "type": "function",
+      "name": "posToDb",
+      "filePath": "web/chat/meter.ts",
+      "summary": "Implements the `posToDb` operation using `pos`.",
+      "lineRange": [
+        44,
+        47
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/meter.ts:yToThreshold",
+      "type": "function",
+      "name": "yToThreshold",
+      "filePath": "web/chat/meter.ts",
+      "summary": "Implements the `yToThreshold` operation using `y`, `plotTop`, `plotHeight`.",
+      "lineRange": [
+        50,
+        54
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/meter.ts:formatDb",
+      "type": "function",
+      "name": "formatDb",
+      "filePath": "web/chat/meter.ts",
+      "summary": "Formats db using `rms`.",
+      "lineRange": [
+        56,
+        59
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/meter.ts:mountLevelMeter",
+      "type": "function",
+      "name": "mountLevelMeter",
+      "filePath": "web/chat/meter.ts",
+      "summary": "Implements the `mountLevelMeter` operation using `canvas`, `opts`.",
+      "lineRange": [
+        77,
+        288
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:scripts/theme-css.ts",
+      "target": "file:shared/theme.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/theme.test.ts",
+      "target": "file:shared/theme.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/theme.ts",
+      "target": "file:shared/theme.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/theme.ts",
+      "target": "function:shared/theme.ts:themeCss",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/theme.ts",
+      "target": "function:shared/theme.ts:themeCss",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/theme.ts",
+      "target": "function:shared/theme.ts:withAlpha",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/theme.ts",
+      "target": "function:shared/theme.ts:withAlpha",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:vite.config.ts",
+      "target": "file:shared/theme.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:vite.config.ts",
+      "target": "file:web/chat.html",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:vite.config.ts",
+      "target": "file:web/settings.html",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:vite.config.ts",
+      "target": "file:web/changes.html",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/capture-worklet.ts",
+      "target": "file:web/audio/dsp.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/capture-worklet.ts",
+      "target": "class:web/audio/capture-worklet.ts:CaptureProcessor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/capture.ts",
+      "target": "file:web/audio/context.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/capture.ts",
+      "target": "file:web/audio/timing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/capture.ts",
+      "target": "function:web/audio/capture.ts:getGraph",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/capture.ts",
+      "target": "function:web/audio/capture.ts:warmCapture",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/capture.ts",
+      "target": "function:web/audio/capture.ts:warmCapture",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/capture.ts",
+      "target": "function:web/audio/capture.ts:startCapture",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/capture.ts",
+      "target": "function:web/audio/capture.ts:startCapture",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/capture.ts:getGraph",
+      "target": "function:web/audio/context.ts:getAudioContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/capture.ts:getGraph",
+      "target": "function:web/audio/context.ts:getMicStream",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/capture.ts:warmCapture",
+      "target": "function:web/audio/capture.ts:getGraph",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/capture.ts:startCapture",
+      "target": "function:web/audio/capture.ts:getGraph",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "file:web/audio/timing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "function:web/audio/context.ts:getAudioContext",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "function:web/audio/context.ts:getAudioContext",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "function:web/audio/context.ts:getMicStream",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "function:web/audio/context.ts:getMicStream",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "function:web/audio/context.ts:warmUpAudio",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "function:web/audio/context.ts:warmUpAudio",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "function:web/audio/context.ts:clockSnapshot",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "function:web/audio/context.ts:clockSnapshot",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/context.ts:getMicStream",
+      "target": "function:web/audio/context.ts:getMicStream",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/context.ts:warmUpAudio",
+      "target": "function:web/audio/context.ts:getAudioContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/context.ts:warmUpAudio",
+      "target": "function:web/audio/context.ts:getMicStream",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "file:web/audio/capture-worklet.ts",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/context.ts",
+      "target": "file:web/audio/player-worklet.ts",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.test.ts",
+      "target": "file:web/audio/dsp.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "file:web/audio/dsp.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:floatToPcm16",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:floatToPcm16",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:pcm16ToFloat",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:pcm16ToFloat",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:bytesToPcm16",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:bytesToPcm16",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:rmsOf",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:rmsOf",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:downmix",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:downmix",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:firstNonSilent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:firstNonSilent",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:resample",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:resample",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:toFrames",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "function:web/audio/dsp.ts:toFrames",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "class:web/audio/dsp.ts:Resampler",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "class:web/audio/dsp.ts:Resampler",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "class:web/audio/dsp.ts:Framer",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/dsp.ts",
+      "target": "class:web/audio/dsp.ts:Framer",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/level.ts",
+      "target": "file:web/audio/context.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/level.ts",
+      "target": "file:web/audio/dsp.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/level.ts",
+      "target": "function:web/audio/level.ts:openLevelTap",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/level.ts",
+      "target": "function:web/audio/level.ts:openLevelTap",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/level.ts:openLevelTap",
+      "target": "function:web/audio/context.ts:getAudioContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/level.ts:openLevelTap",
+      "target": "function:web/audio/context.ts:getMicStream",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/player.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/player.ts",
+      "target": "file:web/audio/context.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/player.ts",
+      "target": "file:web/audio/dsp.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/player.ts",
+      "target": "file:web/audio/timing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/player.ts",
+      "target": "function:web/audio/player.ts:createPlayer",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/player.ts",
+      "target": "function:web/audio/player.ts:createPlayer",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/player.ts:createPlayer",
+      "target": "function:web/audio/context.ts:getAudioContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/player.ts:createPlayer",
+      "target": "function:web/audio/timing.ts:outputPerfTime",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/player.ts:createPlayer",
+      "target": "function:web/audio/context.ts:clockSnapshot",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/timing.test.ts",
+      "target": "file:web/audio/timing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/timing.ts",
+      "target": "file:web/audio/timing.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/timing.ts",
+      "target": "function:web/audio/timing.ts:outputPerfTime",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/timing.ts",
+      "target": "function:web/audio/timing.ts:outputPerfTime",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/timing.ts",
+      "target": "function:web/audio/timing.ts:renderPerfTime",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/timing.ts",
+      "target": "function:web/audio/timing.ts:renderPerfTime",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/timing.ts",
+      "target": "function:web/audio/timing.ts:capturePerfTime",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/timing.ts",
+      "target": "function:web/audio/timing.ts:capturePerfTime",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/timing.ts:renderPerfTime",
+      "target": "function:web/audio/timing.ts:outputPerfTime",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/audio/timing.ts:capturePerfTime",
+      "target": "function:web/audio/timing.ts:renderPerfTime",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.test.ts",
+      "target": "file:web/audio/vad.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "file:web/audio/vad.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:clampHangMs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:clampHangMs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:autoSpeechTooShort",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:autoSpeechTooShort",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:attackMs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:attackMs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:createVad",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:createVad",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:stepVad",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:stepVad",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:disarmVad",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/vad.ts",
+      "target": "function:web/audio/vad.ts:disarmVad",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/alwaysListen.ts",
+      "target": "file:web/audio/level.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/alwaysListen.ts",
+      "target": "file:web/audio/vad.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/alwaysListen.ts",
+      "target": "file:web/chat/meter.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/alwaysListen.ts",
+      "target": "function:web/chat/alwaysListen.ts:mountAlwaysListen",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/alwaysListen.ts",
+      "target": "function:web/chat/alwaysListen.ts:mountAlwaysListen",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/alwaysListen.ts:mountAlwaysListen",
+      "target": "function:web/audio/vad.ts:clampHangMs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/alwaysListen.ts:mountAlwaysListen",
+      "target": "function:web/audio/vad.ts:createVad",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/alwaysListen.ts:mountAlwaysListen",
+      "target": "function:web/chat/meter.ts:mountLevelMeter",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.test.ts",
+      "target": "file:web/chat/meter.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "file:web/chat/meter.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "file:shared/theme.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:rmsToDb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:rmsToDb",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:dbToRms",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:dbToRms",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:clampDb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:clampDb",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:clampThreshold",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:clampThreshold",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:dbToPos",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:dbToPos",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:posToDb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:posToDb",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:yToThreshold",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:yToThreshold",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:formatDb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:formatDb",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:mountLevelMeter",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/meter.ts",
+      "target": "function:web/chat/meter.ts:mountLevelMeter",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:clampThreshold",
+      "target": "function:web/chat/meter.ts:dbToRms",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:clampThreshold",
+      "target": "function:web/chat/meter.ts:clampDb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:clampThreshold",
+      "target": "function:web/chat/meter.ts:rmsToDb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:yToThreshold",
+      "target": "function:web/chat/meter.ts:dbToRms",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:yToThreshold",
+      "target": "function:web/chat/meter.ts:clampDb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:yToThreshold",
+      "target": "function:web/chat/meter.ts:posToDb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:formatDb",
+      "target": "function:web/chat/meter.ts:rmsToDb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:mountLevelMeter",
+      "target": "function:web/chat/meter.ts:clampThreshold",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:mountLevelMeter",
+      "target": "function:web/chat/meter.ts:dbToRms",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:mountLevelMeter",
+      "target": "function:web/chat/meter.ts:clampDb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/meter.ts:mountLevelMeter",
+      "target": "function:web/chat/meter.ts:rmsToDb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

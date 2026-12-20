@@ -26,7 +26,7 @@ import { createRemotePage, isPageCommentAction, isPageConfirmAction, isPageHeldA
 import { typedSpanMs } from "../../shared/comment.ts";
 import { createFormHub, INLINE_FORM_CSS } from "../cursor/inlineForm.ts";
 import { themeCss } from "../../shared/theme.ts";
-import { STATE_LABEL, deleteConfirmation } from "../cursor/threadOverlay.ts";
+import { STATE_LABEL, deleteConfirmation, FORCE_DELETE_NOTE } from "../cursor/threadOverlay.ts";
 import { stateColorVars } from "../cursor/colors.ts";
 import { annotateTranscript, clickVerb, describeRef, relTime } from "../../shared/pointing.ts";
 import { hasSpokenWords } from "../../shared/speech.ts";
@@ -1097,7 +1097,8 @@ function submitDelete(type: "thread.delete" | "threads.delete" | "conversation.r
   if (!sock.isOpen) return setStatus("Server not connected.", true);
   if (!settings.gitSourceControl && choices.some(({ mode }) => mode === "commit")) return setStatus("Review the deletion again.", true);
   const requestId = crypto.randomUUID();
-  const modes = choices.map((choice): ThreadDeleteChoice => localThreadWorking(choice.threadId) ? { ...choice, mode: "keep" } : choice);
+  const modes = choices.map((choice): ThreadDeleteChoice =>
+    choice.mode === "commit" && localThreadWorking(choice.threadId) ? { ...choice, mode: "keep" } : choice);
   pendingDelete = { requestId, waiting: new Set(choices.map((c) => c.threadId)), reset: type === "conversation.reset" };
   if (type === "thread.delete") sock.send({ type, requestId, ...modes[0]! });
   else sock.send({ type, requestId, threads: modes });
@@ -2869,6 +2870,17 @@ function trapDeleteConfirm(box: HTMLElement, actions: HTMLElement): void {
 const threadDeleteButton = (threadId: string) =>
   [...$("threads-list").querySelectorAll<HTMLButtonElement>(".thread-del")].find((b) => b.dataset.threadId === threadId);
 
+/** Keep the escape hatch available if the Git preview fails or times out. */
+function offerForceDelete(description: HTMLElement, actions: HTMLElement, confirm: () => void): HTMLButtonElement | undefined {
+  if (!settings.gitSourceControl) return;
+  description.append(el("p", "", FORCE_DELETE_NOTE));
+  const force = el("button", "danger force-delete", "Force delete");
+  force.type = "button";
+  force.onclick = () => { if (force.isConnected) confirm(); };
+  actions.append(force);
+  return force;
+}
+
 /** The sidebar's ×: the same choices as the panel's trash button, never a silent commit. */
 async function deleteThread(threadId: string): Promise<void> {
   const anchor = () => threadDeleteButton(threadId);
@@ -2885,12 +2897,17 @@ async function deleteThread(threadId: string): Promise<void> {
   const description = el("div");
   description.id = "thread-delete-description";
   description.setAttribute("aria-live", "polite");
-  if (settings.gitSourceControl) description.append(el("p", "", "Checking thread changes…"));
+  const status = el("p", "", "Checking thread changes…");
+  if (settings.gitSourceControl) description.append(status);
   const cancel = el("button", "", "Cancel");
   cancel.type = "button";
   cancel.onclick = () => closeDeleteConfirm(true);
   const actions = el("div", "reset-confirm-actions");
   actions.append(cancel);
+  const force = offerForceDelete(description, actions, () => {
+    closeDeleteConfirm(true);
+    if (threads.has(threadId)) submitDelete("thread.delete", [{ threadId, mode: "force" }]);
+  });
   trapDeleteConfirm(box, actions);
   box.append(el("strong", "", title), description, actions);
   $("threads-clear").parentElement!.after(box);
@@ -2902,6 +2919,8 @@ async function deleteThread(threadId: string): Promise<void> {
   try {
     const [preview] = await previewDelete([threadId]);
     if (batchConfirm !== dialog || !preview) return;
+    if (document.activeElement === force) cancel.focus();
+    force?.remove();
     const choice = deleteConfirmation(preview);
     // A complete thread whose changes can't be committed on their own only offers Keep, as the batch dialogs do.
     const choices = choice.actions.filter(({ mode }) => mode !== "commit" || preview.willCommit !== false);
@@ -2924,7 +2943,7 @@ async function deleteThread(threadId: string): Promise<void> {
       actions.append(button);
     });
   } catch (error) {
-    if (batchConfirm === dialog) description.replaceChildren(el("p", "", (error as Error).message));
+    if (batchConfirm === dialog) status.textContent = (error as Error).message;
   }
 }
 
@@ -2952,7 +2971,8 @@ async function openDeleteConfirm(button: HTMLButtonElement, page?: string, keep:
   const description = el("div");
   description.id = "batch-delete-description";
   description.setAttribute("aria-live", "polite");
-  if (ids.length && settings.gitSourceControl) description.append(el("p", "", "Checking thread changes…"));
+  const status = el("p", "", "Checking thread changes…");
+  if (ids.length && settings.gitSourceControl) description.append(status);
   const cancel = el("button", "", "Cancel");
   const ok = el("button", "danger", reset ? "Clear conversation" : "Delete threads");
   // Shown only when the default would commit something: the same deletion, with every thread's changes left in the working tree.
@@ -2968,37 +2988,41 @@ async function openDeleteConfirm(button: HTMLButtonElement, page?: string, keep:
   batchConfirm = dialog;
   cancel.focus();
 
+  const confirm = (chosen: ThreadDeleteChoice[]) => {
+    if (batchConfirm !== dialog) return;
+    const current = scope();
+    const next = anchor();
+    const nowWorking = chosen.filter(({ threadId, mode }) => mode === "commit"
+      && (threads.get(threadId)?.state === "running" || localThreadWorking(threadId)));
+    closeDeleteConfirm(true);
+    if (nowWorking.length || current.length !== ids.length || current.some((id) => !ids.includes(id)) || runningJobs() !== tasks) {
+      // Reconfirm a changed scope without auto-committing anything previously kept or forced.
+      const stillKeep = new Set([...chosen.filter(({ mode }) => mode !== "commit"), ...nowWorking].map(({ threadId }) => threadId));
+      if (next) void openDeleteConfirm(next, page, stillKeep);
+      return;
+    }
+    submitDelete(reset ? "conversation.reset" : "threads.delete", chosen);
+  };
+  const force = reset ? undefined : offerForceDelete(description, actions, () =>
+    confirm(ids.map((threadId) => ({ threadId, mode: "force" }))));
+
   try {
     const previews = await previewDelete(ids);
     if (batchConfirm !== dialog) return;
+    if (document.activeElement === force) cancel.focus();
+    force?.remove();
     const choices = previews.map((preview): ThreadDeleteChoice => {
       const { threadId, state, defaultMode, willCommit } = preview;
       return { threadId, mode: !keep.has(threadId) && state === "complete" && defaultMode === "commit" && willCommit !== false ? "commit" : "keep" };
     });
     const committed = choices.filter((c) => c.mode === "commit").length;
     description.replaceChildren(...deleteBatchLines(previews, committed, reset, page !== undefined, tasks).map((l) => el("p", "", l)));
-    const confirm = (keepEverything: boolean) => {
-      if (batchConfirm !== dialog) return;
-      const chosen = keepEverything ? choices.map((c): ThreadDeleteChoice => ({ ...c, mode: "keep" })) : choices;
-      const current = scope();
-      const next = anchor();
-      const nowWorking = chosen.filter(({ threadId, mode }) => mode === "commit"
-        && (threads.get(threadId)?.state === "running" || localThreadWorking(threadId)));
-      closeDeleteConfirm(true);
-      if (nowWorking.length || current.length !== ids.length || current.some((id) => !ids.includes(id)) || runningJobs() !== tasks) {
-        // A refreshed dialog keeps every thread already chosen to stay uncommitted, including all of them after Keep.
-        const stillKeep = new Set([...chosen.filter(({ mode }) => mode === "keep"), ...nowWorking].map(({ threadId }) => threadId));
-        if (next) void openDeleteConfirm(next, page, stillKeep);
-        return;
-      }
-      submitDelete(reset ? "conversation.reset" : "threads.delete", chosen);
-    };
-    ok.onclick = () => confirm(false);
-    keepAll.onclick = () => confirm(true);
+    ok.onclick = () => confirm(choices);
+    keepAll.onclick = () => confirm(ids.map((threadId) => ({ threadId, mode: "keep" })));
     if (committed) actions.append(keepAll);
     actions.append(ok);
   } catch (error) {
-    if (batchConfirm === dialog) description.replaceChildren(el("p", "", (error as Error).message));
+    if (batchConfirm === dialog) status.textContent = (error as Error).message;
   }
 }
 

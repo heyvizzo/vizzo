@@ -1,0 +1,3555 @@
+{
+  "nodes": [
+    {
+      "id": "file:electron/cookies.test.ts",
+      "type": "file",
+      "name": "cookies.test.ts",
+      "filePath": "electron/cookies.test.ts",
+      "summary": "Verifies browser cookie import and normalization across domain, expiry, SameSite, secure and browser-specific formats.",
+      "tags": [
+        "test",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:electron/cookies.test.ts:chromeDb",
+      "type": "function",
+      "name": "chromeDb",
+      "filePath": "electron/cookies.test.ts",
+      "summary": "Implements the `chromeDb` operation using `path`, `rows`.",
+      "lineRange": [
+        33,
+        45
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.test.ts:safariFile",
+      "type": "function",
+      "name": "safariFile",
+      "filePath": "electron/cookies.test.ts",
+      "summary": "Implements the `safariFile` operation using `cookies`.",
+      "lineRange": [
+        188,
+        229
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/cookies.ts",
+      "type": "file",
+      "name": "cookies.ts",
+      "filePath": "electron/cookies.ts",
+      "summary": "Reads cookies from supported local browser profiles and normalizes them for import into Electron's browsing session.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:electron/cookies.ts:toElectronCookie",
+      "type": "function",
+      "name": "toElectronCookie",
+      "filePath": "electron/cookies.ts",
+      "summary": "Implements the `toElectronCookie` operation using `cookie`, `nowSec`.",
+      "lineRange": [
+        124,
+        161
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:decryptChromeValue",
+      "type": "function",
+      "name": "decryptChromeValue",
+      "filePath": "electron/cookies.ts",
+      "summary": "Implements the `decryptChromeValue` operation using `encrypted`, `key`, `hostKey`.",
+      "lineRange": [
+        166,
+        181
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:cookieFromChromeRow",
+      "type": "function",
+      "name": "cookieFromChromeRow",
+      "filePath": "electron/cookies.ts",
+      "summary": "Implements the `cookieFromChromeRow` operation using `row`, `key`.",
+      "lineRange": [
+        193,
+        211
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:readCopiedDatabase",
+      "type": "function",
+      "name": "readCopiedDatabase",
+      "filePath": "electron/cookies.ts",
+      "summary": "Reads copied database using `src`, `queries`.",
+      "lineRange": [
+        214,
+        244
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:chromeProfileDir",
+      "type": "function",
+      "name": "chromeProfileDir",
+      "filePath": "electron/cookies.ts",
+      "summary": "Implements the `chromeProfileDir` operation using `userData`.",
+      "lineRange": [
+        259,
+        294
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:chromeSafeStoragePassword",
+      "type": "function",
+      "name": "chromeSafeStoragePassword",
+      "filePath": "electron/cookies.ts",
+      "summary": "Implements the `chromeSafeStoragePassword` operation through `execFileAsync`, `stdout.replace`.",
+      "lineRange": [
+        296,
+        313
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:readChrome",
+      "type": "function",
+      "name": "readChrome",
+      "filePath": "electron/cookies.ts",
+      "summary": "Reads chrome using `home`, `password`.",
+      "lineRange": [
+        315,
+        348
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:parseSafariCookies",
+      "type": "function",
+      "name": "parseSafariCookies",
+      "filePath": "electron/cookies.ts",
+      "summary": "Parses safari cookies using `data`.",
+      "lineRange": [
+        359,
+        405
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:safariCookieFiles",
+      "type": "function",
+      "name": "safariCookieFiles",
+      "filePath": "electron/cookies.ts",
+      "summary": "Implements the `safariCookieFiles` operation using `home`.",
+      "lineRange": [
+        407,
+        425
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:readSafari",
+      "type": "function",
+      "name": "readSafari",
+      "filePath": "electron/cookies.ts",
+      "summary": "Reads safari using `home`.",
+      "lineRange": [
+        427,
+        440
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:parseIni",
+      "type": "function",
+      "name": "parseIni",
+      "filePath": "electron/cookies.ts",
+      "summary": "Parses ini using `text`.",
+      "lineRange": [
+        446,
+        462
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:firefoxProfileDir",
+      "type": "function",
+      "name": "firefoxProfileDir",
+      "filePath": "electron/cookies.ts",
+      "summary": "Implements the `firefoxProfileDir` operation using `home`.",
+      "lineRange": [
+        464,
+        486
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:cookieFromFirefoxRow",
+      "type": "function",
+      "name": "cookieFromFirefoxRow",
+      "filePath": "electron/cookies.ts",
+      "summary": "Implements the `cookieFromFirefoxRow` operation using `row`.",
+      "lineRange": [
+        494,
+        509
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:readFirefox",
+      "type": "function",
+      "name": "readFirefox",
+      "filePath": "electron/cookies.ts",
+      "summary": "Reads firefox using `home`.",
+      "lineRange": [
+        517,
+        530
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/cookies.ts:readBrowserCookies",
+      "type": "function",
+      "name": "readBrowserCookies",
+      "filePath": "electron/cookies.ts",
+      "summary": "Reads browser cookies using `browser`, `options`.",
+      "lineRange": [
+        532,
+        539
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:electron/cookies.ts:CookieReadError",
+      "type": "class",
+      "name": "CookieReadError",
+      "filePath": "electron/cookies.ts",
+      "summary": "Encapsulates cookie read error behavior and exposes `constructor`.",
+      "lineRange": [
+        43,
+        48
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/instructions.test.ts",
+      "type": "file",
+      "name": "instructions.test.ts",
+      "filePath": "electron/instructions.test.ts",
+      "summary": "Checks that global and project instructions persist, that project aliases share a canonical key and that invalid legacy fields are ignored.",
+      "tags": [
+        "test",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/instructions.ts",
+      "type": "file",
+      "name": "instructions.ts",
+      "filePath": "electron/instructions.ts",
+      "summary": "Reads, validates and edits global and project-scoped instructions keyed by canonical project folders.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/instructions.ts:instructionProjectKey",
+      "type": "function",
+      "name": "instructionProjectKey",
+      "filePath": "electron/instructions.ts",
+      "summary": "Implements the `instructionProjectKey` operation using `dir`.",
+      "lineRange": [
+        6,
+        8
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/instructions.ts:cleanInstructions",
+      "type": "function",
+      "name": "cleanInstructions",
+      "filePath": "electron/instructions.ts",
+      "summary": "Implements the `cleanInstructions` operation using `input`.",
+      "lineRange": [
+        10,
+        17
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/instructions.ts:readInstructions",
+      "type": "function",
+      "name": "readInstructions",
+      "filePath": "electron/instructions.ts",
+      "summary": "Reads instructions using `file`.",
+      "lineRange": [
+        20,
+        23
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/instructions.ts:instructionSnapshot",
+      "type": "function",
+      "name": "instructionSnapshot",
+      "filePath": "electron/instructions.ts",
+      "summary": "Implements the `instructionSnapshot` operation using `input`, `dir`.",
+      "lineRange": [
+        25,
+        29
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/instructions.ts:editInstructions",
+      "type": "function",
+      "name": "editInstructions",
+      "filePath": "electron/instructions.ts",
+      "summary": "Implements the `editInstructions` operation using `input`, `edit`.",
+      "lineRange": [
+        32,
+        45
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/main.ts",
+      "type": "file",
+      "name": "main.ts",
+      "filePath": "electron/main.ts",
+      "summary": "Owns Electron startup, browser and sidebar views, IPC and permission boundaries, settings windows and the per-project server process.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:electron/main.ts:saveSettings",
+      "type": "function",
+      "name": "saveSettings",
+      "filePath": "electron/main.ts",
+      "summary": "Saves settings using `patch`.",
+      "lineRange": [
+        138,
+        149
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:storedEnv",
+      "type": "function",
+      "name": "storedEnv",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `storedEnv` operation through `readSettings`, `openEnv`, `cipher`.",
+      "lineRange": [
+        170,
+        185
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:openSettings",
+      "type": "function",
+      "name": "openSettings",
+      "filePath": "electron/main.ts",
+      "summary": "Opens settings using `section`.",
+      "lineRange": [
+        207,
+        235
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:updateChangesScope",
+      "type": "function",
+      "name": "updateChangesScope",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `updateChangesScope` operation through `wc.isLoadingMainFrame`, `wc.getURL().split`, `wc.getURL`.",
+      "lineRange": [
+        242,
+        253
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:openChanges",
+      "type": "function",
+      "name": "openChanges",
+      "filePath": "electron/main.ts",
+      "summary": "Opens changes using `threadId`.",
+      "lineRange": [
+        255,
+        313
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/main.ts:freePort",
+      "type": "function",
+      "name": "freePort",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `freePort` operation through `createNetServer`, `probe.once`, `probe.listen`.",
+      "lineRange": [
+        364,
+        373
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:startServer",
+      "type": "function",
+      "name": "startServer",
+      "filePath": "electron/main.ts",
+      "summary": "Starts server using `port`.",
+      "lineRange": [
+        376,
+        403
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:startWebApp",
+      "type": "function",
+      "name": "startWebApp",
+      "filePath": "electron/main.ts",
+      "summary": "Starts web app using `serverPort`.",
+      "lineRange": [
+        406,
+        421
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:sendState",
+      "type": "function",
+      "name": "sendState",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `sendState` operation using `wc`.",
+      "lineRange": [
+        467,
+        477
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:goHistory",
+      "type": "function",
+      "name": "goHistory",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `goHistory` operation using `dir`, `via`.",
+      "lineRange": [
+        493,
+        502
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:addInspect",
+      "type": "function",
+      "name": "addInspect",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `addInspect` operation using `wc`, `feedback`.",
+      "lineRange": [
+        517,
+        527
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:layout",
+      "type": "function",
+      "name": "layout",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `layout` operation through `win.getContentSize`, `Math.min`, `clampSidebar`.",
+      "lineRange": [
+        534,
+        553
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:commentKey",
+      "type": "function",
+      "name": "commentKey",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `commentKey` operation using `input`.",
+      "lineRange": [
+        638,
+        650
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:createWindow",
+      "type": "function",
+      "name": "createWindow",
+      "filePath": "electron/main.ts",
+      "summary": "Creates and wires the desktop shell, browser pane, chat sidebar and page preload.",
+      "lineRange": [
+        655,
+        788
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/main.ts:setProjectFolder",
+      "type": "function",
+      "name": "setProjectFolder",
+      "filePath": "electron/main.ts",
+      "summary": "Switches the active project directory and aligns dependent views and server state.",
+      "lineRange": [
+        793,
+        806
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:pickProjectFolder",
+      "type": "function",
+      "name": "pickProjectFolder",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `pickProjectFolder` operation through `dialog.showOpenDialog`, `setProjectFolder`.",
+      "lineRange": [
+        808,
+        817
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:importCookies",
+      "type": "function",
+      "name": "importCookies",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `importCookies` operation using `browserName`.",
+      "lineRange": [
+        834,
+        873
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:registerIpc",
+      "type": "function",
+      "name": "registerIpc",
+      "filePath": "electron/main.ts",
+      "summary": "Registers the main-process IPC routes exposed by the app’s isolated preloads.",
+      "lineRange": [
+        887,
+        1188
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:electron/main.ts:uninstall",
+      "type": "function",
+      "name": "uninstall",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `uninstall` operation through `bundlePath`, `app.getPath`, `uninstallPaths`.",
+      "lineRange": [
+        1191,
+        1222
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:buildMenu",
+      "type": "function",
+      "name": "buildMenu",
+      "filePath": "electron/main.ts",
+      "summary": "Builds menu through `Menu.setApplicationMenu`, `Menu.buildFromTemplate`, `uninstall`.",
+      "lineRange": [
+        1224,
+        1261
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:onServerMessage",
+      "type": "function",
+      "name": "onServerMessage",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `onServerMessage` operation using `msg`.",
+      "lineRange": [
+        1323,
+        1343
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:requestQuit",
+      "type": "function",
+      "name": "requestQuit",
+      "filePath": "electron/main.ts",
+      "summary": "Coordinates shutdown or relaunch with running work and the server’s quit handshake.",
+      "lineRange": [
+        1355,
+        1384
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:quitNow",
+      "type": "function",
+      "name": "quitNow",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `quitNow` operation through `tray?.destroy`, `setTimeout`, `finish`.",
+      "lineRange": [
+        1387,
+        1403
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:enterBackground",
+      "type": "function",
+      "name": "enterBackground",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `enterBackground` operation through `BrowserWindow.getAllWindows`, `w.hide`, `sidebar?.webContents.setAudioMuted`.",
+      "lineRange": [
+        1406,
+        1415
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:leaveBackground",
+      "type": "function",
+      "name": "leaveBackground",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `leaveBackground` operation through `tray?.destroy`, `sidebar?.webContents.setAudioMuted`, `browser?.webContents.setAudioMuted`.",
+      "lineRange": [
+        1418,
+        1427
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:updateTray",
+      "type": "function",
+      "name": "updateTray",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `updateTray` operation through `tray.setTitle`, `tasksText`, `tray.setToolTip`.",
+      "lineRange": [
+        1429,
+        1440
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/main.ts:singleInstance",
+      "type": "function",
+      "name": "singleInstance",
+      "filePath": "electron/main.ts",
+      "summary": "Implements the `singleInstance` operation through `app.requestSingleInstanceLock`, `Promise.resolve`, `app.exit`.",
+      "lineRange": [
+        1462,
+        1482
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/permissions.ts",
+      "type": "file",
+      "name": "permissions.ts",
+      "filePath": "electron/permissions.ts",
+      "summary": "Reports microphone, disk and browser credential permission state to the app without opening permission prompts during status checks.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/permissions.ts:canRead",
+      "type": "function",
+      "name": "canRead",
+      "filePath": "electron/permissions.ts",
+      "summary": "Implements the `canRead` operation using `path`.",
+      "lineRange": [
+        34,
+        46
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/permissions.ts:fullDiskAccess",
+      "type": "function",
+      "name": "fullDiskAccess",
+      "filePath": "electron/permissions.ts",
+      "summary": "Implements the `fullDiskAccess` operation using `home`.",
+      "lineRange": [
+        49,
+        57
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/permissions.ts:microphoneRow",
+      "type": "function",
+      "name": "microphoneRow",
+      "filePath": "electron/permissions.ts",
+      "summary": "Implements the `microphoneRow` operation using `status`.",
+      "lineRange": [
+        59,
+        87
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/permissions.ts:fullDiskRow",
+      "type": "function",
+      "name": "fullDiskRow",
+      "filePath": "electron/permissions.ts",
+      "summary": "Implements the `fullDiskRow` operation using `access`.",
+      "lineRange": [
+        89,
+        114
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/permissions.ts:keychainRow",
+      "type": "function",
+      "name": "keychainRow",
+      "filePath": "electron/permissions.ts",
+      "summary": "Implements the `keychainRow` operation using `access`.",
+      "lineRange": [
+        116,
+        146
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/permissions.ts:chromeKeychainAccess",
+      "type": "function",
+      "name": "chromeKeychainAccess",
+      "filePath": "electron/permissions.ts",
+      "summary": "Implements the `chromeKeychainAccess` operation through `execFileAsync`, `stdout.trim`.",
+      "lineRange": [
+        149,
+        171
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/rename.test.ts",
+      "type": "file",
+      "name": "rename.test.ts",
+      "filePath": "electron/rename.test.ts",
+      "summary": "Tests migration of the application's old data directory and recovery of encrypted preferences under former app names.",
+      "tags": [
+        "test",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/rename.ts",
+      "type": "file",
+      "name": "rename.ts",
+      "filePath": "electron/rename.ts",
+      "summary": "Migrates data from former app names and locates or cleans up their Keychain entries.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/rename.ts:moveLegacyDir",
+      "type": "function",
+      "name": "moveLegacyDir",
+      "filePath": "electron/rename.ts",
+      "summary": "Implements the `moveLegacyDir` operation using `from`, `to`, `fs`.",
+      "lineRange": [
+        33,
+        42
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/rename.ts:legacySecrets",
+      "type": "function",
+      "name": "legacySecrets",
+      "filePath": "electron/rename.ts",
+      "summary": "Implements the `legacySecrets` operation using `stored`, `unreadable`, `secretKeys`, `legacyName`.",
+      "lineRange": [
+        48,
+        55
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/secrets.test.ts",
+      "type": "file",
+      "name": "secrets.test.ts",
+      "filePath": "electron/secrets.test.ts",
+      "summary": "Checks secure storage round trips, migration of plaintext keys, unavailable encryption and invalid ciphertext behavior.",
+      "tags": [
+        "test",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:electron/secrets.ts",
+      "type": "file",
+      "name": "secrets.ts",
+      "filePath": "electron/secrets.ts",
+      "summary": "Separates readable settings from encrypted API keys and provides compatible decryption for command-line development tools.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/secrets.ts:sealEnv",
+      "type": "function",
+      "name": "sealEnv",
+      "filePath": "electron/secrets.ts",
+      "summary": "Implements the `sealEnv` operation using `env`, `secretKeys`, `cipher`.",
+      "lineRange": [
+        31,
+        40
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/secrets.ts:openEnv",
+      "type": "function",
+      "name": "openEnv",
+      "filePath": "electron/secrets.ts",
+      "summary": "Opens env using `stored`, `secretKeys`, `cipher`.",
+      "lineRange": [
+        47,
+        64
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/secrets.ts:decryptV10",
+      "type": "function",
+      "name": "decryptV10",
+      "filePath": "electron/secrets.ts",
+      "summary": "Implements the `decryptV10` operation using `data`, `password`.",
+      "lineRange": [
+        67,
+        76
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/secrets.ts:keychainPassword",
+      "type": "function",
+      "name": "keychainPassword",
+      "filePath": "electron/secrets.ts",
+      "summary": "Implements the `keychainPassword` operation using `appName`.",
+      "lineRange": [
+        79,
+        88
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/secrets.ts:keychainCipher",
+      "type": "function",
+      "name": "keychainCipher",
+      "filePath": "electron/secrets.ts",
+      "summary": "Implements the `keychainCipher` operation using `appName`, `read`.",
+      "lineRange": [
+        91,
+        102
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/settings.test.ts",
+      "type": "file",
+      "name": "settings.test.ts",
+      "filePath": "electron/settings.test.ts",
+      "summary": "Checks valid settings and environment keys, cleared-value handling, legacy preferences and permission descriptions.",
+      "tags": [
+        "test",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:electron/settings.ts",
+      "type": "file",
+      "name": "settings.ts",
+      "filePath": "electron/settings.ts",
+      "summary": "Resolves the desktop settings file, validates supported environment fields and loads saved configuration into standalone server tools.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/settings.ts:desktopSettingsPath",
+      "type": "function",
+      "name": "desktopSettingsPath",
+      "filePath": "electron/settings.ts",
+      "summary": "Implements the `desktopSettingsPath` operation through `join`, `homedir`.",
+      "lineRange": [
+        40,
+        42
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/settings.ts:readChangesPreferences",
+      "type": "function",
+      "name": "readChangesPreferences",
+      "filePath": "electron/settings.ts",
+      "summary": "Reads changes preferences using `file`.",
+      "lineRange": [
+        45,
+        52
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/settings.ts:sanitizeEnv",
+      "type": "function",
+      "name": "sanitizeEnv",
+      "filePath": "electron/settings.ts",
+      "summary": "Implements the `sanitizeEnv` operation using `input`.",
+      "lineRange": [
+        55,
+        64
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/settings.ts:applyEnv",
+      "type": "function",
+      "name": "applyEnv",
+      "filePath": "electron/settings.ts",
+      "summary": "Implements the `applyEnv` operation using `env`, `target`.",
+      "lineRange": [
+        67,
+        74
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/settings.ts:loadDesktopEnv",
+      "type": "function",
+      "name": "loadDesktopEnv",
+      "filePath": "electron/settings.ts",
+      "summary": "Loads desktop env using `target`, `file`, `cipher`.",
+      "lineRange": [
+        77,
+        98
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/shellPath.test.ts",
+      "type": "file",
+      "name": "shellPath.test.ts",
+      "filePath": "electron/shellPath.test.ts",
+      "summary": "Tests command lookup paths inherited from a login shell and graceful fallback when the shell is unavailable.",
+      "tags": [
+        "test",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/shellPath.ts",
+      "type": "file",
+      "name": "shellPath.ts",
+      "filePath": "electron/shellPath.ts",
+      "summary": "Combines Electron's existing path with the login-shell path so installed coding harness commands can be located.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/shellPath.ts:mergePath",
+      "type": "function",
+      "name": "mergePath",
+      "filePath": "electron/shellPath.ts",
+      "summary": "Implements the `mergePath` operation using `shellPath`, `current`.",
+      "lineRange": [
+        7,
+        10
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/shellPath.ts:loginShellPath",
+      "type": "function",
+      "name": "loginShellPath",
+      "filePath": "electron/shellPath.ts",
+      "summary": "Implements the `loginShellPath` operation using `shell`.",
+      "lineRange": [
+        13,
+        21
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/uninstall.test.ts",
+      "type": "file",
+      "name": "uninstall.test.ts",
+      "filePath": "electron/uninstall.test.ts",
+      "summary": "Verifies path selection for cleanup in development and packaged builds and rejects broad or unsafe root paths.",
+      "tags": [
+        "test",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:electron/uninstall.ts",
+      "type": "file",
+      "name": "uninstall.ts",
+      "filePath": "electron/uninstall.ts",
+      "summary": "Computes the exact existing paths and bundle identifiers used by the app's uninstall flow.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/uninstall.ts:bundlePath",
+      "type": "function",
+      "name": "bundlePath",
+      "filePath": "electron/uninstall.ts",
+      "summary": "Implements the `bundlePath` operation using `exe`.",
+      "lineRange": [
+        27,
+        29
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/uninstall.ts:readBundleId",
+      "type": "function",
+      "name": "readBundleId",
+      "filePath": "electron/uninstall.ts",
+      "summary": "Reads bundle id using `bundle`.",
+      "lineRange": [
+        32,
+        38
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/uninstall.ts:uninstallPaths",
+      "type": "function",
+      "name": "uninstallPaths",
+      "filePath": "electron/uninstall.ts",
+      "summary": "Implements the `uninstallPaths` operation using `env`.",
+      "lineRange": [
+        41,
+        72
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/uninstall.ts:tildify",
+      "type": "function",
+      "name": "tildify",
+      "filePath": "electron/uninstall.ts",
+      "summary": "Implements the `tildify` operation using `path`, `home`.",
+      "lineRange": [
+        77,
+        79
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/webServer.test.ts",
+      "type": "file",
+      "name": "webServer.test.ts",
+      "filePath": "electron/webServer.test.ts",
+      "summary": "Exercises local static-file serving and HTTP and WebSocket forwarding, including unavailable upstream and out-of-root paths.",
+      "tags": [
+        "test",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/webServer.test.ts:setup",
+      "type": "function",
+      "name": "setup",
+      "filePath": "electron/webServer.test.ts",
+      "summary": "Implements the `setup` operation through `mkdtempSync`, `join`, `tmpdir`.",
+      "lineRange": [
+        23,
+        41
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/webServer.ts",
+      "type": "file",
+      "name": "webServer.ts",
+      "filePath": "electron/webServer.ts",
+      "summary": "Serves the built sidebar UI from a local port and proxies its API and WebSocket traffic to the active project server.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/webServer.ts:staticPath",
+      "type": "function",
+      "name": "staticPath",
+      "filePath": "electron/webServer.ts",
+      "summary": "Implements the `staticPath` operation using `root`, `urlPath`.",
+      "lineRange": [
+        16,
+        22
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:electron/webServer.ts:startWebServer",
+      "type": "function",
+      "name": "startWebServer",
+      "filePath": "electron/webServer.ts",
+      "summary": "Starts web server using `root`, `backendPort`, `port`.",
+      "lineRange": [
+        25,
+        78
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/probe-eleven-tts.ts",
+      "type": "file",
+      "name": "probe-eleven-tts.ts",
+      "filePath": "scripts/probe-eleven-tts.ts",
+      "summary": "Profiles ElevenLabs streaming synthesis with sample inputs and reports timing observations.",
+      "tags": [
+        "implementation",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/probe-eleven-tts.ts:runCase",
+      "type": "function",
+      "name": "runCase",
+      "filePath": "scripts/probe-eleven-tts.ts",
+      "summary": "Runs case using `name`, `url`, `msgs`.",
+      "lineRange": [
+        29,
+        63
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/probe-scribe.ts",
+      "type": "file",
+      "name": "probe-scribe.ts",
+      "filePath": "scripts/probe-scribe.ts",
+      "summary": "Streams sample or fixture audio to Scribe and measures how chunking and commit affect transcript timing.",
+      "tags": [
+        "implementation",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/probe-scribe.ts:loadAudio",
+      "type": "function",
+      "name": "loadAudio",
+      "filePath": "scripts/probe-scribe.ts",
+      "summary": "Loads audio through `existsSync`, `tone`, `readFileSync`.",
+      "lineRange": [
+        24,
+        35
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/cli.ts",
+      "type": "file",
+      "name": "cli.ts",
+      "filePath": "server/cli.ts",
+      "summary": "Starts the standalone development server with desktop settings, project selection and optional fake vendor adapters.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/cli.ts:fakeVendorOpts",
+      "type": "function",
+      "name": "fakeVendorOpts",
+      "filePath": "server/cli.ts",
+      "summary": "Implements the `fakeVendorOpts` operation through `import`, `createFakeDeps`, `console.log`.",
+      "lineRange": [
+        9,
+        23
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/changesPreferences.ts",
+      "type": "file",
+      "name": "changesPreferences.ts",
+      "filePath": "shared/changesPreferences.ts",
+      "summary": "Normalizes source-control preferences and validates model-tier timeouts for generated commit messages.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/changesPreferences.ts:validCommitMessageTimeout",
+      "type": "function",
+      "name": "validCommitMessageTimeout",
+      "filePath": "shared/changesPreferences.ts",
+      "summary": "Implements the `validCommitMessageTimeout` operation using `seconds`.",
+      "lineRange": [
+        6,
+        8
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/changesPreferences.ts:changesPreferences",
+      "type": "function",
+      "name": "changesPreferences",
+      "filePath": "shared/changesPreferences.ts",
+      "summary": "Implements the `changesPreferences` operation using `saved`.",
+      "lineRange": [
+        17,
+        29
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:electron/cookies.test.ts",
+      "target": "file:electron/cookies.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "file:electron/cookies.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.test.ts",
+      "target": "function:electron/cookies.test.ts:chromeDb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.test.ts",
+      "target": "function:electron/cookies.test.ts:safariFile",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:toElectronCookie",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:toElectronCookie",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:decryptChromeValue",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:decryptChromeValue",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:cookieFromChromeRow",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:readCopiedDatabase",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:chromeProfileDir",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:chromeSafeStoragePassword",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:chromeSafeStoragePassword",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:readChrome",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:parseSafariCookies",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:parseSafariCookies",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:safariCookieFiles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:readSafari",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:parseIni",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:firefoxProfileDir",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:cookieFromFirefoxRow",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:readFirefox",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:readBrowserCookies",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "function:electron/cookies.ts:readBrowserCookies",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "class:electron/cookies.ts:CookieReadError",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/cookies.ts",
+      "target": "class:electron/cookies.ts:CookieReadError",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:cookieFromChromeRow",
+      "target": "function:electron/cookies.ts:decryptChromeValue",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readChrome",
+      "target": "function:electron/cookies.ts:chromeProfileDir",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readChrome",
+      "target": "function:electron/cookies.ts:chromeSafeStoragePassword",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readChrome",
+      "target": "function:electron/cookies.ts:readCopiedDatabase",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readChrome",
+      "target": "function:electron/cookies.ts:cookieFromChromeRow",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readSafari",
+      "target": "function:electron/cookies.ts:safariCookieFiles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readSafari",
+      "target": "function:electron/cookies.ts:parseSafariCookies",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:firefoxProfileDir",
+      "target": "function:electron/cookies.ts:parseIni",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readFirefox",
+      "target": "function:electron/cookies.ts:firefoxProfileDir",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readFirefox",
+      "target": "function:electron/cookies.ts:readCopiedDatabase",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readBrowserCookies",
+      "target": "function:electron/cookies.ts:readChrome",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readBrowserCookies",
+      "target": "function:electron/cookies.ts:readSafari",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/cookies.ts:readBrowserCookies",
+      "target": "function:electron/cookies.ts:readFirefox",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.test.ts",
+      "target": "file:electron/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "file:electron/instructions.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "file:shared/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "function:electron/instructions.ts:instructionProjectKey",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "function:electron/instructions.ts:instructionProjectKey",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "function:electron/instructions.ts:cleanInstructions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "function:electron/instructions.ts:cleanInstructions",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "function:electron/instructions.ts:readInstructions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "function:electron/instructions.ts:readInstructions",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "function:electron/instructions.ts:instructionSnapshot",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "function:electron/instructions.ts:instructionSnapshot",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "function:electron/instructions.ts:editInstructions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/instructions.ts",
+      "target": "function:electron/instructions.ts:editInstructions",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/instructions.ts:readInstructions",
+      "target": "function:electron/instructions.ts:cleanInstructions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/instructions.ts:instructionSnapshot",
+      "target": "function:electron/instructions.ts:cleanInstructions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/instructions.ts:instructionSnapshot",
+      "target": "function:electron/instructions.ts:instructionProjectKey",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/instructions.ts:editInstructions",
+      "target": "function:electron/instructions.ts:cleanInstructions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/instructions.ts:editInstructions",
+      "target": "function:electron/instructions.ts:instructionProjectKey",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/cookies.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/pageReload.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/permissions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/rename.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/secrets.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/shellPath.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/threadPanel.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/uninstall.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/webServer.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:shared/changesPreferences.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:shared/hotkeys.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:shared/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:shared/sessionResume.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:shared/theme.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:web/settings/attention.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:saveSettings",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:storedEnv",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:openSettings",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:updateChangesScope",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:openChanges",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:freePort",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:startServer",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:startWebApp",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:sendState",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:goHistory",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:addInspect",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:layout",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:commentKey",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:createWindow",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:setProjectFolder",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:pickProjectFolder",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:importCookies",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:registerIpc",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:uninstall",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:buildMenu",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:onServerMessage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:requestQuit",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:quitNow",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:enterBackground",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:leaveBackground",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:updateTray",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "function:electron/main.ts:singleInstance",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:storedEnv",
+      "target": "function:electron/secrets.ts:openEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:storedEnv",
+      "target": "function:electron/rename.ts:legacySecrets",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:storedEnv",
+      "target": "function:electron/settings.ts:sanitizeEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:openChanges",
+      "target": "function:electron/settings.ts:readChangesPreferences",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:openChanges",
+      "target": "function:electron/main.ts:updateChangesScope",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:startWebApp",
+      "target": "function:electron/webServer.ts:startWebServer",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:commentKey",
+      "target": "function:shared/hotkeys.ts:matchesDown",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:commentKey",
+      "target": "function:shared/hotkeys.ts:fromElectronInput",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:commentKey",
+      "target": "function:shared/hotkeys.ts:endsHold",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:createWindow",
+      "target": "function:electron/main.ts:requestQuit",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:createWindow",
+      "target": "function:electron/main.ts:goHistory",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:createWindow",
+      "target": "function:electron/threadPanel.ts:installThreadPanel",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:createWindow",
+      "target": "function:electron/main.ts:layout",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:createWindow",
+      "target": "function:electron/main.ts:commentKey",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:createWindow",
+      "target": "function:electron/pageReload.ts:installPageReload",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:createWindow",
+      "target": "function:electron/settings.ts:readChangesPreferences",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:createWindow",
+      "target": "function:electron/main.ts:addInspect",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:createWindow",
+      "target": "function:electron/main.ts:sendState",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:pickProjectFolder",
+      "target": "function:electron/main.ts:setProjectFolder",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:importCookies",
+      "target": "function:electron/cookies.ts:readBrowserCookies",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:importCookies",
+      "target": "function:electron/cookies.ts:toElectronCookie",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/settings.ts:readChangesPreferences",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/main.ts:openChanges",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/main.ts:saveSettings",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/main.ts:importCookies",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/main.ts:pickProjectFolder",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/main.ts:openSettings",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/main.ts:storedEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/permissions.ts:microphoneRow",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/instructions.ts:instructionSnapshot",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/instructions.ts:editInstructions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/cookies.ts:chromeSafeStoragePassword",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/settings.ts:sanitizeEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/settings.ts:applyEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:shared/sessionResume.ts:prepareSessionResume",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:shared/sessionResume.ts:continueSession",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:shared/changesPreferences.ts:changesPreferences",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:shared/hotkeys.ts:setHotkeys",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:shared/hotkeys.ts:onHotkeys",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:web/cursor/pageBridge.ts:isPageThreadAction",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:registerIpc",
+      "target": "function:electron/main.ts:goHistory",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:uninstall",
+      "target": "function:electron/uninstall.ts:bundlePath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:uninstall",
+      "target": "function:electron/uninstall.ts:uninstallPaths",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:uninstall",
+      "target": "function:electron/uninstall.ts:readBundleId",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:uninstall",
+      "target": "function:electron/uninstall.ts:tildify",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:uninstall",
+      "target": "function:electron/main.ts:quitNow",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:buildMenu",
+      "target": "function:electron/main.ts:uninstall",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:buildMenu",
+      "target": "function:electron/main.ts:pickProjectFolder",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:buildMenu",
+      "target": "function:electron/main.ts:openSettings",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:onServerMessage",
+      "target": "function:electron/main.ts:quitNow",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:onServerMessage",
+      "target": "function:electron/main.ts:updateTray",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:requestQuit",
+      "target": "function:electron/main.ts:quitNow",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:requestQuit",
+      "target": "function:electron/main.ts:enterBackground",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:enterBackground",
+      "target": "function:electron/main.ts:updateTray",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/main.ts:updateTray",
+      "target": "function:electron/main.ts:quitNow",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/shell/index.html",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/shell/folder.html",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/shell/divider.html",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/shell/tooltip.html",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/shell/gate.html",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:web/chat.html",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:web/settings.html",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:web/changes.html",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/changes-preload.ts",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/server-entry.ts",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/main.ts",
+      "target": "file:electron/page-preload.ts",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:canRead",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:fullDiskAccess",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:fullDiskAccess",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:microphoneRow",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:microphoneRow",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:fullDiskRow",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:fullDiskRow",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:keychainRow",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:keychainRow",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:chromeKeychainAccess",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/permissions.ts",
+      "target": "function:electron/permissions.ts:chromeKeychainAccess",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/permissions.ts:fullDiskAccess",
+      "target": "function:electron/permissions.ts:canRead",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/rename.test.ts",
+      "target": "file:electron/rename.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/rename.test.ts",
+      "target": "file:electron/secrets.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/rename.ts",
+      "target": "file:electron/rename.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/rename.ts",
+      "target": "file:electron/secrets.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/rename.ts",
+      "target": "function:electron/rename.ts:moveLegacyDir",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/rename.ts",
+      "target": "function:electron/rename.ts:moveLegacyDir",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/rename.ts",
+      "target": "function:electron/rename.ts:legacySecrets",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/rename.ts",
+      "target": "function:electron/rename.ts:legacySecrets",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/rename.ts:legacySecrets",
+      "target": "function:electron/secrets.ts:keychainCipher",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/rename.ts:legacySecrets",
+      "target": "function:electron/secrets.ts:openEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.test.ts",
+      "target": "file:electron/secrets.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.test.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "file:electron/secrets.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "function:electron/secrets.ts:sealEnv",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "function:electron/secrets.ts:sealEnv",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "function:electron/secrets.ts:openEnv",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "function:electron/secrets.ts:openEnv",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "function:electron/secrets.ts:decryptV10",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "function:electron/secrets.ts:decryptV10",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "function:electron/secrets.ts:keychainPassword",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "function:electron/secrets.ts:keychainPassword",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "function:electron/secrets.ts:keychainCipher",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/secrets.ts",
+      "target": "function:electron/secrets.ts:keychainCipher",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/secrets.ts:keychainCipher",
+      "target": "function:electron/secrets.ts:decryptV10",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.test.ts",
+      "target": "file:electron/permissions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.test.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "file:electron/settings.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "file:electron/secrets.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "file:shared/changesPreferences.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "function:electron/settings.ts:desktopSettingsPath",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "function:electron/settings.ts:desktopSettingsPath",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "function:electron/settings.ts:readChangesPreferences",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "function:electron/settings.ts:readChangesPreferences",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "function:electron/settings.ts:sanitizeEnv",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "function:electron/settings.ts:sanitizeEnv",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "function:electron/settings.ts:applyEnv",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "function:electron/settings.ts:applyEnv",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "function:electron/settings.ts:loadDesktopEnv",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/settings.ts",
+      "target": "function:electron/settings.ts:loadDesktopEnv",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/settings.ts:readChangesPreferences",
+      "target": "function:electron/settings.ts:desktopSettingsPath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/settings.ts:readChangesPreferences",
+      "target": "function:shared/changesPreferences.ts:changesPreferences",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/settings.ts:applyEnv",
+      "target": "function:electron/settings.ts:sanitizeEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/settings.ts:loadDesktopEnv",
+      "target": "function:electron/settings.ts:desktopSettingsPath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/settings.ts:loadDesktopEnv",
+      "target": "function:electron/secrets.ts:openEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/settings.ts:loadDesktopEnv",
+      "target": "function:electron/secrets.ts:keychainCipher",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/settings.ts:loadDesktopEnv",
+      "target": "function:electron/settings.ts:sanitizeEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/shellPath.test.ts",
+      "target": "file:electron/shellPath.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/shellPath.ts",
+      "target": "file:electron/shellPath.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/shellPath.ts",
+      "target": "function:electron/shellPath.ts:mergePath",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/shellPath.ts",
+      "target": "function:electron/shellPath.ts:mergePath",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/shellPath.ts",
+      "target": "function:electron/shellPath.ts:loginShellPath",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/shellPath.ts",
+      "target": "function:electron/shellPath.ts:loginShellPath",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/uninstall.test.ts",
+      "target": "file:electron/uninstall.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/uninstall.ts",
+      "target": "file:electron/uninstall.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/uninstall.ts",
+      "target": "function:electron/uninstall.ts:bundlePath",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/uninstall.ts",
+      "target": "function:electron/uninstall.ts:bundlePath",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/uninstall.ts",
+      "target": "function:electron/uninstall.ts:readBundleId",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/uninstall.ts",
+      "target": "function:electron/uninstall.ts:readBundleId",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/uninstall.ts",
+      "target": "function:electron/uninstall.ts:uninstallPaths",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/uninstall.ts",
+      "target": "function:electron/uninstall.ts:uninstallPaths",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/uninstall.ts",
+      "target": "function:electron/uninstall.ts:tildify",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/uninstall.ts",
+      "target": "function:electron/uninstall.ts:tildify",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/uninstall.ts:uninstallPaths",
+      "target": "function:electron/uninstall.ts:bundlePath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/webServer.test.ts",
+      "target": "file:electron/webServer.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/webServer.ts",
+      "target": "file:electron/webServer.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/webServer.test.ts",
+      "target": "function:electron/webServer.test.ts:setup",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/webServer.test.ts:setup",
+      "target": "function:electron/webServer.ts:startWebServer",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/webServer.ts",
+      "target": "function:electron/webServer.ts:staticPath",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/webServer.ts",
+      "target": "function:electron/webServer.ts:staticPath",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/webServer.ts",
+      "target": "function:electron/webServer.ts:startWebServer",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/webServer.ts",
+      "target": "function:electron/webServer.ts:startWebServer",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/webServer.ts:startWebServer",
+      "target": "function:electron/webServer.ts:staticPath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/probe-eleven-tts.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/probe-eleven-tts.ts",
+      "target": "function:scripts/probe-eleven-tts.ts:runCase",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/probe-scribe.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/probe-scribe.ts",
+      "target": "function:scripts/probe-scribe.ts:loadAudio",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cli.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cli.ts",
+      "target": "file:server/index.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cli.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cli.ts",
+      "target": "function:server/cli.ts:fakeVendorOpts",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/changesPreferences.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/changesPreferences.ts",
+      "target": "function:shared/changesPreferences.ts:validCommitMessageTimeout",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/changesPreferences.ts",
+      "target": "function:shared/changesPreferences.ts:validCommitMessageTimeout",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/changesPreferences.ts",
+      "target": "function:shared/changesPreferences.ts:changesPreferences",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/changesPreferences.ts",
+      "target": "function:shared/changesPreferences.ts:changesPreferences",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/changesPreferences.ts:changesPreferences",
+      "target": "function:shared/changesPreferences.ts:validCommitMessageTimeout",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

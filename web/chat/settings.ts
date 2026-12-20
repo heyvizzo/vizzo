@@ -92,7 +92,7 @@ export function normalizeSettings(saved: unknown): Settings {
     routerMode: "auto", ttsModel: DEFAULT_CONFIG.ttsModel, sttModel: DEFAULT_CONFIG.sttModel, longTaskSeconds: 20,
     taskTimeoutMinutes: DEFAULT_CONFIG.taskTimeoutMinutes,
     sttLanguages: {}, pointingWords: {}, llm: { ...DEFAULT_CONFIG.llm }, llmModels: { fast: {}, smart: {} }, ttsVoices: {}, alwaysListen: false, listenThreshold: DEFAULT_LISTEN_RMS, listenHangMs: VAD_HANG_MS,
-    ttsStyle: { ...DEFAULT_TTS_STYLE }, instant: true, debugOutlines: false, hoverOutline: false, showRam: false, showCost: false, showFullAnswers: true, showDebug: false, showSolverSession: false, captureTrace: false, orbPos: null, hotkeys: DEFAULT_HOTKEYS,
+    ttsStyle: { ...DEFAULT_TTS_STYLE }, instant: true, debugOutlines: false, hoverOutline: false, showRam: false, showCost: false, showFullAnswers: true, showDebug: false, showSolverSession: false, captureTrace: true, orbPos: null, hotkeys: DEFAULT_HOTKEYS,
     ...(saved && typeof saved === "object" ? saved : {}),
     ...changesPreferences(saved),
   };
@@ -136,7 +136,7 @@ export function normalizeSettings(saved: unknown): Settings {
   // Saved before the solver session had its own switch: it was part of Debugging details.
   const savedSession = (saved as { showSolverSession?: unknown } | null)?.showSolverSession;
   settings.showSolverSession = typeof savedSession === "boolean" ? savedSession : settings.showDebug;
-  settings.captureTrace = settings.captureTrace === true;
+  settings.captureTrace = settings.captureTrace !== false;
   const o = settings.orbPos;
   settings.orbPos = o && Number.isFinite(o.x) && Number.isFinite(o.y) ? { x: Math.min(1, Math.max(0, o.x)), y: Math.min(1, Math.max(0, o.y)) } : null;
   settings.listenThreshold = clampThreshold(settings.listenThreshold);

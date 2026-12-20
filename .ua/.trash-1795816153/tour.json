@@ -1,0 +1,51 @@
+[
+  {
+    "order": 1,
+    "title": "Vizzo and Its Processes",
+    "description": "Start with the docs overview to see how Vizzo pairs an embedded project page with a voice sidebar for asking questions or requesting changes. In Electron's main process, locate where the page and chat views are created and where the voice server starts. Follow the utility-process entry point to see how the server receives project and page state from the desktop shell.",
+    "nodeIds": ["document:docs/README.md", "file:electron/main.ts", "file:electron/server-entry.ts"]
+  },
+  {
+    "order": 2,
+    "title": "Pointing Across Views",
+    "description": "Follow a cursor sample from the isolated page preload, which can inspect the embedded document, through the desktop bridge to the chat renderer. The bridge validates page actions and translates timestamps onto the chat renderer's clock so those samples can accompany a voice turn. This boundary also carries page events for feedback and element threads.",
+    "nodeIds": ["file:electron/page-preload.ts", "file:web/cursor/pageBridge.ts", "file:web/chat/main.ts"]
+  },
+  {
+    "order": 3,
+    "title": "Audio and Wire Protocol",
+    "description": "Follow microphone capture from the renderer's audio graph to the local WebSocket client. The socket sends binary PCM frames for audio alongside typed control messages for turn boundaries, cursor samples, and timing. Start with the shared contract when changing a message because both the renderer and server depend on its shape and the server validates client input here.",
+    "nodeIds": ["file:web/audio/capture.ts", "file:web/ws.ts", "file:shared/protocol.ts"],
+    "languageLesson": "A discriminated union uses a common literal field such as type to let TypeScript narrow a message after a switch or conditional. Runtime validation is still needed at the WebSocket boundary because network inputs arrive as untyped data."
+  },
+  {
+    "order": 4,
+    "title": "From Turn to Reply",
+    "description": "The local server accepts a WebSocket and creates the session that associates incoming audio and control messages with an active turn. Follow the pipeline from transcription and time-aligned pointing through routing to streamed text and synthesized speech. Look for the handoff to the solver or a background job when a request needs more work than a direct reply.",
+    "nodeIds": ["file:server/index.ts", "file:server/session.ts", "file:server/orchestrators/pipeline.ts"]
+  },
+  {
+    "order": 5,
+    "title": "Model Roles and Harnesses",
+    "description": "After the pipeline chooses a model role, follow how its prompt is built and sent to a direct model API, a prestarted coding agent, or a native conversation. The warm pool reduces startup time for new requests and also supplies dedicated agents for sessions. The shared harness interface lets the turn pipeline consume consistent streaming and lifecycle events across different native transports.",
+    "nodeIds": ["file:server/adapters/claude.ts", "file:server/adapters/warmPool.ts", "file:server/adapters/harnesses.ts"]
+  },
+  {
+    "order": 6,
+    "title": "Element Threads and Announcements",
+    "description": "An element thread combines a saved page reference and conversation history with work that can continue beyond the initiating turn. Follow the store for durable thread state and the runner for sequenced requests, interruption, and completion. The speaking floor can defer a thread's announcement while the user starts a live turn.",
+    "nodeIds": ["file:server/threads/store.ts", "file:server/threads/runner.ts", "file:server/threads/floor.ts"]
+  },
+  {
+    "order": 7,
+    "title": "Reviewing Agent Changes",
+    "description": "When a coding agent edits files, the Changes ledger can retain versioned evidence, writer state, and commit jobs for review and recovery. Follow the local HTTP and WebSocket boundary into the Changes renderer to see how review selections, diffs, and submission status are presented. This is the path to trace when a file change is recorded correctly but appears differently in the review window.",
+    "nodeIds": ["file:server/changes/ledger.ts", "file:server/changes/http.ts", "file:web/changes/main.ts"]
+  },
+  {
+    "order": 8,
+    "title": "Verify the Whole Flow",
+    "description": "Use the development, typecheck, and test commands in the package manifest to check changes at the right level. Run npm run smoke:e2e -- --fake to replay a recorded utterance through the real local WebSocket path with fake providers. The smoke script prints timing marks that help locate a delay between turn release, recognition, routing, and speech.",
+    "nodeIds": ["config:package.json", "file:scripts/smoke-e2e.ts"]
+  }
+]

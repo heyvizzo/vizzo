@@ -1,0 +1,1550 @@
+{
+  "nodes": [
+    {
+      "id": "file:scripts/smoke-thread-stop.cjs",
+      "type": "file",
+      "name": "smoke-thread-stop.cjs",
+      "filePath": "scripts/smoke-thread-stop.cjs",
+      "summary": "Checks stopping active threads from the real sandboxed panel and chat UI with controlled server responses.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:scripts/smoke-thread-stop.cjs:until",
+      "type": "function",
+      "name": "until",
+      "filePath": "scripts/smoke-thread-stop.cjs",
+      "summary": "Implements the `until` operation using `fn`, `label`.",
+      "lineRange": [
+        40,
+        51
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-thread-stop.cjs:node",
+      "type": "function",
+      "name": "node",
+      "filePath": "scripts/smoke-thread-stop.cjs",
+      "summary": "Implements the `node` operation using `selector`.",
+      "lineRange": [
+        53,
+        63
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-thread-stop.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-thread-stop.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `session.defaultSession.setPermissionRequestHandler`, `cb`.",
+      "lineRange": [
+        87,
+        207
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-transcript.cjs",
+      "type": "file",
+      "name": "smoke-transcript.cjs",
+      "filePath": "scripts/smoke-transcript.cjs",
+      "summary": "Tests real chat transcript rendering when streaming segments or partial events arrive after a final transcription.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/smoke-transcript.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-transcript.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `session.defaultSession.setPermissionRequestHandler`, `cb`.",
+      "lineRange": [
+        32,
+        111
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/wait-port.mjs",
+      "type": "file",
+      "name": "wait-port.mjs",
+      "filePath": "scripts/wait-port.mjs",
+      "summary": "Waits for the development server's TCP port before the dependent startup command proceeds.",
+      "tags": [
+        "implementation",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl",
+      "type": "file",
+      "name": "claude-edit-events-v2.1.327.jsonl",
+      "filePath": "server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl",
+      "summary": "Stores recorded Claude Code stream events for verifying native edit attribution against representative tool results.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "jsonl"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/__fixtures__/fake-claude-session.mjs",
+      "type": "file",
+      "name": "fake-claude-session.mjs",
+      "filePath": "server/adapters/__fixtures__/fake-claude-session.mjs",
+      "summary": "Emulates a persistent Claude stream-json session for deterministic harness tests.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "javascript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/__fixtures__/fake-claude.mjs",
+      "type": "file",
+      "name": "fake-claude.mjs",
+      "filePath": "server/adapters/__fixtures__/fake-claude.mjs",
+      "summary": "Emulates a one-shot Claude stream-json worker used to test prewarming and request handling.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "javascript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/__fixtures__/fake-codex-session.mjs",
+      "type": "file",
+      "name": "fake-codex-session.mjs",
+      "filePath": "server/adapters/__fixtures__/fake-codex-session.mjs",
+      "summary": "Emulates the Codex app-server session and turn lifecycle over JSON-RPC in harness tests.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "javascript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/__fixtures__/fake-settlement.mjs",
+      "type": "file",
+      "name": "fake-settlement.mjs",
+      "filePath": "server/adapters/__fixtures__/fake-settlement.mjs",
+      "summary": "Produces controlled harness events and child-process behavior for testing cancellation and native settlement.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "javascript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/__fixtures__/fake-settlement.mjs:childWriter",
+      "type": "function",
+      "name": "childWriter",
+      "filePath": "server/adapters/__fixtures__/fake-settlement.mjs",
+      "summary": "Implements the `childWriter` operation through `writeFileSync`, `spawn`.",
+      "lineRange": [
+        18,
+        28
+      ],
+      "tags": [
+        "function",
+        "local",
+        "javascript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:tools/localstt/server.py",
+      "type": "file",
+      "name": "server.py",
+      "filePath": "tools/localstt/server.py",
+      "summary": "Runs a persistent local speech recognizer for Parakeet, Moonshine, or Rumble, accepting framed PCM and returning partial and final transcripts.",
+      "tags": [
+        "implementation",
+        "tools",
+        "localstt",
+        "python"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:tools/localstt/server.py:emit",
+      "type": "function",
+      "name": "emit",
+      "filePath": "tools/localstt/server.py",
+      "summary": "Implements the `emit` operation using `obj`.",
+      "lineRange": [
+        36,
+        38
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/localstt/server.py:to_float",
+      "type": "function",
+      "name": "to_float",
+      "filePath": "tools/localstt/server.py",
+      "summary": "Implements the `to_float` operation using `pcm`.",
+      "lineRange": [
+        41,
+        42
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/localstt/server.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "tools/localstt/server.py",
+      "summary": "Implements the `main` operation through `argparse.ArgumentParser`, `ap.add_argument`, `ap.parse_args`.",
+      "lineRange": [
+        181,
+        244
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "python"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:tools/localstt/server.py:ParakeetEngine",
+      "type": "class",
+      "name": "ParakeetEngine",
+      "filePath": "tools/localstt/server.py",
+      "summary": "Encapsulates parakeet engine behavior and exposes `__init__`, `transcribe`.",
+      "lineRange": [
+        45,
+        73
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:tools/localstt/server.py:MoonshineEngine",
+      "type": "class",
+      "name": "MoonshineEngine",
+      "filePath": "tools/localstt/server.py",
+      "summary": "Encapsulates moonshine engine behavior and exposes `__init__`, `transcribe`.",
+      "lineRange": [
+        76,
+        92
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:tools/localstt/server.py:RumbleEngine",
+      "type": "class",
+      "name": "RumbleEngine",
+      "filePath": "tools/localstt/server.py",
+      "summary": "Encapsulates rumble engine behavior and exposes `__init__`, `code`, `limit`, `transcribe`.",
+      "lineRange": [
+        95,
+        161
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "python"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:tools/localstt/server.py:Session",
+      "type": "class",
+      "name": "Session",
+      "filePath": "tools/localstt/server.py",
+      "summary": "Encapsulates session behavior and exposes `__init__`.",
+      "lineRange": [
+        171,
+        178
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:tools/localtts/server.py",
+      "type": "file",
+      "name": "server.py",
+      "filePath": "tools/localtts/server.py",
+      "summary": "Keeps a Kokoro, Piper, or ZONOS3 model warm and returns resampled PCM for line-delimited speech synthesis requests.",
+      "tags": [
+        "implementation",
+        "tools",
+        "localtts",
+        "python"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:tools/localtts/server.py:emit",
+      "type": "function",
+      "name": "emit",
+      "filePath": "tools/localtts/server.py",
+      "summary": "Implements the `emit` operation using `obj`, `data`.",
+      "lineRange": [
+        27,
+        31
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/localtts/server.py:to_pcm16",
+      "type": "function",
+      "name": "to_pcm16",
+      "filePath": "tools/localtts/server.py",
+      "summary": "Implements the `to_pcm16` operation using `samples`.",
+      "lineRange": [
+        34,
+        39
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/localtts/server.py:resample_int16",
+      "type": "function",
+      "name": "resample_int16",
+      "filePath": "tools/localtts/server.py",
+      "summary": "Implements the `resample_int16` operation using `pcm`, `rate`.",
+      "lineRange": [
+        42,
+        51
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/localtts/server.py:short_espeak_dir",
+      "type": "function",
+      "name": "short_espeak_dir",
+      "filePath": "tools/localtts/server.py",
+      "summary": "Implements the `short_espeak_dir` operation using `data`.",
+      "lineRange": [
+        54,
+        73
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/localtts/server.py:espeak_config",
+      "type": "function",
+      "name": "espeak_config",
+      "filePath": "tools/localtts/server.py",
+      "summary": "Implements the `espeak_config` operation through `espeakng_loader.get_data_path`, `short_espeak_dir`, `EspeakConfig`.",
+      "lineRange": [
+        76,
+        83
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/localtts/server.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "tools/localtts/server.py",
+      "summary": "Implements the `main` operation through `argparse.ArgumentParser`, `ap.add_argument`, `ap.parse_args`.",
+      "lineRange": [
+        203,
+        239
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:tools/localtts/server.py:KokoroEngine",
+      "type": "class",
+      "name": "KokoroEngine",
+      "filePath": "tools/localtts/server.py",
+      "summary": "Encapsulates kokoro engine behavior and exposes `__init__`, `load`, `speak`.",
+      "lineRange": [
+        86,
+        114
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:tools/localtts/server.py:PiperEngine",
+      "type": "class",
+      "name": "PiperEngine",
+      "filePath": "tools/localtts/server.py",
+      "summary": "Encapsulates piper engine behavior and exposes `__init__`, `exists`, `get`, `load`.",
+      "lineRange": [
+        117,
+        167
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "python"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:tools/localtts/server.py:Zonos3Engine",
+      "type": "class",
+      "name": "Zonos3Engine",
+      "filePath": "tools/localtts/server.py",
+      "summary": "Encapsulates zonos3 engine behavior and exposes `__init__`, `load`, `speak`.",
+      "lineRange": [
+        170,
+        200
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:tools/macstt/main.swift",
+      "type": "file",
+      "name": "main.swift",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Streams audio through macOS SpeechAnalyzer and emits partial text and final word timing over the local speech-helper protocol.",
+      "tags": [
+        "implementation",
+        "tools",
+        "macstt",
+        "swift"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:tools/macstt/main.swift:emit",
+      "type": "function",
+      "name": "emit",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Implements the `emit` operation using `obj`.",
+      "lineRange": [
+        22,
+        26
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/macstt/main.swift:localeFor",
+      "type": "function",
+      "name": "localeFor",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Implements the `localeFor` operation using `lang`.",
+      "lineRange": [
+        30,
+        36
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/macstt/main.swift:words",
+      "type": "function",
+      "name": "words",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Implements the `words` operation using `text`.",
+      "lineRange": [
+        40,
+        58
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/macstt/main.swift:Session.init",
+      "type": "function",
+      "name": "Session.init",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Implements the `Session.init` operation using `id`, `analyzer`, `input`, `format`.",
+      "lineRange": [
+        70,
+        73
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/macstt/main.swift:add",
+      "type": "function",
+      "name": "add",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Implements the `add` operation using `text`, `isFinal`.",
+      "lineRange": [
+        76,
+        81
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/macstt/main.swift:push",
+      "type": "function",
+      "name": "push",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Implements the `push` operation using `data`.",
+      "lineRange": [
+        83,
+        103
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/macstt/main.swift:open",
+      "type": "function",
+      "name": "open",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Implements the `open` operation using `id`, `lang`.",
+      "lineRange": [
+        111,
+        143
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/macstt/main.swift:finish",
+      "type": "function",
+      "name": "finish",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Implements the `finish` operation using `s`.",
+      "lineRange": [
+        145,
+        152
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:tools/macstt/main.swift:Session",
+      "type": "class",
+      "name": "Session",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Encapsulates session behavior and exposes `init`, `add`, `push`.",
+      "lineRange": [
+        60,
+        104
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:tools/macstt/main.swift:Msg",
+      "type": "class",
+      "name": "Msg",
+      "filePath": "tools/macstt/main.swift",
+      "summary": "Encapsulates msg behavior and exposes `start`, `pcm`, `commit`, `cancel`.",
+      "lineRange": [
+        154,
+        154
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:tools/mactts/main.swift",
+      "type": "file",
+      "name": "main.swift",
+      "filePath": "tools/mactts/main.swift",
+      "summary": "Keeps AVSpeechSynthesizer available for local voice requests and streams framed PCM while supporting voice enumeration.",
+      "tags": [
+        "implementation",
+        "tools",
+        "mactts",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:tools/mactts/main.swift:emit",
+      "type": "function",
+      "name": "emit",
+      "filePath": "tools/mactts/main.swift",
+      "summary": "Implements the `emit` operation using `obj`, `bytes`.",
+      "lineRange": [
+        19,
+        26
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/mactts/main.swift:quality",
+      "type": "function",
+      "name": "quality",
+      "filePath": "tools/mactts/main.swift",
+      "summary": "Implements the `quality` operation using `v`.",
+      "lineRange": [
+        31,
+        37
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/mactts/main.swift:bestVoice",
+      "type": "function",
+      "name": "bestVoice",
+      "filePath": "tools/mactts/main.swift",
+      "summary": "Implements the `bestVoice` operation using `lang`.",
+      "lineRange": [
+        40,
+        51
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/mactts/main.swift:next",
+      "type": "function",
+      "name": "next",
+      "filePath": "tools/mactts/main.swift",
+      "summary": "Implements the `next` operation through `removeFirst`, `Date`, `AVSpeechUtterance`.",
+      "lineRange": [
+        57,
+        97
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tools/mactts/main.swift:handle",
+      "type": "function",
+      "name": "handle",
+      "filePath": "tools/mactts/main.swift",
+      "summary": "Implements the `handle` operation using `line`.",
+      "lineRange": [
+        99,
+        112
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:tools/mactts/main.swift:Job",
+      "type": "class",
+      "name": "Job",
+      "filePath": "tools/mactts/main.swift",
+      "summary": "Encapsulates job behavior and exposes `id`, `text`, `lang`, `voice`.",
+      "lineRange": [
+        53,
+        53
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:tools/memfoot/main.swift",
+      "type": "file",
+      "name": "main.swift",
+      "filePath": "tools/memfoot/main.swift",
+      "summary": "Reports macOS process physical memory footprints, including Metal allocations, for selected process IDs.",
+      "tags": [
+        "implementation",
+        "tools",
+        "memfoot",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:tsconfig.json",
+      "type": "config",
+      "name": "tsconfig.json",
+      "filePath": "tsconfig.json",
+      "summary": "Sets the TypeScript compiler options and source scope used by Vizzo's type-checking command.",
+      "tags": [
+        "configuration",
+        "project",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:vitest.config.ts",
+      "type": "file",
+      "name": "vitest.config.ts",
+      "filePath": "vitest.config.ts",
+      "summary": "Configures Vitest for Vizzo's unit test suite.",
+      "tags": [
+        "implementation",
+        "project",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/audio/player-worklet.ts",
+      "type": "file",
+      "name": "player-worklet.ts",
+      "filePath": "web/audio/player-worklet.ts",
+      "summary": "Queues and renders PCM segments in an AudioWorklet and signals when a segment produces its first audible sample.",
+      "tags": [
+        "implementation",
+        "web",
+        "audio",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:web/audio/player-worklet.ts:PlayerProcessor",
+      "type": "class",
+      "name": "PlayerProcessor",
+      "filePath": "web/audio/player-worklet.ts",
+      "summary": "Encapsulates player processor behavior and exposes `constructor`, `drop`, `process`.",
+      "lineRange": [
+        23,
+        83
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/changes/changes.css",
+      "type": "file",
+      "name": "changes.css",
+      "filePath": "web/changes/changes.css",
+      "summary": "Styles the Changes renderer's file and revision controls, diff content, and status states.",
+      "tags": [
+        "interface",
+        "web",
+        "changes",
+        "css"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/chat/chat.css",
+      "type": "file",
+      "name": "chat.css",
+      "filePath": "web/chat/chat.css",
+      "summary": "Styles the voice sidebar, including conversation turns, threads, background jobs, composer, and microphone level meter.",
+      "tags": [
+        "interface",
+        "web",
+        "chat",
+        "css"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/public/style.css",
+      "type": "file",
+      "name": "style.css",
+      "filePath": "web/public/style.css",
+      "summary": "Styles shared renderer elements using the color variables injected at build and development time.",
+      "tags": [
+        "interface",
+        "web",
+        "public",
+        "css"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/settings/settings.css",
+      "type": "file",
+      "name": "settings.css",
+      "filePath": "web/settings/settings.css",
+      "summary": "Styles the Settings sections, model rows, Dashboard diagnostics, and controls.",
+      "tags": [
+        "interface",
+        "web",
+        "settings",
+        "css"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:scripts/smoke-thread-stop.cjs",
+      "target": "function:scripts/smoke-thread-stop.cjs:until",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-thread-stop.cjs",
+      "target": "function:scripts/smoke-thread-stop.cjs:node",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-thread-stop.cjs",
+      "target": "function:scripts/smoke-thread-stop.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-thread-stop.cjs:main",
+      "target": "function:scripts/smoke-thread-stop.cjs:until",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-thread-stop.cjs:main",
+      "target": "function:scripts/smoke-thread-stop.cjs:node",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-transcript.cjs",
+      "target": "function:scripts/smoke-transcript.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/__fixtures__/fake-settlement.mjs",
+      "target": "function:server/adapters/__fixtures__/fake-settlement.mjs:childWriter",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "function:tools/localstt/server.py:emit",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "function:tools/localstt/server.py:emit",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "function:tools/localstt/server.py:to_float",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "function:tools/localstt/server.py:to_float",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "function:tools/localstt/server.py:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "function:tools/localstt/server.py:main",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "class:tools/localstt/server.py:ParakeetEngine",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "class:tools/localstt/server.py:ParakeetEngine",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "class:tools/localstt/server.py:MoonshineEngine",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "class:tools/localstt/server.py:MoonshineEngine",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "class:tools/localstt/server.py:RumbleEngine",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "class:tools/localstt/server.py:RumbleEngine",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "class:tools/localstt/server.py:Session",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localstt/server.py",
+      "target": "class:tools/localstt/server.py:Session",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/localstt/server.py:main",
+      "target": "function:tools/localstt/server.py:emit",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/localstt/server.py:main",
+      "target": "function:tools/localstt/server.py:to_float",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:emit",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:emit",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:to_pcm16",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:to_pcm16",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:resample_int16",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:resample_int16",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:short_espeak_dir",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:short_espeak_dir",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:espeak_config",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:espeak_config",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "function:tools/localtts/server.py:main",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "class:tools/localtts/server.py:KokoroEngine",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "class:tools/localtts/server.py:KokoroEngine",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "class:tools/localtts/server.py:PiperEngine",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "class:tools/localtts/server.py:PiperEngine",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "class:tools/localtts/server.py:Zonos3Engine",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/localtts/server.py",
+      "target": "class:tools/localtts/server.py:Zonos3Engine",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/localtts/server.py:espeak_config",
+      "target": "function:tools/localtts/server.py:short_espeak_dir",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/localtts/server.py:main",
+      "target": "function:tools/localtts/server.py:emit",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:emit",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:emit",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:localeFor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:localeFor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:words",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:words",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:Session.init",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:Session.init",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:add",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:add",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:push",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:push",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:open",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:open",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:finish",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "function:tools/macstt/main.swift:finish",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "class:tools/macstt/main.swift:Session",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "class:tools/macstt/main.swift:Session",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "class:tools/macstt/main.swift:Msg",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/macstt/main.swift",
+      "target": "class:tools/macstt/main.swift:Msg",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/macstt/main.swift:add",
+      "target": "function:tools/macstt/main.swift:emit",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/macstt/main.swift:push",
+      "target": "function:tools/macstt/main.swift:emit",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/macstt/main.swift:open",
+      "target": "function:tools/macstt/main.swift:localeFor",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/macstt/main.swift:open",
+      "target": "function:tools/macstt/main.swift:add",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/macstt/main.swift:finish",
+      "target": "function:tools/macstt/main.swift:finish",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/macstt/main.swift:finish",
+      "target": "function:tools/macstt/main.swift:words",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "function:tools/mactts/main.swift:emit",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "function:tools/mactts/main.swift:emit",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "function:tools/mactts/main.swift:quality",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "function:tools/mactts/main.swift:quality",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "function:tools/mactts/main.swift:bestVoice",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "function:tools/mactts/main.swift:bestVoice",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "function:tools/mactts/main.swift:next",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "function:tools/mactts/main.swift:next",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "function:tools/mactts/main.swift:handle",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "function:tools/mactts/main.swift:handle",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "class:tools/mactts/main.swift:Job",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:tools/mactts/main.swift",
+      "target": "class:tools/mactts/main.swift:Job",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/mactts/main.swift:bestVoice",
+      "target": "function:tools/mactts/main.swift:quality",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/mactts/main.swift:next",
+      "target": "function:tools/mactts/main.swift:bestVoice",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/mactts/main.swift:next",
+      "target": "function:tools/mactts/main.swift:emit",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/mactts/main.swift:next",
+      "target": "function:tools/mactts/main.swift:next",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/mactts/main.swift:handle",
+      "target": "function:tools/mactts/main.swift:quality",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/mactts/main.swift:handle",
+      "target": "function:tools/mactts/main.swift:emit",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:tools/mactts/main.swift:handle",
+      "target": "function:tools/mactts/main.swift:next",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/audio/player-worklet.ts",
+      "target": "class:web/audio/player-worklet.ts:PlayerProcessor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    }
+  ]
+}

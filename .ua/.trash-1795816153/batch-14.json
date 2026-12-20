@@ -1,0 +1,1182 @@
+{
+  "nodes": [
+    {
+      "id": "file:scripts/smoke-chat.ts",
+      "type": "file",
+      "name": "smoke-chat.ts",
+      "filePath": "scripts/smoke-chat.ts",
+      "summary": "Replays multiple WAV inputs over the live voice WebSocket to check that conversation context carries across turns.",
+      "tags": [
+        "test",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-e2e.ts",
+      "type": "file",
+      "name": "smoke-e2e.ts",
+      "filePath": "scripts/smoke-e2e.ts",
+      "summary": "Starts a voice server and replays timed audio and cursor inputs through the WebSocket pipeline, reporting latency marks with real or fake adapters.",
+      "tags": [
+        "test",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/smoke-e2e.ts:runTurn",
+      "type": "function",
+      "name": "runTurn",
+      "filePath": "scripts/smoke-e2e.ts",
+      "summary": "Runs turn using `approach`.",
+      "lineRange": [
+        94,
+        134
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/smoke-scribe.ts",
+      "type": "file",
+      "name": "smoke-scribe.ts",
+      "filePath": "scripts/smoke-scribe.ts",
+      "summary": "Replays a WAV recording through Scribe Realtime and prints transcript words, timestamps, and latency marks.",
+      "tags": [
+        "test",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-tts.ts",
+      "type": "file",
+      "name": "smoke-tts.ts",
+      "filePath": "scripts/smoke-tts.ts",
+      "summary": "Feeds incremental text to ElevenLabs models and records resulting WAV samples and first-byte latency for each transport.",
+      "tags": [
+        "test",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/elevenTts.test.ts",
+      "type": "file",
+      "name": "elevenTts.test.ts",
+      "filePath": "server/adapters/elevenTts.test.ts",
+      "summary": "Tests ElevenLabs text chunking, streamed PCM framing, lifecycle, and error handling with fake sockets and responses.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:server/adapters/elevenTts.test.ts:FakeWs",
+      "type": "class",
+      "name": "FakeWs",
+      "filePath": "server/adapters/elevenTts.test.ts",
+      "summary": "Encapsulates fake ws behavior and exposes `constructor`, `on`, `emit`, `send`.",
+      "lineRange": [
+        15,
+        51
+      ],
+      "tags": [
+        "class",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/elevenTts.ts",
+      "type": "file",
+      "name": "elevenTts.ts",
+      "filePath": "server/adapters/elevenTts.ts",
+      "summary": "Streams text to ElevenLabs over WebSocket or HTTP, batching words and maintaining PCM boundaries while tracking first audio and completion.",
+      "tags": [
+        "text-to-speech",
+        "elevenlabs",
+        "streaming"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/elevenTts.ts:splitSentences",
+      "type": "function",
+      "name": "splitSentences",
+      "filePath": "server/adapters/elevenTts.ts",
+      "summary": "Implements the `splitSentences` operation using `text`.",
+      "lineRange": [
+        120,
+        132
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/elevenTts.ts:sniffNonPcm",
+      "type": "function",
+      "name": "sniffNonPcm",
+      "filePath": "server/adapters/elevenTts.ts",
+      "summary": "Implements the `sniffNonPcm` operation using `buf`.",
+      "lineRange": [
+        135,
+        141
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/elevenTts.ts:protocolFor",
+      "type": "function",
+      "name": "protocolFor",
+      "filePath": "server/adapters/elevenTts.ts",
+      "summary": "Implements the `protocolFor` operation using `model`.",
+      "lineRange": [
+        233,
+        235
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/elevenTts.ts:createOpenTtsWs",
+      "type": "function",
+      "name": "createOpenTtsWs",
+      "filePath": "server/adapters/elevenTts.ts",
+      "summary": "Creates the streaming ElevenLabs WebSocket adapter with configurable transport dependencies.",
+      "lineRange": [
+        242,
+        379
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/elevenTts.ts:createOpenTtsHttp",
+      "type": "function",
+      "name": "createOpenTtsHttp",
+      "filePath": "server/adapters/elevenTts.ts",
+      "summary": "Creates the ElevenLabs HTTP streaming fallback used by TTS requests.",
+      "lineRange": [
+        389,
+        482
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/elevenTts.ts:Pcm16Carry",
+      "type": "class",
+      "name": "Pcm16Carry",
+      "filePath": "server/adapters/elevenTts.ts",
+      "summary": "Preserves an incomplete PCM16 sample byte across incoming chunks.",
+      "lineRange": [
+        75,
+        90
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/elevenTts.ts:WordChunker",
+      "type": "class",
+      "name": "WordChunker",
+      "filePath": "server/adapters/elevenTts.ts",
+      "summary": "Buffers text until it can send complete word chunks to the TTS service.",
+      "lineRange": [
+        98,
+        114
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/elevenTts.ts:StreamCore",
+      "type": "class",
+      "name": "StreamCore",
+      "filePath": "server/adapters/elevenTts.ts",
+      "summary": "Encapsulates stream core behavior and exposes `constructor`, `onAudio`, `audio`, `isSettled`.",
+      "lineRange": [
+        144,
+        201
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/scribe.test.ts",
+      "type": "file",
+      "name": "scribe.test.ts",
+      "filePath": "server/adapters/scribe.test.ts",
+      "summary": "Tests Scribe stream setup, framing, partial and committed results, word timing, and cancellation against a fake WebSocket.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/scribe.test.ts:setup",
+      "type": "function",
+      "name": "setup",
+      "filePath": "server/adapters/scribe.test.ts",
+      "summary": "Implements the `setup` operation using `over`.",
+      "lineRange": [
+        31,
+        45
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/scribe.test.ts:FakeWs",
+      "type": "class",
+      "name": "FakeWs",
+      "filePath": "server/adapters/scribe.test.ts",
+      "summary": "Encapsulates fake ws behavior and exposes `constructor`, `send`, `close`, `open`.",
+      "lineRange": [
+        6,
+        29
+      ],
+      "tags": [
+        "class",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/scribe.ts",
+      "type": "file",
+      "name": "scribe.ts",
+      "filePath": "server/adapters/scribe.ts",
+      "summary": "Streams PCM to ElevenLabs Scribe Realtime, joins partial and committed transcript segments, and reports timestamped words for pointing.",
+      "tags": [
+        "speech-to-text",
+        "elevenlabs",
+        "streaming"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/scribe.ts:buildScribeUrl",
+      "type": "function",
+      "name": "buildScribeUrl",
+      "filePath": "server/adapters/scribe.ts",
+      "summary": "Builds the Scribe WebSocket URL with audio format, model, and transcription options.",
+      "lineRange": [
+        53,
+        67
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/scribe.ts:filterWords",
+      "type": "function",
+      "name": "filterWords",
+      "filePath": "server/adapters/scribe.ts",
+      "summary": "Keeps timestamped speech tokens usable by the pointing pipeline.",
+      "lineRange": [
+        71,
+        76
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/scribe.ts:createOpenScribe",
+      "type": "function",
+      "name": "createOpenScribe",
+      "filePath": "server/adapters/scribe.ts",
+      "summary": "Creates a Scribe stream opener around an injectable WebSocket factory.",
+      "lineRange": [
+        91,
+        348
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/clock.ts",
+      "type": "file",
+      "name": "clock.ts",
+      "filePath": "server/clock.ts",
+      "summary": "Supplies the server's monotonic timestamp source for run timing and WebSocket clock synchronization.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/wav.test.ts",
+      "type": "file",
+      "name": "wav.test.ts",
+      "filePath": "server/wav.test.ts",
+      "summary": "Tests PCM16 WAV parsing and round trips, including RIFF padding, unsupported formats, and a bundled smoke recording.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/wav.test.ts:wav",
+      "type": "function",
+      "name": "wav",
+      "filePath": "server/wav.test.ts",
+      "summary": "Implements the `wav` operation using `chunks`.",
+      "lineRange": [
+        5,
+        19
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/wav.test.ts:fmt",
+      "type": "function",
+      "name": "fmt",
+      "filePath": "server/wav.test.ts",
+      "summary": "Implements the `fmt` operation using `rate`, `ch`, `bits`, `format`.",
+      "lineRange": [
+        20,
+        29
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/wav.ts",
+      "type": "file",
+      "name": "wav.ts",
+      "filePath": "server/wav.ts",
+      "summary": "Reads and writes PCM16 WAV data for benchmarks, replay, and captured audio output.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/wav.ts:parseWav",
+      "type": "function",
+      "name": "parseWav",
+      "filePath": "server/wav.ts",
+      "summary": "Parses wav using `buf`.",
+      "lineRange": [
+        11,
+        36
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/wav.ts:writeWavPcm16",
+      "type": "function",
+      "name": "writeWavPcm16",
+      "filePath": "server/wav.ts",
+      "summary": "Writes wav pcm16 using `pcm`, `sampleRate`, `channels`.",
+      "lineRange": [
+        38,
+        54
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/clock.test.ts",
+      "type": "file",
+      "name": "clock.test.ts",
+      "filePath": "shared/clock.test.ts",
+      "summary": "Tests clock offset selection from the lowest-round-trip sample and empty-sample handling.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/clock.ts",
+      "type": "file",
+      "name": "clock.ts",
+      "filePath": "shared/clock.ts",
+      "summary": "Chooses a WebSocket clock offset from the lowest-round-trip sample and translates timestamps between server and client time.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/clock.ts:bestOffset",
+      "type": "function",
+      "name": "bestOffset",
+      "filePath": "shared/clock.ts",
+      "summary": "Implements the `bestOffset` operation using `samples`.",
+      "lineRange": [
+        7,
+        15
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/marks.ts",
+      "type": "file",
+      "name": "marks.ts",
+      "filePath": "shared/marks.ts",
+      "summary": "Defines voice pipeline timing marks and derives comparable metrics from the recorded client and server events.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:shared/marks.ts:isMarkName",
+      "type": "function",
+      "name": "isMarkName",
+      "filePath": "shared/marks.ts",
+      "summary": "Checks whether is mark name using `s`.",
+      "lineRange": [
+        26,
+        28
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/marks.ts:deriveMetrics",
+      "type": "function",
+      "name": "deriveMetrics",
+      "filePath": "shared/marks.ts",
+      "summary": "Implements the `deriveMetrics` operation using `marks`.",
+      "lineRange": [
+        48,
+        69
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/ws.ts",
+      "type": "file",
+      "name": "ws.ts",
+      "filePath": "web/ws.ts",
+      "summary": "Wraps the browser's voice WebSocket, dispatches typed control and binary PCM frames, and synchronizes its clock with the server.",
+      "tags": [
+        "websocket",
+        "audio",
+        "protocol"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:web/ws.ts:LabSocket",
+      "type": "class",
+      "name": "LabSocket",
+      "filePath": "web/ws.ts",
+      "summary": "Owns the renderer WebSocket connection and routes protocol messages while maintaining its clock offset.",
+      "lineRange": [
+        11,
+        103
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:scripts/smoke-chat.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-chat.ts",
+      "target": "file:server/index.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-chat.ts",
+      "target": "file:server/wav.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-chat.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-chat.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-e2e.ts",
+      "target": "file:server/index.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-e2e.ts",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-e2e.ts",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-e2e.ts",
+      "target": "file:server/wav.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-e2e.ts",
+      "target": "file:shared/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-e2e.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-e2e.ts",
+      "target": "file:shared/marks.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-e2e.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-e2e.ts",
+      "target": "function:scripts/smoke-e2e.ts:runTurn",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-scribe.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-scribe.ts",
+      "target": "file:server/adapters/scribe.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-scribe.ts",
+      "target": "file:server/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-scribe.ts",
+      "target": "file:server/wav.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-scribe.ts",
+      "target": "file:shared/marks.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-tts.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-tts.ts",
+      "target": "file:server/adapters/elevenTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-tts.ts",
+      "target": "file:server/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-tts.ts",
+      "target": "file:server/wav.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-tts.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.test.ts",
+      "target": "file:server/adapters/elevenTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "file:server/adapters/elevenTts.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.test.ts",
+      "target": "class:server/adapters/elevenTts.test.ts:FakeWs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "function:server/adapters/elevenTts.ts:splitSentences",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "function:server/adapters/elevenTts.ts:splitSentences",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "function:server/adapters/elevenTts.ts:sniffNonPcm",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "function:server/adapters/elevenTts.ts:sniffNonPcm",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "function:server/adapters/elevenTts.ts:protocolFor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "function:server/adapters/elevenTts.ts:protocolFor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "function:server/adapters/elevenTts.ts:createOpenTtsWs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "function:server/adapters/elevenTts.ts:createOpenTtsWs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "function:server/adapters/elevenTts.ts:createOpenTtsHttp",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "function:server/adapters/elevenTts.ts:createOpenTtsHttp",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "class:server/adapters/elevenTts.ts:Pcm16Carry",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "class:server/adapters/elevenTts.ts:Pcm16Carry",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "class:server/adapters/elevenTts.ts:WordChunker",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "class:server/adapters/elevenTts.ts:WordChunker",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/elevenTts.ts",
+      "target": "class:server/adapters/elevenTts.ts:StreamCore",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/elevenTts.ts:createOpenTtsWs",
+      "target": "function:server/adapters/elevenTts.ts:protocolFor",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.test.ts",
+      "target": "file:server/adapters/scribe.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.test.ts",
+      "target": "file:shared/marks.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.ts",
+      "target": "file:server/adapters/scribe.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.test.ts",
+      "target": "function:server/adapters/scribe.test.ts:setup",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.test.ts",
+      "target": "class:server/adapters/scribe.test.ts:FakeWs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/scribe.test.ts:setup",
+      "target": "function:server/adapters/scribe.ts:createOpenScribe",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.ts",
+      "target": "file:server/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.ts",
+      "target": "function:server/adapters/scribe.ts:buildScribeUrl",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.ts",
+      "target": "function:server/adapters/scribe.ts:buildScribeUrl",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.ts",
+      "target": "function:server/adapters/scribe.ts:filterWords",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.ts",
+      "target": "function:server/adapters/scribe.ts:filterWords",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.ts",
+      "target": "function:server/adapters/scribe.ts:createOpenScribe",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/scribe.ts",
+      "target": "function:server/adapters/scribe.ts:createOpenScribe",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/scribe.ts:createOpenScribe",
+      "target": "function:server/adapters/scribe.ts:buildScribeUrl",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/clock.ts",
+      "target": "file:shared/marks.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/wav.test.ts",
+      "target": "file:server/wav.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/wav.ts",
+      "target": "file:server/wav.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/wav.test.ts",
+      "target": "function:server/wav.test.ts:wav",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/wav.test.ts",
+      "target": "function:server/wav.test.ts:fmt",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/wav.ts",
+      "target": "function:server/wav.ts:parseWav",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/wav.ts",
+      "target": "function:server/wav.ts:parseWav",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/wav.ts",
+      "target": "function:server/wav.ts:writeWavPcm16",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/wav.ts",
+      "target": "function:server/wav.ts:writeWavPcm16",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clock.test.ts",
+      "target": "file:shared/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clock.ts",
+      "target": "file:shared/clock.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clock.ts",
+      "target": "function:shared/clock.ts:bestOffset",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clock.ts",
+      "target": "function:shared/clock.ts:bestOffset",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/marks.ts",
+      "target": "function:shared/marks.ts:isMarkName",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/marks.ts",
+      "target": "function:shared/marks.ts:isMarkName",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/marks.ts",
+      "target": "function:shared/marks.ts:deriveMetrics",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/marks.ts",
+      "target": "function:shared/marks.ts:deriveMetrics",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/ws.ts",
+      "target": "file:shared/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/ws.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/ws.ts",
+      "target": "class:web/ws.ts:LabSocket",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/ws.ts",
+      "target": "class:web/ws.ts:LabSocket",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/ws.ts",
+      "target": "file:server/index.ts",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    }
+  ]
+}

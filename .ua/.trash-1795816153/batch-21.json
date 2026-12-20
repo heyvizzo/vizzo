@@ -1,0 +1,73 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/changes.html",
+      "type": "file",
+      "name": "changes.html",
+      "filePath": "web/changes.html",
+      "summary": "Defines the Changes window markup used to inspect edits and manage source-control actions.",
+      "tags": [
+        "interface",
+        "web",
+        "html"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/chat.html",
+      "type": "file",
+      "name": "chat.html",
+      "filePath": "web/chat.html",
+      "summary": "Defines the voice chat sidebar markup for recording, conversation output and status.",
+      "tags": [
+        "interface",
+        "web",
+        "html"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/settings.html",
+      "type": "file",
+      "name": "settings.html",
+      "filePath": "web/settings.html",
+      "summary": "Defines the Settings window markup for speech engines, models, permissions and desktop preferences.",
+      "tags": [
+        "interface",
+        "web",
+        "html"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/changes.html",
+      "target": "file:web/changes/main.ts",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat.html",
+      "target": "file:web/chat/main.ts",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat.html",
+      "target": "file:web/public/style.css",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings.html",
+      "target": "file:web/settings/main.ts",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    }
+  ]
+}

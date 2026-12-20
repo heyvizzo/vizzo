@@ -1,0 +1,62 @@
+[
+  {
+    "sourcePath": "vite.config.ts",
+    "targetPath": "web/chat.html",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "electron/main.ts",
+    "targetPath": "web/chat.html",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "web/chat.html",
+    "targetPath": "web/chat/main.ts",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "vite.config.ts",
+    "targetPath": "web/settings.html",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "electron/main.ts",
+    "targetPath": "web/settings.html",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "web/settings.html",
+    "targetPath": "web/settings/main.ts",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "vite.config.ts",
+    "targetPath": "web/changes.html",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "electron/main.ts",
+    "targetPath": "web/changes.html",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "web/changes.html",
+    "targetPath": "web/changes/main.ts",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "server/adapters/claude.ts",
+    "targetPath": "server/prompts/router.md",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "server/adapters/claude.ts",
+    "targetPath": "server/prompts/solver.md",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "server/adapters/claude.ts",
+    "targetPath": "server/prompts/fillers.md",
+    "type": "depends_on"
+  }
+]

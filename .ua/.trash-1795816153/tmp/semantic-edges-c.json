@@ -1,0 +1,112 @@
+[
+  {
+    "sourcePath": "package.json",
+    "targetPath": "scripts/after-pack.cjs",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "scripts/theme-css.ts",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "electron/main.ts",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "electron/changes-preload.ts",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "vite.config.ts",
+    "targetPath": "web/chat.html",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "vite.config.ts",
+    "targetPath": "web/settings.html",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "vite.config.ts",
+    "targetPath": "web/changes.html",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "electron/main.ts",
+    "targetPath": "electron/changes-preload.ts",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "web/chat.html",
+    "targetPath": "web/public/style.css",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "web/audio/context.ts",
+    "targetPath": "web/audio/capture-worklet.ts",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "web/audio/context.ts",
+    "targetPath": "web/audio/player-worklet.ts",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "server/adapters/macTts.ts",
+    "targetPath": "tools/mactts/main.swift",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "server/adapters/localStt.ts",
+    "targetPath": "tools/macstt/main.swift",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "server/adapters/localStt.ts",
+    "targetPath": "tools/localstt/server.py",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "server/adapters/localTts.ts",
+    "targetPath": "tools/localtts/server.py",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "server/memory.ts",
+    "targetPath": "tools/memfoot/main.swift",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "scripts/build-native.sh",
+    "targetPath": "tools/macstt/main.swift",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "scripts/build-native.sh",
+    "targetPath": "tools/mactts/main.swift",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "scripts/build-dmg-background.sh",
+    "targetPath": "scripts/dmg-background.swift",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "scripts/build-icon.sh",
+    "targetPath": "scripts/icon-compose.swift",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "docs/BENCH-claude-backends.md",
+    "targetPath": "docs/report-data/bench-claude-backends.json",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/BENCH-tts.md",
+    "targetPath": "docs/report-data/bench-tts.json",
+    "type": "documents"
+  }
+]

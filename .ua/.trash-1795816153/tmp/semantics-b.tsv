@@ -1,0 +1,133 @@
+server/adapters/claudeParse.test.ts|Exercises incremental extraction of Claude router fields, estimates, spoken lines and narration across fragmented JSON, escapes and partial values.
+server/adapters/claudeParse.ts|Parses streamed router JSON and separates the solver's spoken line from detailed text while preserving incomplete tokens between incoming chunks.
+server/adapters/harnessThread.test.ts|Checks continuation identity, process release, handoff coordination and the configuration pinned to each native harness session.
+server/adapters/openRouterStt.test.ts|Verifies the OpenRouter speech adapter's WAV payload, word timestamps, model selection and empty-input and error behavior.
+server/adapters/openRouterStt.ts|Buffers microphone PCM until commit, wraps it as WAV and requests a timestamped Whisper transcript through OpenRouter.
+server/adapters/sessionInfo.test.ts|Tests shell quoting for terminal resume commands and rules for exposing starting, reserved and active harness sessions.
+server/adapters/sessionInfo.ts|Formats provider-aware terminal resume commands and exposes active native session metadata in the UI.
+server/adapters/types.ts|Defines the adapter contracts for speech recognition, synthesis, routing, solver calls and persistent coding harness sessions.
+server/adapters/voiceCues.ts|Provides English acting cues for Fish Audio and gates their use to the spoken parts of replies on that engine.
+server/browserPage.ts|Tracks the Electron browser pane's current URL and lets voice notices check whether the user is still on the originating page.
+server/centralSession.test.ts|Checks publication and selection of central and background native sessions, including reset and visibility rules.
+server/centralSession.ts|Manages the native coding harness session for the central conversation and keeps finished background tasks available for follow-up.
+server/connection.ts|Provides a typed WebSocket connection cache that disposes replaced entries and releases resources on disconnect.
+server/conversation.ts|Stores process-wide chat history and prepares bounded replay text and recent drawing context for new model sessions.
+server/cost.test.ts|Tests voice and model cost calculations, including prompt-size tiers, fast models and complete-turn totals.
+server/cost.ts|Computes per-call and per-turn costs from model token counts, speech duration, synthesized characters and billing metadata.
+server/drawing.test.ts|Tests drawing ingestion and bounded image retention across turn previews, central follow-ups and per-element threads.
+server/orchestrators/chat.test.ts|Exercises spoken acknowledgments, progress lines, navigation-aware replies and background completion in chat mode.
+server/orchestrators/cursorOnly.test.ts|Verifies dictation and pointing events on release, including missing audio timestamps, provider failures and cancellation.
+server/orchestrators/cursorOnly.ts|Runs speech recognition and cursor matching for dictation without invoking routing, the solver or synthesis.
+server/orchestrators/deps.ts|Connects the orchestration layer's injected interfaces to real speech, router and solver adapters.
+server/orchestrators/fakes.ts|Provides configurable fake recognition, synthesis and model responses for deterministic tests and key-free development.
+server/orchestrators/fillers.ts|Schedules short progress lines while a foreground solver request is running and coordinates stopping them when the answer is ready.
+server/orchestrators/handoff.test.ts|Verifies that underestimated work can move from the foreground into a background job while preserving its native request and reporting the result once.
+server/orchestrators/jobs.ts|Tracks and cancels background solver requests, then delivers their results and optional speech through the connection channel.
+server/orchestrators/language.test.ts|Checks language selection across configured languages, recognition hints, router decisions and per-language settings.
+server/orchestrators/memory.test.ts|Tests how chat history reaches the router and solver, and how reset or stateless modes affect replay.
+web/cursor/drawingSpeech.ts|Tracks dictated phrases in drawing feedback and associates them with numbered strokes using explicit choices or recording timing.
+web/cursor/drawingSpeechPanel.ts|Renders editable phrase-to-mark links beside a drawing and lets users select or revise the linked strokes.
+web/cursor/historyNav.test.ts|Verifies swipe direction, travel thresholds, history availability, scroll ownership and momentum handling.
+web/cursor/historyNav.ts|Installs browser back and forward gestures that respect horizontal page scrolling and show a navigation indicator.
+web/cursor/inlineForm.ts|Shares a comment and thread input component that routes dictation to the active field and submits or queues feedback.
+web/cursor/markdown.test.ts|Tests inline formatting, links, code, list and table parsing, and the treatment of literal delimiters.
+web/cursor/markdown.ts|Parses the Markdown subset used in assistant replies and renders it as DOM nodes for the page overlays.
+web/cursor/orbColor.ts|Mixes and resamples color stops in linear color space for the assistant's orb animations.
+web/cursor/overlay.ts|Displays captured pointing samples and resolved element highlights on the page.
+web/cursor/pageBridge.test.ts|Tests scoped page actions and the merging and clock alignment of event batches crossing the Electron bridge.
+web/cursor/pageBridge.ts|Validates page-originating actions and adapts remote page samples and events to the chat renderer's time base.
+web/cursor/pageContext.test.ts|Covers click grouping, drag filtering, highlight merging and bounded selection text in page context capture.
+web/cursor/pageContext.ts|Records clicks and selections during a turn, grouping repeated clicks and preserving the selection that existed before recording.
+web/cursor/panelDrag.ts|Adds drag handling to an in-page panel and reports moves so its position can be retained.
+web/cursor/particlesOrb.ts|Renders the particle-style assistant orb with color and motion that respond to voice state.
+web/cursor/plasmaOrb.ts|Renders a WebGL plasma orb with a shared palette and transitions between listening, thinking and speaking.
+web/cursor/pulseOrb.ts|Implements the CSS-based pulse orb and smoothly changes its motion and palette as voice activity changes.
+web/cursor/reactInfo.test.ts|Tests React 18 and 19 element metadata extraction, production-name handling and serialization of the inspector.
+web/cursor/reactInfo.ts|Reads React Fiber metadata from a DOM element to identify component lineage, props and available development source locations.
+web/cursor/sampler.ts|Samples the element under the pointer at a regular cadence and records its position, labels and DOM path for timed speech matching.
+web/cursor/session.test.ts|Checks cursor recording serialization, time conversion, target labels and compatibility with older click and highlight records.
+web/cursor/session.ts|Serializes, validates and reloads cursor session samples, pointing labels and page events with relative timestamps.
+web/cursor/threadLayout.ts|Computes viewport-constrained thread panel positions and tail offsets relative to their element markers.
+web/cursor/threadOverlay.test.ts|Tests thread anchor matching, panel positioning and the confirmation UI for deleting queued feedback or threads with changes.
+web/cursor/threadOverlay.ts|Finds thread anchors in live page content and renders their markers, panels and delete confirmations.
+web/cursor/threadPanel.ts|Renders draggable element-thread panels with messages, feedback fields, activity states and user actions.
+web/sessionBadge.ts|Renders native session status and contextual controls for copying its ID or terminal resume command.
+server/orchestrators/orchestrators.test.ts|Tests end-to-end orchestration with injected adapters, covering speech ordering, typed comments, silent turns and cancellation.
+server/orchestrators/pipeline.ts|Coordinates transcription and pointing, routes voice or typed requests, and hands off solver work while streaming text and speech to the client.
+server/orchestrators/shared.ts|Lazily opens a per-turn speech recognizer, buffering audio until the stream is ready and forwarding partial transcripts.
+server/orchestrators/trace.ts|Pairs model prompts and responses by call ID, annotates billing and optionally records traces on disk.
+server/orchestrators/turnBase.ts|Manages shared turn lifecycle, cancellation and timeouts, pointing resolution, and ordered output of text and audio segments.
+server/orchestrators/types.ts|Defines how orchestrators receive turns and dependencies, register audio and cancel handlers, and publish connection-level output.
+server/session.test.ts|Exercises the WebSocket session's thread snapshots, native release, resume behavior and cost attribution.
+server/session.ts|Translates WebSocket messages and binary audio into active turn handlers and manages thread, resume and playback bookkeeping for the connection.
+server/sessionResume.test.ts|Verifies that terminal resume waits for the requested native session to release and reports unrelated IDs or release failures.
+server/sessionResume.ts|Releases the matching central or element-thread harness for terminal resume and waits for the active writer to close.
+server/threads/floor.test.ts|Checks that spoken notices serialize, yield to an active turn and follow priority, cancellation and silent-mode rules.
+server/threads/floor.ts|Queues thread announcements on a shared speaking floor and yields that audio channel when a live turn starts.
+server/threads/lifecycle.test.ts|Exercises thread deletion, reset and quit coordination with persisted state and source-control handoffs.
+server/threads/persist.test.ts|Verifies that thread messages, anchors and interrupted work survive restarts and that invalid saved records are ignored.
+server/threads/persist.ts|Reads and writes the on-disk thread snapshots used to restore state when a project reopens.
+server/threads/pipeline.test.ts|Checks how the voice pipeline creates, clarifies, follows up on, corrects and announces element threads.
+server/threads/policy.test.ts|Tests focus selection and multilingual completion, reminder and reconciliation text for thread notices.
+server/threads/policy.ts|Chooses how thread activity is announced based on focus, concurrent work, page context and language.
+server/threads/runner.test.ts|Tests per-thread execution queues, corrections, cancellation, overlapping file edits and completion announcements.
+server/threads/runner.ts|Serializes requests inside a persistent element-thread harness, manages corrections and interruptions, and coordinates result announcements and edit reconciliation.
+server/threads/store.ts|Owns element-thread records, exposes snapshots and events, and saves thread state for restoration across launches.
+server/threads/turn.test.ts|Tests how spoken, typed and pinned-panel feedback selects an existing thread, starts a new one or stays in the central conversation.
+server/threads/turn.ts|Builds element anchors and thread briefs for the router, then decides which thread or conversation should receive the request.
+shared/config.test.ts|Checks task timeout validation and compatibility with saved configuration made before the timeout fields existed.
+shared/config.ts|Defines run settings, speech engine and model catalogs, language support, harness choices and validation defaults shared by client and server.
+shared/threads.ts|Defines thread records, anchors, activity and notice state shared across the server and UI, plus display title and page URL helpers.
+scripts/bench-tts.ts|Benchmarks the configured TTS adapters across repeated utterances and reports latency percentiles and related measurements.
+server/adapters/engineHost.test.ts|Exercises helper startup, readiness, shutdown, process crashes and retry through the local speech engine host.
+server/adapters/engineHost.ts|Manages one helper process per local speech engine and reports startup, readiness, failures and stop state.
+server/adapters/fishTts.test.ts|Checks OpenRouter Fish Audio request styling, voice selection and resampling, including clipping and failed requests.
+server/adapters/fishTts.ts|Sends sentence-level synthesis requests to Fish Audio through OpenRouter and resamples the returned PCM to Vizzo's playback rate.
+server/adapters/localStt.test.ts|Tests WhisperKit confidence scoring across candidate languages and how recognition handles silence.
+server/adapters/localStt.ts|Adapts installed on-device recognizers to the common STT interface and handles model startup, helper communication and language selection.
+server/adapters/localTts.test.ts|Checks local synthesis engine discovery and the clause heuristics used to split long sentences.
+server/adapters/localTts.ts|Adapts installed local TTS models to the streaming synthesis interface using Python helpers and framed audio.
+server/adapters/macTts.test.ts|Tests sentence splitting and checks the macOS helper's streaming audio and first-byte timing when available.
+server/adapters/macTts.ts|Builds and manages the Swift macOS text-to-speech helper and exposes it through the common streaming interface.
+server/adapters/openaiTts.test.ts|Verifies that sentence requests can finish out of order while audio remains ordered and aligned to 16-bit samples.
+server/adapters/openaiTts.ts|Wraps the OpenAI speech endpoint in the streaming TTS interface and requests PCM per sentence.
+server/adapters/pcmResample.test.ts|Verifies PCM output length, matching-rate pass-through and invariance to input chunk boundaries.
+server/adapters/pcmResample.ts|Implements a stateful streaming PCM16 resampler that preserves interpolation across chunk boundaries.
+server/adapters/sentenceTts.ts|Turns per-sentence synthesis requests into an ordered PCM stream with buffering, timing marks and cancellation.
+server/adapters/sentences.ts|Splits streamed text into complete sentences or clauses while keeping remaining text for subsequent input.
+server/paths.ts|Resolves server assets and writable speech model and environment directories for development and packaged Electron builds.
+server/results.ts|Appends per-turn run records to dated JSONL traces, with separate naming for chat and benchmark sessions.
+server/speechEngines.test.ts|Checks persisted model normalization and the mapping from selected speech options to local engines.
+server/speechEngines.ts|Persists speech selections and starts or stops the corresponding local engines while exposing process and readiness state.
+server/speechInstall.test.ts|Exercises the installer queue, prerequisite consent, progress reporting and detection of incomplete installations.
+server/speechInstall.ts|Queues local speech model installation and removal, checks prerequisites and reports download, process and disk progress.
+server/ttsVoices.test.ts|Checks voice menus for local models, including installation-aware Piper listing and default ranking.
+server/ttsVoices.ts|Builds available voice catalogs for system and local speech engines from presets and installed model files.
+electron/cookies.test.ts|Verifies browser cookie import and normalization across domain, expiry, SameSite, secure and browser-specific formats.
+electron/cookies.ts|Reads cookies from supported local browser profiles and normalizes them for import into Electron's browsing session.
+electron/instructions.test.ts|Checks that global and project instructions persist, that project aliases share a canonical key and that invalid legacy fields are ignored.
+electron/instructions.ts|Reads, validates and edits global and project-scoped instructions keyed by canonical project folders.
+electron/main.ts|Owns Electron startup, browser and sidebar views, IPC and permission boundaries, settings windows and the per-project server process.
+electron/permissions.ts|Reports microphone, disk and browser credential permission state to the app without opening permission prompts during status checks.
+electron/rename.test.ts|Tests migration of the application's old data directory and recovery of encrypted preferences under former app names.
+electron/rename.ts|Migrates data from former app names and locates or cleans up their Keychain entries.
+electron/secrets.test.ts|Checks secure storage round trips, migration of plaintext keys, unavailable encryption and invalid ciphertext behavior.
+electron/secrets.ts|Separates readable settings from encrypted API keys and provides compatible decryption for command-line development tools.
+electron/settings.test.ts|Checks valid settings and environment keys, cleared-value handling, legacy preferences and permission descriptions.
+electron/settings.ts|Resolves the desktop settings file, validates supported environment fields and loads saved configuration into standalone server tools.
+electron/shellPath.test.ts|Tests command lookup paths inherited from a login shell and graceful fallback when the shell is unavailable.
+electron/shellPath.ts|Combines Electron's existing path with the login-shell path so installed coding harness commands can be located.
+electron/uninstall.test.ts|Verifies path selection for cleanup in development and packaged builds and rejects broad or unsafe root paths.
+electron/uninstall.ts|Computes the exact existing paths and bundle identifiers used by the app's uninstall flow.
+electron/webServer.test.ts|Exercises local static-file serving and HTTP and WebSocket forwarding, including unavailable upstream and out-of-root paths.
+electron/webServer.ts|Serves the built sidebar UI from a local port and proxies its API and WebSocket traffic to the active project server.
+scripts/probe-eleven-tts.ts|Profiles ElevenLabs streaming synthesis with sample inputs and reports timing observations.
+scripts/probe-scribe.ts|Streams sample or fixture audio to Scribe and measures how chunking and commit affect transcript timing.
+server/cli.ts|Starts the standalone development server with desktop settings, project selection and optional fake vendor adapters.
+shared/changesPreferences.ts|Normalizes source-control preferences and validates model-tier timeouts for generated commit messages.
+server/prompts/fillers.md|Defines the model prompt and output conventions for short spoken progress lines during foreground work.
+server/prompts/router.md|Specifies how the routing model should classify requests, interpret pointing context and return structured intent, timing and spoken text.
+server/prompts/solver.md|Defines how the coding model should use captured web context, conversation history and drawing attachments, and return spoken and detailed replies.
+web/changes.html|Defines the Changes window markup used to inspect edits and manage source-control actions.
+web/chat.html|Defines the voice chat sidebar markup for recording, conversation output and status.
+web/settings.html|Defines the Settings window markup for speech engines, models, permissions and desktop preferences.

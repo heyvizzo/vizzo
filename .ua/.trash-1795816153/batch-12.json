@@ -1,0 +1,2329 @@
+{
+  "nodes": [
+    {
+      "id": "file:server/adapters/opencodeEditEvents.test.ts",
+      "type": "file",
+      "name": "opencodeEditEvents.test.ts",
+      "filePath": "server/adapters/opencodeEditEvents.test.ts",
+      "summary": "Tests OpenCode attribution for completed tool parts, exact before and after contents, reconnect identity, and unsupported changes.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/opencodeEditEvents.ts",
+      "type": "file",
+      "name": "opencodeEditEvents.ts",
+      "filePath": "server/adapters/opencodeEditEvents.ts",
+      "summary": "Interprets completed OpenCode edit and patch tool outputs as exact file changes when their metadata supports attribution.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/opencodeEditEvents.ts:numberedPatch",
+      "type": "function",
+      "name": "numberedPatch",
+      "filePath": "server/adapters/opencodeEditEvents.ts",
+      "summary": "Implements the `numberedPatch` operation using `path`, `patch`, `deletion`.",
+      "lineRange": [
+        27,
+        63
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/opencodeEditEvents.ts:patchChanges",
+      "type": "function",
+      "name": "patchChanges",
+      "filePath": "server/adapters/opencodeEditEvents.ts",
+      "summary": "Implements the `patchChanges` operation using `files`.",
+      "lineRange": [
+        65,
+        81
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/opencodeEditEvents.ts:opencodeEditEvent",
+      "type": "function",
+      "name": "opencodeEditEvent",
+      "filePath": "server/adapters/opencodeEditEvents.ts",
+      "summary": "Opencodes edit event using `value`.",
+      "lineRange": [
+        84,
+        107
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/rpcEditEvents.test.ts",
+      "type": "file",
+      "name": "rpcEditEvents.test.ts",
+      "filePath": "server/adapters/rpcEditEvents.test.ts",
+      "summary": "Tests OhMyPi RPC update and deletion evidence and verifies that ambiguous Pi and move results remain unattributed.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/rpcEditEvents.ts",
+      "type": "file",
+      "name": "rpcEditEvents.ts",
+      "filePath": "server/adapters/rpcEditEvents.ts",
+      "summary": "Parses RPC harness tool-result evidence and records why a provider or event cannot support exact file attribution.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/rpcEditEvents.ts:rpcEditAttributionUnavailableReason",
+      "type": "function",
+      "name": "rpcEditAttributionUnavailableReason",
+      "filePath": "server/adapters/rpcEditEvents.ts",
+      "summary": "Implements the `rpcEditAttributionUnavailableReason` operation using `harness`.",
+      "lineRange": [
+        16,
+        18
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/rpcEditEvents.ts:ompFileChange",
+      "type": "function",
+      "name": "ompFileChange",
+      "filePath": "server/adapters/rpcEditEvents.ts",
+      "summary": "Implements the `ompFileChange` operation using `value`.",
+      "lineRange": [
+        26,
+        36
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/rpcEditEvents.ts:ompFileChanges",
+      "type": "function",
+      "name": "ompFileChanges",
+      "filePath": "server/adapters/rpcEditEvents.ts",
+      "summary": "Implements the `ompFileChanges` operation using `value`.",
+      "lineRange": [
+        38,
+        53
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/rpcEditEvents.ts:createRpcEditEventParser",
+      "type": "function",
+      "name": "createRpcEditEventParser",
+      "filePath": "server/adapters/rpcEditEvents.ts",
+      "summary": "Creates rpc edit event parser using `harness`.",
+      "lineRange": [
+        60,
+        82
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/stopSettlement.test.ts",
+      "type": "file",
+      "name": "stopSettlement.test.ts",
+      "filePath": "server/adapters/stopSettlement.test.ts",
+      "summary": "Exercises how native harness stops, timeouts, late edit events, and lingering child processes affect settlement.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/stopSettlement.test.ts:start",
+      "type": "function",
+      "name": "start",
+      "filePath": "server/adapters/stopSettlement.test.ts",
+      "summary": "Implements the `start` operation using `harness`, `mode`, `taskTimeout`, `gate`.",
+      "lineRange": [
+        36,
+        50
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/voiceCues.test.ts",
+      "type": "file",
+      "name": "voiceCues.test.ts",
+      "filePath": "server/adapters/voiceCues.test.ts",
+      "summary": "Checks when English Drama 3 expressiveness cues enter router, progress, and solver prompts.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/warmPool.test.ts",
+      "type": "file",
+      "name": "warmPool.test.ts",
+      "filePath": "server/adapters/warmPool.test.ts",
+      "summary": "Runs fake CLI agents to test prewarming, replenishment, cold starts, and reconfiguration when tier choices change.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/warmPool.ts",
+      "type": "file",
+      "name": "warmPool.ts",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Keeps prestarted coding agents for each model role, reconfigures pools on tier changes, and hands dedicated agents to persistent sessions.",
+      "tags": [
+        "model-adapter",
+        "agent-pool",
+        "sessions"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/warmPool.ts:setAgentFactory",
+      "type": "function",
+      "name": "setAgentFactory",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Implements the `setAgentFactory` operation using `fn`.",
+      "lineRange": [
+        31,
+        33
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/warmPool.ts:agentSpec",
+      "type": "function",
+      "name": "agentSpec",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Implements the `agentSpec` operation using `role`, `choice`, `persist`, `projectFolder`.",
+      "lineRange": [
+        39,
+        52
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/warmPool.ts:configureWarm",
+      "type": "function",
+      "name": "configureWarm",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Reconciles active pools with the current tier selections and starts agents for newly selected harnesses.",
+      "lineRange": [
+        121,
+        144
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/warmPool.ts:harnessRequest",
+      "type": "function",
+      "name": "harnessRequest",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Uses a ready agent when possible and starts a request directly when no matching pool is available.",
+      "lineRange": [
+        150,
+        190
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/warmPool.ts:takeSessionAgent",
+      "type": "function",
+      "name": "takeSessionAgent",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Takes an agent dedicated to a new or resumed session outside the normal one-request pool lifecycle.",
+      "lineRange": [
+        199,
+        211
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/warmPool.ts:releaseSessionAgent",
+      "type": "function",
+      "name": "releaseSessionAgent",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Implements the `releaseSessionAgent` operation using `agent`.",
+      "lineRange": [
+        214,
+        217
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/warmPool.ts:releaseSessionAgentForResume",
+      "type": "function",
+      "name": "releaseSessionAgentForResume",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Implements the `releaseSessionAgentForResume` operation using `agent`.",
+      "lineRange": [
+        220,
+        223
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/warmPool.ts:warmStatus",
+      "type": "function",
+      "name": "warmStatus",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Implements the `warmStatus` operation through `[...pools.values()].map`, `pools.values`.",
+      "lineRange": [
+        226,
+        232
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/warmPool.ts:stopWarm",
+      "type": "function",
+      "name": "stopWarm",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Implements the `stopWarm` operation through `pools.values`, `p.stop`, `pools.clear`.",
+      "lineRange": [
+        235,
+        241
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/warmPool.ts:Pool",
+      "type": "class",
+      "name": "Pool",
+      "filePath": "server/adapters/warmPool.ts",
+      "summary": "Encapsulates pool behavior and exposes `constructor`, `fill`, `take`, `waiting`.",
+      "lineRange": [
+        56,
+        91
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/gitContext.test.ts",
+      "type": "file",
+      "name": "gitContext.test.ts",
+      "filePath": "server/gitContext.test.ts",
+      "summary": "Uses a disposable Git repository to test solver context for status, recent commits, and changed-file statistics.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/gitContext.ts",
+      "type": "file",
+      "name": "gitContext.ts",
+      "filePath": "server/gitContext.ts",
+      "summary": "Collects bounded, read-only Git status, history, and diff statistics to give the solver project context.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/gitContext.ts:gitContext",
+      "type": "function",
+      "name": "gitContext",
+      "filePath": "server/gitContext.ts",
+      "summary": "Implements the `gitContext` operation using `dir`.",
+      "lineRange": [
+        21,
+        35
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/instructions.test.ts",
+      "type": "file",
+      "name": "instructions.test.ts",
+      "filePath": "server/instructions.test.ts",
+      "summary": "Verifies instruction composition across harnesses, prompt inspection, live edits, and separation between project folders.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/instructions.ts",
+      "type": "file",
+      "name": "instructions.ts",
+      "filePath": "server/instructions.ts",
+      "summary": "Reads saved global and project instructions at solver dispatch and appends their labeled sections and precedence rules to the prompt.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/instructions.ts:solverInstructions",
+      "type": "function",
+      "name": "solverInstructions",
+      "filePath": "server/instructions.ts",
+      "summary": "Implements the `solverInstructions` operation using `folder`.",
+      "lineRange": [
+        6,
+        17
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/instructions.ts:appendInstructions",
+      "type": "function",
+      "name": "appendInstructions",
+      "filePath": "server/instructions.ts",
+      "summary": "Implements the `appendInstructions` operation using `system`, `sections`.",
+      "lineRange": [
+        19,
+        21
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/llmProviders.ts",
+      "type": "file",
+      "name": "llmProviders.ts",
+      "filePath": "server/llmProviders.ts",
+      "summary": "Discovers installed coding harnesses and available provider model choices for Settings, including cached scans and parsed CLI listings.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/llmProviders.ts:providerStatus",
+      "type": "function",
+      "name": "providerStatus",
+      "filePath": "server/llmProviders.ts",
+      "summary": "Implements the `providerStatus` operation through `HARNESSES.map`, `harnessBin`, `API_PROVIDERS.map`.",
+      "lineRange": [
+        35,
+        45
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmProviders.ts:apiModels",
+      "type": "function",
+      "name": "apiModels",
+      "filePath": "server/llmProviders.ts",
+      "summary": "Implements the `apiModels` operation using `id`.",
+      "lineRange": [
+        51,
+        56
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmProviders.ts:grokModels",
+      "type": "function",
+      "name": "grokModels",
+      "filePath": "server/llmProviders.ts",
+      "summary": "Implements the `grokModels` operation using `bin`.",
+      "lineRange": [
+        67,
+        95
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmProviders.ts:parseOpencodeVerbose",
+      "type": "function",
+      "name": "parseOpencodeVerbose",
+      "filePath": "server/llmProviders.ts",
+      "summary": "Parses opencode verbose using `out`.",
+      "lineRange": [
+        98,
+        108
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmProviders.ts:listModels",
+      "type": "function",
+      "name": "listModels",
+      "filePath": "server/llmProviders.ts",
+      "summary": "Implements the `listModels` operation using `id`, `bin`.",
+      "lineRange": [
+        114,
+        147
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmProviders.ts:freshModels",
+      "type": "function",
+      "name": "freshModels",
+      "filePath": "server/llmProviders.ts",
+      "summary": "Implements the `freshModels` operation using `id`.",
+      "lineRange": [
+        153,
+        164
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmProviders.ts:providerModels",
+      "type": "function",
+      "name": "providerModels",
+      "filePath": "server/llmProviders.ts",
+      "summary": "Implements the `providerModels` operation using `id`.",
+      "lineRange": [
+        169,
+        177
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmProviders.ts:scanHarnesses",
+      "type": "function",
+      "name": "scanHarnesses",
+      "filePath": "server/llmProviders.ts",
+      "summary": "Implements the `scanHarnesses` operation using `status`, `models`.",
+      "lineRange": [
+        183,
+        193
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/llmSelection.test.ts",
+      "type": "file",
+      "name": "llmSelection.test.ts",
+      "filePath": "server/llmSelection.test.ts",
+      "summary": "Tests first-run model selection and fallback to defaults offered by an installed harness.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/llmSelection.ts",
+      "type": "file",
+      "name": "llmSelection.ts",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Persists the chosen model tiers, migrates older capability settings, picks first-run defaults, and warms the saved choices.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/llmSelection.ts:warmEnabled",
+      "type": "function",
+      "name": "warmEnabled",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Implements the `warmEnabled` operation.",
+      "lineRange": [
+        24,
+        25
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmSelection.ts:migrateSelection",
+      "type": "function",
+      "name": "migrateSelection",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Implements the `migrateSelection` operation using `saved`.",
+      "lineRange": [
+        34,
+        43
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmSelection.ts:currentSelection",
+      "type": "function",
+      "name": "currentSelection",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Implements the `currentSelection` operation through `JSON.parse`, `readFileSync`, `file`.",
+      "lineRange": [
+        55,
+        72
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmSelection.ts:setSelection",
+      "type": "function",
+      "name": "setSelection",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Implements the `setSelection` operation using `sel`.",
+      "lineRange": [
+        75,
+        81
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmSelection.ts:selectionNotice",
+      "type": "function",
+      "name": "selectionNotice",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Implements the `selectionNotice` operation through `currentSelection`.",
+      "lineRange": [
+        84,
+        87
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmSelection.ts:dismissSelectionNotice",
+      "type": "function",
+      "name": "dismissSelectionNotice",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Implements the `dismissSelectionNotice` operation through `currentSelection`, `save`.",
+      "lineRange": [
+        90,
+        95
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmSelection.ts:firstRunChoice",
+      "type": "function",
+      "name": "firstRunChoice",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Implements the `firstRunChoice` operation using `scan`.",
+      "lineRange": [
+        104,
+        116
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmSelection.ts:setUpFirstRun",
+      "type": "function",
+      "name": "setUpFirstRun",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Implements the `setUpFirstRun` operation through `(async () => {\n    const { providerStatus, scanHarnesses } = await import(\"./llmProviders.ts\");\n    const scanning = scanHarnesses().catch(() => []);\n    // Claude Code installed: its defaults right away (the scan goes on, filling the model lists).\n    const scan = providerStatus().some((p) => p.id === \"claude-code\" && p.available)\n      ? [{ id: \"claude-code\" as const, available: true, models: [] }]\n      : await scanning;\n    if (existsSync(file())) return;\n    const sel = firstRunChoice(scan);\n    console.log(`[llm] first run: ${sel.fast.provider} ${sel.fast.model || \"(default)\"} / ${sel.smart.provider} ${sel.smart.model || \"(default)\"}`);\n    setSelection(sel);\n  })`, `import`, `scanHarnesses().catch`.",
+      "lineRange": [
+        125,
+        139
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmSelection.ts:settledSelection",
+      "type": "function",
+      "name": "settledSelection",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Implements the `settledSelection` operation through `currentSelection`.",
+      "lineRange": [
+        142,
+        145
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/llmSelection.ts:warmSaved",
+      "type": "function",
+      "name": "warmSaved",
+      "filePath": "server/llmSelection.ts",
+      "summary": "Implements the `warmSaved` operation through `existsSync`, `file`, `setUpFirstRun`.",
+      "lineRange": [
+        148,
+        151
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/llmSelectionMigration.test.ts",
+      "type": "file",
+      "name": "llmSelectionMigration.test.ts",
+      "filePath": "server/llmSelectionMigration.test.ts",
+      "summary": "Verifies the one-time switch-default migration, preserved user choices, and persistence of its dismissible notice.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/prices.ts",
+      "type": "file",
+      "name": "prices.ts",
+      "filePath": "server/prices.ts",
+      "summary": "Loads a model pricing catalog and resolves model metadata and token costs for provider requests.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/prices.ts:loadPriceCatalog",
+      "type": "function",
+      "name": "loadPriceCatalog",
+      "filePath": "server/prices.ts",
+      "summary": "Loads price catalog using `log`.",
+      "lineRange": [
+        27,
+        56
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/prices.ts:catalogModelInfo",
+      "type": "function",
+      "name": "catalogModelInfo",
+      "filePath": "server/prices.ts",
+      "summary": "Implements the `catalogModelInfo` operation using `id`, `options`.",
+      "lineRange": [
+        62,
+        68
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/prices.ts:catalogModels",
+      "type": "function",
+      "name": "catalogModels",
+      "filePath": "server/prices.ts",
+      "summary": "Implements the `catalogModels` operation using `provider`.",
+      "lineRange": [
+        71,
+        74
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/prices.ts:priceOf",
+      "type": "function",
+      "name": "priceOf",
+      "filePath": "server/prices.ts",
+      "summary": "Implements the `priceOf` operation using `provider`, `model`.",
+      "lineRange": [
+        83,
+        96
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/prices.ts:tokenCost",
+      "type": "function",
+      "name": "tokenCost",
+      "filePath": "server/prices.ts",
+      "summary": "Implements the `tokenCost` operation using `price`, `t`.",
+      "lineRange": [
+        99,
+        104
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/prices.ts:setPriceCatalog",
+      "type": "function",
+      "name": "setPriceCatalog",
+      "filePath": "server/prices.ts",
+      "summary": "Implements the `setPriceCatalog` operation using `entries`, `lists`.",
+      "lineRange": [
+        107,
+        110
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/project.test.ts",
+      "type": "file",
+      "name": "project.test.ts",
+      "filePath": "server/project.test.ts",
+      "summary": "Checks project-folder validation, restrictions on served demo assets, and the integrity of source references in the demo page.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/project.ts",
+      "type": "file",
+      "name": "project.ts",
+      "filePath": "server/project.ts",
+      "summary": "Tracks the selected project folder, serves approved demo files, transpiles demo TypeScript, and watches for project changes.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/project.ts:setProjectDir",
+      "type": "function",
+      "name": "setProjectDir",
+      "filePath": "server/project.ts",
+      "summary": "Implements the `setProjectDir` operation using `path`.",
+      "lineRange": [
+        10,
+        15
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/project.ts:projectFile",
+      "type": "function",
+      "name": "projectFile",
+      "filePath": "server/project.ts",
+      "summary": "Implements the `projectFile` operation using `name`.",
+      "lineRange": [
+        26,
+        41
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/project.ts:watchProject",
+      "type": "function",
+      "name": "watchProject",
+      "filePath": "server/project.ts",
+      "summary": "Implements the `watchProject` operation using `onChange`.",
+      "lineRange": [
+        44,
+        58
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:server/adapters/opencodeEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/opencodeEditEvents.json",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/opencodeEditEvents.test.ts",
+      "target": "file:server/adapters/opencodeEditEvents.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "config:server/adapters/__fixtures__/opencodeEditEvents.json",
+      "target": "file:server/adapters/opencodeEditEvents.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/opencodeEditEvents.ts",
+      "target": "file:server/adapters/opencodeEditEvents.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/opencodeEditEvents.ts",
+      "target": "function:server/adapters/opencodeEditEvents.ts:numberedPatch",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/opencodeEditEvents.ts",
+      "target": "function:server/adapters/opencodeEditEvents.ts:patchChanges",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/opencodeEditEvents.ts",
+      "target": "function:server/adapters/opencodeEditEvents.ts:opencodeEditEvent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/opencodeEditEvents.ts",
+      "target": "function:server/adapters/opencodeEditEvents.ts:opencodeEditEvent",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/opencodeEditEvents.ts:patchChanges",
+      "target": "function:server/adapters/opencodeEditEvents.ts:numberedPatch",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/opencodeEditEvents.ts:opencodeEditEvent",
+      "target": "function:server/adapters/opencodeEditEvents.ts:patchChanges",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/omp-move-target.json",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/omp-rpc-edits.json",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/omp-symlink.json",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/pi-rpc-edits.json",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.test.ts",
+      "target": "file:server/adapters/rpcEditEvents.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.ts",
+      "target": "file:server/adapters/rpcEditEvents.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.ts",
+      "target": "function:server/adapters/rpcEditEvents.ts:rpcEditAttributionUnavailableReason",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.ts",
+      "target": "function:server/adapters/rpcEditEvents.ts:rpcEditAttributionUnavailableReason",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.ts",
+      "target": "function:server/adapters/rpcEditEvents.ts:ompFileChange",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.ts",
+      "target": "function:server/adapters/rpcEditEvents.ts:ompFileChanges",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.ts",
+      "target": "function:server/adapters/rpcEditEvents.ts:createRpcEditEventParser",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/rpcEditEvents.ts",
+      "target": "function:server/adapters/rpcEditEvents.ts:createRpcEditEventParser",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/rpcEditEvents.ts:ompFileChanges",
+      "target": "function:server/adapters/rpcEditEvents.ts:ompFileChange",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/rpcEditEvents.ts:createRpcEditEventParser",
+      "target": "function:server/adapters/rpcEditEvents.ts:ompFileChanges",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/stopSettlement.test.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/stopSettlement.test.ts",
+      "target": "file:server/adapters/harnessThread.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/stopSettlement.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/stopSettlement.test.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/stopSettlement.test.ts",
+      "target": "file:server/changes/ledgerWorkerClient.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/stopSettlement.test.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/stopSettlement.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/stopSettlement.test.ts",
+      "target": "function:server/adapters/stopSettlement.test.ts:start",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/voiceCues.test.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/voiceCues.test.ts",
+      "target": "file:server/adapters/voiceCues.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/voiceCues.ts",
+      "target": "file:server/adapters/voiceCues.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.test.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "file:server/adapters/warmPool.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "file:server/adapters/claudeCli.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:setAgentFactory",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:setAgentFactory",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:agentSpec",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:agentSpec",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:configureWarm",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:configureWarm",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:harnessRequest",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:harnessRequest",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:takeSessionAgent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:takeSessionAgent",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:releaseSessionAgent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:releaseSessionAgent",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:releaseSessionAgentForResume",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:releaseSessionAgentForResume",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:warmStatus",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:warmStatus",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:stopWarm",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "function:server/adapters/warmPool.ts:stopWarm",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/warmPool.ts",
+      "target": "class:server/adapters/warmPool.ts:Pool",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/warmPool.ts:agentSpec",
+      "target": "function:shared/config.ts:cleanToggles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/warmPool.ts:configureWarm",
+      "target": "function:server/adapters/warmPool.ts:agentSpec",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/warmPool.ts:harnessRequest",
+      "target": "function:server/adapters/warmPool.ts:agentSpec",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/warmPool.ts:releaseSessionAgentForResume",
+      "target": "function:server/adapters/warmPool.ts:releaseSessionAgent",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/warmPool.ts:stopWarm",
+      "target": "function:server/adapters/harnesses.ts:stopSharedServers",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/gitContext.test.ts",
+      "target": "file:server/gitContext.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/gitContext.ts",
+      "target": "file:server/gitContext.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/gitContext.ts",
+      "target": "function:server/gitContext.ts:gitContext",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/gitContext.ts",
+      "target": "function:server/gitContext.ts:gitContext",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.test.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.test.ts",
+      "target": "file:server/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.test.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.ts",
+      "target": "file:server/instructions.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.ts",
+      "target": "file:electron/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.ts",
+      "target": "function:server/instructions.ts:solverInstructions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.ts",
+      "target": "function:server/instructions.ts:solverInstructions",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.ts",
+      "target": "function:server/instructions.ts:appendInstructions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/instructions.ts",
+      "target": "function:server/instructions.ts:appendInstructions",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/instructions.ts:solverInstructions",
+      "target": "function:electron/instructions.ts:instructionSnapshot",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/instructions.ts:solverInstructions",
+      "target": "function:electron/instructions.ts:readInstructions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/instructions.ts:solverInstructions",
+      "target": "function:electron/settings.ts:desktopSettingsPath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/instructions.ts:appendInstructions",
+      "target": "function:server/instructions.ts:solverInstructions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "file:server/adapters/claudeCli.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "file:server/prices.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:providerStatus",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:providerStatus",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:apiModels",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:apiModels",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:grokModels",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:parseOpencodeVerbose",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:parseOpencodeVerbose",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:listModels",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:freshModels",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:providerModels",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:providerModels",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:scanHarnesses",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmProviders.ts",
+      "target": "function:server/llmProviders.ts:scanHarnesses",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmProviders.ts:providerStatus",
+      "target": "function:server/adapters/harnesses.ts:harnessBin",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmProviders.ts:apiModels",
+      "target": "function:server/prices.ts:loadPriceCatalog",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmProviders.ts:apiModels",
+      "target": "function:server/prices.ts:catalogModels",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmProviders.ts:listModels",
+      "target": "function:server/llmProviders.ts:grokModels",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmProviders.ts:listModels",
+      "target": "function:server/llmProviders.ts:parseOpencodeVerbose",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmProviders.ts:freshModels",
+      "target": "function:server/llmProviders.ts:apiModels",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmProviders.ts:freshModels",
+      "target": "function:server/adapters/harnesses.ts:harnessBin",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmProviders.ts:freshModels",
+      "target": "function:server/llmProviders.ts:listModels",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmProviders.ts:providerModels",
+      "target": "function:server/adapters/harnesses.ts:harnessBin",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmProviders.ts:providerModels",
+      "target": "function:server/llmProviders.ts:freshModels",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.test.ts",
+      "target": "file:server/llmSelection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "file:server/llmSelection.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:warmEnabled",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:warmEnabled",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:migrateSelection",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:migrateSelection",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:currentSelection",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:currentSelection",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:setSelection",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:setSelection",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:selectionNotice",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:selectionNotice",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:dismissSelectionNotice",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:dismissSelectionNotice",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:firstRunChoice",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:firstRunChoice",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:setUpFirstRun",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:settledSelection",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:settledSelection",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:warmSaved",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelection.ts",
+      "target": "function:server/llmSelection.ts:warmSaved",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:migrateSelection",
+      "target": "function:shared/config.ts:migrateChoice",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:migrateSelection",
+      "target": "function:shared/config.ts:toggleOn",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:currentSelection",
+      "target": "function:shared/config.ts:llmOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:currentSelection",
+      "target": "function:server/llmSelection.ts:migrateSelection",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:setSelection",
+      "target": "function:server/llmSelection.ts:currentSelection",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:setSelection",
+      "target": "function:shared/config.ts:llmOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:setSelection",
+      "target": "function:server/llmSelection.ts:warmEnabled",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:setSelection",
+      "target": "function:server/adapters/warmPool.ts:configureWarm",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:selectionNotice",
+      "target": "function:server/llmSelection.ts:currentSelection",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:dismissSelectionNotice",
+      "target": "function:server/llmSelection.ts:currentSelection",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:setUpFirstRun",
+      "target": "function:server/llmSelection.ts:firstRunChoice",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:setUpFirstRun",
+      "target": "function:server/llmSelection.ts:setSelection",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:settledSelection",
+      "target": "function:server/llmSelection.ts:currentSelection",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:warmSaved",
+      "target": "function:server/llmSelection.ts:setUpFirstRun",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:warmSaved",
+      "target": "function:server/llmSelection.ts:warmEnabled",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:warmSaved",
+      "target": "function:server/adapters/warmPool.ts:configureWarm",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/llmSelection.ts:warmSaved",
+      "target": "function:server/llmSelection.ts:currentSelection",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/llmSelectionMigration.test.ts",
+      "target": "file:server/llmSelection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:loadPriceCatalog",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:loadPriceCatalog",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:catalogModelInfo",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:catalogModelInfo",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:catalogModels",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:catalogModels",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:priceOf",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:priceOf",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:tokenCost",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:tokenCost",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:setPriceCatalog",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/prices.ts",
+      "target": "function:server/prices.ts:setPriceCatalog",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/prices.ts:loadPriceCatalog",
+      "target": "function:server/prices.ts:catalogModelInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/project.test.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/project.ts",
+      "target": "file:server/project.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/project.ts",
+      "target": "function:server/project.ts:setProjectDir",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/project.ts",
+      "target": "function:server/project.ts:setProjectDir",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/project.ts",
+      "target": "function:server/project.ts:projectFile",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/project.ts",
+      "target": "function:server/project.ts:projectFile",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/project.ts",
+      "target": "function:server/project.ts:watchProject",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/project.ts",
+      "target": "function:server/project.ts:watchProject",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

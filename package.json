@@ -44,7 +44,8 @@
     "bench:tts": "tsx scripts/bench-tts.ts",
     "setup:local-tts": "bash scripts/setup-local-tts.sh",
     "setup:local-stt": "bash scripts/setup-local-stt.sh",
-    "icon": "bash scripts/build-icon.sh"
+    "icon": "bash scripts/build-icon.sh",
+    "dmg-background": "bash scripts/build-dmg-background.sh"
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "^0.133.0",
@@ -113,24 +114,22 @@
     },
     "dmg": {
       "icon": "build/icon.icns",
-      "title": "${productName}",
+      "title": "Vizzo Installer",
+      "iconSize": 112,
+      "iconTextSize": 13,
       "contents": [
         {
-          "x": 150,
-          "y": 200,
+          "x": 180,
+          "y": 180,
           "type": "file"
         },
         {
-          "x": 410,
-          "y": 200,
+          "x": 460,
+          "y": 180,
           "type": "link",
           "path": "/Applications"
         }
-      ],
-      "window": {
-        "width": 560,
-        "height": 400
-      }
+      ]
     }
   },
   "dependencies": {

@@ -1,0 +1,4441 @@
+{
+  "name": "vizzo",
+  "description": "Vizzo is an Electron desktop app for talking to a coding agent about a web page while pointing at elements in an embedded browser pane. Note: this project has over 100 source files; consider scoping analysis to a subdirectory for faster results.",
+  "languages": [
+    "af",
+    "css",
+    "dmg",
+    "html",
+    "javascript",
+    "json",
+    "jsonl",
+    "markdown",
+    "python",
+    "shell",
+    "swift",
+    "txt",
+    "typescript",
+    "wav"
+  ],
+  "frameworks": [
+    "Electron",
+    "Vite",
+    "Vitest"
+  ],
+  "files": [
+    {
+      "path": "deep-dive/interruption-behavior-2026-11-16.md",
+      "language": "markdown",
+      "sizeLines": 44,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "language": "markdown",
+      "sizeLines": 138,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "deep-dive/vizzo-codebase-2026-11-27.md",
+      "language": "markdown",
+      "sizeLines": 56,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/API-NOTES.md",
+      "language": "markdown",
+      "sizeLines": 301,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "language": "markdown",
+      "sizeLines": 354,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/BENCH-claude-backends.md",
+      "language": "markdown",
+      "sizeLines": 103,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/BENCH-tts.md",
+      "language": "markdown",
+      "sizeLines": 76,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/PLAN-agent-capabilities-and-debugging.md",
+      "language": "markdown",
+      "sizeLines": 234,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/PLAN-drawing.md",
+      "language": "markdown",
+      "sizeLines": 61,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/PLAN-source-control.md",
+      "language": "markdown",
+      "sizeLines": 588,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/PLAN-threads.md",
+      "language": "markdown",
+      "sizeLines": 76,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/PRD.md",
+      "language": "markdown",
+      "sizeLines": 89,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/README.md",
+      "language": "markdown",
+      "sizeLines": 51,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/TASKS.md",
+      "language": "markdown",
+      "sizeLines": 97,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg",
+      "language": "dmg",
+      "sizeLines": 26096,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/branding/vizzo branding.txt",
+      "language": "txt",
+      "sizeLines": 5,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/branding/vizzo-logo.af",
+      "language": "af",
+      "sizeLines": 5460,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/branding/vizzo.icon/icon.json",
+      "language": "json",
+      "sizeLines": 204,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/report-data/bench-claude-backends.json",
+      "language": "json",
+      "sizeLines": 629,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/report-data/bench-tts.json",
+      "language": "json",
+      "sizeLines": 571,
+      "fileCategory": "config"
+    },
+    {
+      "path": "electron/changes-preload.ts",
+      "language": "typescript",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/cookies.test.ts",
+      "language": "typescript",
+      "sizeLines": 229,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/cookies.ts",
+      "language": "typescript",
+      "sizeLines": 539,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/instructions.test.ts",
+      "language": "typescript",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/instructions.ts",
+      "language": "typescript",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/main.ts",
+      "language": "typescript",
+      "sizeLines": 1485,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/page-preload.ts",
+      "language": "typescript",
+      "sizeLines": 450,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/pageReload.ts",
+      "language": "typescript",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/panel-preload.ts",
+      "language": "typescript",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/permissions.ts",
+      "language": "typescript",
+      "sizeLines": 171,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/preload.ts",
+      "language": "typescript",
+      "sizeLines": 157,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/rename.test.ts",
+      "language": "typescript",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/rename.ts",
+      "language": "typescript",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/secrets.test.ts",
+      "language": "typescript",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/secrets.ts",
+      "language": "typescript",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/server-entry.ts",
+      "language": "typescript",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/settings.test.ts",
+      "language": "typescript",
+      "sizeLines": 115,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/settings.ts",
+      "language": "typescript",
+      "sizeLines": 98,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/shell/divider.html",
+      "language": "html",
+      "sizeLines": 42,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "electron/shell/folder.html",
+      "language": "html",
+      "sizeLines": 71,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "electron/shell/gate.html",
+      "language": "html",
+      "sizeLines": 55,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "electron/shell/index.html",
+      "language": "html",
+      "sizeLines": 336,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "electron/shell/thread-panel.html",
+      "language": "html",
+      "sizeLines": 3,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "electron/shell/tooltip.html",
+      "language": "html",
+      "sizeLines": 29,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "electron/shellPath.test.ts",
+      "language": "typescript",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/shellPath.ts",
+      "language": "typescript",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/threadPanel.ts",
+      "language": "typescript",
+      "sizeLines": 148,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/tooltip.ts",
+      "language": "typescript",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/uninstall.test.ts",
+      "language": "typescript",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/uninstall.ts",
+      "language": "typescript",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/webServer.test.ts",
+      "language": "typescript",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "electron/webServer.ts",
+      "language": "typescript",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "fixtures/smoke/bench-question.wav",
+      "language": "wav",
+      "sizeLines": 1707,
+      "fileCategory": "code"
+    },
+    {
+      "path": "fixtures/smoke/hello.wav",
+      "language": "wav",
+      "sizeLines": 842,
+      "fileCategory": "code"
+    },
+    {
+      "path": "package.json",
+      "language": "json",
+      "sizeLines": 138,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scripts/after-pack.cjs",
+      "language": "javascript",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/bench-harness.ts",
+      "language": "typescript",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/bench-tts.ts",
+      "language": "typescript",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/build-dmg-background.sh",
+      "language": "shell",
+      "sizeLines": 13,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/build-icon.sh",
+      "language": "shell",
+      "sizeLines": 40,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/build-native.sh",
+      "language": "shell",
+      "sizeLines": 13,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/dmg-background.swift",
+      "language": "swift",
+      "sizeLines": 91,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/ensure-uv.sh",
+      "language": "shell",
+      "sizeLines": 18,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/ensure-uv.test.ts",
+      "language": "typescript",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/icon-compose.swift",
+      "language": "swift",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/probe-eleven-tts.ts",
+      "language": "typescript",
+      "sizeLines": 92,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/probe-scribe.ts",
+      "language": "typescript",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/publish-tap.sh",
+      "language": "shell",
+      "sizeLines": 31,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/release.sh",
+      "language": "shell",
+      "sizeLines": 62,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/setup-local-stt.sh",
+      "language": "shell",
+      "sizeLines": 83,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/setup-local-tts.sh",
+      "language": "shell",
+      "sizeLines": 75,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/smoke-changes-electron.cjs",
+      "language": "javascript",
+      "sizeLines": 359,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-changes-ui.cjs",
+      "language": "javascript",
+      "sizeLines": 401,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-chat.ts",
+      "language": "typescript",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-claude.ts",
+      "language": "typescript",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-delete-quit-seed.ts",
+      "language": "typescript",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-delete-quit.cjs",
+      "language": "javascript",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-drawing.cjs",
+      "language": "javascript",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-e2e.ts",
+      "language": "typescript",
+      "sizeLines": 178,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-feedback.cjs",
+      "language": "javascript",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-markdown.cjs",
+      "language": "javascript",
+      "sizeLines": 204,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-marker-overflow.cjs",
+      "language": "javascript",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-panel-drag.cjs",
+      "language": "javascript",
+      "sizeLines": 178,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-reset-confirm.cjs",
+      "language": "javascript",
+      "sizeLines": 283,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-scribe.ts",
+      "language": "typescript",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-session-badges.cjs",
+      "language": "javascript",
+      "sizeLines": 250,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-sessions.ts",
+      "language": "typescript",
+      "sizeLines": 148,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-settings.cjs",
+      "language": "javascript",
+      "sizeLines": 292,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-source-control.ts",
+      "language": "typescript",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-thread-resume.cjs",
+      "language": "javascript",
+      "sizeLines": 434,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-thread-stop.cjs",
+      "language": "javascript",
+      "sizeLines": 216,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-transcript.cjs",
+      "language": "javascript",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/smoke-tts.ts",
+      "language": "typescript",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/theme-css.ts",
+      "language": "typescript",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/wait-port.mjs",
+      "language": "javascript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/activity.ts",
+      "language": "typescript",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl",
+      "language": "jsonl",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/__fixtures__/claude-edit-events.md",
+      "language": "markdown",
+      "sizeLines": 16,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+      "language": "json",
+      "sizeLines": 964,
+      "fileCategory": "config"
+    },
+    {
+      "path": "server/adapters/__fixtures__/fake-claude-session.mjs",
+      "language": "javascript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/__fixtures__/fake-claude.mjs",
+      "language": "javascript",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/__fixtures__/fake-codex-session.mjs",
+      "language": "javascript",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/__fixtures__/fake-settlement.mjs",
+      "language": "javascript",
+      "sizeLines": 193,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/__fixtures__/omp-move-target.json",
+      "language": "json",
+      "sizeLines": 16,
+      "fileCategory": "config"
+    },
+    {
+      "path": "server/adapters/__fixtures__/omp-rpc-edits.json",
+      "language": "json",
+      "sizeLines": 51,
+      "fileCategory": "config"
+    },
+    {
+      "path": "server/adapters/__fixtures__/omp-symlink.json",
+      "language": "json",
+      "sizeLines": 12,
+      "fileCategory": "config"
+    },
+    {
+      "path": "server/adapters/__fixtures__/opencodeEditEvents.json",
+      "language": "json",
+      "sizeLines": 1121,
+      "fileCategory": "config"
+    },
+    {
+      "path": "server/adapters/__fixtures__/pi-rpc-edits.json",
+      "language": "json",
+      "sizeLines": 28,
+      "fileCategory": "config"
+    },
+    {
+      "path": "server/adapters/claude.test.ts",
+      "language": "typescript",
+      "sizeLines": 733,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/claude.ts",
+      "language": "typescript",
+      "sizeLines": 767,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/claudeCli.ts",
+      "language": "typescript",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/claudeEditEvents.test.ts",
+      "language": "typescript",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/claudeEditEvents.ts",
+      "language": "typescript",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/claudeParse.test.ts",
+      "language": "typescript",
+      "sizeLines": 359,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/claudeParse.ts",
+      "language": "typescript",
+      "sizeLines": 532,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/codexEditEvents.test.ts",
+      "language": "typescript",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/codexEditEvents.ts",
+      "language": "typescript",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/drawing.fixture.ts",
+      "language": "typescript",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/drawing.test.ts",
+      "language": "typescript",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/drawing.ts",
+      "language": "typescript",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/drawingRpc.test.ts",
+      "language": "typescript",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/elevenTts.test.ts",
+      "language": "typescript",
+      "sizeLines": 307,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/elevenTts.ts",
+      "language": "typescript",
+      "sizeLines": 491,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/engineHost.test.ts",
+      "language": "typescript",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/engineHost.ts",
+      "language": "typescript",
+      "sizeLines": 91,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/fishTts.test.ts",
+      "language": "typescript",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/fishTts.ts",
+      "language": "typescript",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/harnessThread.test.ts",
+      "language": "typescript",
+      "sizeLines": 645,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/harnessThread.ts",
+      "language": "typescript",
+      "sizeLines": 287,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/harnesses.test.ts",
+      "language": "typescript",
+      "sizeLines": 310,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/harnesses.ts",
+      "language": "typescript",
+      "sizeLines": 1692,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/llmApi.test.ts",
+      "language": "typescript",
+      "sizeLines": 263,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/llmApi.ts",
+      "language": "typescript",
+      "sizeLines": 249,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/localStt.test.ts",
+      "language": "typescript",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/localStt.ts",
+      "language": "typescript",
+      "sizeLines": 343,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/localTts.test.ts",
+      "language": "typescript",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/localTts.ts",
+      "language": "typescript",
+      "sizeLines": 233,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/macTts.test.ts",
+      "language": "typescript",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/macTts.ts",
+      "language": "typescript",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/nativeProcess.test.ts",
+      "language": "typescript",
+      "sizeLines": 190,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/nativeProcess.ts",
+      "language": "typescript",
+      "sizeLines": 339,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/openRouterStt.test.ts",
+      "language": "typescript",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/openRouterStt.ts",
+      "language": "typescript",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/openaiTts.test.ts",
+      "language": "typescript",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/openaiTts.ts",
+      "language": "typescript",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/opencodeEditEvents.test.ts",
+      "language": "typescript",
+      "sizeLines": 169,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/opencodeEditEvents.ts",
+      "language": "typescript",
+      "sizeLines": 107,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/pcmResample.test.ts",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/pcmResample.ts",
+      "language": "typescript",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/rpcEditEvents.test.ts",
+      "language": "typescript",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/rpcEditEvents.ts",
+      "language": "typescript",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/scribe.test.ts",
+      "language": "typescript",
+      "sizeLines": 394,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/scribe.ts",
+      "language": "typescript",
+      "sizeLines": 350,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/sentenceTts.ts",
+      "language": "typescript",
+      "sizeLines": 107,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/sentences.ts",
+      "language": "typescript",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/sessionInfo.test.ts",
+      "language": "typescript",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/sessionInfo.ts",
+      "language": "typescript",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/stopSettlement.test.ts",
+      "language": "typescript",
+      "sizeLines": 270,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/types.ts",
+      "language": "typescript",
+      "sizeLines": 296,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/voiceCues.test.ts",
+      "language": "typescript",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/voiceCues.ts",
+      "language": "typescript",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/warmPool.test.ts",
+      "language": "typescript",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/adapters/warmPool.ts",
+      "language": "typescript",
+      "sizeLines": 241,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/browserPage.ts",
+      "language": "typescript",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/centralSession.test.ts",
+      "language": "typescript",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/centralSession.ts",
+      "language": "typescript",
+      "sizeLines": 173,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/annotations.ts",
+      "language": "typescript",
+      "sizeLines": 293,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/chain.ts",
+      "language": "typescript",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/changesService.test.ts",
+      "language": "typescript",
+      "sizeLines": 958,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/changesService.ts",
+      "language": "typescript",
+      "sizeLines": 335,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/commitOwnership.test.ts",
+      "language": "typescript",
+      "sizeLines": 306,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/commitOwnership.ts",
+      "language": "typescript",
+      "sizeLines": 475,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/commitRecovery.test.ts",
+      "language": "typescript",
+      "sizeLines": 546,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/commitRecovery.ts",
+      "language": "typescript",
+      "sizeLines": 447,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/commitSeparately.ts",
+      "language": "typescript",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/commitTransaction.test.ts",
+      "language": "typescript",
+      "sizeLines": 674,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/commitTransaction.ts",
+      "language": "typescript",
+      "sizeLines": 352,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/components.test.ts",
+      "language": "typescript",
+      "sizeLines": 655,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/components.ts",
+      "language": "typescript",
+      "sizeLines": 961,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/deleteFlows.ts",
+      "language": "typescript",
+      "sizeLines": 397,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/entries.ts",
+      "language": "typescript",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/evidence.ts",
+      "language": "typescript",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/gitPublication.test.ts",
+      "language": "typescript",
+      "sizeLines": 471,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/gitPublication.ts",
+      "language": "typescript",
+      "sizeLines": 502,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/gitScan.test.ts",
+      "language": "typescript",
+      "sizeLines": 464,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/gitScan.ts",
+      "language": "typescript",
+      "sizeLines": 694,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/gitTree.test.ts",
+      "language": "typescript",
+      "sizeLines": 439,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/gitTree.ts",
+      "language": "typescript",
+      "sizeLines": 410,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/http.test.ts",
+      "language": "typescript",
+      "sizeLines": 786,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/http.ts",
+      "language": "typescript",
+      "sizeLines": 272,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/ledger.test.ts",
+      "language": "typescript",
+      "sizeLines": 535,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/ledger.ts",
+      "language": "typescript",
+      "sizeLines": 1058,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/ledgerLease.test.ts",
+      "language": "typescript",
+      "sizeLines": 153,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/ledgerLease.ts",
+      "language": "typescript",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/ledgerWorker.ts",
+      "language": "typescript",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/ledgerWorkerClient.ts",
+      "language": "typescript",
+      "sizeLines": 203,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/lineDiff.ts",
+      "language": "typescript",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/message.ts",
+      "language": "typescript",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/messageContext.ts",
+      "language": "typescript",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/persistence.ts",
+      "language": "typescript",
+      "sizeLines": 227,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/project.test.ts",
+      "language": "typescript",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/project.ts",
+      "language": "typescript",
+      "sizeLines": 354,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/scanRuntime.test.ts",
+      "language": "typescript",
+      "sizeLines": 478,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/scanRuntime.ts",
+      "language": "typescript",
+      "sizeLines": 418,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/writers.test.ts",
+      "language": "typescript",
+      "sizeLines": 188,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/changes/writers.ts",
+      "language": "typescript",
+      "sizeLines": 306,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/cli.ts",
+      "language": "typescript",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/clock.ts",
+      "language": "typescript",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/connection.ts",
+      "language": "typescript",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/conversation.ts",
+      "language": "typescript",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/cost.test.ts",
+      "language": "typescript",
+      "sizeLines": 161,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/cost.ts",
+      "language": "typescript",
+      "sizeLines": 212,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/drawing.test.ts",
+      "language": "typescript",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/gitContext.test.ts",
+      "language": "typescript",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/gitContext.ts",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/index.ts",
+      "language": "typescript",
+      "sizeLines": 302,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/instructions.test.ts",
+      "language": "typescript",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/instructions.ts",
+      "language": "typescript",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/llmProviders.ts",
+      "language": "typescript",
+      "sizeLines": 195,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/llmSelection.test.ts",
+      "language": "typescript",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/llmSelection.ts",
+      "language": "typescript",
+      "sizeLines": 151,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/llmSelectionMigration.test.ts",
+      "language": "typescript",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/memory.test.ts",
+      "language": "typescript",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/memory.ts",
+      "language": "typescript",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/chat.test.ts",
+      "language": "typescript",
+      "sizeLines": 267,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/cursorOnly.test.ts",
+      "language": "typescript",
+      "sizeLines": 121,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/cursorOnly.ts",
+      "language": "typescript",
+      "sizeLines": 83,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/deps.ts",
+      "language": "typescript",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/fakes.ts",
+      "language": "typescript",
+      "sizeLines": 346,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/fillers.ts",
+      "language": "typescript",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/handoff.test.ts",
+      "language": "typescript",
+      "sizeLines": 403,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/jobs.ts",
+      "language": "typescript",
+      "sizeLines": 286,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/language.test.ts",
+      "language": "typescript",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/memory.test.ts",
+      "language": "typescript",
+      "sizeLines": 184,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/orchestrators.test.ts",
+      "language": "typescript",
+      "sizeLines": 198,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/pipeline.ts",
+      "language": "typescript",
+      "sizeLines": 594,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/segmentOutput.test.ts",
+      "language": "typescript",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/shared.ts",
+      "language": "typescript",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/trace.ts",
+      "language": "typescript",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/turnBase.ts",
+      "language": "typescript",
+      "sizeLines": 360,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/orchestrators/types.ts",
+      "language": "typescript",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/paths.ts",
+      "language": "typescript",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/prices.ts",
+      "language": "typescript",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/project.test.ts",
+      "language": "typescript",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/project.ts",
+      "language": "typescript",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/prompts/fillers.md",
+      "language": "markdown",
+      "sizeLines": 20,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "server/prompts/router.md",
+      "language": "markdown",
+      "sizeLines": 47,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "server/prompts/solver.md",
+      "language": "markdown",
+      "sizeLines": 52,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "server/results.ts",
+      "language": "typescript",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/session.test.ts",
+      "language": "typescript",
+      "sizeLines": 175,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/session.ts",
+      "language": "typescript",
+      "sizeLines": 467,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/sessionResume.test.ts",
+      "language": "typescript",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/sessionResume.ts",
+      "language": "typescript",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/sourceControlGate.test.ts",
+      "language": "typescript",
+      "sizeLines": 131,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/speechEngines.test.ts",
+      "language": "typescript",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/speechEngines.ts",
+      "language": "typescript",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/speechInstall.test.ts",
+      "language": "typescript",
+      "sizeLines": 288,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/speechInstall.ts",
+      "language": "typescript",
+      "sizeLines": 435,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/floor.test.ts",
+      "language": "typescript",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/floor.ts",
+      "language": "typescript",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/lifecycle.lease.test.ts",
+      "language": "typescript",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/lifecycle.test.ts",
+      "language": "typescript",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/lifecycle.ts",
+      "language": "typescript",
+      "sizeLines": 183,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/persist.test.ts",
+      "language": "typescript",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/persist.ts",
+      "language": "typescript",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/pipeline.test.ts",
+      "language": "typescript",
+      "sizeLines": 325,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/policy.test.ts",
+      "language": "typescript",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/policy.ts",
+      "language": "typescript",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/runner.test.ts",
+      "language": "typescript",
+      "sizeLines": 274,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/runner.ts",
+      "language": "typescript",
+      "sizeLines": 458,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/store.ts",
+      "language": "typescript",
+      "sizeLines": 301,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/turn.test.ts",
+      "language": "typescript",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/threads/turn.ts",
+      "language": "typescript",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/traceStore.test.ts",
+      "language": "typescript",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/traceStore.ts",
+      "language": "typescript",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/ttsVoices.test.ts",
+      "language": "typescript",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/ttsVoices.ts",
+      "language": "typescript",
+      "sizeLines": 98,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/wav.test.ts",
+      "language": "typescript",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/wav.ts",
+      "language": "typescript",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/anchor.test.ts",
+      "language": "typescript",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/anchor.ts",
+      "language": "typescript",
+      "sizeLines": 196,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/annotations.test.ts",
+      "language": "typescript",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/annotations.ts",
+      "language": "typescript",
+      "sizeLines": 218,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/changes.ts",
+      "language": "typescript",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/changesPreferences.ts",
+      "language": "typescript",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/clickCoords.test.ts",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/clickCoords.ts",
+      "language": "typescript",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/clock.test.ts",
+      "language": "typescript",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/clock.ts",
+      "language": "typescript",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/comment.test.ts",
+      "language": "typescript",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/comment.ts",
+      "language": "typescript",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/config.test.ts",
+      "language": "typescript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/config.ts",
+      "language": "typescript",
+      "sizeLines": 404,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/cues.test.ts",
+      "language": "typescript",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/cues.ts",
+      "language": "typescript",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/elementDetails.test.ts",
+      "language": "typescript",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/elementDetails.ts",
+      "language": "typescript",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/harnessSession.ts",
+      "language": "typescript",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/hotkeys.test.ts",
+      "language": "typescript",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/hotkeys.ts",
+      "language": "typescript",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/instructions.ts",
+      "language": "typescript",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/languages.test.ts",
+      "language": "typescript",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/languages.ts",
+      "language": "typescript",
+      "sizeLines": 183,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/marks.ts",
+      "language": "typescript",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/pointing.test.ts",
+      "language": "typescript",
+      "sizeLines": 411,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/pointing.ts",
+      "language": "typescript",
+      "sizeLines": 495,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/protocol.test.ts",
+      "language": "typescript",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/protocol.ts",
+      "language": "typescript",
+      "sizeLines": 491,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/sessionResume.ts",
+      "language": "typescript",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/speech.test.ts",
+      "language": "typescript",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/speech.ts",
+      "language": "typescript",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/theme.test.ts",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/theme.ts",
+      "language": "typescript",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "shared/threads.ts",
+      "language": "typescript",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tools/localstt/server.py",
+      "language": "python",
+      "sizeLines": 248,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tools/localtts/server.py",
+      "language": "python",
+      "sizeLines": 243,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tools/macstt/main.swift",
+      "language": "swift",
+      "sizeLines": 219,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tools/mactts/main.swift",
+      "language": "swift",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tools/memfoot/main.swift",
+      "language": "swift",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tsconfig.json",
+      "language": "json",
+      "sizeLines": 19,
+      "fileCategory": "config"
+    },
+    {
+      "path": "vite.config.ts",
+      "language": "typescript",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "vitest.config.ts",
+      "language": "typescript",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/capture-worklet.ts",
+      "language": "typescript",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/capture.ts",
+      "language": "typescript",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/context.ts",
+      "language": "typescript",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/dsp.test.ts",
+      "language": "typescript",
+      "sizeLines": 160,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/dsp.ts",
+      "language": "typescript",
+      "sizeLines": 263,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/level.ts",
+      "language": "typescript",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/player-worklet.ts",
+      "language": "typescript",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/player.ts",
+      "language": "typescript",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/ptt.test.ts",
+      "language": "typescript",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/ptt.ts",
+      "language": "typescript",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/timing.test.ts",
+      "language": "typescript",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/timing.ts",
+      "language": "typescript",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/vad.test.ts",
+      "language": "typescript",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/audio/vad.ts",
+      "language": "typescript",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/changes.html",
+      "language": "html",
+      "sizeLines": 57,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "web/changes/api.ts",
+      "language": "typescript",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/changes/changes.css",
+      "language": "css",
+      "sizeLines": 91,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "web/changes/list.ts",
+      "language": "typescript",
+      "sizeLines": 233,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/changes/main.ts",
+      "language": "typescript",
+      "sizeLines": 408,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/changes/review.test.ts",
+      "language": "typescript",
+      "sizeLines": 206,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/changes/review.ts",
+      "language": "typescript",
+      "sizeLines": 150,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat.html",
+      "language": "html",
+      "sizeLines": 14,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "web/chat/alwaysListen.ts",
+      "language": "typescript",
+      "sizeLines": 208,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/annotations.test.ts",
+      "language": "typescript",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/attention.ts",
+      "language": "typescript",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/chat.css",
+      "language": "css",
+      "sizeLines": 342,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "web/chat/combo.test.ts",
+      "language": "typescript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/combo.ts",
+      "language": "typescript",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/costView.test.ts",
+      "language": "typescript",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/costView.ts",
+      "language": "typescript",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/logic.test.ts",
+      "language": "typescript",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/logic.ts",
+      "language": "typescript",
+      "sizeLines": 188,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/main.ts",
+      "language": "typescript",
+      "sizeLines": 3067,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/meter.test.ts",
+      "language": "typescript",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/meter.ts",
+      "language": "typescript",
+      "sizeLines": 288,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/promptView.test.ts",
+      "language": "typescript",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/promptView.ts",
+      "language": "typescript",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/queue.test.ts",
+      "language": "typescript",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/queue.ts",
+      "language": "typescript",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/settings.test.ts",
+      "language": "typescript",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/chat/settings.ts",
+      "language": "typescript",
+      "sizeLines": 185,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/common.ts",
+      "language": "typescript",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/colors.test.ts",
+      "language": "typescript",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/colors.ts",
+      "language": "typescript",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/commentOverlay.test.ts",
+      "language": "typescript",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/commentOverlay.ts",
+      "language": "typescript",
+      "sizeLines": 380,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/details.test.ts",
+      "language": "typescript",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/details.ts",
+      "language": "typescript",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/dom.test.ts",
+      "language": "typescript",
+      "sizeLines": 174,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/dom.ts",
+      "language": "typescript",
+      "sizeLines": 168,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/drawingGeometry.ts",
+      "language": "typescript",
+      "sizeLines": 126,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/drawingOverlay.ts",
+      "language": "typescript",
+      "sizeLines": 436,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/drawingPickers.ts",
+      "language": "typescript",
+      "sizeLines": 178,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/drawingPreview.ts",
+      "language": "typescript",
+      "sizeLines": 83,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/drawingSpeech.ts",
+      "language": "typescript",
+      "sizeLines": 274,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/drawingSpeechPanel.ts",
+      "language": "typescript",
+      "sizeLines": 196,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/historyNav.test.ts",
+      "language": "typescript",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/historyNav.ts",
+      "language": "typescript",
+      "sizeLines": 194,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/inlineForm.ts",
+      "language": "typescript",
+      "sizeLines": 422,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/markdown.test.ts",
+      "language": "typescript",
+      "sizeLines": 106,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/markdown.ts",
+      "language": "typescript",
+      "sizeLines": 392,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/orbColor.ts",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/overlay.ts",
+      "language": "typescript",
+      "sizeLines": 189,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/pageBridge.test.ts",
+      "language": "typescript",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/pageBridge.ts",
+      "language": "typescript",
+      "sizeLines": 327,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/pageContext.test.ts",
+      "language": "typescript",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/pageContext.ts",
+      "language": "typescript",
+      "sizeLines": 318,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/panelDrag.ts",
+      "language": "typescript",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/particlesOrb.ts",
+      "language": "typescript",
+      "sizeLines": 383,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/plasmaOrb.ts",
+      "language": "typescript",
+      "sizeLines": 284,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/pulseOrb.ts",
+      "language": "typescript",
+      "sizeLines": 279,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/reactInfo.test.ts",
+      "language": "typescript",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/reactInfo.ts",
+      "language": "typescript",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/sampler.ts",
+      "language": "typescript",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/session.test.ts",
+      "language": "typescript",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/session.ts",
+      "language": "typescript",
+      "sizeLines": 270,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/threadLayout.ts",
+      "language": "typescript",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/threadOverlay.test.ts",
+      "language": "typescript",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/threadOverlay.ts",
+      "language": "typescript",
+      "sizeLines": 866,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/cursor/threadPanel.ts",
+      "language": "typescript",
+      "sizeLines": 754,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/public/style.css",
+      "language": "css",
+      "sizeLines": 19,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "web/sessionBadge.ts",
+      "language": "typescript",
+      "sizeLines": 86,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings.html",
+      "language": "html",
+      "sizeLines": 249,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "web/settings/attention.test.ts",
+      "language": "typescript",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings/attention.ts",
+      "language": "typescript",
+      "sizeLines": 83,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings/instructions.test.ts",
+      "language": "typescript",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings/instructions.ts",
+      "language": "typescript",
+      "sizeLines": 91,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings/languageView.ts",
+      "language": "typescript",
+      "sizeLines": 233,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings/main.ts",
+      "language": "typescript",
+      "sizeLines": 952,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings/settings.css",
+      "language": "css",
+      "sizeLines": 261,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "web/settings/speechInstall.test.ts",
+      "language": "typescript",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings/speechInstall.ts",
+      "language": "typescript",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings/speechModels.test.ts",
+      "language": "typescript",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings/speechModels.ts",
+      "language": "typescript",
+      "sizeLines": 140,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/settings/speechView.ts",
+      "language": "typescript",
+      "sizeLines": 392,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/ws.ts",
+      "language": "typescript",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    }
+  ],
+  "totalFiles": 418,
+  "filteredByIgnore": 0,
+  "estimatedComplexity": "large",
+  "importMap": {
+    "deep-dive/interruption-behavior-2026-11-16.md": [],
+    "deep-dive/trace-default-and-dmg-layout-2026-11-27.md": [],
+    "deep-dive/vizzo-codebase-2026-11-27.md": [],
+    "docs/API-NOTES.md": [],
+    "docs/ARCHITECTURE.md": [],
+    "docs/BENCH-claude-backends.md": [],
+    "docs/BENCH-tts.md": [],
+    "docs/PLAN-agent-capabilities-and-debugging.md": [],
+    "docs/PLAN-drawing.md": [],
+    "docs/PLAN-source-control.md": [],
+    "docs/PLAN-threads.md": [],
+    "docs/PRD.md": [],
+    "docs/README.md": [],
+    "docs/TASKS.md": [],
+    "docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg": [],
+    "docs/branding/vizzo branding.txt": [],
+    "docs/branding/vizzo-logo.af": [],
+    "docs/branding/vizzo.icon/icon.json": [],
+    "docs/report-data/bench-claude-backends.json": [],
+    "docs/report-data/bench-tts.json": [],
+    "electron/changes-preload.ts": [],
+    "electron/cookies.test.ts": [
+      "electron/cookies.ts"
+    ],
+    "electron/cookies.ts": [],
+    "electron/instructions.test.ts": [
+      "electron/instructions.ts"
+    ],
+    "electron/instructions.ts": [
+      "shared/instructions.ts"
+    ],
+    "electron/main.ts": [
+      "electron/cookies.ts",
+      "electron/instructions.ts",
+      "electron/pageReload.ts",
+      "electron/permissions.ts",
+      "electron/rename.ts",
+      "electron/secrets.ts",
+      "electron/settings.ts",
+      "electron/shellPath.ts",
+      "electron/threadPanel.ts",
+      "electron/uninstall.ts",
+      "electron/webServer.ts",
+      "shared/changes.ts",
+      "shared/changesPreferences.ts",
+      "shared/hotkeys.ts",
+      "shared/instructions.ts",
+      "shared/sessionResume.ts",
+      "shared/theme.ts",
+      "web/cursor/pageBridge.ts",
+      "web/settings/attention.ts"
+    ],
+    "electron/page-preload.ts": [
+      "electron/pageReload.ts",
+      "electron/tooltip.ts",
+      "shared/hotkeys.ts",
+      "shared/protocol.ts",
+      "web/audio/ptt.ts",
+      "web/cursor/colors.ts",
+      "web/cursor/commentOverlay.ts",
+      "web/cursor/drawingOverlay.ts",
+      "web/cursor/historyNav.ts",
+      "web/cursor/inlineForm.ts",
+      "web/cursor/overlay.ts",
+      "web/cursor/pageBridge.ts",
+      "web/cursor/pageContext.ts",
+      "web/cursor/reactInfo.ts",
+      "web/cursor/sampler.ts",
+      "web/cursor/threadOverlay.ts"
+    ],
+    "electron/pageReload.ts": [
+      "shared/hotkeys.ts",
+      "web/cursor/commentOverlay.ts",
+      "web/cursor/threadPanel.ts"
+    ],
+    "electron/panel-preload.ts": [
+      "electron/threadPanel.ts",
+      "electron/tooltip.ts",
+      "shared/hotkeys.ts",
+      "shared/threads.ts",
+      "web/audio/ptt.ts",
+      "web/cursor/colors.ts",
+      "web/cursor/drawingPreview.ts",
+      "web/cursor/inlineForm.ts",
+      "web/cursor/pageBridge.ts",
+      "web/cursor/threadLayout.ts",
+      "web/cursor/threadOverlay.ts",
+      "web/cursor/threadPanel.ts"
+    ],
+    "electron/permissions.ts": [],
+    "electron/preload.ts": [
+      "shared/changes.ts",
+      "shared/hotkeys.ts",
+      "web/audio/ptt.ts"
+    ],
+    "electron/rename.test.ts": [
+      "electron/rename.ts",
+      "electron/secrets.ts"
+    ],
+    "electron/rename.ts": [
+      "electron/secrets.ts"
+    ],
+    "electron/secrets.test.ts": [
+      "electron/secrets.ts",
+      "electron/settings.ts"
+    ],
+    "electron/secrets.ts": [],
+    "electron/server-entry.ts": [
+      "electron/settings.ts",
+      "server/activity.ts",
+      "server/adapters/claude.ts",
+      "server/adapters/warmPool.ts",
+      "server/browserPage.ts",
+      "server/changes/changesService.ts",
+      "server/changes/http.ts",
+      "server/index.ts",
+      "server/llmSelection.ts",
+      "server/prices.ts",
+      "server/project.ts",
+      "server/speechEngines.ts",
+      "server/threads/lifecycle.ts",
+      "server/threads/persist.ts",
+      "shared/changes.ts"
+    ],
+    "electron/settings.test.ts": [
+      "electron/permissions.ts",
+      "electron/settings.ts"
+    ],
+    "electron/settings.ts": [
+      "electron/secrets.ts",
+      "shared/changesPreferences.ts"
+    ],
+    "electron/shell/divider.html": [],
+    "electron/shell/folder.html": [],
+    "electron/shell/gate.html": [],
+    "electron/shell/index.html": [],
+    "electron/shell/thread-panel.html": [],
+    "electron/shell/tooltip.html": [],
+    "electron/shellPath.test.ts": [
+      "electron/shellPath.ts"
+    ],
+    "electron/shellPath.ts": [],
+    "electron/threadPanel.ts": [
+      "shared/protocol.ts",
+      "shared/threads.ts",
+      "web/cursor/pageBridge.ts",
+      "web/cursor/threadLayout.ts"
+    ],
+    "electron/tooltip.ts": [],
+    "electron/uninstall.test.ts": [
+      "electron/uninstall.ts"
+    ],
+    "electron/uninstall.ts": [],
+    "electron/webServer.test.ts": [
+      "electron/webServer.ts"
+    ],
+    "electron/webServer.ts": [],
+    "fixtures/smoke/bench-question.wav": [],
+    "fixtures/smoke/hello.wav": [],
+    "package.json": [],
+    "scripts/after-pack.cjs": [],
+    "scripts/bench-harness.ts": [
+      "electron/settings.ts",
+      "server/adapters/claude.ts",
+      "server/adapters/warmPool.ts",
+      "server/llmSelection.ts",
+      "server/prices.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "scripts/bench-tts.ts": [
+      "electron/settings.ts",
+      "server/adapters/elevenTts.ts",
+      "server/adapters/fishTts.ts",
+      "server/adapters/localTts.ts",
+      "server/adapters/openaiTts.ts",
+      "server/speechInstall.ts",
+      "shared/config.ts"
+    ],
+    "scripts/build-dmg-background.sh": [],
+    "scripts/build-icon.sh": [],
+    "scripts/build-native.sh": [],
+    "scripts/dmg-background.swift": [],
+    "scripts/ensure-uv.sh": [],
+    "scripts/ensure-uv.test.ts": [],
+    "scripts/icon-compose.swift": [],
+    "scripts/probe-eleven-tts.ts": [
+      "electron/settings.ts"
+    ],
+    "scripts/probe-scribe.ts": [
+      "electron/settings.ts"
+    ],
+    "scripts/publish-tap.sh": [],
+    "scripts/release.sh": [],
+    "scripts/setup-local-stt.sh": [],
+    "scripts/setup-local-tts.sh": [],
+    "scripts/smoke-changes-electron.cjs": [],
+    "scripts/smoke-changes-ui.cjs": [],
+    "scripts/smoke-chat.ts": [
+      "electron/settings.ts",
+      "server/index.ts",
+      "server/wav.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "scripts/smoke-claude.ts": [
+      "electron/settings.ts",
+      "server/adapters/claude.ts",
+      "server/adapters/warmPool.ts",
+      "server/conversation.ts",
+      "server/llmSelection.ts",
+      "shared/config.ts",
+      "shared/marks.ts",
+      "shared/protocol.ts"
+    ],
+    "scripts/smoke-delete-quit-seed.ts": [
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/writers.ts",
+      "server/project.ts",
+      "server/threads/store.ts"
+    ],
+    "scripts/smoke-delete-quit.cjs": [],
+    "scripts/smoke-drawing.cjs": [],
+    "scripts/smoke-e2e.ts": [
+      "server/index.ts",
+      "server/orchestrators/fakes.ts",
+      "server/orchestrators/pipeline.ts",
+      "server/wav.ts",
+      "shared/clock.ts",
+      "shared/config.ts",
+      "shared/marks.ts",
+      "shared/protocol.ts"
+    ],
+    "scripts/smoke-feedback.cjs": [],
+    "scripts/smoke-markdown.cjs": [],
+    "scripts/smoke-marker-overflow.cjs": [],
+    "scripts/smoke-panel-drag.cjs": [],
+    "scripts/smoke-reset-confirm.cjs": [],
+    "scripts/smoke-scribe.ts": [
+      "electron/settings.ts",
+      "server/adapters/scribe.ts",
+      "server/clock.ts",
+      "server/wav.ts",
+      "shared/marks.ts"
+    ],
+    "scripts/smoke-session-badges.cjs": [],
+    "scripts/smoke-sessions.ts": [
+      "server/adapters/claude.ts",
+      "server/adapters/harnessThread.ts",
+      "server/adapters/harnesses.ts",
+      "server/adapters/types.ts",
+      "server/adapters/warmPool.ts",
+      "server/project.ts",
+      "shared/config.ts"
+    ],
+    "scripts/smoke-settings.cjs": [],
+    "scripts/smoke-source-control.ts": [
+      "server/changes/changesService.ts",
+      "server/changes/components.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/writers.ts"
+    ],
+    "scripts/smoke-thread-resume.cjs": [
+      "electron/pageReload.ts",
+      "electron/threadPanel.ts"
+    ],
+    "scripts/smoke-thread-stop.cjs": [],
+    "scripts/smoke-transcript.cjs": [],
+    "scripts/smoke-tts.ts": [
+      "electron/settings.ts",
+      "server/adapters/elevenTts.ts",
+      "server/clock.ts",
+      "server/wav.ts",
+      "shared/config.ts"
+    ],
+    "scripts/theme-css.ts": [
+      "shared/theme.ts"
+    ],
+    "scripts/wait-port.mjs": [],
+    "server/activity.ts": [],
+    "server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl": [],
+    "server/adapters/__fixtures__/claude-edit-events.md": [],
+    "server/adapters/__fixtures__/codex-0.170.0-edit-events.json": [],
+    "server/adapters/__fixtures__/fake-claude-session.mjs": [],
+    "server/adapters/__fixtures__/fake-claude.mjs": [],
+    "server/adapters/__fixtures__/fake-codex-session.mjs": [],
+    "server/adapters/__fixtures__/fake-settlement.mjs": [],
+    "server/adapters/__fixtures__/omp-move-target.json": [],
+    "server/adapters/__fixtures__/omp-rpc-edits.json": [],
+    "server/adapters/__fixtures__/omp-symlink.json": [],
+    "server/adapters/__fixtures__/opencodeEditEvents.json": [],
+    "server/adapters/__fixtures__/pi-rpc-edits.json": [],
+    "server/adapters/claude.test.ts": [
+      "server/adapters/claude.ts",
+      "server/adapters/harnesses.ts",
+      "server/adapters/types.ts",
+      "server/adapters/warmPool.ts",
+      "server/project.ts",
+      "shared/config.ts",
+      "shared/marks.ts",
+      "shared/protocol.ts"
+    ],
+    "server/adapters/claude.ts": [
+      "server/adapters/claudeCli.ts",
+      "server/adapters/claudeParse.ts",
+      "server/adapters/drawing.ts",
+      "server/adapters/harnesses.ts",
+      "server/adapters/llmApi.ts",
+      "server/adapters/types.ts",
+      "server/adapters/voiceCues.ts",
+      "server/adapters/warmPool.ts",
+      "server/conversation.ts",
+      "server/gitContext.ts",
+      "server/instructions.ts",
+      "server/paths.ts",
+      "server/project.ts",
+      "shared/annotations.ts",
+      "shared/config.ts",
+      "shared/languages.ts",
+      "shared/pointing.ts",
+      "shared/protocol.ts"
+    ],
+    "server/adapters/claudeCli.ts": [
+      "server/adapters/harnesses.ts",
+      "server/adapters/nativeProcess.ts"
+    ],
+    "server/adapters/claudeEditEvents.test.ts": [
+      "server/adapters/claudeEditEvents.ts"
+    ],
+    "server/adapters/claudeEditEvents.ts": [],
+    "server/adapters/claudeParse.test.ts": [
+      "server/adapters/claudeParse.ts"
+    ],
+    "server/adapters/claudeParse.ts": [
+      "server/adapters/types.ts"
+    ],
+    "server/adapters/codexEditEvents.test.ts": [
+      "server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+      "server/adapters/codexEditEvents.ts"
+    ],
+    "server/adapters/codexEditEvents.ts": [],
+    "server/adapters/drawing.fixture.ts": [
+      "shared/annotations.ts"
+    ],
+    "server/adapters/drawing.test.ts": [
+      "server/adapters/claude.ts",
+      "server/adapters/drawing.fixture.ts",
+      "server/adapters/drawing.ts",
+      "server/adapters/llmApi.ts",
+      "server/adapters/warmPool.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/adapters/drawing.ts": [
+      "shared/annotations.ts"
+    ],
+    "server/adapters/drawingRpc.test.ts": [
+      "server/adapters/drawing.fixture.ts",
+      "server/adapters/harnesses.ts"
+    ],
+    "server/adapters/elevenTts.test.ts": [
+      "server/adapters/elevenTts.ts",
+      "server/adapters/types.ts"
+    ],
+    "server/adapters/elevenTts.ts": [
+      "server/adapters/types.ts",
+      "shared/config.ts"
+    ],
+    "server/adapters/engineHost.test.ts": [
+      "server/adapters/engineHost.ts"
+    ],
+    "server/adapters/engineHost.ts": [
+      "shared/protocol.ts"
+    ],
+    "server/adapters/fishTts.test.ts": [
+      "server/adapters/fishTts.ts"
+    ],
+    "server/adapters/fishTts.ts": [
+      "server/adapters/pcmResample.ts",
+      "server/adapters/sentenceTts.ts",
+      "server/adapters/types.ts",
+      "shared/config.ts"
+    ],
+    "server/adapters/harnessThread.test.ts": [
+      "server/adapters/drawing.fixture.ts",
+      "server/adapters/harnessThread.ts",
+      "server/adapters/harnesses.ts",
+      "server/adapters/sessionInfo.ts",
+      "server/adapters/types.ts",
+      "server/adapters/warmPool.ts",
+      "server/centralSession.ts",
+      "server/changes/writers.ts",
+      "server/conversation.ts",
+      "shared/annotations.ts",
+      "shared/config.ts",
+      "shared/threads.ts"
+    ],
+    "server/adapters/harnessThread.ts": [
+      "server/adapters/harnesses.ts",
+      "server/adapters/types.ts",
+      "server/adapters/warmPool.ts",
+      "server/changes/writers.ts",
+      "server/project.ts",
+      "shared/annotations.ts",
+      "shared/config.ts",
+      "shared/threads.ts"
+    ],
+    "server/adapters/harnesses.test.ts": [
+      "server/adapters/harnesses.ts",
+      "server/llmProviders.ts",
+      "shared/config.ts"
+    ],
+    "server/adapters/harnesses.ts": [
+      "server/adapters/claudeCli.ts",
+      "server/adapters/claudeEditEvents.ts",
+      "server/adapters/codexEditEvents.ts",
+      "server/adapters/drawing.ts",
+      "server/adapters/nativeProcess.ts",
+      "server/adapters/opencodeEditEvents.ts",
+      "server/adapters/rpcEditEvents.ts",
+      "server/changes/evidence.ts",
+      "server/changes/writers.ts",
+      "server/prices.ts",
+      "shared/annotations.ts",
+      "shared/config.ts"
+    ],
+    "server/adapters/llmApi.test.ts": [
+      "server/adapters/claude.ts",
+      "server/adapters/harnesses.ts",
+      "server/adapters/llmApi.ts",
+      "server/adapters/warmPool.ts",
+      "server/llmProviders.ts",
+      "server/prices.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/adapters/llmApi.ts": [
+      "server/adapters/claude.ts",
+      "server/adapters/drawing.ts",
+      "server/adapters/harnesses.ts",
+      "server/cost.ts",
+      "server/prices.ts",
+      "shared/annotations.ts",
+      "shared/config.ts"
+    ],
+    "server/adapters/localStt.test.ts": [
+      "server/adapters/localStt.ts",
+      "server/speechInstall.ts",
+      "shared/languages.ts"
+    ],
+    "server/adapters/localStt.ts": [
+      "server/adapters/engineHost.ts",
+      "server/adapters/openRouterStt.ts",
+      "server/adapters/types.ts",
+      "server/paths.ts",
+      "shared/protocol.ts"
+    ],
+    "server/adapters/localTts.test.ts": [
+      "server/adapters/localTts.ts",
+      "server/adapters/sentences.ts",
+      "server/paths.ts"
+    ],
+    "server/adapters/localTts.ts": [
+      "server/adapters/engineHost.ts",
+      "server/adapters/sentences.ts",
+      "server/adapters/types.ts",
+      "server/paths.ts",
+      "shared/config.ts"
+    ],
+    "server/adapters/macTts.test.ts": [
+      "server/adapters/macTts.ts"
+    ],
+    "server/adapters/macTts.ts": [
+      "server/adapters/localTts.ts",
+      "server/adapters/sentences.ts",
+      "server/adapters/types.ts",
+      "server/paths.ts"
+    ],
+    "server/adapters/nativeProcess.test.ts": [
+      "server/adapters/nativeProcess.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/writers.ts"
+    ],
+    "server/adapters/nativeProcess.ts": [],
+    "server/adapters/openRouterStt.test.ts": [
+      "server/adapters/openRouterStt.ts"
+    ],
+    "server/adapters/openRouterStt.ts": [
+      "server/adapters/types.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/adapters/openaiTts.test.ts": [
+      "server/adapters/openaiTts.ts"
+    ],
+    "server/adapters/openaiTts.ts": [
+      "server/adapters/sentenceTts.ts",
+      "server/adapters/types.ts"
+    ],
+    "server/adapters/opencodeEditEvents.test.ts": [
+      "server/adapters/__fixtures__/opencodeEditEvents.json",
+      "server/adapters/opencodeEditEvents.ts"
+    ],
+    "server/adapters/opencodeEditEvents.ts": [],
+    "server/adapters/pcmResample.test.ts": [
+      "server/adapters/pcmResample.ts"
+    ],
+    "server/adapters/pcmResample.ts": [],
+    "server/adapters/rpcEditEvents.test.ts": [
+      "server/adapters/__fixtures__/omp-move-target.json",
+      "server/adapters/__fixtures__/omp-rpc-edits.json",
+      "server/adapters/__fixtures__/omp-symlink.json",
+      "server/adapters/__fixtures__/pi-rpc-edits.json",
+      "server/adapters/rpcEditEvents.ts"
+    ],
+    "server/adapters/rpcEditEvents.ts": [],
+    "server/adapters/scribe.test.ts": [
+      "server/adapters/scribe.ts",
+      "shared/marks.ts"
+    ],
+    "server/adapters/scribe.ts": [
+      "server/adapters/types.ts",
+      "server/clock.ts",
+      "shared/protocol.ts"
+    ],
+    "server/adapters/sentenceTts.ts": [
+      "server/adapters/sentences.ts",
+      "server/adapters/types.ts",
+      "server/clock.ts"
+    ],
+    "server/adapters/sentences.ts": [],
+    "server/adapters/sessionInfo.test.ts": [
+      "server/adapters/harnesses.ts",
+      "server/adapters/sessionInfo.ts",
+      "server/adapters/types.ts",
+      "shared/config.ts"
+    ],
+    "server/adapters/sessionInfo.ts": [
+      "server/adapters/claudeCli.ts",
+      "server/adapters/harnesses.ts",
+      "server/adapters/types.ts",
+      "shared/config.ts",
+      "shared/harnessSession.ts"
+    ],
+    "server/adapters/stopSettlement.test.ts": [
+      "server/adapters/claude.ts",
+      "server/adapters/harnessThread.ts",
+      "server/adapters/harnesses.ts",
+      "server/adapters/warmPool.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/writers.ts",
+      "shared/config.ts"
+    ],
+    "server/adapters/types.ts": [
+      "server/adapters/harnesses.ts",
+      "server/changes/writers.ts",
+      "server/clock.ts",
+      "server/conversation.ts",
+      "shared/annotations.ts",
+      "shared/config.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "server/adapters/voiceCues.test.ts": [
+      "server/adapters/claude.ts",
+      "server/adapters/voiceCues.ts"
+    ],
+    "server/adapters/voiceCues.ts": [],
+    "server/adapters/warmPool.test.ts": [
+      "server/adapters/harnesses.ts",
+      "server/adapters/warmPool.ts",
+      "shared/config.ts"
+    ],
+    "server/adapters/warmPool.ts": [
+      "server/adapters/claudeCli.ts",
+      "server/adapters/harnesses.ts",
+      "server/changes/writers.ts",
+      "shared/annotations.ts",
+      "shared/config.ts"
+    ],
+    "server/browserPage.ts": [
+      "shared/threads.ts"
+    ],
+    "server/centralSession.test.ts": [
+      "server/adapters/harnesses.ts",
+      "server/adapters/sessionInfo.ts",
+      "server/adapters/types.ts",
+      "server/centralSession.ts",
+      "server/conversation.ts",
+      "server/threads/floor.ts",
+      "server/threads/store.ts",
+      "shared/protocol.ts"
+    ],
+    "server/centralSession.ts": [
+      "server/adapters/sessionInfo.ts",
+      "server/adapters/types.ts",
+      "server/changes/writers.ts",
+      "server/conversation.ts",
+      "server/project.ts",
+      "server/threads/store.ts",
+      "shared/config.ts"
+    ],
+    "server/changes/annotations.ts": [
+      "server/changes/entries.ts",
+      "server/changes/lineDiff.ts"
+    ],
+    "server/changes/chain.ts": [
+      "server/changes/annotations.ts",
+      "server/changes/entries.ts",
+      "server/changes/evidence.ts",
+      "server/changes/lineDiff.ts"
+    ],
+    "server/changes/changesService.test.ts": [
+      "server/activity.ts",
+      "server/changes/changesService.ts",
+      "server/changes/commitTransaction.ts",
+      "server/changes/components.ts",
+      "server/changes/deleteFlows.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/scanRuntime.ts",
+      "server/changes/writers.ts",
+      "server/threads/persist.ts"
+    ],
+    "server/changes/changesService.ts": [
+      "server/changes/commitOwnership.ts",
+      "server/changes/commitRecovery.ts",
+      "server/changes/commitTransaction.ts",
+      "server/changes/components.ts",
+      "server/changes/deleteFlows.ts",
+      "server/changes/entries.ts",
+      "server/changes/evidence.ts",
+      "server/changes/gitPublication.ts",
+      "server/changes/gitTree.ts",
+      "server/changes/ledger.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/messageContext.ts",
+      "server/changes/project.ts",
+      "server/changes/scanRuntime.ts",
+      "server/changes/writers.ts",
+      "server/threads/store.ts",
+      "shared/changes.ts"
+    ],
+    "server/changes/commitOwnership.test.ts": [
+      "server/changes/chain.ts",
+      "server/changes/commitOwnership.ts",
+      "server/changes/commitTransaction.ts",
+      "server/changes/entries.ts",
+      "server/changes/gitTree.ts",
+      "server/changes/persistence.ts"
+    ],
+    "server/changes/commitOwnership.ts": [
+      "server/changes/annotations.ts",
+      "server/changes/chain.ts",
+      "server/changes/commitTransaction.ts",
+      "server/changes/entries.ts",
+      "server/changes/gitScan.ts",
+      "server/changes/gitTree.ts",
+      "server/changes/lineDiff.ts",
+      "server/changes/persistence.ts"
+    ],
+    "server/changes/commitRecovery.test.ts": [
+      "server/changes/commitRecovery.ts",
+      "server/changes/gitPublication.ts",
+      "server/changes/gitTree.ts"
+    ],
+    "server/changes/commitRecovery.ts": [
+      "server/changes/gitPublication.ts",
+      "server/changes/gitTree.ts"
+    ],
+    "server/changes/commitSeparately.ts": [
+      "server/changes/changesService.ts",
+      "server/changes/commitTransaction.ts",
+      "server/changes/components.ts",
+      "server/changes/scanRuntime.ts",
+      "shared/changes.ts"
+    ],
+    "server/changes/commitTransaction.test.ts": [
+      "server/changes/commitTransaction.ts",
+      "server/changes/gitPublication.ts",
+      "server/changes/gitTree.ts"
+    ],
+    "server/changes/commitTransaction.ts": [
+      "server/changes/gitPublication.ts",
+      "server/changes/gitTree.ts"
+    ],
+    "server/changes/components.test.ts": [
+      "server/changes/commitTransaction.ts",
+      "server/changes/components.ts",
+      "server/changes/gitScan.ts",
+      "server/changes/gitTree.ts",
+      "shared/changes.ts"
+    ],
+    "server/changes/components.ts": [
+      "server/changes/commitTransaction.ts",
+      "server/changes/gitScan.ts",
+      "server/changes/gitTree.ts",
+      "shared/changes.ts",
+      "shared/config.ts"
+    ],
+    "server/changes/deleteFlows.ts": [
+      "electron/settings.ts",
+      "server/activity.ts",
+      "server/changes/changesService.ts",
+      "server/changes/commitTransaction.ts",
+      "server/changes/components.ts",
+      "server/changes/ledger.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/message.ts",
+      "server/changes/messageContext.ts",
+      "server/changes/project.ts",
+      "server/changes/scanRuntime.ts",
+      "server/changes/writers.ts"
+    ],
+    "server/changes/entries.ts": [],
+    "server/changes/evidence.ts": [
+      "server/changes/lineDiff.ts"
+    ],
+    "server/changes/gitPublication.test.ts": [
+      "server/changes/gitPublication.ts"
+    ],
+    "server/changes/gitPublication.ts": [],
+    "server/changes/gitScan.test.ts": [
+      "server/changes/gitScan.ts"
+    ],
+    "server/changes/gitScan.ts": [],
+    "server/changes/gitTree.test.ts": [
+      "server/changes/gitTree.ts"
+    ],
+    "server/changes/gitTree.ts": [],
+    "server/changes/http.test.ts": [
+      "electron/webServer.ts",
+      "server/adapters/harnesses.ts",
+      "server/adapters/warmPool.ts",
+      "server/changes/changesService.ts",
+      "server/changes/gitPublication.ts",
+      "server/changes/http.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/writers.ts",
+      "server/index.ts",
+      "server/llmSelection.ts",
+      "server/threads/lifecycle.ts",
+      "server/threads/store.ts",
+      "shared/changes.ts",
+      "shared/changesPreferences.ts",
+      "shared/config.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "server/changes/http.ts": [
+      "electron/settings.ts",
+      "server/activity.ts",
+      "server/adapters/harnesses.ts",
+      "server/changes/changesService.ts",
+      "server/changes/commitSeparately.ts",
+      "server/changes/ledger.ts",
+      "server/changes/message.ts",
+      "server/changes/project.ts",
+      "server/changes/scanRuntime.ts",
+      "shared/changes.ts"
+    ],
+    "server/changes/ledger.test.ts": [
+      "server/changes/evidence.ts",
+      "server/changes/ledger.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/lineDiff.ts",
+      "server/changes/persistence.ts",
+      "server/changes/project.ts"
+    ],
+    "server/changes/ledger.ts": [
+      "server/adapters/nativeProcess.ts",
+      "server/changes/annotations.ts",
+      "server/changes/chain.ts",
+      "server/changes/commitOwnership.ts",
+      "server/changes/commitRecovery.ts",
+      "server/changes/commitTransaction.ts",
+      "server/changes/components.ts",
+      "server/changes/entries.ts",
+      "server/changes/evidence.ts",
+      "server/changes/messageContext.ts",
+      "server/changes/persistence.ts",
+      "server/changes/project.ts",
+      "server/changes/writers.ts"
+    ],
+    "server/changes/ledgerLease.test.ts": [
+      "server/changes/persistence.ts"
+    ],
+    "server/changes/ledgerLease.ts": [],
+    "server/changes/ledgerWorker.ts": [
+      "server/changes/ledger.ts",
+      "server/changes/ledgerLease.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/persistence.ts",
+      "server/changes/project.ts"
+    ],
+    "server/changes/ledgerWorkerClient.ts": [
+      "server/changes/commitOwnership.ts",
+      "server/changes/commitRecovery.ts",
+      "server/changes/commitTransaction.ts",
+      "server/changes/evidence.ts",
+      "server/changes/ledger.ts",
+      "server/changes/ledgerLease.ts",
+      "server/changes/project.ts",
+      "server/changes/writers.ts"
+    ],
+    "server/changes/lineDiff.ts": [],
+    "server/changes/message.ts": [
+      "server/adapters/llmApi.ts",
+      "server/adapters/warmPool.ts",
+      "server/changes/components.ts",
+      "server/changes/messageContext.ts",
+      "server/changes/scanRuntime.ts",
+      "server/llmSelection.ts",
+      "shared/changes.ts",
+      "shared/config.ts"
+    ],
+    "server/changes/messageContext.ts": [
+      "shared/threads.ts"
+    ],
+    "server/changes/persistence.ts": [
+      "server/changes/entries.ts",
+      "server/changes/evidence.ts",
+      "server/changes/ledgerLease.ts",
+      "server/changes/project.ts",
+      "server/threads/persist.ts"
+    ],
+    "server/changes/project.test.ts": [
+      "server/changes/project.ts"
+    ],
+    "server/changes/project.ts": [
+      "server/changes/entries.ts",
+      "server/changes/evidence.ts"
+    ],
+    "server/changes/scanRuntime.test.ts": [
+      "server/changes/commitTransaction.ts",
+      "server/changes/components.ts",
+      "server/changes/evidence.ts",
+      "server/changes/ledger.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/project.ts",
+      "server/changes/scanRuntime.ts",
+      "shared/changes.ts"
+    ],
+    "server/changes/scanRuntime.ts": [
+      "server/changes/commitTransaction.ts",
+      "server/changes/components.ts",
+      "server/changes/entries.ts",
+      "server/changes/gitPublication.ts",
+      "server/changes/gitScan.ts",
+      "server/changes/ledger.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/project.ts",
+      "shared/changes.ts"
+    ],
+    "server/changes/writers.test.ts": [
+      "server/adapters/harnesses.ts",
+      "server/adapters/nativeProcess.ts",
+      "server/changes/ledgerLease.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/writers.ts"
+    ],
+    "server/changes/writers.ts": [
+      "server/adapters/nativeProcess.ts",
+      "server/changes/evidence.ts",
+      "server/changes/ledgerLease.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/project.ts",
+      "shared/config.ts"
+    ],
+    "server/cli.ts": [
+      "electron/settings.ts",
+      "server/index.ts",
+      "server/project.ts"
+    ],
+    "server/clock.ts": [
+      "shared/marks.ts"
+    ],
+    "server/connection.ts": [
+      "server/orchestrators/types.ts"
+    ],
+    "server/conversation.ts": [
+      "server/adapters/drawing.ts",
+      "server/orchestrators/types.ts",
+      "shared/annotations.ts",
+      "shared/config.ts"
+    ],
+    "server/cost.test.ts": [
+      "server/cost.ts",
+      "server/prices.ts",
+      "shared/config.ts"
+    ],
+    "server/cost.ts": [
+      "server/prices.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/drawing.test.ts": [
+      "server/adapters/drawing.fixture.ts",
+      "server/connection.ts",
+      "server/conversation.ts",
+      "server/orchestrators/fakes.ts",
+      "server/orchestrators/pipeline.ts",
+      "server/orchestrators/types.ts",
+      "server/session.ts",
+      "server/threads/runner.ts",
+      "server/threads/store.ts",
+      "shared/annotations.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/gitContext.test.ts": [
+      "server/gitContext.ts"
+    ],
+    "server/gitContext.ts": [],
+    "server/index.ts": [
+      "electron/settings.ts",
+      "server/adapters/warmPool.ts",
+      "server/changes/changesService.ts",
+      "server/changes/http.ts",
+      "server/memory.ts",
+      "server/orchestrators/types.ts",
+      "server/project.ts",
+      "server/session.ts",
+      "server/threads/store.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/instructions.test.ts": [
+      "server/adapters/claude.ts",
+      "server/instructions.ts",
+      "server/project.ts",
+      "shared/config.ts"
+    ],
+    "server/instructions.ts": [
+      "electron/instructions.ts",
+      "electron/settings.ts",
+      "server/project.ts"
+    ],
+    "server/llmProviders.ts": [
+      "server/adapters/claudeCli.ts",
+      "server/adapters/harnesses.ts",
+      "server/prices.ts",
+      "shared/config.ts"
+    ],
+    "server/llmSelection.test.ts": [
+      "server/llmSelection.ts",
+      "shared/config.ts"
+    ],
+    "server/llmSelection.ts": [
+      "server/adapters/warmPool.ts",
+      "shared/config.ts"
+    ],
+    "server/llmSelectionMigration.test.ts": [
+      "server/llmSelection.ts"
+    ],
+    "server/memory.test.ts": [
+      "server/memory.ts"
+    ],
+    "server/memory.ts": [
+      "server/threads/store.ts",
+      "shared/protocol.ts"
+    ],
+    "server/orchestrators/chat.test.ts": [
+      "server/browserPage.ts",
+      "server/connection.ts",
+      "server/conversation.ts",
+      "server/orchestrators/fakes.ts",
+      "server/orchestrators/jobs.ts",
+      "server/orchestrators/pipeline.ts",
+      "server/orchestrators/types.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/orchestrators/cursorOnly.test.ts": [
+      "server/adapters/types.ts",
+      "server/connection.ts",
+      "server/orchestrators/cursorOnly.ts",
+      "server/orchestrators/types.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/orchestrators/cursorOnly.ts": [
+      "server/adapters/types.ts",
+      "server/cost.ts",
+      "server/orchestrators/deps.ts",
+      "server/orchestrators/types.ts",
+      "shared/config.ts",
+      "shared/pointing.ts",
+      "shared/protocol.ts"
+    ],
+    "server/orchestrators/deps.ts": [
+      "server/adapters/claude.ts",
+      "server/adapters/elevenTts.ts",
+      "server/adapters/fishTts.ts",
+      "server/adapters/harnessThread.ts",
+      "server/adapters/localStt.ts",
+      "server/adapters/localTts.ts",
+      "server/adapters/openRouterStt.ts",
+      "server/adapters/openaiTts.ts",
+      "server/adapters/scribe.ts",
+      "server/adapters/types.ts",
+      "server/orchestrators/types.ts",
+      "shared/config.ts"
+    ],
+    "server/orchestrators/fakes.ts": [
+      "server/adapters/types.ts",
+      "server/clock.ts",
+      "server/orchestrators/types.ts",
+      "shared/protocol.ts"
+    ],
+    "server/orchestrators/fillers.ts": [
+      "server/orchestrators/turnBase.ts"
+    ],
+    "server/orchestrators/handoff.test.ts": [
+      "server/browserPage.ts",
+      "server/centralSession.ts",
+      "server/connection.ts",
+      "server/conversation.ts",
+      "server/orchestrators/fakes.ts",
+      "server/orchestrators/jobs.ts",
+      "server/orchestrators/pipeline.ts",
+      "server/orchestrators/types.ts",
+      "server/session.ts",
+      "server/threads/store.ts",
+      "shared/config.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "server/orchestrators/jobs.ts": [
+      "server/activity.ts",
+      "server/adapters/sessionInfo.ts",
+      "server/adapters/types.ts",
+      "server/adapters/voiceCues.ts",
+      "server/centralSession.ts",
+      "server/changes/writers.ts",
+      "server/conversation.ts",
+      "server/cost.ts",
+      "server/orchestrators/trace.ts",
+      "server/orchestrators/types.ts",
+      "server/project.ts",
+      "shared/annotations.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/orchestrators/language.test.ts": [
+      "server/adapters/claudeParse.ts",
+      "server/connection.ts",
+      "server/orchestrators/turnBase.ts",
+      "server/orchestrators/types.ts",
+      "shared/config.ts"
+    ],
+    "server/orchestrators/memory.test.ts": [
+      "server/adapters/claude.ts",
+      "server/adapters/types.ts",
+      "server/connection.ts",
+      "server/conversation.ts",
+      "server/orchestrators/fakes.ts",
+      "server/orchestrators/pipeline.ts",
+      "server/orchestrators/types.ts",
+      "shared/config.ts"
+    ],
+    "server/orchestrators/orchestrators.test.ts": [
+      "server/connection.ts",
+      "server/orchestrators/fakes.ts",
+      "server/orchestrators/pipeline.ts",
+      "server/orchestrators/types.ts",
+      "shared/config.ts",
+      "shared/marks.ts",
+      "shared/protocol.ts"
+    ],
+    "server/orchestrators/pipeline.ts": [
+      "server/adapters/sessionInfo.ts",
+      "server/adapters/types.ts",
+      "server/adapters/voiceCues.ts",
+      "server/browserPage.ts",
+      "server/centralSession.ts",
+      "server/changes/writers.ts",
+      "server/conversation.ts",
+      "server/cost.ts",
+      "server/orchestrators/deps.ts",
+      "server/orchestrators/fillers.ts",
+      "server/orchestrators/jobs.ts",
+      "server/orchestrators/shared.ts",
+      "server/orchestrators/trace.ts",
+      "server/orchestrators/turnBase.ts",
+      "server/orchestrators/types.ts",
+      "server/project.ts",
+      "server/threads/policy.ts",
+      "server/threads/runner.ts",
+      "server/threads/store.ts",
+      "server/threads/turn.ts",
+      "shared/comment.ts",
+      "shared/config.ts",
+      "shared/protocol.ts",
+      "shared/speech.ts"
+    ],
+    "server/orchestrators/segmentOutput.test.ts": [
+      "server/orchestrators/turnBase.ts",
+      "shared/protocol.ts"
+    ],
+    "server/orchestrators/shared.ts": [
+      "server/adapters/types.ts",
+      "server/orchestrators/turnBase.ts",
+      "server/orchestrators/types.ts",
+      "shared/config.ts"
+    ],
+    "server/orchestrators/trace.ts": [
+      "server/cost.ts",
+      "server/traceStore.ts",
+      "shared/protocol.ts"
+    ],
+    "server/orchestrators/turnBase.ts": [
+      "server/browserPage.ts",
+      "server/clock.ts",
+      "server/orchestrators/types.ts",
+      "shared/config.ts",
+      "shared/elementDetails.ts",
+      "shared/marks.ts",
+      "shared/pointing.ts",
+      "shared/protocol.ts"
+    ],
+    "server/orchestrators/types.ts": [
+      "server/adapters/types.ts",
+      "server/clock.ts",
+      "shared/annotations.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/paths.ts": [],
+    "server/prices.ts": [
+      "shared/config.ts"
+    ],
+    "server/project.test.ts": [
+      "server/project.ts"
+    ],
+    "server/project.ts": [],
+    "server/prompts/fillers.md": [],
+    "server/prompts/router.md": [],
+    "server/prompts/solver.md": [],
+    "server/results.ts": [
+      "server/paths.ts",
+      "shared/protocol.ts"
+    ],
+    "server/session.test.ts": [
+      "server/adapters/types.ts",
+      "server/changes/writers.ts",
+      "server/conversation.ts",
+      "server/orchestrators/fakes.ts",
+      "server/orchestrators/pipeline.ts",
+      "server/session.ts",
+      "server/sessionResume.ts",
+      "server/threads/store.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/session.ts": [
+      "server/activity.ts",
+      "server/adapters/sessionInfo.ts",
+      "server/centralSession.ts",
+      "server/changes/changesService.ts",
+      "server/clock.ts",
+      "server/connection.ts",
+      "server/conversation.ts",
+      "server/cost.ts",
+      "server/orchestrators/cursorOnly.ts",
+      "server/orchestrators/deps.ts",
+      "server/orchestrators/jobs.ts",
+      "server/orchestrators/pipeline.ts",
+      "server/orchestrators/types.ts",
+      "server/results.ts",
+      "server/threads/floor.ts",
+      "server/threads/lifecycle.ts",
+      "server/threads/runner.ts",
+      "server/threads/store.ts",
+      "shared/annotations.ts",
+      "shared/clock.ts",
+      "shared/config.ts",
+      "shared/marks.ts",
+      "shared/protocol.ts"
+    ],
+    "server/sessionResume.test.ts": [
+      "server/adapters/types.ts",
+      "server/centralSession.ts",
+      "server/conversation.ts",
+      "server/index.ts",
+      "server/threads/store.ts",
+      "shared/sessionResume.ts"
+    ],
+    "server/sessionResume.ts": [
+      "server/centralSession.ts",
+      "server/threads/store.ts"
+    ],
+    "server/sourceControlGate.test.ts": [
+      "server/changes/changesService.ts",
+      "server/index.ts",
+      "server/threads/store.ts",
+      "shared/protocol.ts"
+    ],
+    "server/speechEngines.test.ts": [
+      "server/speechEngines.ts",
+      "shared/config.ts"
+    ],
+    "server/speechEngines.ts": [
+      "server/adapters/localStt.ts",
+      "server/adapters/localTts.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/speechInstall.test.ts": [
+      "server/speechInstall.ts"
+    ],
+    "server/speechInstall.ts": [
+      "server/adapters/localStt.ts",
+      "server/adapters/localTts.ts",
+      "server/paths.ts",
+      "server/ttsVoices.ts",
+      "shared/protocol.ts"
+    ],
+    "server/threads/floor.test.ts": [
+      "server/threads/floor.ts",
+      "shared/config.ts",
+      "shared/protocol.ts"
+    ],
+    "server/threads/floor.ts": [
+      "server/orchestrators/jobs.ts",
+      "server/orchestrators/types.ts",
+      "server/threads/policy.ts",
+      "shared/config.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "server/threads/lifecycle.lease.test.ts": [
+      "server/changes/changesService.ts",
+      "server/changes/ledgerWorkerClient.ts",
+      "server/changes/writers.ts",
+      "server/threads/lifecycle.ts",
+      "server/threads/persist.ts",
+      "server/threads/store.ts"
+    ],
+    "server/threads/lifecycle.test.ts": [
+      "server/project.ts",
+      "server/threads/lifecycle.ts",
+      "server/threads/persist.ts",
+      "server/threads/store.ts",
+      "shared/threads.ts"
+    ],
+    "server/threads/lifecycle.ts": [
+      "server/changes/changesService.ts",
+      "server/changes/deleteFlows.ts",
+      "server/changes/messageContext.ts",
+      "server/changes/project.ts",
+      "server/threads/store.ts",
+      "shared/threads.ts"
+    ],
+    "server/threads/persist.test.ts": [
+      "server/activity.ts",
+      "server/adapters/harnesses.ts",
+      "server/adapters/types.ts",
+      "server/orchestrators/fakes.ts",
+      "server/threads/persist.ts",
+      "server/threads/runner.ts",
+      "server/threads/store.ts",
+      "shared/config.ts",
+      "shared/threads.ts"
+    ],
+    "server/threads/persist.ts": [
+      "server/adapters/harnesses.ts",
+      "shared/config.ts",
+      "shared/threads.ts"
+    ],
+    "server/threads/pipeline.test.ts": [
+      "server/adapters/types.ts",
+      "server/connection.ts",
+      "server/orchestrators/fakes.ts",
+      "server/orchestrators/pipeline.ts",
+      "server/orchestrators/types.ts",
+      "server/threads/floor.ts",
+      "server/threads/runner.ts",
+      "server/threads/store.ts",
+      "shared/config.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "server/threads/policy.test.ts": [
+      "server/threads/policy.ts"
+    ],
+    "server/threads/policy.ts": [
+      "shared/threads.ts"
+    ],
+    "server/threads/runner.test.ts": [
+      "server/activity.ts",
+      "server/browserPage.ts",
+      "server/orchestrators/fakes.ts",
+      "server/threads/floor.ts",
+      "server/threads/lifecycle.ts",
+      "server/threads/runner.ts",
+      "server/threads/store.ts",
+      "shared/config.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "server/threads/runner.ts": [
+      "server/activity.ts",
+      "server/adapters/drawing.ts",
+      "server/adapters/sessionInfo.ts",
+      "server/adapters/voiceCues.ts",
+      "server/browserPage.ts",
+      "server/changes/writers.ts",
+      "server/clock.ts",
+      "server/conversation.ts",
+      "server/cost.ts",
+      "server/orchestrators/jobs.ts",
+      "server/orchestrators/trace.ts",
+      "server/orchestrators/types.ts",
+      "server/project.ts",
+      "server/threads/floor.ts",
+      "server/threads/lifecycle.ts",
+      "server/threads/policy.ts",
+      "server/threads/store.ts",
+      "shared/annotations.ts",
+      "shared/config.ts",
+      "shared/cues.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "server/threads/store.ts": [
+      "server/adapters/drawing.ts",
+      "server/adapters/types.ts",
+      "server/conversation.ts",
+      "server/project.ts",
+      "server/threads/floor.ts",
+      "server/threads/persist.ts",
+      "server/threads/policy.ts",
+      "server/threads/runner.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "server/threads/turn.test.ts": [
+      "server/adapters/types.ts",
+      "server/threads/store.ts",
+      "server/threads/turn.ts",
+      "shared/threads.ts"
+    ],
+    "server/threads/turn.ts": [
+      "server/adapters/types.ts",
+      "server/orchestrators/types.ts",
+      "server/threads/store.ts",
+      "shared/anchor.ts",
+      "shared/config.ts",
+      "shared/threads.ts"
+    ],
+    "server/traceStore.test.ts": [
+      "server/orchestrators/trace.ts",
+      "server/traceStore.ts"
+    ],
+    "server/traceStore.ts": [
+      "shared/protocol.ts"
+    ],
+    "server/ttsVoices.test.ts": [
+      "server/ttsVoices.ts"
+    ],
+    "server/ttsVoices.ts": [
+      "server/adapters/openaiTts.ts",
+      "server/paths.ts",
+      "shared/languages.ts"
+    ],
+    "server/wav.test.ts": [
+      "server/wav.ts"
+    ],
+    "server/wav.ts": [],
+    "shared/anchor.test.ts": [
+      "shared/anchor.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "shared/anchor.ts": [
+      "shared/annotations.ts",
+      "shared/pointing.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "shared/annotations.test.ts": [
+      "shared/annotations.ts"
+    ],
+    "shared/annotations.ts": [
+      "shared/protocol.ts"
+    ],
+    "shared/changes.ts": [],
+    "shared/changesPreferences.ts": [
+      "shared/config.ts"
+    ],
+    "shared/clickCoords.test.ts": [
+      "shared/clickCoords.ts"
+    ],
+    "shared/clickCoords.ts": [
+      "shared/protocol.ts"
+    ],
+    "shared/clock.test.ts": [
+      "shared/clock.ts"
+    ],
+    "shared/clock.ts": [],
+    "shared/comment.test.ts": [
+      "shared/comment.ts",
+      "shared/pointing.ts",
+      "shared/protocol.ts"
+    ],
+    "shared/comment.ts": [
+      "shared/protocol.ts"
+    ],
+    "shared/config.test.ts": [
+      "shared/config.ts"
+    ],
+    "shared/config.ts": [
+      "shared/languages.ts"
+    ],
+    "shared/cues.test.ts": [
+      "shared/cues.ts"
+    ],
+    "shared/cues.ts": [],
+    "shared/elementDetails.test.ts": [
+      "shared/elementDetails.ts",
+      "shared/protocol.ts"
+    ],
+    "shared/elementDetails.ts": [
+      "shared/protocol.ts"
+    ],
+    "shared/harnessSession.ts": [
+      "shared/config.ts"
+    ],
+    "shared/hotkeys.test.ts": [
+      "shared/hotkeys.ts"
+    ],
+    "shared/hotkeys.ts": [],
+    "shared/instructions.ts": [],
+    "shared/languages.test.ts": [
+      "shared/config.ts",
+      "shared/languages.ts",
+      "shared/pointing.ts"
+    ],
+    "shared/languages.ts": [],
+    "shared/marks.ts": [],
+    "shared/pointing.test.ts": [
+      "shared/clickCoords.ts",
+      "shared/pointing.ts",
+      "shared/protocol.ts"
+    ],
+    "shared/pointing.ts": [
+      "shared/clickCoords.ts",
+      "shared/languages.ts",
+      "shared/protocol.ts"
+    ],
+    "shared/protocol.test.ts": [
+      "shared/protocol.ts"
+    ],
+    "shared/protocol.ts": [
+      "shared/annotations.ts",
+      "shared/changes.ts",
+      "shared/config.ts",
+      "shared/harnessSession.ts",
+      "shared/marks.ts",
+      "shared/threads.ts"
+    ],
+    "shared/sessionResume.ts": [],
+    "shared/speech.test.ts": [
+      "shared/speech.ts"
+    ],
+    "shared/speech.ts": [],
+    "shared/theme.test.ts": [
+      "shared/theme.ts"
+    ],
+    "shared/theme.ts": [],
+    "shared/threads.ts": [
+      "shared/annotations.ts",
+      "shared/harnessSession.ts",
+      "shared/protocol.ts"
+    ],
+    "tools/localstt/server.py": [],
+    "tools/localtts/server.py": [],
+    "tools/macstt/main.swift": [],
+    "tools/mactts/main.swift": [],
+    "tools/memfoot/main.swift": [],
+    "tsconfig.json": [],
+    "vite.config.ts": [
+      "shared/theme.ts"
+    ],
+    "vitest.config.ts": [],
+    "web/audio/capture-worklet.ts": [
+      "web/audio/dsp.ts"
+    ],
+    "web/audio/capture.ts": [
+      "web/audio/context.ts",
+      "web/audio/timing.ts"
+    ],
+    "web/audio/context.ts": [
+      "web/audio/timing.ts"
+    ],
+    "web/audio/dsp.test.ts": [
+      "web/audio/dsp.ts"
+    ],
+    "web/audio/dsp.ts": [],
+    "web/audio/level.ts": [
+      "web/audio/context.ts",
+      "web/audio/dsp.ts"
+    ],
+    "web/audio/player-worklet.ts": [],
+    "web/audio/player.ts": [
+      "shared/protocol.ts",
+      "web/audio/context.ts",
+      "web/audio/dsp.ts",
+      "web/audio/timing.ts"
+    ],
+    "web/audio/ptt.test.ts": [
+      "shared/hotkeys.ts",
+      "web/audio/ptt.ts"
+    ],
+    "web/audio/ptt.ts": [
+      "shared/hotkeys.ts"
+    ],
+    "web/audio/timing.test.ts": [
+      "web/audio/timing.ts"
+    ],
+    "web/audio/timing.ts": [],
+    "web/audio/vad.test.ts": [
+      "web/audio/vad.ts"
+    ],
+    "web/audio/vad.ts": [],
+    "web/changes.html": [],
+    "web/changes/api.ts": [
+      "shared/changes.ts"
+    ],
+    "web/changes/changes.css": [],
+    "web/changes/list.ts": [
+      "shared/changes.ts",
+      "web/changes/api.ts",
+      "web/changes/review.ts"
+    ],
+    "web/changes/main.ts": [
+      "shared/changes.ts",
+      "shared/protocol.ts",
+      "web/changes/api.ts",
+      "web/changes/changes.css",
+      "web/changes/list.ts",
+      "web/changes/review.ts"
+    ],
+    "web/changes/review.test.ts": [
+      "shared/changes.ts",
+      "web/changes/review.ts"
+    ],
+    "web/changes/review.ts": [
+      "shared/changes.ts"
+    ],
+    "web/chat.html": [],
+    "web/chat/alwaysListen.ts": [
+      "web/audio/level.ts",
+      "web/audio/vad.ts",
+      "web/chat/meter.ts"
+    ],
+    "web/chat/annotations.test.ts": [
+      "shared/anchor.ts",
+      "shared/annotations.ts",
+      "web/chat/queue.ts",
+      "web/cursor/pageBridge.ts",
+      "web/cursor/threadOverlay.ts"
+    ],
+    "web/chat/attention.ts": [
+      "shared/config.ts",
+      "web/settings/attention.ts"
+    ],
+    "web/chat/chat.css": [],
+    "web/chat/combo.test.ts": [
+      "web/chat/combo.ts"
+    ],
+    "web/chat/combo.ts": [],
+    "web/chat/costView.test.ts": [
+      "web/chat/costView.ts"
+    ],
+    "web/chat/costView.ts": [
+      "shared/protocol.ts"
+    ],
+    "web/chat/logic.test.ts": [
+      "shared/threads.ts",
+      "web/chat/logic.ts"
+    ],
+    "web/chat/logic.ts": [
+      "shared/config.ts",
+      "shared/languages.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "web/chat/main.ts": [
+      "shared/anchor.ts",
+      "shared/annotations.ts",
+      "shared/comment.ts",
+      "shared/config.ts",
+      "shared/cues.ts",
+      "shared/harnessSession.ts",
+      "shared/hotkeys.ts",
+      "shared/pointing.ts",
+      "shared/protocol.ts",
+      "shared/sessionResume.ts",
+      "shared/speech.ts",
+      "shared/theme.ts",
+      "shared/threads.ts",
+      "web/audio/capture.ts",
+      "web/audio/context.ts",
+      "web/audio/player.ts",
+      "web/audio/ptt.ts",
+      "web/audio/vad.ts",
+      "web/chat/alwaysListen.ts",
+      "web/chat/attention.ts",
+      "web/chat/chat.css",
+      "web/chat/costView.ts",
+      "web/chat/logic.ts",
+      "web/chat/promptView.ts",
+      "web/chat/queue.ts",
+      "web/chat/settings.ts",
+      "web/common.ts",
+      "web/cursor/colors.ts",
+      "web/cursor/drawingPreview.ts",
+      "web/cursor/inlineForm.ts",
+      "web/cursor/markdown.ts",
+      "web/cursor/pageBridge.ts",
+      "web/cursor/threadOverlay.ts",
+      "web/sessionBadge.ts",
+      "web/settings/attention.ts"
+    ],
+    "web/chat/meter.test.ts": [
+      "web/chat/meter.ts"
+    ],
+    "web/chat/meter.ts": [
+      "shared/theme.ts"
+    ],
+    "web/chat/promptView.test.ts": [
+      "shared/protocol.ts",
+      "web/chat/promptView.ts"
+    ],
+    "web/chat/promptView.ts": [
+      "shared/protocol.ts",
+      "web/chat/costView.ts"
+    ],
+    "web/chat/queue.test.ts": [
+      "web/chat/queue.ts"
+    ],
+    "web/chat/queue.ts": [
+      "shared/anchor.ts",
+      "shared/annotations.ts",
+      "shared/pointing.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "web/chat/settings.test.ts": [
+      "web/chat/settings.ts"
+    ],
+    "web/chat/settings.ts": [
+      "shared/changesPreferences.ts",
+      "shared/config.ts",
+      "shared/hotkeys.ts",
+      "shared/languages.ts",
+      "web/audio/vad.ts",
+      "web/chat/meter.ts",
+      "web/cursor/pageBridge.ts"
+    ],
+    "web/common.ts": [
+      "web/ws.ts"
+    ],
+    "web/cursor/colors.test.ts": [
+      "web/cursor/colors.ts"
+    ],
+    "web/cursor/colors.ts": [
+      "shared/theme.ts"
+    ],
+    "web/cursor/commentOverlay.test.ts": [
+      "web/cursor/commentOverlay.ts",
+      "web/cursor/pageBridge.ts"
+    ],
+    "web/cursor/commentOverlay.ts": [
+      "shared/protocol.ts",
+      "web/cursor/inlineForm.ts",
+      "web/cursor/overlay.ts",
+      "web/cursor/panelDrag.ts"
+    ],
+    "web/cursor/details.test.ts": [
+      "web/cursor/details.ts",
+      "web/cursor/dom.ts"
+    ],
+    "web/cursor/details.ts": [
+      "shared/protocol.ts",
+      "web/cursor/dom.ts"
+    ],
+    "web/cursor/dom.test.ts": [
+      "web/cursor/dom.ts"
+    ],
+    "web/cursor/dom.ts": [],
+    "web/cursor/drawingGeometry.ts": [
+      "shared/annotations.ts"
+    ],
+    "web/cursor/drawingOverlay.ts": [
+      "shared/anchor.ts",
+      "shared/annotations.ts",
+      "shared/protocol.ts",
+      "web/cursor/drawingGeometry.ts",
+      "web/cursor/drawingPickers.ts",
+      "web/cursor/drawingPreview.ts",
+      "web/cursor/drawingSpeech.ts",
+      "web/cursor/drawingSpeechPanel.ts",
+      "web/cursor/inlineForm.ts"
+    ],
+    "web/cursor/drawingPickers.ts": [
+      "shared/annotations.ts"
+    ],
+    "web/cursor/drawingPreview.ts": [
+      "shared/annotations.ts"
+    ],
+    "web/cursor/drawingSpeech.ts": [
+      "shared/annotations.ts",
+      "shared/protocol.ts"
+    ],
+    "web/cursor/drawingSpeechPanel.ts": [
+      "shared/annotations.ts"
+    ],
+    "web/cursor/historyNav.test.ts": [
+      "web/cursor/historyNav.ts"
+    ],
+    "web/cursor/historyNav.ts": [],
+    "web/cursor/inlineForm.ts": [
+      "shared/hotkeys.ts",
+      "shared/protocol.ts",
+      "web/audio/ptt.ts",
+      "web/cursor/pageBridge.ts"
+    ],
+    "web/cursor/markdown.test.ts": [
+      "web/cursor/markdown.ts"
+    ],
+    "web/cursor/markdown.ts": [],
+    "web/cursor/orbColor.ts": [],
+    "web/cursor/overlay.ts": [
+      "shared/pointing.ts",
+      "shared/protocol.ts",
+      "web/cursor/colors.ts",
+      "web/cursor/session.ts"
+    ],
+    "web/cursor/pageBridge.test.ts": [
+      "shared/protocol.ts",
+      "web/cursor/pageBridge.ts"
+    ],
+    "web/cursor/pageBridge.ts": [
+      "shared/annotations.ts",
+      "shared/harnessSession.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts"
+    ],
+    "web/cursor/pageContext.test.ts": [
+      "shared/protocol.ts",
+      "web/cursor/pageContext.ts"
+    ],
+    "web/cursor/pageContext.ts": [
+      "shared/clickCoords.ts",
+      "shared/protocol.ts",
+      "shared/theme.ts",
+      "web/cursor/colors.ts",
+      "web/cursor/dom.ts"
+    ],
+    "web/cursor/panelDrag.ts": [],
+    "web/cursor/particlesOrb.ts": [
+      "web/cursor/colors.ts"
+    ],
+    "web/cursor/plasmaOrb.ts": [
+      "web/cursor/colors.ts",
+      "web/cursor/orbColor.ts"
+    ],
+    "web/cursor/pulseOrb.ts": [
+      "web/cursor/colors.ts",
+      "web/cursor/orbColor.ts"
+    ],
+    "web/cursor/reactInfo.test.ts": [
+      "web/cursor/reactInfo.ts"
+    ],
+    "web/cursor/reactInfo.ts": [
+      "shared/protocol.ts"
+    ],
+    "web/cursor/sampler.ts": [
+      "shared/protocol.ts",
+      "web/cursor/details.ts",
+      "web/cursor/dom.ts"
+    ],
+    "web/cursor/session.test.ts": [
+      "shared/protocol.ts",
+      "web/cursor/session.ts"
+    ],
+    "web/cursor/session.ts": [
+      "shared/pointing.ts",
+      "shared/protocol.ts",
+      "web/cursor/pageContext.ts"
+    ],
+    "web/cursor/threadLayout.ts": [
+      "shared/threads.ts",
+      "web/cursor/colors.ts"
+    ],
+    "web/cursor/threadOverlay.test.ts": [
+      "web/cursor/threadOverlay.ts"
+    ],
+    "web/cursor/threadOverlay.ts": [
+      "shared/anchor.ts",
+      "shared/cues.ts",
+      "shared/harnessSession.ts",
+      "shared/protocol.ts",
+      "shared/threads.ts",
+      "web/common.ts",
+      "web/cursor/colors.ts",
+      "web/cursor/drawingPreview.ts",
+      "web/cursor/inlineForm.ts",
+      "web/cursor/markdown.ts",
+      "web/cursor/pageBridge.ts",
+      "web/cursor/plasmaOrb.ts",
+      "web/cursor/threadLayout.ts",
+      "web/cursor/threadPanel.ts",
+      "web/sessionBadge.ts"
+    ],
+    "web/cursor/threadPanel.ts": [
+      "shared/cues.ts",
+      "shared/harnessSession.ts",
+      "shared/threads.ts",
+      "web/common.ts",
+      "web/cursor/drawingPreview.ts",
+      "web/cursor/inlineForm.ts",
+      "web/cursor/markdown.ts",
+      "web/cursor/pageBridge.ts",
+      "web/cursor/panelDrag.ts",
+      "web/cursor/threadLayout.ts",
+      "web/sessionBadge.ts"
+    ],
+    "web/public/style.css": [],
+    "web/sessionBadge.ts": [
+      "shared/config.ts",
+      "shared/harnessSession.ts"
+    ],
+    "web/settings.html": [],
+    "web/settings/attention.test.ts": [
+      "web/settings/attention.ts"
+    ],
+    "web/settings/attention.ts": [
+      "shared/config.ts",
+      "shared/protocol.ts",
+      "web/settings/speechModels.ts"
+    ],
+    "web/settings/instructions.test.ts": [
+      "shared/instructions.ts",
+      "web/settings/instructions.ts"
+    ],
+    "web/settings/instructions.ts": [
+      "shared/instructions.ts"
+    ],
+    "web/settings/languageView.ts": [
+      "shared/config.ts",
+      "shared/languages.ts",
+      "web/chat/settings.ts"
+    ],
+    "web/settings/main.ts": [
+      "shared/changesPreferences.ts",
+      "shared/config.ts",
+      "shared/hotkeys.ts",
+      "shared/instructions.ts",
+      "shared/languages.ts",
+      "web/chat/combo.ts",
+      "web/chat/settings.ts",
+      "web/settings/attention.ts",
+      "web/settings/instructions.ts",
+      "web/settings/languageView.ts",
+      "web/settings/settings.css",
+      "web/settings/speechModels.ts",
+      "web/settings/speechView.ts"
+    ],
+    "web/settings/settings.css": [],
+    "web/settings/speechInstall.test.ts": [
+      "web/settings/speechInstall.ts"
+    ],
+    "web/settings/speechInstall.ts": [
+      "shared/protocol.ts"
+    ],
+    "web/settings/speechModels.test.ts": [
+      "shared/protocol.ts",
+      "web/settings/speechModels.ts"
+    ],
+    "web/settings/speechModels.ts": [
+      "shared/config.ts",
+      "shared/protocol.ts",
+      "web/chat/logic.ts"
+    ],
+    "web/settings/speechView.ts": [
+      "shared/config.ts",
+      "shared/protocol.ts",
+      "web/chat/logic.ts",
+      "web/chat/settings.ts",
+      "web/settings/attention.ts",
+      "web/settings/languageView.ts",
+      "web/settings/speechInstall.ts",
+      "web/settings/speechModels.ts"
+    ],
+    "web/ws.ts": [
+      "shared/clock.ts",
+      "shared/protocol.ts"
+    ]
+  }
+}

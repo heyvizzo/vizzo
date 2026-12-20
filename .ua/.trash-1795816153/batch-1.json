@@ -1,0 +1,2763 @@
+{
+  "nodes": [
+    {
+      "id": "file:electron/page-preload.ts",
+      "type": "file",
+      "name": "page-preload.ts",
+      "filePath": "electron/page-preload.ts",
+      "summary": "Captures talk-key state, cursor samples, clicks and highlights from the inspected page and coordinates the page's thread, comment and drawing overlays through the isolated Electron preload.",
+      "tags": [
+        "electron",
+        "page-capture",
+        "pointing",
+        "preload",
+        "ipc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:electron/page-preload.ts:init",
+      "type": "function",
+      "name": "init",
+      "filePath": "electron/page-preload.ts",
+      "summary": "Implements the `init` operation through `batch.push`, `react.get`, `performance.now`.",
+      "lineRange": [
+        110,
+        447
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:electron/pageReload.ts",
+      "type": "file",
+      "name": "pageReload.ts",
+      "filePath": "electron/pageReload.ts",
+      "summary": "Coordinates the private preload handoff between consecutive documents in the inspected browser pane, including readiness and held talk state.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/pageReload.ts:installPageReload",
+      "type": "function",
+      "name": "installPageReload",
+      "filePath": "electron/pageReload.ts",
+      "summary": "Installs page reload using `contents`, `ready`, `talk`.",
+      "lineRange": [
+        13,
+        52
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/panel-preload.ts",
+      "type": "file",
+      "name": "panel-preload.ts",
+      "filePath": "electron/panel-preload.ts",
+      "summary": "Runs the persistent thread editor in its own preload and relays thread, inline form and dictation interactions through Electron.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:electron/preload.ts",
+      "type": "file",
+      "name": "preload.ts",
+      "filePath": "electron/preload.ts",
+      "summary": "Exposes narrow Electron bridges for the browser toolbar, splitter, keyboard settings and integration between the inspected page and chat sidebar.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:electron/threadPanel.ts",
+      "type": "file",
+      "name": "threadPanel.ts",
+      "filePath": "electron/threadPanel.ts",
+      "summary": "Creates and lays out the inspected page's sibling thread panel, preserving it across reloads and closing it when navigation leaves the thread's page.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/threadPanel.ts:installThreadPanel",
+      "type": "function",
+      "name": "installThreadPanel",
+      "filePath": "electron/threadPanel.ts",
+      "summary": "Installs thread panel using `win`, `page`, `paneBounds`, `bundle`.",
+      "lineRange": [
+        11,
+        148
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:electron/tooltip.ts",
+      "type": "file",
+      "name": "tooltip.ts",
+      "filePath": "electron/tooltip.ts",
+      "summary": "Tracks hover candidates in the inspected page and asks Electron to display a single tooltip above its other views.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:electron/tooltip.ts:installTooltips",
+      "type": "function",
+      "name": "installTooltips",
+      "filePath": "electron/tooltip.ts",
+      "summary": "Installs tooltips using `inner`.",
+      "lineRange": [
+        19,
+        90
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-thread-resume.cjs",
+      "type": "file",
+      "name": "smoke-thread-resume.cjs",
+      "filePath": "scripts/smoke-thread-resume.cjs",
+      "summary": "Drives the Electron thread panel and chat with scripted harness responses to exercise native session continuation, previews, and delete interactions.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:scripts/smoke-thread-resume.cjs:until",
+      "type": "function",
+      "name": "until",
+      "filePath": "scripts/smoke-thread-resume.cjs",
+      "summary": "Implements the `until` operation using `fn`, `label`.",
+      "lineRange": [
+        63,
+        74
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-thread-resume.cjs:node",
+      "type": "function",
+      "name": "node",
+      "filePath": "scripts/smoke-thread-resume.cjs",
+      "summary": "Implements the `node` operation using `selector`.",
+      "lineRange": [
+        77,
+        87
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-thread-resume.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-thread-resume.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `session.defaultSession.setPermissionRequestHandler`, `cb`.",
+      "lineRange": [
+        132,
+        425
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/memory.test.ts",
+      "type": "file",
+      "name": "memory.test.ts",
+      "filePath": "server/memory.test.ts",
+      "summary": "Checks process tree discovery and memory accounting, including footprint preference with resident-memory fallback.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/memory.ts",
+      "type": "file",
+      "name": "memory.ts",
+      "filePath": "server/memory.ts",
+      "summary": "Samples memory consumption for native worker process trees using process listings and platform footprint information.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/memory.ts:parsePs",
+      "type": "function",
+      "name": "parsePs",
+      "filePath": "server/memory.ts",
+      "summary": "Parses ps using `out`.",
+      "lineRange": [
+        14,
+        21
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/memory.ts:treePids",
+      "type": "function",
+      "name": "treePids",
+      "filePath": "server/memory.ts",
+      "summary": "Implements the `treePids` operation using `procs`, `pid`.",
+      "lineRange": [
+        24,
+        38
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/memory.ts:treeBytes",
+      "type": "function",
+      "name": "treeBytes",
+      "filePath": "server/memory.ts",
+      "summary": "Implements the `treeBytes` operation using `procs`, `pid`, `footprints`.",
+      "lineRange": [
+        41,
+        43
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/memory.ts:footprints",
+      "type": "function",
+      "name": "footprints",
+      "filePath": "server/memory.ts",
+      "summary": "Implements the `footprints` operation using `pids`.",
+      "lineRange": [
+        48,
+        62
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/memory.ts:memoryOf",
+      "type": "function",
+      "name": "memoryOf",
+      "filePath": "server/memory.ts",
+      "summary": "Implements the `memoryOf` operation using `pids`.",
+      "lineRange": [
+        65,
+        69
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/memory.ts:sampleMemory",
+      "type": "function",
+      "name": "sampleMemory",
+      "filePath": "server/memory.ts",
+      "summary": "Implements the `sampleMemory` operation through `ps`, `footprints`, `treePids`.",
+      "lineRange": [
+        77,
+        93
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/memory.ts:watchMemory",
+      "type": "function",
+      "name": "watchMemory",
+      "filePath": "server/memory.ts",
+      "summary": "Implements the `watchMemory` operation through `setInterval(() => {\n    const store = threadStore();\n    if (busy || !store.connected()) return;\n    busy = true;\n    sampleMemory()\n      .then((memory) => store.broadcast({ type: \"memory\", memory }))\n      .catch((e) => console.error(\"[memory] sample failed\", e))\n      .finally(() => { busy = false; });\n  }, SAMPLE_MS).unref`, `setInterval`, `threadStore`.",
+      "lineRange": [
+        98,
+        111
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/orchestrators/segmentOutput.test.ts",
+      "type": "file",
+      "name": "segmentOutput.test.ts",
+      "filePath": "server/orchestrators/segmentOutput.test.ts",
+      "summary": "Checks how the output stream cuts or silently discards a segment depending on how much text and audio have reached playback.",
+      "tags": [
+        "test",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/traceStore.test.ts",
+      "type": "file",
+      "name": "traceStore.test.ts",
+      "filePath": "server/traceStore.test.ts",
+      "summary": "Checks pairing, retention and deletion of persisted model-call traces and live reporting with capture off.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/traceStore.ts",
+      "type": "file",
+      "name": "traceStore.ts",
+      "filePath": "server/traceStore.ts",
+      "summary": "Writes versioned model-call trace records to daily JSONL files and manages capture storage through age and size retention limits.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/traceStore.ts:recordTrace",
+      "type": "function",
+      "name": "recordTrace",
+      "filePath": "server/traceStore.ts",
+      "summary": "Implements the `recordTrace` operation using `rec`, `now`.",
+      "lineRange": [
+        35,
+        47
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/traceStore.ts:traceFiles",
+      "type": "function",
+      "name": "traceFiles",
+      "filePath": "server/traceStore.ts",
+      "summary": "Implements the `traceFiles` operation using `dir`.",
+      "lineRange": [
+        52,
+        59
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/traceStore.ts:pruneTraces",
+      "type": "function",
+      "name": "pruneTraces",
+      "filePath": "server/traceStore.ts",
+      "summary": "Implements the `pruneTraces` operation using `now`, `dir`, `maxDays`, `maxBytes`.",
+      "lineRange": [
+        62,
+        77
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/traceStore.ts:traceStatus",
+      "type": "function",
+      "name": "traceStatus",
+      "filePath": "server/traceStore.ts",
+      "summary": "Implements the `traceStatus` operation using `dir`.",
+      "lineRange": [
+        80,
+        83
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/traceStore.ts:deleteTraces",
+      "type": "function",
+      "name": "deleteTraces",
+      "filePath": "server/traceStore.ts",
+      "summary": "Implements the `deleteTraces` operation using `dir`.",
+      "lineRange": [
+        86,
+        90
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/anchor.test.ts",
+      "type": "file",
+      "name": "anchor.test.ts",
+      "filePath": "shared/anchor.test.ts",
+      "summary": "Checks anchor inference priority, document-coordinate normalization and how stored element anchors match live page samples.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:shared/anchor.ts",
+      "type": "file",
+      "name": "anchor.ts",
+      "filePath": "shared/anchor.ts",
+      "summary": "Turns pointing, cursor rests and drawing markers into reusable thread anchors and matches them against live element and page samples.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:shared/anchor.ts:dominantSample",
+      "type": "function",
+      "name": "dominantSample",
+      "filePath": "shared/anchor.ts",
+      "summary": "Implements the `dominantSample` operation using `input`.",
+      "lineRange": [
+        38,
+        50
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/anchor.ts:inferAnchor",
+      "type": "function",
+      "name": "inferAnchor",
+      "filePath": "shared/anchor.ts",
+      "summary": "Implements the `inferAnchor` operation using `input`.",
+      "lineRange": [
+        64,
+        86
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/anchor.ts:drawingMarkerSample",
+      "type": "function",
+      "name": "drawingMarkerSample",
+      "filePath": "shared/anchor.ts",
+      "summary": "Implements the `drawingMarkerSample` operation using `samples`, `point`.",
+      "lineRange": [
+        89,
+        98
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/anchor.ts:drawingAnchor",
+      "type": "function",
+      "name": "drawingAnchor",
+      "filePath": "shared/anchor.ts",
+      "summary": "Implements the `drawingAnchor` operation using `annotation`.",
+      "lineRange": [
+        101,
+        126
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/anchor.ts:matchAnchor",
+      "type": "function",
+      "name": "matchAnchor",
+      "filePath": "shared/anchor.ts",
+      "summary": "Implements the `matchAnchor` operation using `anchor`, `threads`.",
+      "lineRange": [
+        140,
+        153
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/anchor.ts:anchorTitle",
+      "type": "function",
+      "name": "anchorTitle",
+      "filePath": "shared/anchor.ts",
+      "summary": "Implements the `anchorTitle` operation using `anchor`.",
+      "lineRange": [
+        185,
+        196
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/annotations.test.ts",
+      "type": "file",
+      "name": "annotations.test.ts",
+      "filePath": "shared/annotations.test.ts",
+      "summary": "Tests validation limits and nested geometry for drawing attachments crossing the shared protocol boundary.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:shared/annotations.ts",
+      "type": "file",
+      "name": "annotations.ts",
+      "filePath": "shared/annotations.ts",
+      "summary": "Defines the shared drawing attachment contract, stroke appearance values and geometry and payload validation for captured feedback.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:shared/annotations.ts:drawingDashArray",
+      "type": "function",
+      "name": "drawingDashArray",
+      "filePath": "shared/annotations.ts",
+      "summary": "Implements the `drawingDashArray` operation using `style`, `width`.",
+      "lineRange": [
+        98,
+        102
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/annotations.ts:drawingColorContrast",
+      "type": "function",
+      "name": "drawingColorContrast",
+      "filePath": "shared/annotations.ts",
+      "summary": "Implements the `drawingColorContrast` operation using `color`.",
+      "lineRange": [
+        104,
+        107
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/annotations.ts:isDrawingAnnotation",
+      "type": "function",
+      "name": "isDrawingAnnotation",
+      "filePath": "shared/annotations.ts",
+      "summary": "Checks whether is drawing annotation using `value`.",
+      "lineRange": [
+        120,
+        185
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:shared/annotations.ts:drawingSvg",
+      "type": "function",
+      "name": "drawingSvg",
+      "filePath": "shared/annotations.ts",
+      "summary": "Implements the `drawingSvg` operation using `strokes`, `width`, `height`.",
+      "lineRange": [
+        188,
+        218
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/clickCoords.test.ts",
+      "type": "file",
+      "name": "clickCoords.test.ts",
+      "filePath": "shared/clickCoords.test.ts",
+      "summary": "Checks element-local and page-relative pixel and percentage coordinates, including scroll, zero-sized geometry and formatting.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/clickCoords.ts",
+      "type": "file",
+      "name": "clickCoords.ts",
+      "filePath": "shared/clickCoords.ts",
+      "summary": "Captures a click in both element and page coordinates and formats pixel and percentage positions for downstream context.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/clickCoords.ts:clickCoords",
+      "type": "function",
+      "name": "clickCoords",
+      "filePath": "shared/clickCoords.ts",
+      "summary": "Implements the `clickCoords` operation using `client`, `scroll`, `pageSize`, `box`.",
+      "lineRange": [
+        13,
+        21
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/clickCoords.ts:formatCoords",
+      "type": "function",
+      "name": "formatCoords",
+      "filePath": "shared/clickCoords.ts",
+      "summary": "Formats coords using `c`.",
+      "lineRange": [
+        24,
+        28
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/comment.test.ts",
+      "type": "file",
+      "name": "comment.test.ts",
+      "filePath": "shared/comment.test.ts",
+      "summary": "Verifies synthetic timestamps for typed comments and their use in deriving a whole-utterance pointing rest.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/comment.ts",
+      "type": "file",
+      "name": "comment.ts",
+      "filePath": "shared/comment.ts",
+      "summary": "Assigns a synthetic word clock and span to typed comments so the pointing pipeline can handle text and speech uniformly.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/comment.ts:typedWords",
+      "type": "function",
+      "name": "typedWords",
+      "filePath": "shared/comment.ts",
+      "summary": "Implements the `typedWords` operation using `text`.",
+      "lineRange": [
+        11,
+        17
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/comment.ts:typedSpanMs",
+      "type": "function",
+      "name": "typedSpanMs",
+      "filePath": "shared/comment.ts",
+      "summary": "Implements the `typedSpanMs` operation using `text`.",
+      "lineRange": [
+        20,
+        22
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/cues.test.ts",
+      "type": "file",
+      "name": "cues.test.ts",
+      "filePath": "shared/cues.test.ts",
+      "summary": "Checks that performance cues are stripped from visible text, including cues arriving in an incomplete stream.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/cues.ts",
+      "type": "file",
+      "name": "cues.ts",
+      "filePath": "shared/cues.ts",
+      "summary": "Removes speech performance instructions and unfinished voice cues from text displayed to the user.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/cues.ts:stripVoiceCues",
+      "type": "function",
+      "name": "stripVoiceCues",
+      "filePath": "shared/cues.ts",
+      "summary": "Implements the `stripVoiceCues` operation using `text`.",
+      "lineRange": [
+        4,
+        11
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/elementDetails.test.ts",
+      "type": "file",
+      "name": "elementDetails.test.ts",
+      "filePath": "shared/elementDetails.test.ts",
+      "summary": "Checks lookup, deduplication and prompt formatting for referenced element snapshots.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:shared/elementDetails.ts",
+      "type": "file",
+      "name": "elementDetails.ts",
+      "filePath": "shared/elementDetails.ts",
+      "summary": "Collects element snapshots by DOM path and renders referenced elements in compact or full text for agent context.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:shared/elementDetails.ts:detailsByPath",
+      "type": "function",
+      "name": "detailsByPath",
+      "filePath": "shared/elementDetails.ts",
+      "summary": "Implements the `detailsByPath` operation using `samples`.",
+      "lineRange": [
+        13,
+        17
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/elementDetails.ts:referencedElements",
+      "type": "function",
+      "name": "referencedElements",
+      "filePath": "shared/elementDetails.ts",
+      "summary": "Implements the `referencedElements` operation using `targets`, `rests`, `samples`, `max`.",
+      "lineRange": [
+        25,
+        47
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/elementDetails.ts:formatElementCompact",
+      "type": "function",
+      "name": "formatElementCompact",
+      "filePath": "shared/elementDetails.ts",
+      "summary": "Formats element compact using `e`.",
+      "lineRange": [
+        61,
+        69
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/elementDetails.ts:formatElementFull",
+      "type": "function",
+      "name": "formatElementFull",
+      "filePath": "shared/elementDetails.ts",
+      "summary": "Formats element full using `e`.",
+      "lineRange": [
+        72,
+        95
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/elementDetails.ts:formatElementDetails",
+      "type": "function",
+      "name": "formatElementDetails",
+      "filePath": "shared/elementDetails.ts",
+      "summary": "Formats element details using `elements`, `full`.",
+      "lineRange": [
+        98,
+        103
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/harnessSession.ts",
+      "type": "file",
+      "name": "harnessSession.ts",
+      "filePath": "shared/harnessSession.ts",
+      "summary": "Defines the shared representation of a native harness session reference used to associate agent sessions with app work.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/hotkeys.test.ts",
+      "type": "file",
+      "name": "hotkeys.test.ts",
+      "filePath": "shared/hotkeys.test.ts",
+      "summary": "Tests hotkey matching, labels, persistence normalization and validation against unsupported shortcuts.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/hotkeys.ts",
+      "type": "file",
+      "name": "hotkeys.ts",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Defines keyboard settings and translates browser and Electron key events into consistent shortcut matching and labeling.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:shared/hotkeys.ts:normalizeCode",
+      "type": "function",
+      "name": "normalizeCode",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Normalizes code using `code`.",
+      "lineRange": [
+        33,
+        36
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/hotkeys.ts:matchesDown",
+      "type": "function",
+      "name": "matchesDown",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Implements the `matchesDown` operation using `e`, `hk`.",
+      "lineRange": [
+        45,
+        51
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/hotkeys.ts:endsHold",
+      "type": "function",
+      "name": "endsHold",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Implements the `endsHold` operation using `e`, `hk`.",
+      "lineRange": [
+        54,
+        57
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/hotkeys.ts:sameHotkey",
+      "type": "function",
+      "name": "sameHotkey",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Implements the `sameHotkey` operation using `a`, `b`.",
+      "lineRange": [
+        59,
+        60
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/hotkeys.ts:normalizeHotkeys",
+      "type": "function",
+      "name": "normalizeHotkeys",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Normalizes hotkeys using `saved`.",
+      "lineRange": [
+        73,
+        77
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/hotkeys.ts:hotkeyProblem",
+      "type": "function",
+      "name": "hotkeyProblem",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Implements the `hotkeyProblem` operation using `action`, `hk`, `others`.",
+      "lineRange": [
+        85,
+        97
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/hotkeys.ts:hotkeyLabel",
+      "type": "function",
+      "name": "hotkeyLabel",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Implements the `hotkeyLabel` operation using `hk`.",
+      "lineRange": [
+        108,
+        113
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/hotkeys.ts:fromElectronInput",
+      "type": "function",
+      "name": "fromElectronInput",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Implements the `fromElectronInput` operation using `input`.",
+      "lineRange": [
+        116,
+        118
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/hotkeys.ts:setHotkeys",
+      "type": "function",
+      "name": "setHotkeys",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Implements the `setHotkeys` operation using `next`.",
+      "lineRange": [
+        125,
+        130
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/hotkeys.ts:onHotkeys",
+      "type": "function",
+      "name": "onHotkeys",
+      "filePath": "shared/hotkeys.ts",
+      "summary": "Implements the `onHotkeys` operation using `cb`.",
+      "lineRange": [
+        132,
+        134
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/pointing.test.ts",
+      "type": "file",
+      "name": "pointing.test.ts",
+      "filePath": "shared/pointing.test.ts",
+      "summary": "Exercises pointing word normalization, timing windows, cursor speed calculations and selection heuristics.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:shared/pointing.test.ts:trail",
+      "type": "function",
+      "name": "trail",
+      "filePath": "shared/pointing.test.ts",
+      "summary": "Implements the `trail` operation using `keys`, `dt`.",
+      "lineRange": [
+        26,
+        42
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:electron/pageReload.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:electron/tooltip.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:shared/hotkeys.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/audio/ptt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/colors.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/commentOverlay.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/drawingOverlay.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/historyNav.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/inlineForm.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/overlay.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/pageContext.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/reactInfo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/sampler.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "file:web/cursor/threadOverlay.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/page-preload.ts",
+      "target": "function:electron/page-preload.ts:init",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/page-preload.ts:init",
+      "target": "function:web/cursor/pageContext.ts:createPageContextRecorder",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/page-preload.ts:init",
+      "target": "function:electron/tooltip.ts:installTooltips",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/page-preload.ts:init",
+      "target": "function:web/cursor/inlineForm.ts:createFormHub",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/page-preload.ts:init",
+      "target": "function:web/cursor/threadOverlay.ts:createThreadOverlay",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/page-preload.ts:init",
+      "target": "function:web/cursor/overlay.ts:findPath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/page-preload.ts:init",
+      "target": "function:web/cursor/commentOverlay.ts:createCommentOverlay",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/page-preload.ts:init",
+      "target": "function:web/cursor/drawingOverlay.ts:createDrawingOverlay",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/pageReload.ts",
+      "target": "file:shared/hotkeys.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/pageReload.ts",
+      "target": "file:web/cursor/commentOverlay.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/pageReload.ts",
+      "target": "file:web/cursor/threadPanel.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/pageReload.ts",
+      "target": "function:electron/pageReload.ts:installPageReload",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/pageReload.ts",
+      "target": "function:electron/pageReload.ts:installPageReload",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:electron/pageReload.ts:installPageReload",
+      "target": "function:shared/hotkeys.ts:endsHold",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:electron/threadPanel.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:electron/tooltip.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:shared/hotkeys.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:web/audio/ptt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:web/cursor/colors.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:web/cursor/drawingPreview.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:web/cursor/inlineForm.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:web/cursor/threadLayout.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:web/cursor/threadOverlay.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/panel-preload.ts",
+      "target": "file:web/cursor/threadPanel.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/preload.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/preload.ts",
+      "target": "file:shared/hotkeys.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/preload.ts",
+      "target": "file:web/audio/ptt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/threadPanel.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/threadPanel.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/threadPanel.ts",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/threadPanel.ts",
+      "target": "file:web/cursor/threadLayout.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/threadPanel.ts",
+      "target": "function:electron/threadPanel.ts:installThreadPanel",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/threadPanel.ts",
+      "target": "function:electron/threadPanel.ts:installThreadPanel",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/threadPanel.ts",
+      "target": "file:electron/shell/thread-panel.html",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/tooltip.ts",
+      "target": "function:electron/tooltip.ts:installTooltips",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:electron/tooltip.ts",
+      "target": "function:electron/tooltip.ts:installTooltips",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-thread-resume.cjs",
+      "target": "file:electron/pageReload.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-thread-resume.cjs",
+      "target": "file:electron/threadPanel.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-thread-resume.cjs",
+      "target": "function:scripts/smoke-thread-resume.cjs:until",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-thread-resume.cjs",
+      "target": "function:scripts/smoke-thread-resume.cjs:node",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-thread-resume.cjs",
+      "target": "function:scripts/smoke-thread-resume.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-thread-resume.cjs:main",
+      "target": "function:electron/threadPanel.ts:installThreadPanel",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-thread-resume.cjs:main",
+      "target": "function:electron/pageReload.ts:installPageReload",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-thread-resume.cjs:main",
+      "target": "function:scripts/smoke-thread-resume.cjs:until",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-thread-resume.cjs:main",
+      "target": "function:scripts/smoke-thread-resume.cjs:node",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.test.ts",
+      "target": "file:server/memory.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "file:server/memory.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:parsePs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:parsePs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:treePids",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:treePids",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:treeBytes",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:treeBytes",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:footprints",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:footprints",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:memoryOf",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:memoryOf",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:sampleMemory",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:sampleMemory",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:watchMemory",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "function:server/memory.ts:watchMemory",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/memory.ts:treeBytes",
+      "target": "function:server/memory.ts:treePids",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/memory.ts:memoryOf",
+      "target": "function:server/memory.ts:footprints",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/memory.ts:memoryOf",
+      "target": "function:server/memory.ts:treePids",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/memory.ts:memoryOf",
+      "target": "function:server/memory.ts:treeBytes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/memory.ts:sampleMemory",
+      "target": "function:server/memory.ts:footprints",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/memory.ts:sampleMemory",
+      "target": "function:server/memory.ts:treePids",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/memory.ts:sampleMemory",
+      "target": "function:server/memory.ts:treeBytes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/memory.ts:watchMemory",
+      "target": "function:server/memory.ts:sampleMemory",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/memory.ts",
+      "target": "file:tools/memfoot/main.swift",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/segmentOutput.test.ts",
+      "target": "file:server/orchestrators/turnBase.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/segmentOutput.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.test.ts",
+      "target": "file:server/orchestrators/trace.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.test.ts",
+      "target": "file:server/traceStore.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "file:server/traceStore.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "function:server/traceStore.ts:recordTrace",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "function:server/traceStore.ts:recordTrace",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "function:server/traceStore.ts:traceFiles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "function:server/traceStore.ts:traceFiles",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "function:server/traceStore.ts:pruneTraces",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "function:server/traceStore.ts:pruneTraces",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "function:server/traceStore.ts:traceStatus",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "function:server/traceStore.ts:traceStatus",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "function:server/traceStore.ts:deleteTraces",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/traceStore.ts",
+      "target": "function:server/traceStore.ts:deleteTraces",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/traceStore.ts:recordTrace",
+      "target": "function:server/traceStore.ts:pruneTraces",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/traceStore.ts:pruneTraces",
+      "target": "function:server/traceStore.ts:traceFiles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/traceStore.ts:traceStatus",
+      "target": "function:server/traceStore.ts:traceFiles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/traceStore.ts:deleteTraces",
+      "target": "function:server/traceStore.ts:traceFiles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.test.ts",
+      "target": "file:shared/anchor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.test.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "file:shared/anchor.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "file:shared/pointing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:dominantSample",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:inferAnchor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:inferAnchor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:drawingMarkerSample",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:drawingMarkerSample",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:drawingAnchor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:drawingAnchor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:matchAnchor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:matchAnchor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:anchorTitle",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/anchor.ts",
+      "target": "function:shared/anchor.ts:anchorTitle",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/anchor.ts:inferAnchor",
+      "target": "function:shared/anchor.ts:drawingAnchor",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/anchor.ts:inferAnchor",
+      "target": "function:shared/anchor.ts:dominantSample",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/anchor.ts:inferAnchor",
+      "target": "function:shared/threads.ts:normalizePageUrl",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/anchor.ts:inferAnchor",
+      "target": "function:shared/pointing.ts:tagFromPath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/anchor.ts:drawingAnchor",
+      "target": "function:shared/anchor.ts:drawingMarkerSample",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/anchor.ts:drawingAnchor",
+      "target": "function:shared/anchor.ts:inferAnchor",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/anchor.ts:drawingAnchor",
+      "target": "function:shared/threads.ts:normalizePageUrl",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/anchor.ts:matchAnchor",
+      "target": "function:shared/threads.ts:normalizePageUrl",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.test.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.ts",
+      "target": "file:shared/annotations.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.ts",
+      "target": "function:shared/annotations.ts:drawingDashArray",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.ts",
+      "target": "function:shared/annotations.ts:drawingDashArray",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.ts",
+      "target": "function:shared/annotations.ts:drawingColorContrast",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.ts",
+      "target": "function:shared/annotations.ts:drawingColorContrast",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.ts",
+      "target": "function:shared/annotations.ts:isDrawingAnnotation",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.ts",
+      "target": "function:shared/annotations.ts:isDrawingAnnotation",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.ts",
+      "target": "function:shared/annotations.ts:drawingSvg",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/annotations.ts",
+      "target": "function:shared/annotations.ts:drawingSvg",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/annotations.ts:drawingSvg",
+      "target": "function:shared/annotations.ts:drawingColorContrast",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clickCoords.test.ts",
+      "target": "file:shared/clickCoords.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clickCoords.ts",
+      "target": "file:shared/clickCoords.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clickCoords.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clickCoords.ts",
+      "target": "function:shared/clickCoords.ts:clickCoords",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clickCoords.ts",
+      "target": "function:shared/clickCoords.ts:clickCoords",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clickCoords.ts",
+      "target": "function:shared/clickCoords.ts:formatCoords",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/clickCoords.ts",
+      "target": "function:shared/clickCoords.ts:formatCoords",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/comment.test.ts",
+      "target": "file:shared/comment.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/comment.test.ts",
+      "target": "file:shared/pointing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/comment.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/comment.ts",
+      "target": "file:shared/comment.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/comment.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/comment.ts",
+      "target": "function:shared/comment.ts:typedWords",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/comment.ts",
+      "target": "function:shared/comment.ts:typedWords",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/comment.ts",
+      "target": "function:shared/comment.ts:typedSpanMs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/comment.ts",
+      "target": "function:shared/comment.ts:typedSpanMs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/comment.ts:typedSpanMs",
+      "target": "function:shared/comment.ts:typedWords",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/cues.test.ts",
+      "target": "file:shared/cues.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/cues.ts",
+      "target": "file:shared/cues.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/cues.ts",
+      "target": "function:shared/cues.ts:stripVoiceCues",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/cues.ts",
+      "target": "function:shared/cues.ts:stripVoiceCues",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.test.ts",
+      "target": "file:shared/elementDetails.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "file:shared/elementDetails.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "function:shared/elementDetails.ts:detailsByPath",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "function:shared/elementDetails.ts:detailsByPath",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "function:shared/elementDetails.ts:referencedElements",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "function:shared/elementDetails.ts:referencedElements",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "function:shared/elementDetails.ts:formatElementCompact",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "function:shared/elementDetails.ts:formatElementCompact",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "function:shared/elementDetails.ts:formatElementFull",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "function:shared/elementDetails.ts:formatElementFull",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "function:shared/elementDetails.ts:formatElementDetails",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/elementDetails.ts",
+      "target": "function:shared/elementDetails.ts:formatElementDetails",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/elementDetails.ts:referencedElements",
+      "target": "function:shared/elementDetails.ts:detailsByPath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/harnessSession.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.test.ts",
+      "target": "file:shared/hotkeys.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "file:shared/hotkeys.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:normalizeCode",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:normalizeCode",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:matchesDown",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:matchesDown",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:endsHold",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:endsHold",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:sameHotkey",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:sameHotkey",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:normalizeHotkeys",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:normalizeHotkeys",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:hotkeyProblem",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:hotkeyProblem",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:hotkeyLabel",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:hotkeyLabel",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:fromElectronInput",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:fromElectronInput",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:setHotkeys",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:setHotkeys",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:onHotkeys",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/hotkeys.ts",
+      "target": "function:shared/hotkeys.ts:onHotkeys",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/hotkeys.ts:matchesDown",
+      "target": "function:shared/hotkeys.ts:normalizeCode",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/hotkeys.ts:endsHold",
+      "target": "function:shared/hotkeys.ts:normalizeCode",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/hotkeys.ts:normalizeHotkeys",
+      "target": "function:shared/hotkeys.ts:sameHotkey",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/hotkeys.ts:hotkeyProblem",
+      "target": "function:shared/hotkeys.ts:sameHotkey",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/hotkeys.ts:hotkeyProblem",
+      "target": "function:shared/hotkeys.ts:hotkeyLabel",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/hotkeys.ts:setHotkeys",
+      "target": "function:shared/hotkeys.ts:normalizeHotkeys",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/hotkeys.ts:setHotkeys",
+      "target": "function:shared/hotkeys.ts:sameHotkey",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/pointing.test.ts",
+      "target": "file:shared/clickCoords.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/pointing.test.ts",
+      "target": "file:shared/pointing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/pointing.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/pointing.ts",
+      "target": "file:shared/pointing.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/pointing.test.ts",
+      "target": "function:shared/pointing.test.ts:trail",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    }
+  ]
+}

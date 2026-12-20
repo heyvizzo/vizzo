@@ -34,6 +34,7 @@ export interface PanelSnapshot {
 }
 
 const KEEP_DELETE = { label: "Delete, keep uncommitted", mode: "keep" } as const;
+export const FORCE_DELETE_NOTE = "Force delete stops running work and leaves edits uncommitted.";
 
 /** The first action is the focused default. Queued feedback has no server preview. */
 export function deleteConfirmation(preview: ThreadDeletePreview | "queued"): { text: string; actions: { label: string; mode: ThreadDeleteMode }[] } {
@@ -383,7 +384,10 @@ export function createThreadPanels(opts: PanelActions & {
       : confirm.kind === "generic" ? {
         text: working ? "Delete this thread and stop its work?" : "Delete this thread?",
         actions: [{ label: working ? "Stop and delete" : "Delete", mode: "keep" as const }],
-      } : { text: confirm.kind === "checking" ? "Checking thread changes…" : confirm.message, actions: [] };
+      } : {
+        text: `${confirm.kind === "checking" ? "Checking thread changes…" : confirm.message} ${FORCE_DELETE_NOTE}`,
+        actions: [{ label: "Force delete", mode: "force" as const }],
+      };
     const message = h("span", "th-confirm", dialog.text);
     message.id = "th-delete-description";
     if (confirm.kind === "checking" || confirm.kind === "error") message.setAttribute("role", "status");
@@ -406,7 +410,9 @@ export function createThreadPanels(opts: PanelActions & {
     cancel.type = "button";
     cancel.dataset.choice = "cancel";
     cancel.onclick = cancelDeleteConfirm;
-    actions.append(cancel);
+    // The first button receives focus. Never make force deletion the default.
+    if (confirm.kind === "checking" || confirm.kind === "error") actions.prepend(cancel);
+    else actions.append(cancel);
     foot.append(message, actions);
     return foot;
   }

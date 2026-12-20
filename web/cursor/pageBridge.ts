@@ -4,7 +4,7 @@
 // and each side converts to and from its own clock.
 import { isDrawingAnnotation, type DrawingAnnotation } from "../../shared/annotations.ts";
 import type { CursorRest, CursorSample, ElementDetails, JobInfo, PageEvents, PointingTarget, Word } from "../../shared/protocol.ts";
-import type { ThreadAnchor, ThreadDeleteMode, ThreadDeletePreview, ThreadInfo, ThreadSay } from "../../shared/threads.ts";
+import { isThreadDeleteMode, type ThreadAnchor, type ThreadDeleteMode, type ThreadDeletePreview, type ThreadInfo, type ThreadSay } from "../../shared/threads.ts";
 import type { HarnessSessionInfo } from "../../shared/harnessSession.ts";
 
 export interface PageThreads {
@@ -175,7 +175,7 @@ export function isPageThreadAction(m: unknown): m is PageThreadAction {
   const a = m as { type?: unknown; threadId?: unknown; on?: unknown; mode?: unknown; requestId?: unknown } | null;
   if (!a || typeof a.threadId !== "string" || !a.threadId) return false;
   return a.type === "thread.focus" || a.type === "thread.stop" || a.type === "thread.commit" || a.type === "thread.continue"
-    || (a.type === "thread.delete" && (a.mode === "commit" || a.mode === "keep"))
+    || (a.type === "thread.delete" && isThreadDeleteMode(a.mode))
     || (a.type === "thread.delete.preview" && typeof a.requestId === "string" && !!a.requestId)
     || (a.type === "thread.smart" && typeof a.on === "boolean");
 }

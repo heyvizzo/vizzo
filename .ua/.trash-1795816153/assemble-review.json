@@ -1,0 +1,17 @@
+{
+  "fixedSectionOk": true,
+  "nodesRecovered": 0,
+  "edgesRestored": 0,
+  "crossBatchEdgesAdded": 0,
+  "typesRemapped": 0,
+  "complexityRemapped": 0,
+  "nodes": 1557,
+  "edges": 4446,
+  "filesCovered": 418,
+  "scanImportsVerified": 1196,
+  "notes": [
+    "The merge correctly removed a tested_by edge that treated an OpenCode event fixture as production code. The graph still records the test's actual import of the fixture.",
+    "The supplemental ledgerLease.ts → ledgerLease.test.ts edge matches the lease behavior covered by that test."
+  ],
+  "warnings": []
+}

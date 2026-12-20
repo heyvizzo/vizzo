@@ -1,0 +1,17 @@
+[
+  {"sourcePath":"package.json","targetPath":"electron/main.ts","type":"configures"},
+  {"sourcePath":"package.json","targetPath":"electron/server-entry.ts","type":"configures"},
+  {"sourcePath":"package.json","targetPath":"server/changes/ledgerWorker.ts","type":"configures"},
+  {"sourcePath":"vite.config.ts","targetPath":"web/chat.html","type":"configures"},
+  {"sourcePath":"vite.config.ts","targetPath":"web/changes.html","type":"configures"},
+  {"sourcePath":"vite.config.ts","targetPath":"web/settings.html","type":"configures"},
+  {"sourcePath":"electron/main.ts","targetPath":"electron/server-entry.ts","type":"depends_on"},
+  {"sourcePath":"electron/main.ts","targetPath":"electron/page-preload.ts","type":"depends_on"},
+  {"sourcePath":"electron/main.ts","targetPath":"web/chat.html","type":"depends_on"},
+  {"sourcePath":"electron/main.ts","targetPath":"web/settings.html","type":"depends_on"},
+  {"sourcePath":"electron/main.ts","targetPath":"web/changes.html","type":"depends_on"},
+  {"sourcePath":"web/chat.html","targetPath":"web/chat/main.ts","type":"depends_on"},
+  {"sourcePath":"web/changes.html","targetPath":"web/changes/main.ts","type":"depends_on"},
+  {"sourcePath":"web/settings.html","targetPath":"web/settings/main.ts","type":"depends_on"},
+  {"sourcePath":"web/ws.ts","targetPath":"server/index.ts","type":"depends_on"}
+]

@@ -1,0 +1,750 @@
+[
+  {
+    "layerId": "layer:desktop",
+    "labels": [
+      {
+        "name": "App startup and hosting",
+        "nodeIds": [
+          "file:electron/main.ts",
+          "file:electron/server-entry.ts",
+          "file:electron/shell/gate.html",
+          "file:electron/webServer.test.ts",
+          "file:electron/webServer.ts"
+        ]
+      },
+      {
+        "name": "Page and toolbar bridge",
+        "nodeIds": [
+          "file:electron/page-preload.ts",
+          "file:electron/pageReload.ts",
+          "file:electron/preload.ts",
+          "file:electron/shell/divider.html",
+          "file:electron/shell/folder.html",
+          "file:electron/shell/index.html"
+        ]
+      },
+      {
+        "name": "Thread and tooltip views",
+        "nodeIds": [
+          "file:electron/panel-preload.ts",
+          "file:electron/shell/thread-panel.html",
+          "file:electron/shell/tooltip.html",
+          "file:electron/threadPanel.ts",
+          "file:electron/tooltip.ts"
+        ]
+      },
+      {
+        "name": "Settings and credentials",
+        "nodeIds": [
+          "file:electron/cookies.test.ts",
+          "file:electron/cookies.ts",
+          "file:electron/permissions.ts",
+          "file:electron/secrets.test.ts",
+          "file:electron/secrets.ts",
+          "file:electron/settings.test.ts",
+          "file:electron/settings.ts"
+        ]
+      },
+      {
+        "name": "Agent environment",
+        "nodeIds": [
+          "file:electron/instructions.test.ts",
+          "file:electron/instructions.ts",
+          "file:electron/shellPath.test.ts",
+          "file:electron/shellPath.ts"
+        ]
+      },
+      {
+        "name": "App maintenance",
+        "nodeIds": [
+          "file:electron/rename.test.ts",
+          "file:electron/rename.ts",
+          "file:electron/uninstall.test.ts",
+          "file:electron/uninstall.ts"
+        ]
+      }
+    ]
+  },
+  {
+    "layerId": "layer:browser-interaction",
+    "labels": [
+      {
+        "name": "Element sampling",
+        "nodeIds": [
+          "file:web/cursor/details.test.ts",
+          "file:web/cursor/details.ts",
+          "file:web/cursor/dom.test.ts",
+          "file:web/cursor/dom.ts",
+          "file:web/cursor/reactInfo.test.ts",
+          "file:web/cursor/reactInfo.ts",
+          "file:web/cursor/sampler.ts"
+        ]
+      },
+      {
+        "name": "Page and session bridge",
+        "nodeIds": [
+          "file:web/cursor/historyNav.test.ts",
+          "file:web/cursor/historyNav.ts",
+          "file:web/cursor/pageBridge.test.ts",
+          "file:web/cursor/pageBridge.ts",
+          "file:web/cursor/pageContext.test.ts",
+          "file:web/cursor/pageContext.ts",
+          "file:web/cursor/session.test.ts",
+          "file:web/cursor/session.ts"
+        ]
+      },
+      {
+        "name": "Inline comment editing",
+        "nodeIds": [
+          "file:web/cursor/commentOverlay.test.ts",
+          "file:web/cursor/commentOverlay.ts",
+          "file:web/cursor/inlineForm.ts",
+          "file:web/cursor/markdown.test.ts",
+          "file:web/cursor/markdown.ts"
+        ]
+      },
+      {
+        "name": "Drawing and voice notes",
+        "nodeIds": [
+          "file:web/cursor/drawingGeometry.ts",
+          "file:web/cursor/drawingOverlay.ts",
+          "file:web/cursor/drawingPickers.ts",
+          "file:web/cursor/drawingPreview.ts",
+          "file:web/cursor/drawingSpeech.ts",
+          "file:web/cursor/drawingSpeechPanel.ts"
+        ]
+      },
+      {
+        "name": "Thread markers and panel",
+        "nodeIds": [
+          "file:web/cursor/panelDrag.ts",
+          "file:web/cursor/threadLayout.ts",
+          "file:web/cursor/threadOverlay.test.ts",
+          "file:web/cursor/threadOverlay.ts",
+          "file:web/cursor/threadPanel.ts"
+        ]
+      },
+      {
+        "name": "Pointer and voice visuals",
+        "nodeIds": [
+          "file:web/cursor/colors.test.ts",
+          "file:web/cursor/colors.ts",
+          "file:web/cursor/orbColor.ts",
+          "file:web/cursor/overlay.ts",
+          "file:web/cursor/particlesOrb.ts",
+          "file:web/cursor/plasmaOrb.ts",
+          "file:web/cursor/pulseOrb.ts"
+        ]
+      }
+    ]
+  },
+  {
+    "layerId": "layer:sidebar-and-audio",
+    "labels": [
+      {
+        "name": "Audio capture and playback",
+        "nodeIds": [
+          "file:web/audio/capture-worklet.ts",
+          "file:web/audio/capture.ts",
+          "file:web/audio/context.ts",
+          "file:web/audio/dsp.test.ts",
+          "file:web/audio/dsp.ts",
+          "file:web/audio/level.ts",
+          "file:web/audio/player-worklet.ts",
+          "file:web/audio/player.ts",
+          "file:web/audio/timing.test.ts",
+          "file:web/audio/timing.ts"
+        ]
+      },
+      {
+        "name": "Voice activation and meters",
+        "nodeIds": [
+          "file:web/audio/ptt.test.ts",
+          "file:web/audio/ptt.ts",
+          "file:web/audio/vad.test.ts",
+          "file:web/audio/vad.ts",
+          "file:web/chat/alwaysListen.ts",
+          "file:web/chat/attention.ts",
+          "file:web/chat/meter.test.ts",
+          "file:web/chat/meter.ts"
+        ]
+      },
+      {
+        "name": "Chat and feedback queue",
+        "nodeIds": [
+          "file:web/chat.html",
+          "file:web/chat/annotations.test.ts",
+          "file:web/chat/chat.css",
+          "file:web/chat/logic.test.ts",
+          "file:web/chat/logic.ts",
+          "file:web/chat/main.ts",
+          "file:web/chat/queue.test.ts",
+          "file:web/chat/queue.ts",
+          "file:web/common.ts",
+          "file:web/public/style.css",
+          "file:web/sessionBadge.ts",
+          "file:web/ws.ts"
+        ]
+      },
+      {
+        "name": "Cost and model inspection",
+        "nodeIds": [
+          "file:web/chat/costView.test.ts",
+          "file:web/chat/costView.ts",
+          "file:web/chat/promptView.test.ts",
+          "file:web/chat/promptView.ts"
+        ]
+      },
+      {
+        "name": "Settings and instructions",
+        "nodeIds": [
+          "file:web/chat/combo.test.ts",
+          "file:web/chat/combo.ts",
+          "file:web/chat/settings.test.ts",
+          "file:web/chat/settings.ts",
+          "file:web/settings.html",
+          "file:web/settings/attention.test.ts",
+          "file:web/settings/attention.ts",
+          "file:web/settings/instructions.test.ts",
+          "file:web/settings/instructions.ts",
+          "file:web/settings/languageView.ts",
+          "file:web/settings/main.ts",
+          "file:web/settings/settings.css"
+        ]
+      },
+      {
+        "name": "Speech model settings",
+        "nodeIds": [
+          "file:web/settings/speechInstall.test.ts",
+          "file:web/settings/speechInstall.ts",
+          "file:web/settings/speechModels.test.ts",
+          "file:web/settings/speechModels.ts",
+          "file:web/settings/speechView.ts"
+        ]
+      }
+    ]
+  },
+  {
+    "layerId": "layer:voice-runtime",
+    "labels": [
+      {
+        "name": "Server and project context",
+        "nodeIds": [
+          "file:server/activity.ts",
+          "file:server/browserPage.ts",
+          "file:server/cli.ts",
+          "file:server/clock.ts",
+          "file:server/connection.ts",
+          "file:server/index.ts",
+          "file:server/paths.ts",
+          "file:server/project.test.ts",
+          "file:server/project.ts"
+        ]
+      },
+      {
+        "name": "Conversation and reconnection",
+        "nodeIds": [
+          "file:server/centralSession.test.ts",
+          "file:server/centralSession.ts",
+          "file:server/conversation.ts",
+          "file:server/instructions.test.ts",
+          "file:server/instructions.ts",
+          "file:server/session.test.ts",
+          "file:server/session.ts",
+          "file:server/sessionResume.test.ts",
+          "file:server/sessionResume.ts"
+        ]
+      },
+      {
+        "name": "Turn routing and orchestration",
+        "nodeIds": [
+          "file:server/orchestrators/chat.test.ts",
+          "file:server/orchestrators/cursorOnly.test.ts",
+          "file:server/orchestrators/cursorOnly.ts",
+          "file:server/orchestrators/deps.ts",
+          "file:server/orchestrators/fakes.ts",
+          "file:server/orchestrators/language.test.ts",
+          "file:server/orchestrators/orchestrators.test.ts",
+          "file:server/orchestrators/pipeline.ts",
+          "file:server/orchestrators/shared.ts",
+          "file:server/orchestrators/turnBase.ts",
+          "file:server/orchestrators/types.ts",
+          "document:server/prompts/router.md",
+          "document:server/prompts/solver.md"
+        ]
+      },
+      {
+        "name": "Streaming voice output",
+        "nodeIds": [
+          "file:server/orchestrators/fillers.ts",
+          "file:server/orchestrators/segmentOutput.test.ts",
+          "document:server/prompts/fillers.md"
+        ]
+      },
+      {
+        "name": "Background tasks",
+        "nodeIds": [
+          "file:server/orchestrators/handoff.test.ts",
+          "file:server/orchestrators/jobs.ts",
+          "file:server/orchestrators/memory.test.ts"
+        ]
+      },
+      {
+        "name": "Element thread lifecycle",
+        "nodeIds": [
+          "file:server/drawing.test.ts",
+          "file:server/threads/floor.test.ts",
+          "file:server/threads/floor.ts",
+          "file:server/threads/lifecycle.lease.test.ts",
+          "file:server/threads/lifecycle.test.ts",
+          "file:server/threads/lifecycle.ts",
+          "file:server/threads/persist.test.ts",
+          "file:server/threads/persist.ts",
+          "file:server/threads/pipeline.test.ts",
+          "file:server/threads/policy.test.ts",
+          "file:server/threads/policy.ts",
+          "file:server/threads/runner.test.ts",
+          "file:server/threads/runner.ts",
+          "file:server/threads/store.ts",
+          "file:server/threads/turn.test.ts",
+          "file:server/threads/turn.ts"
+        ]
+      },
+      {
+        "name": "Trace and result recording",
+        "nodeIds": [
+          "file:server/cost.test.ts",
+          "file:server/cost.ts",
+          "file:server/orchestrators/trace.ts",
+          "file:server/results.ts",
+          "file:server/traceStore.test.ts",
+          "file:server/traceStore.ts",
+          "file:server/wav.test.ts",
+          "file:server/wav.ts"
+        ]
+      }
+    ]
+  },
+  {
+    "layerId": "layer:provider-adapters",
+    "labels": [
+      {
+        "name": "Model providers and selection",
+        "nodeIds": [
+          "file:server/adapters/llmApi.test.ts",
+          "file:server/adapters/llmApi.ts",
+          "file:server/adapters/types.ts",
+          "file:server/llmProviders.ts",
+          "file:server/llmSelection.test.ts",
+          "file:server/llmSelection.ts",
+          "file:server/llmSelectionMigration.test.ts",
+          "file:server/prices.ts"
+        ]
+      },
+      {
+        "name": "Claude command interface",
+        "nodeIds": [
+          "file:server/adapters/__fixtures__/fake-claude-session.mjs",
+          "file:server/adapters/__fixtures__/fake-claude.mjs",
+          "file:server/adapters/claude.test.ts",
+          "file:server/adapters/claude.ts",
+          "file:server/adapters/claudeCli.ts",
+          "file:server/adapters/claudeParse.test.ts",
+          "file:server/adapters/claudeParse.ts"
+        ]
+      },
+      {
+        "name": "Native harness lifecycle",
+        "nodeIds": [
+          "file:server/adapters/__fixtures__/fake-codex-session.mjs",
+          "file:server/adapters/__fixtures__/fake-settlement.mjs",
+          "file:server/adapters/harnesses.test.ts",
+          "file:server/adapters/harnesses.ts",
+          "file:server/adapters/harnessThread.test.ts",
+          "file:server/adapters/harnessThread.ts",
+          "file:server/adapters/nativeProcess.test.ts",
+          "file:server/adapters/nativeProcess.ts",
+          "file:server/adapters/sessionInfo.test.ts",
+          "file:server/adapters/sessionInfo.ts",
+          "file:server/adapters/stopSettlement.test.ts",
+          "file:server/adapters/warmPool.test.ts",
+          "file:server/adapters/warmPool.ts",
+          "file:server/memory.test.ts",
+          "file:server/memory.ts",
+          "file:tools/memfoot/main.swift"
+        ]
+      },
+      {
+        "name": "Edit event evidence",
+        "nodeIds": [
+          "file:server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl",
+          "document:server/adapters/__fixtures__/claude-edit-events.md",
+          "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+          "config:server/adapters/__fixtures__/omp-move-target.json",
+          "config:server/adapters/__fixtures__/omp-rpc-edits.json",
+          "config:server/adapters/__fixtures__/omp-symlink.json",
+          "config:server/adapters/__fixtures__/opencodeEditEvents.json",
+          "config:server/adapters/__fixtures__/pi-rpc-edits.json",
+          "file:server/adapters/claudeEditEvents.test.ts",
+          "file:server/adapters/claudeEditEvents.ts",
+          "file:server/adapters/codexEditEvents.test.ts",
+          "file:server/adapters/codexEditEvents.ts",
+          "file:server/adapters/opencodeEditEvents.test.ts",
+          "file:server/adapters/opencodeEditEvents.ts",
+          "file:server/adapters/rpcEditEvents.test.ts",
+          "file:server/adapters/rpcEditEvents.ts"
+        ]
+      },
+      {
+        "name": "Drawing attachment transport",
+        "nodeIds": [
+          "file:server/adapters/drawing.fixture.ts",
+          "file:server/adapters/drawing.test.ts",
+          "file:server/adapters/drawing.ts",
+          "file:server/adapters/drawingRpc.test.ts"
+        ]
+      },
+      {
+        "name": "Speech recognition adapters",
+        "nodeIds": [
+          "file:server/adapters/localStt.test.ts",
+          "file:server/adapters/localStt.ts",
+          "file:server/adapters/openRouterStt.test.ts",
+          "file:server/adapters/openRouterStt.ts",
+          "file:server/adapters/scribe.test.ts",
+          "file:server/adapters/scribe.ts",
+          "file:tools/localstt/server.py",
+          "file:tools/macstt/main.swift"
+        ]
+      },
+      {
+        "name": "Speech synthesis adapters",
+        "nodeIds": [
+          "file:server/adapters/elevenTts.test.ts",
+          "file:server/adapters/elevenTts.ts",
+          "file:server/adapters/fishTts.test.ts",
+          "file:server/adapters/fishTts.ts",
+          "file:server/adapters/localTts.test.ts",
+          "file:server/adapters/localTts.ts",
+          "file:server/adapters/macTts.test.ts",
+          "file:server/adapters/macTts.ts",
+          "file:server/adapters/openaiTts.test.ts",
+          "file:server/adapters/openaiTts.ts",
+          "file:server/adapters/pcmResample.test.ts",
+          "file:server/adapters/pcmResample.ts",
+          "file:server/adapters/sentences.ts",
+          "file:server/adapters/sentenceTts.ts",
+          "file:server/adapters/voiceCues.test.ts",
+          "file:server/adapters/voiceCues.ts",
+          "file:server/ttsVoices.test.ts",
+          "file:server/ttsVoices.ts",
+          "file:tools/localtts/server.py",
+          "file:tools/mactts/main.swift"
+        ]
+      },
+      {
+        "name": "Local speech engine management",
+        "nodeIds": [
+          "file:server/adapters/engineHost.test.ts",
+          "file:server/adapters/engineHost.ts",
+          "file:server/speechEngines.test.ts",
+          "file:server/speechEngines.ts",
+          "file:server/speechInstall.test.ts",
+          "file:server/speechInstall.ts"
+        ]
+      }
+    ]
+  },
+  {
+    "layerId": "layer:source-control",
+    "labels": [
+      {
+        "name": "Evidence and ledger storage",
+        "nodeIds": [
+          "file:server/changes/annotations.ts",
+          "file:server/changes/chain.ts",
+          "file:server/changes/entries.ts",
+          "file:server/changes/evidence.ts",
+          "file:server/changes/ledger.test.ts",
+          "file:server/changes/ledger.ts",
+          "file:server/changes/ledgerLease.test.ts",
+          "file:server/changes/ledgerLease.ts",
+          "file:server/changes/ledgerWorker.ts",
+          "file:server/changes/ledgerWorkerClient.ts",
+          "file:server/changes/persistence.ts"
+        ]
+      },
+      {
+        "name": "Writer and deletion lifecycle",
+        "nodeIds": [
+          "file:server/changes/deleteFlows.ts",
+          "file:server/changes/writers.test.ts",
+          "file:server/changes/writers.ts",
+          "file:server/sourceControlGate.test.ts"
+        ]
+      },
+      {
+        "name": "Git review and diffs",
+        "nodeIds": [
+          "file:server/changes/components.test.ts",
+          "file:server/changes/components.ts",
+          "file:server/changes/gitScan.test.ts",
+          "file:server/changes/gitScan.ts",
+          "file:server/changes/lineDiff.ts",
+          "file:server/changes/project.test.ts",
+          "file:server/changes/project.ts",
+          "file:server/changes/scanRuntime.test.ts",
+          "file:server/changes/scanRuntime.ts",
+          "file:server/gitContext.test.ts",
+          "file:server/gitContext.ts"
+        ]
+      },
+      {
+        "name": "Git commit transactions",
+        "nodeIds": [
+          "file:server/changes/commitOwnership.test.ts",
+          "file:server/changes/commitOwnership.ts",
+          "file:server/changes/commitRecovery.test.ts",
+          "file:server/changes/commitRecovery.ts",
+          "file:server/changes/commitSeparately.ts",
+          "file:server/changes/commitTransaction.test.ts",
+          "file:server/changes/commitTransaction.ts",
+          "file:server/changes/gitPublication.test.ts",
+          "file:server/changes/gitPublication.ts",
+          "file:server/changes/gitTree.test.ts",
+          "file:server/changes/gitTree.ts"
+        ]
+      },
+      {
+        "name": "Changes service and messages",
+        "nodeIds": [
+          "file:server/changes/changesService.test.ts",
+          "file:server/changes/changesService.ts",
+          "file:server/changes/http.test.ts",
+          "file:server/changes/http.ts",
+          "file:server/changes/message.ts",
+          "file:server/changes/messageContext.ts"
+        ]
+      },
+      {
+        "name": "Changes review window",
+        "nodeIds": [
+          "file:electron/changes-preload.ts",
+          "file:web/changes.html",
+          "file:web/changes/api.ts",
+          "file:web/changes/changes.css",
+          "file:web/changes/list.ts",
+          "file:web/changes/main.ts",
+          "file:web/changes/review.test.ts",
+          "file:web/changes/review.ts"
+        ]
+      }
+    ]
+  },
+  {
+    "layerId": "layer:shared-contracts",
+    "labels": [
+      {
+        "name": "WebSocket and timing contracts",
+        "nodeIds": [
+          "file:shared/clock.test.ts",
+          "file:shared/clock.ts",
+          "file:shared/marks.ts",
+          "file:shared/protocol.test.ts",
+          "file:shared/protocol.ts"
+        ]
+      },
+      {
+        "name": "Pointer and element targeting",
+        "nodeIds": [
+          "file:shared/clickCoords.test.ts",
+          "file:shared/clickCoords.ts",
+          "file:shared/elementDetails.test.ts",
+          "file:shared/elementDetails.ts",
+          "file:shared/pointing.test.ts",
+          "file:shared/pointing.ts"
+        ]
+      },
+      {
+        "name": "Anchored feedback data",
+        "nodeIds": [
+          "file:shared/anchor.test.ts",
+          "file:shared/anchor.ts",
+          "file:shared/annotations.test.ts",
+          "file:shared/annotations.ts",
+          "file:shared/comment.test.ts",
+          "file:shared/comment.ts",
+          "file:shared/threads.ts"
+        ]
+      },
+      {
+        "name": "Session and instruction data",
+        "nodeIds": [
+          "file:shared/harnessSession.ts",
+          "file:shared/instructions.ts",
+          "file:shared/sessionResume.ts"
+        ]
+      },
+      {
+        "name": "Speech, language and cues",
+        "nodeIds": [
+          "file:shared/cues.test.ts",
+          "file:shared/cues.ts",
+          "file:shared/languages.test.ts",
+          "file:shared/languages.ts",
+          "file:shared/speech.test.ts",
+          "file:shared/speech.ts"
+        ]
+      },
+      {
+        "name": "App settings and review",
+        "nodeIds": [
+          "file:shared/changes.ts",
+          "file:shared/changesPreferences.ts",
+          "file:shared/config.test.ts",
+          "file:shared/config.ts",
+          "file:shared/hotkeys.test.ts",
+          "file:shared/hotkeys.ts",
+          "file:shared/theme.test.ts",
+          "file:shared/theme.ts"
+        ]
+      }
+    ]
+  },
+  {
+    "layerId": "layer:build-and-tooling",
+    "labels": [
+      {
+        "name": "Build and release",
+        "nodeIds": [
+          "config:package.json",
+          "file:scripts/after-pack.cjs",
+          "file:scripts/build-dmg-background.sh",
+          "file:scripts/build-icon.sh",
+          "file:scripts/build-native.sh",
+          "file:scripts/dmg-background.swift",
+          "file:scripts/icon-compose.swift",
+          "file:scripts/publish-tap.sh",
+          "file:scripts/release.sh",
+          "file:scripts/theme-css.ts",
+          "file:scripts/wait-port.mjs",
+          "config:tsconfig.json",
+          "file:vite.config.ts",
+          "file:vitest.config.ts"
+        ]
+      },
+      {
+        "name": "Local speech installation",
+        "nodeIds": [
+          "file:scripts/ensure-uv.sh",
+          "file:scripts/ensure-uv.test.ts",
+          "file:scripts/setup-local-stt.sh",
+          "file:scripts/setup-local-tts.sh"
+        ]
+      },
+      {
+        "name": "Benchmarks and provider probes",
+        "nodeIds": [
+          "file:fixtures/smoke/bench-question.wav",
+          "file:scripts/bench-harness.ts",
+          "file:scripts/bench-tts.ts",
+          "file:scripts/probe-eleven-tts.ts",
+          "file:scripts/probe-scribe.ts"
+        ]
+      },
+      {
+        "name": "Voice pipeline smoke tests",
+        "nodeIds": [
+          "file:fixtures/smoke/hello.wav",
+          "file:scripts/smoke-chat.ts",
+          "file:scripts/smoke-claude.ts",
+          "file:scripts/smoke-e2e.ts",
+          "file:scripts/smoke-scribe.ts",
+          "file:scripts/smoke-transcript.cjs",
+          "file:scripts/smoke-tts.ts"
+        ]
+      },
+      {
+        "name": "Desktop interaction smoke tests",
+        "nodeIds": [
+          "file:scripts/smoke-drawing.cjs",
+          "file:scripts/smoke-feedback.cjs",
+          "file:scripts/smoke-markdown.cjs",
+          "file:scripts/smoke-marker-overflow.cjs",
+          "file:scripts/smoke-panel-drag.cjs",
+          "file:scripts/smoke-settings.cjs"
+        ]
+      },
+      {
+        "name": "Session and thread tests",
+        "nodeIds": [
+          "file:scripts/smoke-reset-confirm.cjs",
+          "file:scripts/smoke-session-badges.cjs",
+          "file:scripts/smoke-sessions.ts",
+          "file:scripts/smoke-thread-resume.cjs",
+          "file:scripts/smoke-thread-stop.cjs"
+        ]
+      },
+      {
+        "name": "Source control smoke tests",
+        "nodeIds": [
+          "file:scripts/smoke-changes-electron.cjs",
+          "file:scripts/smoke-changes-ui.cjs",
+          "file:scripts/smoke-delete-quit-seed.ts",
+          "file:scripts/smoke-delete-quit.cjs",
+          "file:scripts/smoke-source-control.ts"
+        ]
+      }
+    ]
+  },
+  {
+    "layerId": "layer:documentation",
+    "labels": [
+      {
+        "name": "Product and architecture",
+        "nodeIds": [
+          "document:docs/ARCHITECTURE.md",
+          "document:docs/PRD.md",
+          "document:docs/README.md",
+          "document:docs/TASKS.md"
+        ]
+      },
+      {
+        "name": "Feature design plans",
+        "nodeIds": [
+          "document:docs/PLAN-agent-capabilities-and-debugging.md",
+          "document:docs/PLAN-drawing.md",
+          "document:docs/PLAN-source-control.md",
+          "document:docs/PLAN-threads.md"
+        ]
+      },
+      {
+        "name": "Engineering deep dives",
+        "nodeIds": [
+          "document:deep-dive/interruption-behavior-2026-11-16.md",
+          "document:deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+          "document:deep-dive/vizzo-codebase-2026-11-27.md"
+        ]
+      },
+      {
+        "name": "Vendor research and benchmarks",
+        "nodeIds": [
+          "document:docs/API-NOTES.md",
+          "document:docs/BENCH-claude-backends.md",
+          "document:docs/BENCH-tts.md",
+          "config:docs/report-data/bench-claude-backends.json",
+          "config:docs/report-data/bench-tts.json"
+        ]
+      },
+      {
+        "name": "Brand and icon assets",
+        "nodeIds": [
+          "file:docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg",
+          "document:docs/branding/vizzo branding.txt",
+          "file:docs/branding/vizzo-logo.af",
+          "config:docs/branding/vizzo.icon/icon.json"
+        ]
+      }
+    ]
+  }
+]

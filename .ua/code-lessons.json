@@ -1,0 +1,2691 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-27T21:48:57+00:00",
+  "files": {
+    "docs/README.md": {
+      "overview": "This is the starting point for running Vizzo and finding its architecture, feature plans, and benchmarks. The overview explains the product interaction that the tour follows from the browser pane into the voice server.",
+      "sections": [
+        {
+          "title": "Product and documentation",
+          "lineRange": [
+            1,
+            13
+          ],
+          "explanation": "The opening describes how a desktop browser pane and voice sidebar turn gestures and speech into requests. The document table is a map of related material. Start with the architecture contract for message types and timing, and use the drawing and thread plans for feature detail.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Development and checks",
+          "lineRange": [
+            15,
+            32
+          ],
+          "explanation": "The basic launch opens Electron and lets the user pick the project folder and supply provider keys in Settings. The fake-vendor command exercises the graphical flow with canned speech and text. The later check commands distinguish TypeScript and unit-test verification from replaying an utterance through the server.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Drawing and voice links",
+          "lineRange": [
+            34,
+            44
+          ],
+          "explanation": "Draw mode freezes a screenshot and sends it with the marks, referenced elements and optional dictation. Voice links connect phrases to marks by selection or timing. The drawing smoke run uses the sandboxed page preload against a local fixture so drawing behavior can be tested without microphone or model access.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Transport and timing",
+          "lineRange": [
+            46,
+            51
+          ],
+          "explanation": "The decisions explain why pointer samples are compared with speech word timestamps and why actual playback time matters for latency. Read the examples as the rationale for checking both the audio clock and the page sample clock in the source.",
+          "tourOrder": 1
+        }
+      ]
+    },
+    "electron/main.ts": {
+      "overview": "The Electron main process owns the windows, the embedded page and sidebar, and the voice server utility process. Following the launch and sender checks shows which operations run in each process and how data crosses those boundaries.",
+      "sections": [
+        {
+          "title": "Start the voice process",
+          "lineRange": [
+            376,
+            402
+          ],
+          "explanation": "Electron forks the bundled server with the selected project path, local settings location and writable data directories. Readiness comes back as a utility-process message, which gives callers a promise to wait on before they rely on the local server.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Serve the desktop UI",
+          "lineRange": [
+            405,
+            452
+          ],
+          "explanation": "Packaged builds serve the renderer bundle through a local static server, while development starts Vite with the voice server port in its environment. The once-only promises coordinate web serving and the voice process. The sidebar switches from its gate to chat after a project is available.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Isolate page and sidebar",
+          "lineRange": [
+            655,
+            728
+          ],
+          "explanation": "The desktop window hosts separate web views for the shell, embedded page, sidebar and divider. The embedded browser runs in a persistent partition with its own sandboxed preload and denies permission requests. The sidebar uses the app preload and grants media permission for talk input.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Select the working project",
+          "lineRange": [
+            793,
+            817
+          ],
+          "explanation": "Picking a project updates the stored folder and tells Settings and the running voice process about it. The request counter accompanies the switch, allowing a subsequent Changes reply to identify its project transition. The chat loads after startup when needed.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Reconcile application startup",
+          "lineRange": [
+            1269,
+            1301
+          ],
+          "explanation": "On readiness, the process sets up its IPC handlers and menu, applies settings and creates the window. The quit callbacks route user-initiated exit through the app's shutdown decision, then release the worker and local web servers.",
+          "tourOrder": 1
+        }
+      ]
+    },
+    "electron/server-entry.ts": {
+      "overview": "This is the entry script for the Electron utility process that hosts the Node voice server. It translates desktop messages about the selected folder, browser page and settings into server state.",
+      "sections": [
+        {
+          "title": "Select project resources",
+          "lineRange": [
+            22,
+            33
+          ],
+          "explanation": "A project switch updates the active server directory, points the Changes scanner at that directory when enabled, and warms saved harnesses again. Warming happens here because a provider process starts in a specific working directory.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Listen and publish readiness",
+          "lineRange": [
+            35,
+            47
+          ],
+          "explanation": "The utility process restores persisted thread state and attaches a lifecycle monitor before starting the loopback server. It reports the actual port to the desktop and begins publishing activity and Changes status for shell controls.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Handle desktop messages",
+          "lineRange": [
+            49,
+            94
+          ],
+          "explanation": "The parent port carries project, page, settings and lifecycle events. Settings text updates debounce warming of idle agents, while environment changes replace existing warm processes so new ones inherit the new values. A flush request replies when lifecycle persistence has settled.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Start saved runtime state",
+          "lineRange": [
+            96,
+            100
+          ],
+          "explanation": "The entry point applies the launch project, publishes its current review status, and starts price loading. Startup also activates the saved speech selection, keeping local helper startup tied to the chosen models.",
+          "tourOrder": 1
+        }
+      ]
+    },
+    "electron/page-preload.ts": {
+      "overview": "The sandboxed page preload observes the embedded document and provides its interaction data to the sidebar through Electron IPC. The same preload hosts page overlays, so the tour can follow an input sample and the returned highlight on either side of one boundary.",
+      "sections": [
+        {
+          "title": "Collect timed page samples",
+          "lineRange": [
+            110,
+            141
+          ],
+          "explanation": "A sampler captures cursor data and sends batches with the page time origin added. React details live in the page's JavaScript world, so the preload obtains them asynchronously and attaches them to refreshed samples. Leaving the pane clears the last hovered element.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Record per-document context",
+          "lineRange": [
+            143,
+            153
+          ],
+          "explanation": "The page-context recorder reports clicks and selections for the active turn. Events carry a document ID and epoch-based timestamps so the sidebar can collect context from multiple documents if a click navigates mid-turn.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Wire comments and threads",
+          "lineRange": [
+            195,
+            246
+          ],
+          "explanation": "The shared form hub targets dictation at the active page form. Thread markers can delegate the actual panel to Electron while reporting anchor geometry from the page. Comment and thread actions travel over separate IPC channels.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Capture drawing context",
+          "lineRange": [
+            247,
+            281
+          ],
+          "explanation": "The preload hides its overlays before asking Electron for a screenshot and waits for paint so they do not appear in it. It also records visible element hits before the drawing surface covers them, which lets a submitted mark retain page context.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Process sidebar commands",
+          "lineRange": [
+            378,
+            446
+          ],
+          "explanation": "The command handler starts and stops recording, updates overlays and routes state to page editors. Stopping flushes cursor samples before the final page events so the sidebar can send them together. A newly loaded document asks for the active recording start and resumes collection if needed.",
+          "tourOrder": 2
+        }
+      ]
+    },
+    "web/cursor/pageBridge.ts": {
+      "overview": "This module defines the page-to-sidebar IPC contract and presents the remote embedded document as timed input for a chat turn. Read its guards and timestamp conversions together to understand how raw page messages become usable context.",
+      "sections": [
+        {
+          "title": "Validate actions at the boundary",
+          "lineRange": [
+            138,
+            220
+          ],
+          "explanation": "Runtime guards recognize structured comment, thread, panel and orb actions before clients act on them. For example, a comment send needs either an element path or a validated drawing annotation, and thread deletion needs an explicit supported mode.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Translate and merge timestamps",
+          "lineRange": [
+            242,
+            265
+          ],
+          "explanation": "A single offset shifts the nested click, selection and highlight times consistently. The merge keeps events from each observed document in collection order and takes the first document's preselection, preserving context even when a turn spans navigation.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Collect remote turn context",
+          "lineRange": [
+            282,
+            327
+          ],
+          "explanation": "The adapter subtracts the sidebar's time origin from incoming epoch timestamps and keeps recent samples plus element details. Starting a turn sends the reverse translation back to the page. Stopping waits for the final event or a short timeout so navigation cannot leave the turn waiting indefinitely.",
+          "tourOrder": 2
+        }
+      ]
+    },
+    "web/chat/main.ts": {
+      "overview": "The sidebar renderer connects the microphone, the local server socket and the embedded page bridge to the user-visible conversation. The tour follows its collection of pointer and audio context, then the server events that draw the resolved targets back onto the page.",
+      "sections": [
+        {
+          "title": "Connect the page bridge",
+          "lineRange": [
+            861,
+            880
+          ],
+          "explanation": "The renderer creates a socket and adapts the preload's page bridge into a remote sample source. It keeps the latest targets and rests so the drawing call can render the chosen pointing algorithm on the embedded page.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Forward fresh cursor samples",
+          "lineRange": [
+            1571,
+            1586
+          ],
+          "explanation": "Sample batches cover the turn's pre-roll and use a watermark to avoid resending previously delivered points. Details are attached to the first useful point for an element, with a later refresh when React details become available. This retains source context without copying it to every sample.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Begin sampling and capture",
+          "lineRange": [
+            1605,
+            1667
+          ],
+          "explanation": "Pressing talk checks that the UI and media state allow a new request, then starts a turn and sends page and audio data through the chosen output. Live turns write to the WebSocket, and queued turns record the same shape for replay. The microphone's first-sample timestamp is sent separately so the server can align the recognized words.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Send the final page context",
+          "lineRange": [
+            1687,
+            1715
+          ],
+          "explanation": "Release waits for microphone startup and stops capture before requesting the page's final events. The renderer flushes any remaining cursor samples, sends page context before the release message and then either queues the completed recording or waits for a live response.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Render recognized pointing",
+          "lineRange": [
+            2568,
+            2595
+          ],
+          "explanation": "The renderer checks that incoming messages belong to its active turn, then renders partial and final transcription. Resolved targets update the sidebar's chips and are also sent back to the page overlay. The routing decision clears the provisional marker and updates the task state.",
+          "tourOrder": 2
+        }
+      ]
+    },
+    "web/audio/capture.ts": {
+      "overview": "This module supplies the sidebar with microphone PCM frames and the client-clock timestamp of their first sample. The AudioWorklet handles resampling and framing, while this wrapper manages the Web Audio graph and capture ownership.",
+      "sections": [
+        {
+          "title": "Build the reusable graph",
+          "lineRange": [
+            19,
+            51
+          ],
+          "explanation": "The capture graph is created once from the shared microphone stream and audio context. The worklet's silence output is connected so the audio engine keeps pulling it. Warming the graph before recording lets it accumulate pre-roll for the first turn.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Start capture and time it",
+          "lineRange": [
+            62,
+            89
+          ],
+          "explanation": "Starting a capture resumes the audio context if necessary, stops any previous capture, and assigns an ID to distinguish messages for this recording. The first-sample frame reported by the worklet is converted into sidebar clock time using an audio clock snapshot and the input latency. Subsequent messages supply typed PCM frames to the caller.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Stop and release ownership",
+          "lineRange": [
+            91,
+            101
+          ],
+          "explanation": "Stopping is idempotent and removes the worklet listener as well as posting the stop message. If no first sample arrived, the timestamp promise rejects so a caller can leave its wait. The active slot is cleared only when the stopping capture still owns it.",
+          "tourOrder": 3
+        }
+      ]
+    },
+    "web/ws.ts": {
+      "overview": "The sidebar uses this client for typed control messages and binary PCM on the same local WebSocket. Its clock estimate lets server timing marks be compared with events recorded in the renderer.",
+      "sections": [
+        {
+          "title": "Connect and classify frames",
+          "lineRange": [
+            23,
+            48
+          ],
+          "explanation": "On open the client sends a hello and begins periodic clock synchronization. Binary frames go to audio listeners and JSON messages go to control listeners, with pongs intercepted for synchronization. A dropped connection schedules a reconnect.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Send control and audio",
+          "lineRange": [
+            51,
+            76
+          ],
+          "explanation": "Control messages are serialized as JSON and PCM is sent directly as binary. Both paths check the socket state and expose separate listener registration for incoming events. A caller can also convert a server mark into the client clock when showing timings.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Estimate the clock offset",
+          "lineRange": [
+            78,
+            102
+          ],
+          "explanation": "A succession of ping samples records the client send and receive times around the server's timestamp. The helper chooses the lowest-round-trip sample, then the client sends its selected offset and RTT to the server. Matching each pong by ID keeps replies attached to the time of the correct request.",
+          "tourOrder": 3
+        }
+      ]
+    },
+    "shared/protocol.ts": {
+      "overview": "This file is the TypeScript contract for Vizzo’s JSON WebSocket messages. It describes how a renderer identifies turns and background work, how the server returns speech events and results, and which client payloads get runtime checks.",
+      "sections": [
+        {
+          "title": "Client turn and task messages",
+          "lineRange": [
+            300,
+            346
+          ],
+          "explanation": "The client uses the same `turnId` to associate cursor samples, the first audio sample, release, playback, and interruption with its active turn. A `TaskRef` separately identifies work that can outlive that turn, either a background job or an element thread.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Server events and speech framing",
+          "lineRange": [
+            348,
+            391
+          ],
+          "explanation": "The server interleaves transcription, decisions, model output, and speech controls on the WebSocket. `audio.segment` gives the renderer the segment boundaries while `notice` and `thread.say` label audio that can arrive outside an active turn.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Usage and run record",
+          "lineRange": [
+            393,
+            441
+          ],
+          "explanation": "`Usage` keeps provider-specific accounting data, including the actual solver tier and model when a saved session keeps its original choice. `RunRecord` collects turn content, clock synchronization, marks, metrics, and costs in the object sent with `turn.done`.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Selective runtime checks",
+          "lineRange": [
+            443,
+            491
+          ],
+          "explanation": "`parseClientMsg` starts with `unknown`, checks the message envelope, then validates drawing annotations and selected thread mutation payloads. The final cast gives handlers a discriminated union, so a new variant can still need its own runtime checks even when its types compile.",
+          "tourOrder": 3
+        }
+      ]
+    },
+    "server/index.ts": {
+      "overview": "The voice server creates a single HTTP listener and attaches the WebSocket used for renderer sessions. It also hosts the local APIs through which the desktop surfaces obtain project, model, speech, and Changes state.",
+      "sections": [
+        {
+          "title": "HTTP setup and Changes revision",
+          "lineRange": [
+            34,
+            59
+          ],
+          "explanation": "`startServer` wires the project watcher and routes Changes requests through a dedicated handler. A captured source-control revision lets that handler check that its permission to use Changes still holds when a request reaches a later stage.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Saved session and project routes",
+          "lineRange": [
+            60,
+            98
+          ],
+          "explanation": "The session endpoints either transfer a saved context into the conversation or await release for a terminal handoff. The project routes serve approved files and emit save notifications on a separate server-sent event stream.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Model and trace settings routes",
+          "lineRange": [
+            99,
+            155
+          ],
+          "explanation": "Settings gets provider availability, model lists, and selection state over HTTP. The trace routes reveal, clear, or inspect the local trace log, while the model selection route accepts and saves a new selection.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Local transcription and health",
+          "lineRange": [
+            201,
+            238
+          ],
+          "explanation": "The standalone transcription endpoint accepts an audio buffer for an on-device model and closes its recognizer in `finally`. The health response provides readiness and credential-presence signals to the local UI.",
+          "tourOrder": 4
+        },
+        {
+          "title": "WebSocket connection modes",
+          "lineRange": [
+            240,
+            266
+          ],
+          "explanation": "The `/ws` listener distinguishes a Changes watcher from a voice connection. A voice connection gets a `Session` with injected orchestration options, while the Changes subscribers receive generation or status events.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Listen and coordinated shutdown",
+          "lineRange": [
+            268,
+            302
+          ],
+          "explanation": "The promise resolves with the actual listening port, so callers can request an ephemeral port. The returned `close` method terminates WebSockets and releases the project watcher, status subscription, event streams, and HTTP listener together.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "server/session.ts": {
+      "overview": "A `Session` owns one renderer WebSocket and coordinates the active voice or typed turn on that connection. It handles the wire events and playback acknowledgments while passing provider work to the selected orchestrator.",
+      "sections": [
+        {
+          "title": "Connection lifecycle and framing",
+          "lineRange": [
+            138,
+            176
+          ],
+          "explanation": "The message listener dispatches binary PCM separately from parsed JSON controls. The connection subscribes to the current thread snapshot and disposes of its turn, speaking floor, and connection state when the socket closes.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Active turn event dispatch",
+          "lineRange": [
+            178,
+            229
+          ],
+          "explanation": "The `switch` routes cursor, page context, audio-start, release, and playback updates to the matching turn. Release changes the turn state before invoking its handler, and changing the speaking session makes the user’s new live turn take priority over announcements.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Interruptions and thread actions",
+          "lineRange": [
+            230,
+            317
+          ],
+          "explanation": "A cancel clears the active turn and can preserve its partial conversational reply when memory is enabled. Thread reset and deletion use separate asynchronous actions with a source-control revision check for commit choices, while stop messages select a job or a thread by its task reference.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Orchestrator context and clock",
+          "lineRange": [
+            351,
+            411
+          ],
+          "explanation": "`startTurn` cancels older handlers, normalizes the model config, and allocates state for one turn. The orchestrator gets callbacks for client-clock timing and page context, and guards on outgoing messages prevent an older turn from writing into its replacement.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Playback and run completion",
+          "lineRange": [
+            413,
+            445
+          ],
+          "explanation": "The session records a memory-enabled reply before waiting for the renderer to acknowledge played segments. After the bounded playback wait it emits the run record and can persist it with timing, cost, and thread accounting.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "server/orchestrators/pipeline.ts": {
+      "overview": "This orchestrator turns speech or typed input into a routed reply, an element-thread request, or a background job. It coordinates model adapters and speech segment timing through injected dependencies and the per-turn `TurnBase` lifecycle.",
+      "sections": [
+        {
+          "title": "Streaming speech segments",
+          "lineRange": [
+            74,
+            150
+          ],
+          "explanation": "`SegmentTts` can begin opening the provider while it still has neither text nor an assigned output label. The queues preserve text sent before the stream opens and audio received before labeling, and `cut` releases both the provider and the output wait.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Per-turn setup and transcription",
+          "lineRange": [
+            153,
+            234
+          ],
+          "explanation": "The factory builds a `TurnBase`, collects model and speech usage through callbacks, and can warm recognition and the first synthesis stream. Typed turns supply synthetic words, while spoken turns await recognition before resolving pointing and collecting different amounts of page context for the router and solver.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Streaming route decisions",
+          "lineRange": [
+            289,
+            345
+          ],
+          "explanation": "The router can stream spoken text and a decision as it generates them, allowing synthesis before the whole routing response completes. The handler computes whether delegation runs in the current turn or in the background using the thread plan, available background channel, and estimated duration.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Thread and job handoff",
+          "lineRange": [
+            347,
+            403
+          ],
+          "explanation": "The pipeline records user input and immediate speech for a matched thread before preparing a richer solver request. Telling a saved result, submitting thread work, and starting a central job take different paths while keeping the current turn’s audio lifecycle intact.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Inline solver and progress audio",
+          "lineRange": [
+            405,
+            500
+          ],
+          "explanation": "An inline solve can use the thread runner, the central saved session, or a fresh solver agent. Optional fillers occupy the speaking channel until the solver’s spoken line is ready, at which point the answer can cut them short.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Long-running work and cleanup",
+          "lineRange": [
+            501,
+            594
+          ],
+          "explanation": "A race between solver completion, turn completion, and the handoff timer can promote the same running request to background work. The returned handlers accept audio until the turn ends, commit recognition on release for spoken turns, and give the session a completion promise.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "server/adapters/claude.ts": {
+      "overview": "This adapter constructs prompts and interprets streamed output for Vizzo’s router, progress lines, and solver. The role interfaces also work with direct model APIs and several native coding harnesses.",
+      "sections": [
+        {
+          "title": "Prompt and role configuration",
+          "lineRange": [
+            143,
+            234
+          ],
+          "explanation": "Each role combines its prompt file with output instructions or project context. Solver prompts include the current saved instruction scopes, and fast requests dispatch through either a direct provider API or a harness with flattened conversation text.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Formatting references for prompts",
+          "lineRange": [
+            243,
+            272
+          ],
+          "explanation": "`formatPointingForPrompt` translates resolved references into text that the model can associate with the user’s words. It keeps speech order and can include selectors alongside source and element details when the caller requests them.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Streamed router result",
+          "lineRange": [
+            390,
+            507
+          ],
+          "explanation": "A streaming parser starts at the first opening brace and reports decision and speech fields as they become usable. The final JSON passes a mode-aware validator before delegation, and completed direct speech or thread-result decisions can survive a truncated tail.",
+          "tourOrder": 5
+        },
+        {
+          "title": "One-request solver streaming",
+          "lineRange": [
+            592,
+            640
+          ],
+          "explanation": "`solveTask` enriches the request with pointing and applicable project context, then runs a dedicated solver request through `harnessRequest`. The narration gate and spoken-line parser separate the short line sent to speech synthesis from the detailed response stream.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Solver inside a saved thread",
+          "lineRange": [
+            682,
+            767
+          ],
+          "explanation": "`solveInThread` sends its request through the existing harness thread, using that session’s choice and project context. Prompt inspection records what actually dispatched and whether the session was live, resumed, forked, or replayed.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "server/adapters/warmPool.ts": {
+      "overview": "The warm pool manages coding agents that can start before a turn needs them. It also coordinates when persistent sessions get dedicated agents and keeps shared provider processes available until their current work is settled.",
+      "sections": [
+        {
+          "title": "Agent specification and pool identity",
+          "lineRange": [
+            35,
+            54
+          ],
+          "explanation": "`agentSpec` resolves the role’s current prompt, project scope, provider, model, and capability settings. The pool key also incorporates system text and persistence so a changed specification cannot silently reuse an agent started with older settings.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Acquire and refill agents",
+          "lineRange": [
+            56,
+            91
+          ],
+          "explanation": "The pool filters out dead agents, prefers one that has finished starting, and creates a replacement on a microtask after each acquisition. A harness can still start synchronously on acquisition when the pool has nobody waiting.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Reconcile the selected tiers",
+          "lineRange": [
+            96,
+            144
+          ],
+          "explanation": "`configureWarm` derives the desired pools for each role and retires pools outside the current selection. Shared transport cleanup accounts for current pools, in-flight requests, and persistent agents before stopping an unused transport.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Request abort and settlement",
+          "lineRange": [
+            150,
+            190
+          ],
+          "explanation": "`harnessRequest` races the native result against the caller’s abort signal and directs the agent to stop when necessary. It keeps the shared transport counted as in use until the harness turn’s settlement promise resolves, so cancellation seen by the user can precede native cleanup.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Persistent session handoff",
+          "lineRange": [
+            192,
+            241
+          ],
+          "explanation": "A newly created session can retain a compatible pooled agent, while resumption and forking create agents with the native session reference. Terminal handoff awaits native release before allowing the saved session to be taken over.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "server/adapters/harnesses.ts": {
+      "overview": "This file maps major coding-agent CLIs and local servers onto a common TypeScript agent contract. Compare the shared lifecycle at the top with how two multiplexed transports, Codex and OpenCode, implement it.",
+      "sections": [
+        {
+          "title": "Shared role and session contracts",
+          "lineRange": [
+            39,
+            101
+          ],
+          "explanation": "`HarnessResult` gives callers a common response shape even when raw usage and events vary by provider. A fixed `AgentSpec` binds an agent to its role and project, while the `SessionStart` union distinguishes new conversations from resume and fork operations.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Native writer settlement",
+          "lineRange": [
+            102,
+            171
+          ],
+          "explanation": "`HarnessTurn` ties an edit-writing request to the native terminal signal and forwards attributed edits while the request can still be writing. A stop starts confirmation handling, and failure to confirm can be recorded separately from the earlier caller-facing cancellation.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Operations every agent exposes",
+          "lineRange": [
+            173,
+            199
+          ],
+          "explanation": "The `WarmAgent` interface describes startup readiness, request streaming, and termination for all providers. Optional methods let an implementation support persistent state, interruption, and terminal handoff according to the underlying harness.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Codex JSON-RPC multiplexing",
+          "lineRange": [
+            931,
+            1001
+          ],
+          "explanation": "The wrapper starts and initializes a local app-server and matches JSON-RPC responses against its pending request IDs. Separate listeners receive notifications keyed by thread ID, so several logical agents can share one app-server process.",
+          "tourOrder": 5
+        },
+        {
+          "title": "OpenCode HTTP event streams",
+          "lineRange": [
+            1303,
+            1378
+          ],
+          "explanation": "The OpenCode wrapper starts a local HTTP server and sends requests in the corresponding project context. It opens one server-sent event reader per directory and uses session IDs in parsed events to locate the interested agent.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Provider registration and cleanup",
+          "lineRange": [
+            1645,
+            1672
+          ],
+          "explanation": "The factory table selects the implementation for each provider, including a shared RPC adapter for Pi and OhMyPi. A separate allowlist marks which pooled instances can become persistent sessions, and the shared server helpers expose process cleanup to the pool.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "server/threads/store.ts": {
+      "overview": "The thread store holds element-thread records and their relationship to native sessions for the life of the voice process. It broadcasts snapshots and changes to connected renderers and can persist the data needed to restore threads after a restart.",
+      "sections": [
+        {
+          "title": "Records and renderer subscriptions",
+          "lineRange": [
+            23,
+            91
+          ],
+          "explanation": "`ThreadRecord` contains both the UI-facing thread and its live or restorable harness state. A subscriber immediately receives a snapshot, and the store can choose the most recently active subscriber’s speaking floor for follow-up announcements.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Thread creation and updates",
+          "lineRange": [
+            93,
+            168
+          ],
+          "explanation": "A new thread keeps its page anchor and the project folder in effect when it was created. Updates publish a fresh snapshot, and message insertion retains a bounded number of full drawing images while keeping older drawing context in text.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Deletion and ledger handoff",
+          "lineRange": [
+            171,
+            209
+          ],
+          "explanation": "Removing a thread stops its work, drops queued speech, and broadcasts its removal. The durable path writes the surviving records after the Changes ledger has accepted the threads being removed.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Restore and schedule persistence",
+          "lineRange": [
+            212,
+            260
+          ],
+          "explanation": "`persistTo` reconciles pending removals before restoring saved threads, with a read-only path when this process does not own the Changes ledger. The save timer coalesces rapid streaming updates while `flush` can force pending state to disk on shutdown.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Sessions that survive restart",
+          "lineRange": [
+            263,
+            290
+          ],
+          "explanation": "`savedOf` stores the best available harness specification and session reference for reopening a thread. If a saved thread was running, restore converts it to idle with an interruption record and retains resumable context separately from any live agent.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "server/threads/runner.ts": {
+      "overview": "A ThreadRunner serializes work for one element thread and keeps that work associated with its native solver session. It records results in the thread store and uses the speaking floor when a result arrives outside a live turn. Follow the gap between an agent replying and its process or edits settling.",
+      "sections": [
+        {
+          "title": "Holding results for a page",
+          "lineRange": [
+            36,
+            77
+          ],
+          "explanation": "A queued full result marks its thread told after the speaking floor reports delivery. Returning to the right page releases a held result and drops its now-redundant reminder if it is still queued.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Queueing and correcting work",
+          "lineRange": [
+            114,
+            157
+          ],
+          "explanation": "Each request gets a writer execution with a fixed project scope before it joins the queue. A correction requests cancellation of the active run and moves the corrected request to the front, still waiting for the queue to advance.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Cancellation and settlement",
+          "lineRange": [
+            159,
+            238
+          ],
+          "explanation": "Cancel drops queued user work and aborts the active run while preserving the thread. Deletion requests cancellation but the ledger can retain late edit evidence. The next queued run and the settlement of the previous execution are tracked separately.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Resuming the native solver",
+          "lineRange": [
+            240,
+            296
+          ],
+          "explanation": "The handle keeps its original model and session context across runs or is reconstructed from saved session information. The replay providers stop before the current request on a fallback session. The worker captures streamed text, spoken output, and touched files for later use.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Results and speaking policy",
+          "lineRange": [
+            298,
+            378
+          ],
+          "explanation": "A run inside an active voice turn leaves playback and central history to that turn. Outside it, the runner records a central update and enqueues either the full result or a reminder depending on thread focus and page. Reconciliation results remain in the thread without an announcement.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Checking overlapping edits",
+          "lineRange": [
+            380,
+            395
+          ],
+          "explanation": "The later-finishing thread compares its run interval and touched files with other completed runs. One system follow-up covers the files shared by overlapping runs. Reconciliation runs are excluded from comparison so they cannot trigger a loop.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "server/threads/floor.ts": {
+      "overview": "The Floor schedules speech outside a foreground user turn for one connection. It protects user input, serializes notices, and tells the originating thread whether playback was interrupted.",
+      "sections": [
+        {
+          "title": "A cancellable speech adapter",
+          "lineRange": [
+            53,
+            74
+          ],
+          "explanation": "The Speaker wrapper turns the configured TTS stream into a stop callback and a completion promise. The stopped flag prevents an asynchronously opened stream from sending audio after cancellation. Silent mode still completes, which lets the floor surface the text.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Yielding to user input",
+          "lineRange": [
+            78,
+            157
+          ],
+          "explanation": "A new turn cuts the active notice, and ending the turn schedules a grace period before another can start. The queue also pauses for another speaker and drops invalid notices just before choosing the next line.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Prioritizing and batching notices",
+          "lineRange": [
+            159,
+            180
+          ],
+          "explanation": "The policy chooses the highest-priority notice with awareness of the focused thread. If a reminder wins, the floor combines all waiting reminders into one line and keeps their original members for callbacks.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Framing and retrying playback",
+          "lineRange": [
+            182,
+            210
+          ],
+          "explanation": "The floor sends a start event immediately before the first PCM frame and an end event when the notice finishes. A new turn requeues a notice that made no sound yet. An interruption after playback began reports an interrupted outcome to the originating thread.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "server/changes/ledger.ts": {
+      "overview": "LedgerStore records exact agent edit evidence and Git observations so review can attribute selected changes to writers. It also journals commit and deletion progress, retaining enough evidence to recover after an interrupted publication. Read the tool receipt and scan paths together to see how they provide different kinds of evidence.",
+      "sections": [
+        {
+          "title": "Placing late edit evidence",
+          "lineRange": [
+            234,
+            319
+          ],
+          "explanation": "Pending receipts are retried as new versions make their preimages available. The placement pass rejects ambiguous matches and waits for both effects of a move before inserting either one. Limits keep a chain with unresolved history from growing indefinitely.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Opening and saving projects",
+          "lineRange": [
+            527,
+            568
+          ],
+          "explanation": "A ledger is keyed by project identity and stored outside the project and its Git directories. Opening compares the stored base with current HEAD and rebases when needed. Saving checks HEAD again to catch a race during the update.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Receipts and scan observations",
+          "lineRange": [
+            570,
+            681
+          ],
+          "explanation": "Ingest pins each execution to its repository and scope, deduplicates tool receipts, and holds new evidence while a commit has a frozen selection. Observe reads working-tree entries as observations and reconciles them with the pending receipts. An incompletely observed move appears with unknown ownership in review.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Journaling thread removal",
+          "lineRange": [
+            713,
+            781
+          ],
+          "explanation": "Deletion first finds the project associated with each thread execution. One durable save records closed threads and any queued commit requests before removing their visible thread records. The pending flag allows interrupted removal to finish later.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Freezing and publishing ownership",
+          "lineRange": [
+            806,
+            929
+          ],
+          "explanation": "A commit cannot start while an unfinished publication blocks its repository. Pinning checks HEAD, settled writer evidence, and the exact selection before committing its ownership plan to disk. On publication, the ledger settles ownership onto the verified new Git base and replays evidence held during the pin.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Recovering commits and writers",
+          "lineRange": [
+            931,
+            1057
+          ],
+          "explanation": "Recovery updates commit outcomes only after checking the saved publication or refusal state. Startup also revisits unsettled native executions and keeps writers unconfirmed when process shutdown could not be established. Pending receipt deadlines let a worker revisit unresolved evidence.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "server/changes/http.ts": {
+      "overview": "The Changes window uses this HTTP adapter for review snapshots, diffs, commit messages, publication, and recovery. Its requests carry project and review identity so the window and source-control service agree on what the user reviewed.",
+      "sections": [
+        {
+          "title": "Local access and status",
+          "lineRange": [
+            20,
+            56
+          ],
+          "explanation": "The request gate checks the local address, host and browser origin metadata. The status projection gives the window, toolbar and thread panel a small summary of the current review and its thread-owned changes. The subscription compares snapshots before broadcasting.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Validating a review request",
+          "lineRange": [
+            64,
+            123
+          ],
+          "explanation": "Helpers turn scan failures into HTTP errors, bound request bodies, and require valid project, generation and component identifiers. Selection resolves the IDs against the current review before a downstream operation can use them.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Reading review and jobs",
+          "lineRange": [
+            148,
+            190
+          ],
+          "explanation": "GET routes expose status, the current snapshot, a selected diff and pending jobs. Diffs require a generation and component ID. Job responses recheck the active scope after asynchronous reads and indicate which recovery actions can be performed from that scope.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Drafting or committing selections",
+          "lineRange": [
+            191,
+            237
+          ],
+          "explanation": "Drafting passes review context and current model preferences to a cancellable request. The route checks the review generation before and after the model call because the selection may have changed while it was waiting. A commit uses the validated selection and reports any partial outcome returned by the service.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Repairing or restarting",
+          "lineRange": [
+            238,
+            271
+          ],
+          "explanation": "Repair checks that the selected job is still eligible within the current project. Harness restart checks that an unresolved execution actually calls for it. Conflicts refresh the scan so the renderer can request a fresh review.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "web/changes/main.ts": {
+      "overview": "This renderer connects the Changes review and draft models to the actual review window. It refreshes scoped changes and pending jobs, protects user edits to the commit message, and submits only the review currently shown.",
+      "sections": [
+        {
+          "title": "Rendering review and controls",
+          "lineRange": [
+            39,
+            111
+          ],
+          "explanation": "The view renders the branch, change counts, notices and whether the window is scoped to a thread. Controls reflect whether an eligible selection and commit message are present, and show dependencies that the reviewer still needs to select.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Protecting commit message edits",
+          "lineRange": [
+            113,
+            166
+          ],
+          "explanation": "Selection changes cancel a previous draft request. An automatic request is debounced, while a manual request starts immediately. Draft versions and abort signals keep a late response from replacing text typed after the request started.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Showing jobs and recovery",
+          "lineRange": [
+            168,
+            223
+          ],
+          "explanation": "The window renders repair and restart actions the server allowed and uses the previous payload to skip identical redraws. It applies a job response only if the request remains live and the same project is open.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Refreshing review generations",
+          "lineRange": [
+            225,
+            287
+          ],
+          "explanation": "A new refresh cancels the previous one and loads a new review when the project or generation changes. The review model reconciles checked components with the next snapshot. If any previously checked entries were lost, the window calls attention to the smaller selection.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Submitting a scoped commit",
+          "lineRange": [
+            289,
+            347
+          ],
+          "explanation": "Submission snapshots the selected project and window scope, then disables the controls while the operation runs. When the scope has changed, the older operation cannot invalidate the new review. Commit IDs stay visible if publication made partial progress.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Watching for changes",
+          "lineRange": [
+            349,
+            408
+          ],
+          "explanation": "Opening another scope clears the previous draft, disclosures and selection before refreshing. The read-only Changes WebSocket provides status hints without becoming the recipient of thread audio. Focus, visibility and reconnect events also refresh the window.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "package.json": {
+      "overview": "The manifest declares Vizzo's desktop entry point, development and verification commands, and Apple Silicon disk image packaging. Read the build targets beside the package file list to see how the renderer, Electron processes and native helpers ship together.",
+      "sections": [
+        {
+          "title": "Starting the desktop",
+          "lineRange": [
+            12,
+            26
+          ],
+          "explanation": "Electron starts the CommonJS main bundle and uses separate preload bundles for its views. The voice server and ledger worker are built as separate ESM bundles. The fake development command sets a vendor flag for local interaction without external model calls.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Verification and optional setup",
+          "lineRange": [
+            27,
+            48
+          ],
+          "explanation": "The scripts expose type checking, the Vitest suite and smoke tests for the voice path, desktop interactions and source control. Electron smoke tests build the required bundles first. Local speech and artwork scripts have dedicated entry points.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Shipping runtime resources",
+          "lineRange": [
+            64,
+            95
+          ],
+          "explanation": "Electron Builder includes the web and Electron output, native binaries, prompts and optional speech installers. Native binaries and other resources that need filesystem access are unpacked from the Electron archive. Test files and Python caches are excluded.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Configuring the macOS installer",
+          "lineRange": [
+            96,
+            133
+          ],
+          "explanation": "The target is an arm64 disk image, with the app icon and microphone and speech usage descriptions set on the macOS bundle. The disk image defines the app and Applications shortcut positions for the drag-to-install layout.",
+          "tourOrder": 8
+        }
+      ]
+    },
+    "scripts/smoke-e2e.ts": {
+      "overview": "This headless smoke test exercises the actual Node server and WebSocket voice path with recorded audio. It can substitute deterministic fake adapters so the request and response sequence is verifiable without provider keys.",
+      "sections": [
+        {
+          "title": "Choosing runnable adapters",
+          "lineRange": [
+            23,
+            58
+          ],
+          "explanation": "The script validates that the WAV fixture is 24 kHz mono before starting. The real pipeline checks provider prerequisites, and fake mode injects an orchestrator with simulated timings and disables persistence. The server uses an ephemeral port.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Synchronizing the clocks",
+          "lineRange": [
+            62,
+            85
+          ],
+          "explanation": "The client separates binary audio frames from JSON events. It gathers ten ping samples and sends the offset from the lowest-round-trip sample so server markers can be compared on the client time base.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Observing returned audio",
+          "lineRange": [
+            94,
+            116
+          ],
+          "explanation": "The client listens for segment starts, errors and completion for the current turn. It acknowledges the first incoming binary frame per segment as played. This measures arrival in the headless client, so actual speaker buffering is outside its timing model.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Replaying a complete turn",
+          "lineRange": [
+            118,
+            134
+          ],
+          "explanation": "A turn starts with press and capture timestamps, followed by fixture audio frames paced at 20 milliseconds. The script also sends batches of synthetic cursor samples, then releases the turn after the final frame interval. This exercises both the audio and pointing inputs of the WebSocket protocol.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Checking timing and completion",
+          "lineRange": [
+            138,
+            178
+          ],
+          "explanation": "Required marks vary by fake or live mode and by whether the run delegates to the solver. The report sorts available timing marks relative to release and fails on missing applicable marks or a run error. It closes both the socket and server before exiting.",
+          "tourOrder": 8
+        }
+      ]
+    },
+    "electron/pageReload.ts": {
+      "overview": "Coordinates the private preload handoff between consecutive documents in the inspected browser pane, including readiness and held talk state.",
+      "sections": []
+    },
+    "electron/panel-preload.ts": {
+      "overview": "Runs the persistent thread editor in its own preload and relays thread, inline form and dictation interactions through Electron.",
+      "sections": []
+    },
+    "electron/preload.ts": {
+      "overview": "Exposes narrow Electron bridges for the browser toolbar, splitter, keyboard settings and integration between the inspected page and chat sidebar.",
+      "sections": []
+    },
+    "electron/threadPanel.ts": {
+      "overview": "Creates and lays out the inspected page's sibling thread panel, preserving it across reloads and closing it when navigation leaves the thread's page.",
+      "sections": []
+    },
+    "electron/tooltip.ts": {
+      "overview": "Tracks hover candidates in the inspected page and asks Electron to display a single tooltip above its other views.",
+      "sections": []
+    },
+    "scripts/smoke-thread-resume.cjs": {
+      "overview": "Drives the Electron thread panel and chat with scripted harness responses to exercise native session continuation, previews, and delete interactions.",
+      "sections": []
+    },
+    "server/memory.test.ts": {
+      "overview": "Checks process tree discovery and memory accounting, including footprint preference with resident-memory fallback.",
+      "sections": []
+    },
+    "server/memory.ts": {
+      "overview": "Samples memory consumption for native worker process trees using process listings and platform footprint information.",
+      "sections": []
+    },
+    "server/orchestrators/segmentOutput.test.ts": {
+      "overview": "Checks how the output stream cuts or silently discards a segment depending on how much text and audio have reached playback.",
+      "sections": []
+    },
+    "server/traceStore.test.ts": {
+      "overview": "Checks pairing, retention and deletion of persisted model-call traces and live reporting with capture off.",
+      "sections": []
+    },
+    "server/traceStore.ts": {
+      "overview": "Writes versioned model-call trace records to daily JSONL files and manages capture storage through age and size retention limits.",
+      "sections": []
+    },
+    "shared/anchor.test.ts": {
+      "overview": "Checks anchor inference priority, document-coordinate normalization and how stored element anchors match live page samples.",
+      "sections": []
+    },
+    "shared/anchor.ts": {
+      "overview": "Turns pointing, cursor rests and drawing markers into reusable thread anchors and matches them against live element and page samples.",
+      "sections": []
+    },
+    "shared/annotations.test.ts": {
+      "overview": "Tests validation limits and nested geometry for drawing attachments crossing the shared protocol boundary.",
+      "sections": []
+    },
+    "shared/annotations.ts": {
+      "overview": "Defines the shared drawing attachment contract, stroke appearance values and geometry and payload validation for captured feedback.",
+      "sections": []
+    },
+    "shared/clickCoords.test.ts": {
+      "overview": "Checks element-local and page-relative pixel and percentage coordinates, including scroll, zero-sized geometry and formatting.",
+      "sections": []
+    },
+    "shared/clickCoords.ts": {
+      "overview": "Captures a click in both element and page coordinates and formats pixel and percentage positions for downstream context.",
+      "sections": []
+    },
+    "shared/comment.test.ts": {
+      "overview": "Verifies synthetic timestamps for typed comments and their use in deriving a whole-utterance pointing rest.",
+      "sections": []
+    },
+    "shared/comment.ts": {
+      "overview": "Assigns a synthetic word clock and span to typed comments so the pointing pipeline can handle text and speech uniformly.",
+      "sections": []
+    },
+    "shared/cues.test.ts": {
+      "overview": "Checks that performance cues are stripped from visible text, including cues arriving in an incomplete stream.",
+      "sections": []
+    },
+    "shared/cues.ts": {
+      "overview": "Removes speech performance instructions and unfinished voice cues from text displayed to the user.",
+      "sections": []
+    },
+    "shared/elementDetails.test.ts": {
+      "overview": "Checks lookup, deduplication and prompt formatting for referenced element snapshots.",
+      "sections": []
+    },
+    "shared/elementDetails.ts": {
+      "overview": "Collects element snapshots by DOM path and renders referenced elements in compact or full text for agent context.",
+      "sections": []
+    },
+    "shared/harnessSession.ts": {
+      "overview": "Defines the shared representation of a native harness session reference used to associate agent sessions with app work.",
+      "sections": []
+    },
+    "shared/hotkeys.test.ts": {
+      "overview": "Tests hotkey matching, labels, persistence normalization and validation against unsupported shortcuts.",
+      "sections": []
+    },
+    "shared/hotkeys.ts": {
+      "overview": "Defines keyboard settings and translates browser and Electron key events into consistent shortcut matching and labeling.",
+      "sections": []
+    },
+    "shared/pointing.test.ts": {
+      "overview": "Exercises pointing word normalization, timing windows, cursor speed calculations and selection heuristics.",
+      "sections": []
+    },
+    "scripts/smoke-delete-quit-seed.ts": {
+      "overview": "Creates Git-backed fixture state for exercising thread deletion and quitting in the desktop smoke tests.",
+      "sections": []
+    },
+    "scripts/smoke-source-control.ts": {
+      "overview": "Exercises the Changes service against a temporary Git repository and checks that thread-owned work publishes independently.",
+      "sections": []
+    },
+    "server/activity.ts": {
+      "overview": "Maintains the running task registry and publishes activity changes used by desktop quit and background-work controls.",
+      "sections": []
+    },
+    "server/adapters/nativeProcess.test.ts": {
+      "overview": "Tests process-group ownership and recovery rules, including authenticated orphan shutdown and waiting for resistant descendants.",
+      "sections": []
+    },
+    "server/adapters/nativeProcess.ts": {
+      "overview": "Starts and tracks native harness process groups and verifies persisted process identity before stopping an active or orphaned group.",
+      "sections": []
+    },
+    "server/changes/annotations.ts": {
+      "overview": "Carries writer ownership across successive file versions, deriving visible hunk ownership and rebasing surviving annotations when HEAD moves.",
+      "sections": []
+    },
+    "server/changes/chain.ts": {
+      "overview": "Builds each file's evidence chain by placing complete edit proofs against observed versions and bounding unresolved history.",
+      "sections": []
+    },
+    "server/changes/changesService.test.ts": {
+      "overview": "Exercises scoped review commits and thread deletion, including tied work, late edit evidence, ordered jobs and refusal recovery.",
+      "sections": []
+    },
+    "server/changes/changesService.ts": {
+      "overview": "Coordinates review, commit and delete flows across the Changes ledger, scan runtime and writer registry for the current project.",
+      "sections": []
+    },
+    "server/changes/commitOwnership.test.ts": {
+      "overview": "Checks that published selection settlement preserves independently owned changes and safely handles file modes, ties, moves and retries.",
+      "sections": []
+    },
+    "server/changes/commitOwnership.ts": {
+      "overview": "Pins exact proof for a commit selection and settles ownership on the published base while preserving unrelated changes and late evidence.",
+      "sections": []
+    },
+    "server/changes/commitRecovery.test.ts": {
+      "overview": "Exercises interrupted commit recovery, verified index locks, irreversible publication evidence and idempotent ledger settlement.",
+      "sections": []
+    },
+    "server/changes/commitRecovery.ts": {
+      "overview": "Classifies interrupted commit jobs, verifies repository and index state, and repairs the index or retries ownership settlement when publication is proven.",
+      "sections": []
+    },
+    "server/changes/commitSeparately.ts": {
+      "overview": "Selects reviewed change components and adapts their frozen selection and message into the separate Git commit flow.",
+      "sections": []
+    },
+    "server/changes/commitTransaction.test.ts": {
+      "overview": "Checks selected-only publication in real Git repositories, including staging refusal, reservations, linked worktrees and unborn SHA-256 branches.",
+      "sections": []
+    },
+    "server/changes/commitTransaction.ts": {
+      "overview": "Runs a reviewed commit as a durable transaction that freezes ownership, creates a candidate tree, verifies publication conditions and settles the ledger.",
+      "sections": []
+    },
+    "server/changes/components.test.ts": {
+      "overview": "Tests hunk splitting, tied ownership, explicit Other selection, immutable proofs and restrictions on incomplete work.",
+      "sections": []
+    },
+    "server/changes/components.ts": {
+      "overview": "Constructs reviewable components from Git changes and ledger ownership, exposes their diffs and freezes exact selections for commit and later settlement.",
+      "sections": []
+    },
+    "server/changes/deleteFlows.ts": {
+      "overview": "Plans and executes thread-deletion choices, waiting for stopped writers and keeping unresolved, shared or explicitly retained work in the ledger.",
+      "sections": []
+    },
+    "server/changes/entries.ts": {
+      "overview": "Provides shared file entry equality and content lookup for present, absent and stored evidence states.",
+      "sections": []
+    },
+    "server/changes/evidence.ts": {
+      "overview": "Represents bounded writer evidence and applies patches against exact source bytes to support reliable ownership attribution.",
+      "sections": []
+    },
+    "server/changes/gitPublication.test.ts": {
+      "overview": "Checks index lock ownership and recovery, ref presence, linked worktrees and refusal to operate on replaced or symlinked indexes.",
+      "sections": []
+    },
+    "server/changes/gitPublication.ts": {
+      "overview": "Owns Git index lock handling, guarded ref updates and conservative classification of interrupted publication outcomes.",
+      "sections": []
+    },
+    "server/changes/gitScan.test.ts": {
+      "overview": "Tests Git scanning for branches, unborn bases, conversions, renames, symlinks, replacements and linked-worktree indexes.",
+      "sections": []
+    },
+    "server/changes/gitScan.ts": {
+      "overview": "Reads project-scoped Git base, staging and working-tree evidence to construct exact change records for review.",
+      "sections": []
+    },
+    "server/changes/gitTree.test.ts": {
+      "overview": "Checks construction of commit trees and index bytes under staging conflicts, filters, sparse paths and unborn repositories.",
+      "sections": []
+    },
+    "server/changes/gitTree.ts": {
+      "overview": "Builds a commit candidate tree and corresponding index bytes in a temporary index while preserving unrelated staged entries.",
+      "sections": []
+    },
+    "server/changes/http.test.ts": {
+      "overview": "Exercises Changes request validation, project scope, status broadcasts, exact review and generated commit-message context.",
+      "sections": []
+    },
+    "server/changes/ledger.test.ts": {
+      "overview": "Exercises edit evidence placement, chain ownership, Git base selection, pending events and durable ledger behavior.",
+      "sections": []
+    },
+    "server/changes/ledgerLease.test.ts": {
+      "overview": "Tests exclusive journal leases, canonical paths, descriptor lifetime and refusal to write after lock replacement.",
+      "sections": []
+    },
+    "server/changes/ledgerLease.ts": {
+      "overview": "Maintains exclusive ledger ownership and verifies that the held lock still protects the intended private journal.",
+      "sections": []
+    },
+    "server/changes/ledgerWorker.ts": {
+      "overview": "Runs ledger operations in a worker thread, responding to requests and notifying the parent when state or pending evidence expiry changes.",
+      "sections": []
+    },
+    "server/changes/ledgerWorkerClient.ts": {
+      "overview": "Provides the asynchronous client for worker-backed ledger operations and translates worker failures into caller-facing errors.",
+      "sections": []
+    },
+    "server/changes/lineDiff.ts": {
+      "overview": "Computes line-level diff ranges and alternative hunk boundaries from exact before and after file content.",
+      "sections": []
+    },
+    "server/changes/message.ts": {
+      "overview": "Drafts a bounded commit message from reviewed changes and writer context, with a fallback when model generation is unavailable.",
+      "sections": []
+    },
+    "server/changes/messageContext.ts": {
+      "overview": "Extracts bounded, chronological thread messages for commit drafting and reconstructs context from older retained ledger groups.",
+      "sections": []
+    },
+    "server/changes/persistence.ts": {
+      "overview": "Persists Changes ledger records and content-addressed blobs with atomic writes and filesystem checks.",
+      "sections": []
+    },
+    "server/changes/project.test.ts": {
+      "overview": "Checks that Git base lookup selects the requested path when the tree output also returns adjacent paths.",
+      "sections": []
+    },
+    "server/changes/project.ts": {
+      "overview": "Discovers canonical Git project identities, reads HEAD and base or working entries, and verifies whether paths can carry edit evidence.",
+      "sections": []
+    },
+    "server/changes/scanRuntime.test.ts": {
+      "overview": "Tests review generation invalidation, project isolation, frozen selection precision and coalesced scanning.",
+      "sections": []
+    },
+    "server/changes/scanRuntime.ts": {
+      "overview": "Coordinates scoped Git and ledger scans, serving immutable review generations that invalidate when the observed changes or ownership moves.",
+      "sections": []
+    },
+    "server/changes/writers.test.ts": {
+      "overview": "Tests writer registration, execution handoff, delayed evidence, uncertain stops and startup reconciliation.",
+      "sections": []
+    },
+    "server/changes/writers.ts": {
+      "overview": "Tracks source-control writers and their executions from dispatch through handoff, completion or reconciled stop.",
+      "sections": []
+    },
+    "server/sourceControlGate.test.ts": {
+      "overview": "Checks the default Git-backed source-control mode and verifies that opting out preserves basic thread and socket behavior.",
+      "sections": []
+    },
+    "server/threads/lifecycle.lease.test.ts": {
+      "overview": "Exercises thread lifecycle behavior when source-control ledger lease ownership cannot be acquired.",
+      "sections": []
+    },
+    "server/threads/lifecycle.ts": {
+      "overview": "Coordinates durable thread completion, startup recovery and deletion previews across native harness sessions and Changes.",
+      "sections": []
+    },
+    "shared/changes.ts": {
+      "overview": "Defines server and desktop Changes data types and helpers for grouping review components and counting affected files.",
+      "sections": []
+    },
+    "web/changes/api.ts": {
+      "overview": "Wraps the renderer's local Changes HTTP requests and exposes structured errors to the review UI.",
+      "sections": []
+    },
+    "web/changes/list.ts": {
+      "overview": "Renders Changes writer groups, selectable components, file labels and inline diff hunks.",
+      "sections": []
+    },
+    "web/changes/review.test.ts": {
+      "overview": "Tests exact selection preservation, scoped bulk toggles and explicit prerequisite or Other ticks across Changes refreshes.",
+      "sections": []
+    },
+    "web/changes/review.ts": {
+      "overview": "Keeps review selection and commit-message draft state consistent across scope changes and refreshed component generations.",
+      "sections": []
+    },
+    "shared/pointing.ts": {
+      "overview": "Uses language-specific pointing words, timestamped cursor samples and several resolution strategies to infer what the user meant during speech.",
+      "sections": []
+    },
+    "shared/protocol.test.ts": {
+      "overview": "Tests validity and compatibility of thread-lifecycle messages accepted by the shared client protocol.",
+      "sections": []
+    },
+    "shared/speech.test.ts": {
+      "overview": "Checks how speech helpers distinguish words and plausible utterances from blank, punctuation-only and no-speech results.",
+      "sections": []
+    },
+    "shared/speech.ts": {
+      "overview": "Recognizes meaningful transcripts and known no-speech annotations returned by speech recognizers.",
+      "sections": []
+    },
+    "web/audio/ptt.test.ts": {
+      "overview": "Exercises hold-to-talk timing and cancellation for keyboard shortcuts, modifier clicks and editable targets.",
+      "sections": []
+    },
+    "web/audio/ptt.ts": {
+      "overview": "Binds push-to-talk to configurable shortcuts, suppressing it in typing contexts and distinguishing holds from shortcut chords.",
+      "sections": []
+    },
+    "web/chat/annotations.test.ts": {
+      "overview": "Checks annotation validation and retention across submitted and queued text, thread and drawing feedback.",
+      "sections": []
+    },
+    "web/chat/costView.test.ts": {
+      "overview": "Checks cost formatting, background-task totals and separate subscription or on-device savings.",
+      "sections": []
+    },
+    "web/chat/costView.ts": {
+      "overview": "Formats chat cost and savings from server telemetry and renders a breakdown per turn and provider.",
+      "sections": []
+    },
+    "web/chat/promptView.test.ts": {
+      "overview": "Checks the developer inspector's prompt copy, ordered message display and usage detail formatting.",
+      "sections": []
+    },
+    "web/chat/promptView.ts": {
+      "overview": "Renders model-call prompts, responses and token usage in the chat diagnostics UI.",
+      "sections": []
+    },
+    "web/chat/queue.test.ts": {
+      "overview": "Checks queued feedback time shifting and audio reassembly, including pointer, click and highlight timing.",
+      "sections": []
+    },
+    "web/chat/queue.ts": {
+      "overview": "Rebases queued feedback timing, reassembles buffered PCM and groups related feedback by its inferred anchor.",
+      "sections": []
+    },
+    "web/common.ts": {
+      "overview": "Provides renderer helpers for connecting to the server with status updates and accessing required DOM elements.",
+      "sections": []
+    },
+    "web/cursor/colors.test.ts": {
+      "overview": "Checks CSS tone parsing and contrast-aware cursor palette selection.",
+      "sections": []
+    },
+    "web/cursor/colors.ts": {
+      "overview": "Defines pointing and voice-state palettes and selects visible overlay colors based on inspected page contrast.",
+      "sections": []
+    },
+    "web/cursor/commentOverlay.test.ts": {
+      "overview": "Checks inline comment dictation insertion and placement of bubbles around their elements.",
+      "sections": []
+    },
+    "web/cursor/commentOverlay.ts": {
+      "overview": "Places an inline feedback editor near the selected element and merges typed or dictated text at the active selection.",
+      "sections": []
+    },
+    "web/cursor/details.test.ts": {
+      "overview": "Tests short selectors, structural DOM paths and selection of meaningful element attributes.",
+      "sections": []
+    },
+    "web/cursor/details.ts": {
+      "overview": "Captures bounded selector, DOM ancestry, attribute, text and style details for a pointed-at page element.",
+      "sections": []
+    },
+    "web/cursor/dom.test.ts": {
+      "overview": "Checks stable CSS paths and how DOM descriptions choose meaningful targets and containers.",
+      "sections": []
+    },
+    "web/cursor/dom.ts": {
+      "overview": "Finds a meaningful target under the inspected pointer and describes it, its accessible label and its enclosing DOM context.",
+      "sections": []
+    },
+    "web/cursor/drawingGeometry.ts": {
+      "overview": "Computes stroke geometry, hit-testing, selection bounds and translation for captured drawing annotations.",
+      "sections": []
+    },
+    "web/cursor/drawingOverlay.ts": {
+      "overview": "Manages the drawing canvas and its controls, including stroke creation and editing, screenshot background and annotation submission.",
+      "sections": []
+    },
+    "web/cursor/drawingPickers.ts": {
+      "overview": "Builds the drawing overlay's color, stroke width and line style controls.",
+      "sections": []
+    },
+    "web/cursor/drawingPreview.ts": {
+      "overview": "Opens a read-only preview of the submitted drawing attachment and tracks its visibility in the renderer.",
+      "sections": []
+    },
+    "server/adapters/claudeParse.test.ts": {
+      "overview": "Exercises incremental extraction of Claude router fields, estimates, spoken lines and narration across fragmented JSON, escapes and partial values.",
+      "sections": []
+    },
+    "server/adapters/claudeParse.ts": {
+      "overview": "Parses streamed router JSON and separates the solver's spoken line from detailed text while preserving incomplete tokens between incoming chunks.",
+      "sections": []
+    },
+    "server/adapters/harnessThread.test.ts": {
+      "overview": "Checks continuation identity, process release, handoff coordination and the configuration pinned to each native harness session.",
+      "sections": []
+    },
+    "server/adapters/openRouterStt.test.ts": {
+      "overview": "Verifies the OpenRouter speech adapter's WAV payload, word timestamps, model selection and empty-input and error behavior.",
+      "sections": []
+    },
+    "server/adapters/openRouterStt.ts": {
+      "overview": "Buffers microphone PCM until commit, wraps it as WAV and requests a timestamped Whisper transcript through OpenRouter.",
+      "sections": []
+    },
+    "server/adapters/sessionInfo.test.ts": {
+      "overview": "Tests shell quoting for terminal resume commands and rules for exposing starting, reserved and active harness sessions.",
+      "sections": []
+    },
+    "server/adapters/sessionInfo.ts": {
+      "overview": "Formats provider-aware terminal resume commands and exposes active native session metadata in the UI.",
+      "sections": []
+    },
+    "server/adapters/types.ts": {
+      "overview": "Defines the adapter contracts for speech recognition, synthesis, routing, solver calls and persistent coding harness sessions.",
+      "sections": []
+    },
+    "server/adapters/voiceCues.ts": {
+      "overview": "Provides English acting cues for Fish Audio and gates their use to the spoken parts of replies on that engine.",
+      "sections": []
+    },
+    "server/browserPage.ts": {
+      "overview": "Tracks the Electron browser pane's current URL and lets voice notices check whether the user is still on the originating page.",
+      "sections": []
+    },
+    "server/centralSession.test.ts": {
+      "overview": "Checks publication and selection of central and background native sessions, including reset and visibility rules.",
+      "sections": []
+    },
+    "server/centralSession.ts": {
+      "overview": "Manages the native coding harness session for the central conversation and keeps finished background tasks available for follow-up.",
+      "sections": []
+    },
+    "server/connection.ts": {
+      "overview": "Provides a typed WebSocket connection cache that disposes replaced entries and releases resources on disconnect.",
+      "sections": []
+    },
+    "server/conversation.ts": {
+      "overview": "Stores process-wide chat history and prepares bounded replay text and recent drawing context for new model sessions.",
+      "sections": []
+    },
+    "server/cost.test.ts": {
+      "overview": "Tests voice and model cost calculations, including prompt-size tiers, fast models and complete-turn totals.",
+      "sections": []
+    },
+    "server/cost.ts": {
+      "overview": "Computes per-call and per-turn costs from model token counts, speech duration, synthesized characters and billing metadata.",
+      "sections": []
+    },
+    "server/drawing.test.ts": {
+      "overview": "Tests drawing ingestion and bounded image retention across turn previews, central follow-ups and per-element threads.",
+      "sections": []
+    },
+    "server/orchestrators/chat.test.ts": {
+      "overview": "Exercises spoken acknowledgments, progress lines, navigation-aware replies and background completion in chat mode.",
+      "sections": []
+    },
+    "server/orchestrators/cursorOnly.test.ts": {
+      "overview": "Verifies dictation and pointing events on release, including missing audio timestamps, provider failures and cancellation.",
+      "sections": []
+    },
+    "server/orchestrators/cursorOnly.ts": {
+      "overview": "Runs speech recognition and cursor matching for dictation without invoking routing, the solver or synthesis.",
+      "sections": []
+    },
+    "server/orchestrators/deps.ts": {
+      "overview": "Connects the orchestration layer's injected interfaces to real speech, router and solver adapters.",
+      "sections": []
+    },
+    "server/orchestrators/fakes.ts": {
+      "overview": "Provides configurable fake recognition, synthesis and model responses for deterministic tests and key-free development.",
+      "sections": []
+    },
+    "server/orchestrators/fillers.ts": {
+      "overview": "Schedules short progress lines while a foreground solver request is running and coordinates stopping them when the answer is ready.",
+      "sections": []
+    },
+    "server/orchestrators/handoff.test.ts": {
+      "overview": "Verifies that underestimated work can move from the foreground into a background job while preserving its native request and reporting the result once.",
+      "sections": []
+    },
+    "server/orchestrators/jobs.ts": {
+      "overview": "Tracks and cancels background solver requests, then delivers their results and optional speech through the connection channel.",
+      "sections": []
+    },
+    "server/orchestrators/language.test.ts": {
+      "overview": "Checks language selection across configured languages, recognition hints, router decisions and per-language settings.",
+      "sections": []
+    },
+    "server/orchestrators/memory.test.ts": {
+      "overview": "Tests how chat history reaches the router and solver, and how reset or stateless modes affect replay.",
+      "sections": []
+    },
+    "web/cursor/drawingSpeech.ts": {
+      "overview": "Tracks dictated phrases in drawing feedback and associates them with numbered strokes using explicit choices or recording timing.",
+      "sections": []
+    },
+    "web/cursor/drawingSpeechPanel.ts": {
+      "overview": "Renders editable phrase-to-mark links beside a drawing and lets users select or revise the linked strokes.",
+      "sections": []
+    },
+    "web/cursor/historyNav.test.ts": {
+      "overview": "Verifies swipe direction, travel thresholds, history availability, scroll ownership and momentum handling.",
+      "sections": []
+    },
+    "web/cursor/historyNav.ts": {
+      "overview": "Installs browser back and forward gestures that respect horizontal page scrolling and show a navigation indicator.",
+      "sections": []
+    },
+    "web/cursor/inlineForm.ts": {
+      "overview": "Shares a comment and thread input component that routes dictation to the active field and submits or queues feedback.",
+      "sections": []
+    },
+    "web/cursor/markdown.test.ts": {
+      "overview": "Tests inline formatting, links, code, list and table parsing, and the treatment of literal delimiters.",
+      "sections": []
+    },
+    "web/cursor/markdown.ts": {
+      "overview": "Parses the Markdown subset used in assistant replies and renders it as DOM nodes for the page overlays.",
+      "sections": []
+    },
+    "web/cursor/orbColor.ts": {
+      "overview": "Mixes and resamples color stops in linear color space for the assistant's orb animations.",
+      "sections": []
+    },
+    "web/cursor/overlay.ts": {
+      "overview": "Displays captured pointing samples and resolved element highlights on the page.",
+      "sections": []
+    },
+    "web/cursor/pageBridge.test.ts": {
+      "overview": "Tests scoped page actions and the merging and clock alignment of event batches crossing the Electron bridge.",
+      "sections": []
+    },
+    "web/cursor/pageContext.test.ts": {
+      "overview": "Covers click grouping, drag filtering, highlight merging and bounded selection text in page context capture.",
+      "sections": []
+    },
+    "web/cursor/pageContext.ts": {
+      "overview": "Records clicks and selections during a turn, grouping repeated clicks and preserving the selection that existed before recording.",
+      "sections": []
+    },
+    "web/cursor/panelDrag.ts": {
+      "overview": "Adds drag handling to an in-page panel and reports moves so its position can be retained.",
+      "sections": []
+    },
+    "web/cursor/particlesOrb.ts": {
+      "overview": "Renders the particle-style assistant orb with color and motion that respond to voice state.",
+      "sections": []
+    },
+    "web/cursor/plasmaOrb.ts": {
+      "overview": "Renders a WebGL plasma orb with a shared palette and transitions between listening, thinking and speaking.",
+      "sections": []
+    },
+    "web/cursor/pulseOrb.ts": {
+      "overview": "Implements the CSS-based pulse orb and smoothly changes its motion and palette as voice activity changes.",
+      "sections": []
+    },
+    "web/cursor/reactInfo.test.ts": {
+      "overview": "Tests React 18 and 19 element metadata extraction, production-name handling and serialization of the inspector.",
+      "sections": []
+    },
+    "web/cursor/reactInfo.ts": {
+      "overview": "Reads React Fiber metadata from a DOM element to identify component lineage, props and available development source locations.",
+      "sections": []
+    },
+    "web/cursor/sampler.ts": {
+      "overview": "Samples the element under the pointer at a regular cadence and records its position, labels and DOM path for timed speech matching.",
+      "sections": []
+    },
+    "web/cursor/session.test.ts": {
+      "overview": "Checks cursor recording serialization, time conversion, target labels and compatibility with older click and highlight records.",
+      "sections": []
+    },
+    "web/cursor/session.ts": {
+      "overview": "Serializes, validates and reloads cursor session samples, pointing labels and page events with relative timestamps.",
+      "sections": []
+    },
+    "web/cursor/threadLayout.ts": {
+      "overview": "Computes viewport-constrained thread panel positions and tail offsets relative to their element markers.",
+      "sections": []
+    },
+    "web/cursor/threadOverlay.test.ts": {
+      "overview": "Tests thread anchor matching, panel positioning and the confirmation UI for deleting queued feedback or threads with changes.",
+      "sections": []
+    },
+    "web/cursor/threadOverlay.ts": {
+      "overview": "Finds thread anchors in live page content and renders their markers, panels and delete confirmations.",
+      "sections": []
+    },
+    "web/cursor/threadPanel.ts": {
+      "overview": "Renders draggable element-thread panels with messages, feedback fields, activity states and user actions.",
+      "sections": []
+    },
+    "web/sessionBadge.ts": {
+      "overview": "Renders native session status and contextual controls for copying its ID or terminal resume command.",
+      "sections": []
+    },
+    "server/orchestrators/orchestrators.test.ts": {
+      "overview": "Tests end-to-end orchestration with injected adapters, covering speech ordering, typed comments, silent turns and cancellation.",
+      "sections": []
+    },
+    "server/orchestrators/shared.ts": {
+      "overview": "Lazily opens a per-turn speech recognizer, buffering audio until the stream is ready and forwarding partial transcripts.",
+      "sections": []
+    },
+    "server/orchestrators/trace.ts": {
+      "overview": "Pairs model prompts and responses by call ID, annotates billing and optionally records traces on disk.",
+      "sections": []
+    },
+    "server/orchestrators/turnBase.ts": {
+      "overview": "Manages shared turn lifecycle, cancellation and timeouts, pointing resolution, and ordered output of text and audio segments.",
+      "sections": []
+    },
+    "server/orchestrators/types.ts": {
+      "overview": "Defines how orchestrators receive turns and dependencies, register audio and cancel handlers, and publish connection-level output.",
+      "sections": []
+    },
+    "server/session.test.ts": {
+      "overview": "Exercises the WebSocket session's thread snapshots, native release, resume behavior and cost attribution.",
+      "sections": []
+    },
+    "server/sessionResume.test.ts": {
+      "overview": "Verifies that terminal resume waits for the requested native session to release and reports unrelated IDs or release failures.",
+      "sections": []
+    },
+    "server/sessionResume.ts": {
+      "overview": "Releases the matching central or element-thread harness for terminal resume and waits for the active writer to close.",
+      "sections": []
+    },
+    "server/threads/floor.test.ts": {
+      "overview": "Checks that spoken notices serialize, yield to an active turn and follow priority, cancellation and silent-mode rules.",
+      "sections": []
+    },
+    "server/threads/lifecycle.test.ts": {
+      "overview": "Exercises thread deletion, reset and quit coordination with persisted state and source-control handoffs.",
+      "sections": []
+    },
+    "server/threads/persist.test.ts": {
+      "overview": "Verifies that thread messages, anchors and interrupted work survive restarts and that invalid saved records are ignored.",
+      "sections": []
+    },
+    "server/threads/persist.ts": {
+      "overview": "Reads and writes the on-disk thread snapshots used to restore state when a project reopens.",
+      "sections": []
+    },
+    "server/threads/pipeline.test.ts": {
+      "overview": "Checks how the voice pipeline creates, clarifies, follows up on, corrects and announces element threads.",
+      "sections": []
+    },
+    "server/threads/policy.test.ts": {
+      "overview": "Tests focus selection and multilingual completion, reminder and reconciliation text for thread notices.",
+      "sections": []
+    },
+    "server/threads/policy.ts": {
+      "overview": "Chooses how thread activity is announced based on focus, concurrent work, page context and language.",
+      "sections": []
+    },
+    "server/threads/runner.test.ts": {
+      "overview": "Tests per-thread execution queues, corrections, cancellation, overlapping file edits and completion announcements.",
+      "sections": []
+    },
+    "server/threads/turn.test.ts": {
+      "overview": "Tests how spoken, typed and pinned-panel feedback selects an existing thread, starts a new one or stays in the central conversation.",
+      "sections": []
+    },
+    "server/threads/turn.ts": {
+      "overview": "Builds element anchors and thread briefs for the router, then decides which thread or conversation should receive the request.",
+      "sections": []
+    },
+    "shared/config.test.ts": {
+      "overview": "Checks task timeout validation and compatibility with saved configuration made before the timeout fields existed.",
+      "sections": []
+    },
+    "shared/config.ts": {
+      "overview": "Defines run settings, speech engine and model catalogs, language support, harness choices and validation defaults shared by client and server.",
+      "sections": []
+    },
+    "shared/threads.ts": {
+      "overview": "Defines thread records, anchors, activity and notice state shared across the server and UI, plus display title and page URL helpers.",
+      "sections": []
+    },
+    "scripts/bench-tts.ts": {
+      "overview": "Benchmarks the configured TTS adapters across repeated utterances and reports latency percentiles and related measurements.",
+      "sections": []
+    },
+    "server/adapters/engineHost.test.ts": {
+      "overview": "Exercises helper startup, readiness, shutdown, process crashes and retry through the local speech engine host.",
+      "sections": []
+    },
+    "server/adapters/engineHost.ts": {
+      "overview": "Manages one helper process per local speech engine and reports startup, readiness, failures and stop state.",
+      "sections": []
+    },
+    "server/adapters/fishTts.test.ts": {
+      "overview": "Checks OpenRouter Fish Audio request styling, voice selection and resampling, including clipping and failed requests.",
+      "sections": []
+    },
+    "server/adapters/fishTts.ts": {
+      "overview": "Sends sentence-level synthesis requests to Fish Audio through OpenRouter and resamples the returned PCM to Vizzo's playback rate.",
+      "sections": []
+    },
+    "server/adapters/localStt.test.ts": {
+      "overview": "Tests WhisperKit confidence scoring across candidate languages and how recognition handles silence.",
+      "sections": []
+    },
+    "server/adapters/localStt.ts": {
+      "overview": "Adapts installed on-device recognizers to the common STT interface and handles model startup, helper communication and language selection.",
+      "sections": []
+    },
+    "server/adapters/localTts.test.ts": {
+      "overview": "Checks local synthesis engine discovery and the clause heuristics used to split long sentences.",
+      "sections": []
+    },
+    "server/adapters/localTts.ts": {
+      "overview": "Adapts installed local TTS models to the streaming synthesis interface using Python helpers and framed audio.",
+      "sections": []
+    },
+    "server/adapters/macTts.test.ts": {
+      "overview": "Tests sentence splitting and checks the macOS helper's streaming audio and first-byte timing when available.",
+      "sections": []
+    },
+    "server/adapters/macTts.ts": {
+      "overview": "Builds and manages the Swift macOS text-to-speech helper and exposes it through the common streaming interface.",
+      "sections": []
+    },
+    "server/adapters/openaiTts.test.ts": {
+      "overview": "Verifies that sentence requests can finish out of order while audio remains ordered and aligned to 16-bit samples.",
+      "sections": []
+    },
+    "server/adapters/openaiTts.ts": {
+      "overview": "Wraps the OpenAI speech endpoint in the streaming TTS interface and requests PCM per sentence.",
+      "sections": []
+    },
+    "server/adapters/pcmResample.test.ts": {
+      "overview": "Verifies PCM output length, matching-rate pass-through and invariance to input chunk boundaries.",
+      "sections": []
+    },
+    "server/adapters/pcmResample.ts": {
+      "overview": "Implements a stateful streaming PCM16 resampler that preserves interpolation across chunk boundaries.",
+      "sections": []
+    },
+    "server/adapters/sentenceTts.ts": {
+      "overview": "Turns per-sentence synthesis requests into an ordered PCM stream with buffering, timing marks and cancellation.",
+      "sections": []
+    },
+    "server/adapters/sentences.ts": {
+      "overview": "Splits streamed text into complete sentences or clauses while keeping remaining text for subsequent input.",
+      "sections": []
+    },
+    "server/paths.ts": {
+      "overview": "Resolves server assets and writable speech model and environment directories for development and packaged Electron builds.",
+      "sections": []
+    },
+    "server/results.ts": {
+      "overview": "Appends per-turn run records to dated JSONL traces, with separate naming for chat and benchmark sessions.",
+      "sections": []
+    },
+    "server/speechEngines.test.ts": {
+      "overview": "Checks persisted model normalization and the mapping from selected speech options to local engines.",
+      "sections": []
+    },
+    "server/speechEngines.ts": {
+      "overview": "Persists speech selections and starts or stops the corresponding local engines while exposing process and readiness state.",
+      "sections": []
+    },
+    "server/speechInstall.test.ts": {
+      "overview": "Exercises the installer queue, prerequisite consent, progress reporting and detection of incomplete installations.",
+      "sections": []
+    },
+    "server/speechInstall.ts": {
+      "overview": "Queues local speech model installation and removal, checks prerequisites and reports download, process and disk progress.",
+      "sections": []
+    },
+    "server/ttsVoices.test.ts": {
+      "overview": "Checks voice menus for local models, including installation-aware Piper listing and default ranking.",
+      "sections": []
+    },
+    "server/ttsVoices.ts": {
+      "overview": "Builds available voice catalogs for system and local speech engines from presets and installed model files.",
+      "sections": []
+    },
+    "electron/cookies.test.ts": {
+      "overview": "Verifies browser cookie import and normalization across domain, expiry, SameSite, secure and browser-specific formats.",
+      "sections": []
+    },
+    "electron/cookies.ts": {
+      "overview": "Reads cookies from supported local browser profiles and normalizes them for import into Electron's browsing session.",
+      "sections": []
+    },
+    "electron/instructions.test.ts": {
+      "overview": "Checks that global and project instructions persist, that project aliases share a canonical key and that invalid legacy fields are ignored.",
+      "sections": []
+    },
+    "electron/instructions.ts": {
+      "overview": "Reads, validates and edits global and project-scoped instructions keyed by canonical project folders.",
+      "sections": []
+    },
+    "electron/permissions.ts": {
+      "overview": "Reports microphone, disk and browser credential permission state to the app without opening permission prompts during status checks.",
+      "sections": []
+    },
+    "electron/rename.test.ts": {
+      "overview": "Tests migration of the application's old data directory and recovery of encrypted preferences under former app names.",
+      "sections": []
+    },
+    "electron/rename.ts": {
+      "overview": "Migrates data from former app names and locates or cleans up their Keychain entries.",
+      "sections": []
+    },
+    "electron/secrets.test.ts": {
+      "overview": "Checks secure storage round trips, migration of plaintext keys, unavailable encryption and invalid ciphertext behavior.",
+      "sections": []
+    },
+    "electron/secrets.ts": {
+      "overview": "Separates readable settings from encrypted API keys and provides compatible decryption for command-line development tools.",
+      "sections": []
+    },
+    "electron/settings.test.ts": {
+      "overview": "Checks valid settings and environment keys, cleared-value handling, legacy preferences and permission descriptions.",
+      "sections": []
+    },
+    "electron/settings.ts": {
+      "overview": "Resolves the desktop settings file, validates supported environment fields and loads saved configuration into standalone server tools.",
+      "sections": []
+    },
+    "electron/shellPath.test.ts": {
+      "overview": "Tests command lookup paths inherited from a login shell and graceful fallback when the shell is unavailable.",
+      "sections": []
+    },
+    "electron/shellPath.ts": {
+      "overview": "Combines Electron's existing path with the login-shell path so installed coding harness commands can be located.",
+      "sections": []
+    },
+    "electron/uninstall.test.ts": {
+      "overview": "Verifies path selection for cleanup in development and packaged builds and rejects broad or unsafe root paths.",
+      "sections": []
+    },
+    "electron/uninstall.ts": {
+      "overview": "Computes the exact existing paths and bundle identifiers used by the app's uninstall flow.",
+      "sections": []
+    },
+    "electron/webServer.test.ts": {
+      "overview": "Exercises local static-file serving and HTTP and WebSocket forwarding, including unavailable upstream and out-of-root paths.",
+      "sections": []
+    },
+    "electron/webServer.ts": {
+      "overview": "Serves the built sidebar UI from a local port and proxies its API and WebSocket traffic to the active project server.",
+      "sections": []
+    },
+    "scripts/probe-eleven-tts.ts": {
+      "overview": "Profiles ElevenLabs streaming synthesis with sample inputs and reports timing observations.",
+      "sections": []
+    },
+    "scripts/probe-scribe.ts": {
+      "overview": "Streams sample or fixture audio to Scribe and measures how chunking and commit affect transcript timing.",
+      "sections": []
+    },
+    "server/cli.ts": {
+      "overview": "Starts the standalone development server with desktop settings, project selection and optional fake vendor adapters.",
+      "sections": []
+    },
+    "shared/changesPreferences.ts": {
+      "overview": "Normalizes source-control preferences and validates model-tier timeouts for generated commit messages.",
+      "sections": []
+    },
+    "shared/instructions.ts": {
+      "overview": "Defines the shared shape of global and per-project instructions, snapshots, edits, and the Electron bridge used by Settings.",
+      "sections": []
+    },
+    "shared/languages.test.ts": {
+      "overview": "Tests speech language normalization, multilingual pointing vocabulary, and language selection rules for different STT capabilities.",
+      "sections": []
+    },
+    "shared/languages.ts": {
+      "overview": "Catalogs speech languages, normalizes provider language identifiers, and supplies editable default pointing vocabularies.",
+      "sections": []
+    },
+    "shared/sessionResume.ts": {
+      "overview": "Calls the session release and continue endpoints so either the chat sidebar or isolated-page bridge can hand off a saved native session.",
+      "sections": []
+    },
+    "web/chat/attention.ts": {
+      "overview": "Displays setup problems in the chat sidebar and links to the Settings section where the user can resolve each one.",
+      "sections": []
+    },
+    "web/chat/combo.test.ts": {
+      "overview": "Tests case-insensitive substring filtering and when the suggestion list should show every option.",
+      "sections": []
+    },
+    "web/chat/combo.ts": {
+      "overview": "Implements an editable DOM suggestion list whose popup aligns with input fields inside the offset Electron chat view.",
+      "sections": []
+    },
+    "web/chat/logic.test.ts": {
+      "overview": "Tests chat presentation helpers for timing, decisions, playback, thread grouping, and speech engine status.",
+      "sections": []
+    },
+    "web/chat/logic.ts": {
+      "overview": "Formats chat estimates, router badges, spoken and detailed replies, background jobs, and thread groups while tracking pending playback.",
+      "sections": []
+    },
+    "web/chat/settings.test.ts": {
+      "overview": "Verifies defaults and migration for trace capture, solver-session display, and independently stored source-control preferences.",
+      "sections": []
+    },
+    "web/chat/settings.ts": {
+      "overview": "Normalizes persisted chat settings and saves only the keys owned by the sidebar or Settings window, including speech language and source-control preferences.",
+      "sections": []
+    },
+    "web/settings/attention.test.ts": {
+      "overview": "Checks setup diagnostics for missing harnesses or keys, speech engine readiness, and required macOS permissions.",
+      "sections": []
+    },
+    "web/settings/attention.ts": {
+      "overview": "Builds the shared setup diagnostics shown in the Settings Dashboard and chat sidebar from provider, speech, permission, and key status.",
+      "sections": []
+    },
+    "web/settings/instructions.test.ts": {
+      "overview": "Verifies multiline edits, clearing, and race-safe loading and retry when switching project folders.",
+      "sections": []
+    },
+    "web/settings/instructions.ts": {
+      "overview": "Binds the global and project instruction editors to the preferences bridge while tracking the folder and unsaved edits across asynchronous updates.",
+      "sections": []
+    },
+    "web/settings/languageView.ts": {
+      "overview": "Renders capability-aware speech language pickers and tabbed editors for each language's pointing words.",
+      "sections": []
+    },
+    "web/settings/main.ts": {
+      "overview": "Bootstraps Electron Settings, connects its sections to preferences, permissions, cookies, secrets, and voice-server APIs, and presents their current status on the Dashboard.",
+      "sections": []
+    },
+    "web/settings/speechInstall.test.ts": {
+      "overview": "Verifies that the speech model installer asks only for missing-uv consent and retries once with explicit approval.",
+      "sections": []
+    },
+    "web/settings/speechInstall.ts": {
+      "overview": "Runs a speech model installation request and offers a confirmation before retrying when the required uv installer is missing.",
+      "sections": []
+    },
+    "web/settings/speechModels.test.ts": {
+      "overview": "Tests speech model row coverage, credential and language warnings, and installation and selection states.",
+      "sections": []
+    },
+    "web/settings/speechModels.ts": {
+      "overview": "Defines the API and on-device speech model rows and computes their availability, warnings, and installation controls independently of the DOM.",
+      "sections": []
+    },
+    "web/settings/speechView.ts": {
+      "overview": "Renders speech model choices and configuration fields, updating installation and readiness state in place while the user edits.",
+      "sections": []
+    },
+    "scripts/bench-harness.ts": {
+      "overview": "Compares warm and cold model-role requests and reports router, filler, and solver latency marks for the chosen tiers.",
+      "sections": []
+    },
+    "scripts/smoke-claude.ts": {
+      "overview": "Runs live model-tier smoke checks for routing, streamed progress lines, and a delegated solver turn.",
+      "sections": []
+    },
+    "scripts/smoke-sessions.ts": {
+      "overview": "Exercises native harness session creation, interruption, resume, fork, and terminal takeover with real harness clients.",
+      "sections": []
+    },
+    "server/adapters/claude.test.ts": {
+      "overview": "Uses fake agents and threads to test role prompts, pointing context, streaming classification, and solver response handling.",
+      "sections": []
+    },
+    "server/adapters/claudeCli.ts": {
+      "overview": "Streams headless Claude Code and Grok CLI messages over stdin and stdout, with support for warm processes and persistent sessions.",
+      "sections": []
+    },
+    "server/adapters/claudeEditEvents.test.ts": {
+      "overview": "Checks recorded Claude Code edit evidence for creates, exact encoding and line endings, and cases with ambiguous prior content.",
+      "sections": []
+    },
+    "server/adapters/claudeEditEvents.ts": {
+      "overview": "Normalizes recorded Claude Code tool events into edit batches only when before and after content can be established.",
+      "sections": []
+    },
+    "server/adapters/codexEditEvents.test.ts": {
+      "overview": "Verifies Codex edit batch identity, exact text and deletion handling, and filtering of incomplete or repeated native notifications.",
+      "sections": []
+    },
+    "server/adapters/codexEditEvents.ts": {
+      "overview": "Decodes completed Codex file-change notifications into canonical edit batches with native IDs and precise content evidence.",
+      "sections": []
+    },
+    "server/adapters/drawing.fixture.ts": {
+      "overview": "Supplies a representative drawing attachment used by the model serialization and native transport tests.",
+      "sections": []
+    },
+    "server/adapters/drawing.test.ts": {
+      "overview": "Tests drawing attachment payloads, vision support enforcement, prompt geometry, and inspection redaction across providers.",
+      "sections": []
+    },
+    "server/adapters/drawing.ts": {
+      "overview": "Converts a marked-up screenshot and its geometry into provider-specific multimodal inputs and removes echoed image bytes from inspection data.",
+      "sections": []
+    },
+    "server/adapters/drawingRpc.test.ts": {
+      "overview": "Tests that supported native RPC harnesses receive drawings and that unsupported models fail before silently omitting the image.",
+      "sections": []
+    },
+    "server/adapters/harnessThread.ts": {
+      "overview": "Maintains a native harness conversation across requests, controls its lifecycle and concurrency, and exposes resumable session references.",
+      "sections": []
+    },
+    "server/adapters/harnesses.test.ts": {
+      "overview": "Asserts native CLI flag, model, prompt, tool-permission, and session contract construction across the supported harnesses.",
+      "sections": []
+    },
+    "server/adapters/llmApi.test.ts": {
+      "overview": "Exercises direct model API routing with simulated provider streams, reasoning settings, usage accounting, errors, and multimodal inputs.",
+      "sections": []
+    },
+    "server/adapters/llmApi.ts": {
+      "overview": "Adapts streaming Chat Completions and Anthropic messages to the same results used by the fast-tier harness roles.",
+      "sections": []
+    },
+    "server/adapters/opencodeEditEvents.test.ts": {
+      "overview": "Tests OpenCode attribution for completed tool parts, exact before and after contents, reconnect identity, and unsupported changes.",
+      "sections": []
+    },
+    "server/adapters/opencodeEditEvents.ts": {
+      "overview": "Interprets completed OpenCode edit and patch tool outputs as exact file changes when their metadata supports attribution.",
+      "sections": []
+    },
+    "server/adapters/rpcEditEvents.test.ts": {
+      "overview": "Tests OhMyPi RPC update and deletion evidence and verifies that ambiguous Pi and move results remain unattributed.",
+      "sections": []
+    },
+    "server/adapters/rpcEditEvents.ts": {
+      "overview": "Parses RPC harness tool-result evidence and records why a provider or event cannot support exact file attribution.",
+      "sections": []
+    },
+    "server/adapters/stopSettlement.test.ts": {
+      "overview": "Exercises how native harness stops, timeouts, late edit events, and lingering child processes affect settlement.",
+      "sections": []
+    },
+    "server/adapters/voiceCues.test.ts": {
+      "overview": "Checks when English Drama 3 expressiveness cues enter router, progress, and solver prompts.",
+      "sections": []
+    },
+    "server/adapters/warmPool.test.ts": {
+      "overview": "Runs fake CLI agents to test prewarming, replenishment, cold starts, and reconfiguration when tier choices change.",
+      "sections": []
+    },
+    "server/gitContext.test.ts": {
+      "overview": "Uses a disposable Git repository to test solver context for status, recent commits, and changed-file statistics.",
+      "sections": []
+    },
+    "server/gitContext.ts": {
+      "overview": "Collects bounded, read-only Git status, history, and diff statistics to give the solver project context.",
+      "sections": []
+    },
+    "server/instructions.test.ts": {
+      "overview": "Verifies instruction composition across harnesses, prompt inspection, live edits, and separation between project folders.",
+      "sections": []
+    },
+    "server/instructions.ts": {
+      "overview": "Reads saved global and project instructions at solver dispatch and appends their labeled sections and precedence rules to the prompt.",
+      "sections": []
+    },
+    "server/llmProviders.ts": {
+      "overview": "Discovers installed coding harnesses and available provider model choices for Settings, including cached scans and parsed CLI listings.",
+      "sections": []
+    },
+    "server/llmSelection.test.ts": {
+      "overview": "Tests first-run model selection and fallback to defaults offered by an installed harness.",
+      "sections": []
+    },
+    "server/llmSelection.ts": {
+      "overview": "Persists the chosen model tiers, migrates older capability settings, picks first-run defaults, and warms the saved choices.",
+      "sections": []
+    },
+    "server/llmSelectionMigration.test.ts": {
+      "overview": "Verifies the one-time switch-default migration, preserved user choices, and persistence of its dismissible notice.",
+      "sections": []
+    },
+    "server/prices.ts": {
+      "overview": "Loads a model pricing catalog and resolves model metadata and token costs for provider requests.",
+      "sections": []
+    },
+    "server/project.test.ts": {
+      "overview": "Checks project-folder validation, restrictions on served demo assets, and the integrity of source references in the demo page.",
+      "sections": []
+    },
+    "server/project.ts": {
+      "overview": "Tracks the selected project folder, serves approved demo files, transpiles demo TypeScript, and watches for project changes.",
+      "sections": []
+    },
+    "scripts/theme-css.ts": {
+      "overview": "Generates the Electron shell's theme stylesheet from the shared TypeScript color tokens.",
+      "sections": []
+    },
+    "shared/theme.test.ts": {
+      "overview": "Checks theme-token parity, CSS selector and prefix output, color conversion, and stylesheet use of shared tokens.",
+      "sections": []
+    },
+    "shared/theme.ts": {
+      "overview": "Defines Vizzo's shared color tokens and emits CSS variables for light and dark themes across the desktop surfaces.",
+      "sections": []
+    },
+    "vite.config.ts": {
+      "overview": "Configures Vite's multi-page web build and development proxy to the voice server.",
+      "sections": []
+    },
+    "web/audio/capture-worklet.ts": {
+      "overview": "Captures microphone samples in an AudioWorklet and emits framed PCM with timing and pre-roll support.",
+      "sections": []
+    },
+    "web/audio/context.ts": {
+      "overview": "Shares the Web Audio context and microphone stream and provides snapshots for translating audio clock times.",
+      "sections": []
+    },
+    "web/audio/dsp.test.ts": {
+      "overview": "Covers little-endian PCM conversions, downmixing, framing, resampling, and anti-aliasing behavior.",
+      "sections": []
+    },
+    "web/audio/dsp.ts": {
+      "overview": "Provides the shared 24 kHz audio pipeline's PCM conversion, channel mixing, silence detection, resampling, and fixed-size framing.",
+      "sections": []
+    },
+    "web/audio/level.ts": {
+      "overview": "Opens a microphone level tap that reports measured audio amplitude for the chat meter and voice-activity gate.",
+      "sections": []
+    },
+    "web/audio/player.ts": {
+      "overview": "Feeds streamed PCM segments to the player worklet and reports a segment's first audible playback time to the caller.",
+      "sections": []
+    },
+    "web/audio/timing.test.ts": {
+      "overview": "Checks conversion between the audio context and performance clocks, latency correction, and missing timestamp fallback.",
+      "sections": []
+    },
+    "web/audio/timing.ts": {
+      "overview": "Converts browser audio capture, rendering, and output times to the performance clock with latency and timestamp fallbacks.",
+      "sections": []
+    },
+    "web/audio/vad.test.ts": {
+      "overview": "Checks voice-activity attack, silence hang time, barge-in, manual disarming, and short-noise filtering.",
+      "sections": []
+    },
+    "web/audio/vad.ts": {
+      "overview": "Implements the pure voice-activity state machine that uses level thresholds, attack duration, and silence hang time to start and stop turns.",
+      "sections": []
+    },
+    "web/chat/alwaysListen.ts": {
+      "overview": "Wires the microphone level tap, adjustable meter, and voice activity gate into the chat sidebar's always-listen behavior.",
+      "sections": []
+    },
+    "web/chat/meter.test.ts": {
+      "overview": "Checks dB conversion, threshold clamping, graph-position mapping, and formatted levels for the interactive meter.",
+      "sections": []
+    },
+    "web/chat/meter.ts": {
+      "overview": "Draws recent microphone levels and maps a draggable dB threshold to the linear RMS value used by the voice gate.",
+      "sections": []
+    },
+    "scripts/smoke-chat.ts": {
+      "overview": "Replays multiple WAV inputs over the live voice WebSocket to check that conversation context carries across turns.",
+      "sections": []
+    },
+    "scripts/smoke-scribe.ts": {
+      "overview": "Replays a WAV recording through Scribe Realtime and prints transcript words, timestamps, and latency marks.",
+      "sections": []
+    },
+    "scripts/smoke-tts.ts": {
+      "overview": "Feeds incremental text to ElevenLabs models and records resulting WAV samples and first-byte latency for each transport.",
+      "sections": []
+    },
+    "server/adapters/elevenTts.test.ts": {
+      "overview": "Tests ElevenLabs text chunking, streamed PCM framing, lifecycle, and error handling with fake sockets and responses.",
+      "sections": []
+    },
+    "server/adapters/elevenTts.ts": {
+      "overview": "Streams text to ElevenLabs over WebSocket or HTTP, batching words and maintaining PCM boundaries while tracking first audio and completion.",
+      "sections": []
+    },
+    "server/adapters/scribe.test.ts": {
+      "overview": "Tests Scribe stream setup, framing, partial and committed results, word timing, and cancellation against a fake WebSocket.",
+      "sections": []
+    },
+    "server/adapters/scribe.ts": {
+      "overview": "Streams PCM to ElevenLabs Scribe Realtime, joins partial and committed transcript segments, and reports timestamped words for pointing.",
+      "sections": []
+    },
+    "server/clock.ts": {
+      "overview": "Supplies the server's monotonic timestamp source for run timing and WebSocket clock synchronization.",
+      "sections": []
+    },
+    "server/wav.test.ts": {
+      "overview": "Tests PCM16 WAV parsing and round trips, including RIFF padding, unsupported formats, and a bundled smoke recording.",
+      "sections": []
+    },
+    "server/wav.ts": {
+      "overview": "Reads and writes PCM16 WAV data for benchmarks, replay, and captured audio output.",
+      "sections": []
+    },
+    "shared/clock.test.ts": {
+      "overview": "Tests clock offset selection from the lowest-round-trip sample and empty-sample handling.",
+      "sections": []
+    },
+    "shared/clock.ts": {
+      "overview": "Chooses a WebSocket clock offset from the lowest-round-trip sample and translates timestamps between server and client time.",
+      "sections": []
+    },
+    "shared/marks.ts": {
+      "overview": "Defines voice pipeline timing marks and derives comparable metrics from the recorded client and server events.",
+      "sections": []
+    },
+    "deep-dive/interruption-behavior-2026-11-16.md": {
+      "overview": "Explains observed voice interruptions and distinguishes when the app cuts spoken output, cancels ongoing work or queues another request.",
+      "sections": []
+    },
+    "deep-dive/trace-default-and-dmg-layout-2026-11-27.md": {
+      "overview": "Walks through default-on trace capture settings and the versioned macOS installer background and layout tooling.",
+      "sections": []
+    },
+    "deep-dive/vizzo-codebase-2026-11-27.md": {
+      "overview": "Introduces Vizzo's Electron and server structure through its pointing pipeline, streaming output and separate lifetimes for different kinds of work.",
+      "sections": []
+    },
+    "docs/API-NOTES.md": {
+      "overview": "Records vendor API contracts, model and voice options, pricing notes and dated verification results for the speech and model adapters.",
+      "sections": []
+    },
+    "docs/ARCHITECTURE.md": {
+      "overview": "Describes Vizzo's process boundaries, voice protocol and adapters, pointing and timing rules, harness sessions, diagnostics and annotations.",
+      "sections": []
+    },
+    "docs/BENCH-claude-backends.md": {
+      "overview": "Records latency measurements for Claude API calls and command-line harnesses across routing, progress and end-to-end work.",
+      "sections": []
+    },
+    "docs/BENCH-tts.md": {
+      "overview": "Records standalone and end-to-end speech synthesis latency for ElevenLabs and on-device macOS voices.",
+      "sections": []
+    },
+    "docs/PLAN-agent-capabilities-and-debugging.md": {
+      "overview": "Documents decisions and implementation work for native agent instructions, session continuity, request context and full-path debugging.",
+      "sections": []
+    },
+    "docs/PLAN-drawing.md": {
+      "overview": "Describes the drawing feedback feature, shared attachment contract, voice linkage and validation strategy.",
+      "sections": []
+    },
+    "docs/PLAN-source-control.md": {
+      "overview": "Documents source-control design for thread-owned edits, change review, exact attribution, commit publication and thread deletion.",
+      "sections": []
+    },
+    "docs/PLAN-threads.md": {
+      "overview": "Describes how element-anchored threads persist feedback and work across the server and inspected page.",
+      "sections": []
+    },
+    "docs/PRD.md": {
+      "overview": "Defines Vizzo's product goals, voice and pointing flow, interaction requirements and success criteria.",
+      "sections": []
+    },
+    "docs/TASKS.md": {
+      "overview": "Preserves the original implementation milestones, dependency graph and verification plan for the voice and pointing product.",
+      "sections": []
+    },
+    "electron/shell/divider.html": {
+      "overview": "Provides the desktop's narrow drag surface for resizing adjacent Electron views.",
+      "sections": []
+    },
+    "electron/shell/folder.html": {
+      "overview": "Provides desktop sidebar controls to open settings and toggle the chat view.",
+      "sections": []
+    },
+    "electron/shell/gate.html": {
+      "overview": "Presents the project-folder chooser before normal project-backed interaction is available.",
+      "sections": []
+    },
+    "electron/shell/index.html": {
+      "overview": "Provides the desktop browser toolbar with navigation, page address, microphone, feedback modes, queue and Changes controls.",
+      "sections": []
+    },
+    "electron/shell/thread-panel.html": {
+      "overview": "Provides the sandboxed view shell and styles for the element thread editor.",
+      "sections": []
+    },
+    "electron/shell/tooltip.html": {
+      "overview": "Provides the lightweight Electron view that draws a tooltip above the desktop panes.",
+      "sections": []
+    },
+    "scripts/build-dmg-background.sh": {
+      "overview": "Generates normal and HiDPI macOS disk-image artwork from the Swift drawing script for electron-builder packaging.",
+      "sections": []
+    },
+    "scripts/build-icon.sh": {
+      "overview": "Combines macOS icon renders into the app's Finder icon and fills the renderer favicon from the same source design.",
+      "sections": []
+    },
+    "scripts/build-native.sh": {
+      "overview": "Compiles the Swift speech helpers into content-hashed build outputs used in the packaged desktop app.",
+      "sections": []
+    },
+    "scripts/ensure-uv.sh": {
+      "overview": "Makes the uv package runner available to an authorized local speech setup and shares that logic between installers.",
+      "sections": []
+    },
+    "scripts/publish-tap.sh": {
+      "overview": "Publishes a built macOS disk image and updates the associated Homebrew cask version and checksum.",
+      "sections": []
+    },
+    "scripts/release.sh": {
+      "overview": "Bumps the version, verifies the project, packages the macOS disk image and restores the prior version if the build fails.",
+      "sections": []
+    },
+    "scripts/setup-local-stt.sh": {
+      "overview": "Installs optional local speech recognition environments and model assets for the chosen engines.",
+      "sections": []
+    },
+    "scripts/setup-local-tts.sh": {
+      "overview": "Installs optional local speech synthesis environments and downloads the selected models and voice presets.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/claude-edit-events.md": {
+      "overview": "Documents captured Claude Code edit events used to establish the adapter's evidence handling assumptions.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/codex-0.170.0-edit-events.json": {
+      "overview": "Stores captured Codex edit evidence for edge cases including batches, file creation, moves, partial writes and cancellation.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/omp-move-target.json": {
+      "overview": "Stores OhMyPi RPC events for moves onto an existing file and a dangling symlink.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/omp-rpc-edits.json": {
+      "overview": "Stores OhMyPi RPC write and hashline edit events with boot and reconnect records for adapter tests.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/omp-symlink.json": {
+      "overview": "Stores OhMyPi RPC events showing how symlink file and directory operations report lexical paths and referent bytes.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/opencodeEditEvents.json": {
+      "overview": "Stores OpenCode event-stream captures for deterministic edit operations across test sessions.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/pi-rpc-edits.json": {
+      "overview": "Stores Pi RPC tool events and reconnect snapshots covering line-ending differences, new files and overwrites.",
+      "sections": []
+    },
+    "server/prompts/fillers.md": {
+      "overview": "Defines the model prompt and output conventions for short spoken progress lines during foreground work.",
+      "sections": []
+    },
+    "server/prompts/router.md": {
+      "overview": "Specifies how the routing model should classify requests, interpret pointing context and return structured intent, timing and spoken text.",
+      "sections": []
+    },
+    "server/prompts/solver.md": {
+      "overview": "Defines how the coding model should use captured web context, conversation history and drawing attachments, and return spoken and detailed replies.",
+      "sections": []
+    },
+    "web/changes.html": {
+      "overview": "Defines the Changes window markup used to inspect edits and manage source-control actions.",
+      "sections": []
+    },
+    "web/chat.html": {
+      "overview": "Defines the voice chat sidebar markup for recording, conversation output and status.",
+      "sections": []
+    },
+    "web/settings.html": {
+      "overview": "Defines the Settings window markup for speech engines, models, permissions and desktop preferences.",
+      "sections": []
+    },
+    "docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg": {
+      "overview": "Stores the disk-image resource with Photoshop and Illustrator icon templates used as a branding reference.",
+      "sections": []
+    },
+    "docs/branding/vizzo branding.txt": {
+      "overview": "Records the gradient stops and representative colors for the Vizzo logo and its background.",
+      "sections": []
+    },
+    "docs/branding/vizzo-logo.af": {
+      "overview": "Stores the editable Affinity source for the Vizzo logo.",
+      "sections": []
+    },
+    "docs/branding/vizzo.icon/icon.json": {
+      "overview": "Defines the Icon Composer layer, color, and appearance configuration for Vizzo's macOS app icon.",
+      "sections": []
+    },
+    "docs/report-data/bench-claude-backends.json": {
+      "overview": "Stores measured model backend benchmark results used in the harness comparison report.",
+      "sections": []
+    },
+    "docs/report-data/bench-tts.json": {
+      "overview": "Stores recorded TTS benchmark data for comparing local and API speech models.",
+      "sections": []
+    },
+    "electron/changes-preload.ts": {
+      "overview": "Exposes the shared, narrowly scoped Changes bridge to the Electron Changes renderer through context isolation.",
+      "sections": []
+    },
+    "fixtures/smoke/bench-question.wav": {
+      "overview": "Provides a recorded question for repeatable, timed voice benchmarks.",
+      "sections": []
+    },
+    "fixtures/smoke/hello.wav": {
+      "overview": "Provides the PCM WAV utterance replayed by speech and end-to-end smoke tests.",
+      "sections": []
+    },
+    "scripts/after-pack.cjs": {
+      "overview": "Replaces the generated macOS icon with the bundled high-resolution ICNS before app signing.",
+      "sections": []
+    },
+    "scripts/dmg-background.swift": {
+      "overview": "Renders the install disk image's 1× and Retina drag-to-Applications artwork at the Finder icon positions defined for packaging.",
+      "sections": []
+    },
+    "scripts/ensure-uv.test.ts": {
+      "overview": "Checks uv discovery and consent-controlled installation using isolated command fixtures.",
+      "sections": []
+    },
+    "scripts/icon-compose.swift": {
+      "overview": "Scales Icon Composer artwork to the macOS icon grid and writes PNGs with the platform-style shadow.",
+      "sections": []
+    },
+    "scripts/smoke-changes-electron.cjs": {
+      "overview": "Exercises the real desktop shell and sandboxed preload wiring for Changes windows using a disposable server and document.",
+      "sections": []
+    },
+    "scripts/smoke-changes-ui.cjs": {
+      "overview": "Tests the built Changes renderer against local HTTP and WebSocket fixtures in an isolated Electron window.",
+      "sections": []
+    },
+    "scripts/smoke-delete-quit.cjs": {
+      "overview": "Tests recovery of a blocked background commit after the voice utility persists its journal and quits.",
+      "sections": []
+    },
+    "scripts/smoke-drawing.cjs": {
+      "overview": "Exercises the drawing overlay with real pointer events and the sandboxed preload, without using speech or model services.",
+      "sections": []
+    },
+    "scripts/smoke-feedback.cjs": {
+      "overview": "Verifies typed feedback through the real chat renderer and IPC bridge when microphone permission has been denied.",
+      "sections": []
+    },
+    "scripts/smoke-markdown.cjs": {
+      "overview": "Verifies streamed, final-only, and background-job Markdown rendering in the real chat sidebar.",
+      "sections": []
+    },
+    "scripts/smoke-marker-overflow.cjs": {
+      "overview": "Checks that offscreen drawing markers from the real page preload leave page dimensions unchanged.",
+      "sections": []
+    },
+    "scripts/smoke-panel-drag.cjs": {
+      "overview": "Exercises native pointer dragging of page panels in the sandboxed preload, including geometry updates during the gesture.",
+      "sections": []
+    },
+    "scripts/smoke-reset-confirm.cjs": {
+      "overview": "Tests confirmation and impact reporting before starting a new conversation that would delete threads or stop active work.",
+      "sections": []
+    },
+    "scripts/smoke-session-badges.cjs": {
+      "overview": "Exercises session badge behavior, isolated thread panels, preferences updates, and native clipboard handling end to end.",
+      "sections": []
+    },
+    "scripts/smoke-settings.cjs": {
+      "overview": "Starts the real Settings renderer with isolated preferences and local API fixtures to test its setup screens and updates.",
+      "sections": []
+    },
+    "scripts/smoke-thread-stop.cjs": {
+      "overview": "Checks stopping active threads from the real sandboxed panel and chat UI with controlled server responses.",
+      "sections": []
+    },
+    "scripts/smoke-transcript.cjs": {
+      "overview": "Tests real chat transcript rendering when streaming segments or partial events arrive after a final transcription.",
+      "sections": []
+    },
+    "scripts/wait-port.mjs": {
+      "overview": "Waits for the development server's TCP port before the dependent startup command proceeds.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl": {
+      "overview": "Stores recorded Claude Code stream events for verifying native edit attribution against representative tool results.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/fake-claude-session.mjs": {
+      "overview": "Emulates a persistent Claude stream-json session for deterministic harness tests.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/fake-claude.mjs": {
+      "overview": "Emulates a one-shot Claude stream-json worker used to test prewarming and request handling.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/fake-codex-session.mjs": {
+      "overview": "Emulates the Codex app-server session and turn lifecycle over JSON-RPC in harness tests.",
+      "sections": []
+    },
+    "server/adapters/__fixtures__/fake-settlement.mjs": {
+      "overview": "Produces controlled harness events and child-process behavior for testing cancellation and native settlement.",
+      "sections": []
+    },
+    "tools/localstt/server.py": {
+      "overview": "Runs a persistent local speech recognizer for Parakeet, Moonshine, or Rumble, accepting framed PCM and returning partial and final transcripts.",
+      "sections": []
+    },
+    "tools/localtts/server.py": {
+      "overview": "Keeps a Kokoro, Piper, or ZONOS3 model warm and returns resampled PCM for line-delimited speech synthesis requests.",
+      "sections": []
+    },
+    "tools/macstt/main.swift": {
+      "overview": "Streams audio through macOS SpeechAnalyzer and emits partial text and final word timing over the local speech-helper protocol.",
+      "sections": []
+    },
+    "tools/mactts/main.swift": {
+      "overview": "Keeps AVSpeechSynthesizer available for local voice requests and streams framed PCM while supporting voice enumeration.",
+      "sections": []
+    },
+    "tools/memfoot/main.swift": {
+      "overview": "Reports macOS process physical memory footprints, including Metal allocations, for selected process IDs.",
+      "sections": []
+    },
+    "tsconfig.json": {
+      "overview": "Sets the TypeScript compiler options and source scope used by Vizzo's type-checking command.",
+      "sections": []
+    },
+    "vitest.config.ts": {
+      "overview": "Configures Vitest for Vizzo's unit test suite.",
+      "sections": []
+    },
+    "web/audio/player-worklet.ts": {
+      "overview": "Queues and renders PCM segments in an AudioWorklet and signals when a segment produces its first audible sample.",
+      "sections": []
+    },
+    "web/changes/changes.css": {
+      "overview": "Styles the Changes renderer's file and revision controls, diff content, and status states.",
+      "sections": []
+    },
+    "web/chat/chat.css": {
+      "overview": "Styles the voice sidebar, including conversation turns, threads, background jobs, composer, and microphone level meter.",
+      "sections": []
+    },
+    "web/public/style.css": {
+      "overview": "Styles shared renderer elements using the color variables injected at build and development time.",
+      "sections": []
+    },
+    "web/settings/settings.css": {
+      "overview": "Styles the Settings sections, model rows, Dashboard diagnostics, and controls.",
+      "sections": []
+    }
+  }
+}

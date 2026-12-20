@@ -1,0 +1,50 @@
+{
+  "issues": [],
+  "warnings": [
+    "File has no mapped edges scripts/publish-tap.sh",
+    "File has no mapped edges server/adapters/__fixtures__/claude-edit-events.md",
+    "File has no mapped edges docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg",
+    "File has no mapped edges docs/branding/vizzo branding.txt",
+    "File has no mapped edges docs/branding/vizzo-logo.af",
+    "File has no mapped edges docs/branding/vizzo.icon/icon.json",
+    "File has no mapped edges fixtures/smoke/bench-question.wav",
+    "File has no mapped edges scripts/wait-port.mjs",
+    "File has no mapped edges server/adapters/__fixtures__/claude-edit-events-v2.1.327.jsonl",
+    "File has no mapped edges server/adapters/__fixtures__/fake-claude-session.mjs",
+    "File has no mapped edges server/adapters/__fixtures__/fake-claude.mjs",
+    "File has no mapped edges server/adapters/__fixtures__/fake-codex-session.mjs",
+    "File has no mapped edges tsconfig.json",
+    "File has no mapped edges vitest.config.ts"
+  ],
+  "stats": {
+    "files": 418,
+    "nodes": 1557,
+    "edges": 4446,
+    "layers": 9,
+    "tourSteps": 8,
+    "nodeTypes": {
+      "file": 388,
+      "function": 1051,
+      "class": 88,
+      "document": 19,
+      "config": 11
+    },
+    "edgeTypes": {
+      "imports": 1196,
+      "contains": 1139,
+      "calls": 1049,
+      "exports": 728,
+      "depends_on": 33,
+      "tested_by": 111,
+      "configures": 18,
+      "documents": 172
+    },
+    "fileCategories": {
+      "docs": 19,
+      "code": 367,
+      "config": 11,
+      "markup": 13,
+      "script": 8
+    }
+  }
+}

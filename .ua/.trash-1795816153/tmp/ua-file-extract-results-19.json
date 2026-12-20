@@ -1,0 +1,321 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 7,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 7,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 7
+    }
+  },
+  "results": [
+    {
+      "path": "server/adapters/__fixtures__/claude-edit-events.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "sections": [
+        {
+          "heading": "Claude Code 2.1.327 edit evidence",
+          "level": 1,
+          "line": 1
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 964,
+      "nonEmptyLines": 964,
+      "sections": [
+        {
+          "heading": "codexVersion",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "notes",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "exactBatch",
+          "level": 1,
+          "line": 11
+        },
+        {
+          "heading": "unwitnessedInsertion",
+          "level": 1,
+          "line": 178
+        },
+        {
+          "heading": "endings",
+          "level": 1,
+          "line": 253
+        },
+        {
+          "heading": "mixedUnsupported",
+          "level": 1,
+          "line": 312
+        },
+        {
+          "heading": "addNew",
+          "level": 1,
+          "line": 383
+        },
+        {
+          "heading": "addOverwrite",
+          "level": 1,
+          "line": 419
+        },
+        {
+          "heading": "moveNew",
+          "level": 1,
+          "line": 457
+        },
+        {
+          "heading": "moveOverwrite",
+          "level": 1,
+          "line": 496
+        },
+        {
+          "heading": "pureMove",
+          "level": 1,
+          "line": 536
+        },
+        {
+          "heading": "caseOnlyMove",
+          "level": 1,
+          "line": 575
+        },
+        {
+          "heading": "caseAliasedUpdates",
+          "level": 1,
+          "line": 612
+        },
+        {
+          "heading": "failedBeforeLifecycle",
+          "level": 1,
+          "line": 659
+        },
+        {
+          "heading": "partialWrite",
+          "level": 1,
+          "line": 719
+        },
+        {
+          "heading": "cancelled",
+          "level": 1,
+          "line": 814
+        },
+        {
+          "heading": "declined",
+          "level": 1,
+          "line": 876
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 17
+      }
+    },
+    {
+      "path": "server/adapters/__fixtures__/omp-move-target.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 16,
+      "nonEmptyLines": 16,
+      "sections": [
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "events",
+          "level": 1,
+          "line": 4
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "server/adapters/__fixtures__/omp-rpc-edits.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 51,
+      "nonEmptyLines": 51,
+      "sections": [
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "boot",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "events",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "reconnect",
+          "level": 1,
+          "line": 50
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "server/adapters/__fixtures__/omp-symlink.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 12,
+      "nonEmptyLines": 12,
+      "sections": [
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "events",
+          "level": 1,
+          "line": 4
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "server/adapters/__fixtures__/opencodeEditEvents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 1121,
+      "nonEmptyLines": 1121,
+      "sections": [
+        {
+          "heading": "openCodeVersion",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "capture",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "initialFiles",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "connections",
+          "level": 1,
+          "line": 12
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "server/adapters/__fixtures__/pi-rpc-edits.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 28,
+      "nonEmptyLines": 28,
+      "sections": [
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "boot",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "events",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "reconnect",
+          "level": 1,
+          "line": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    }
+  ]
+}

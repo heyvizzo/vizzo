@@ -1,0 +1,1107 @@
+{
+  "nodes": [
+    {
+      "id": "file:docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg",
+      "type": "file",
+      "name": "iOS-27-Icon-Templates-Photoshop-Illustrator.dmg",
+      "filePath": "docs/branding/iOS-27-Icon-Templates-Photoshop-Illustrator.dmg",
+      "summary": "Stores the disk-image resource with Photoshop and Illustrator icon templates used as a branding reference.",
+      "tags": [
+        "asset",
+        "branding",
+        "dmg"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/branding/vizzo branding.txt",
+      "type": "document",
+      "name": "vizzo branding.txt",
+      "filePath": "docs/branding/vizzo branding.txt",
+      "summary": "Records the gradient stops and representative colors for the Vizzo logo and its background.",
+      "tags": [
+        "documentation",
+        "docs",
+        "branding",
+        "txt"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:docs/branding/vizzo-logo.af",
+      "type": "file",
+      "name": "vizzo-logo.af",
+      "filePath": "docs/branding/vizzo-logo.af",
+      "summary": "Stores the editable Affinity source for the Vizzo logo.",
+      "tags": [
+        "asset",
+        "branding",
+        "af"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/branding/vizzo.icon/icon.json",
+      "type": "config",
+      "name": "icon.json",
+      "filePath": "docs/branding/vizzo.icon/icon.json",
+      "summary": "Defines the Icon Composer layer, color, and appearance configuration for Vizzo's macOS app icon.",
+      "tags": [
+        "configuration",
+        "docs",
+        "branding",
+        "json"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/report-data/bench-claude-backends.json",
+      "type": "config",
+      "name": "bench-claude-backends.json",
+      "filePath": "docs/report-data/bench-claude-backends.json",
+      "summary": "Stores measured model backend benchmark results used in the harness comparison report.",
+      "tags": [
+        "configuration",
+        "docs",
+        "report-data",
+        "json"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/report-data/bench-tts.json",
+      "type": "config",
+      "name": "bench-tts.json",
+      "filePath": "docs/report-data/bench-tts.json",
+      "summary": "Stores recorded TTS benchmark data for comparing local and API speech models.",
+      "tags": [
+        "configuration",
+        "docs",
+        "report-data",
+        "json"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:electron/changes-preload.ts",
+      "type": "file",
+      "name": "changes-preload.ts",
+      "filePath": "electron/changes-preload.ts",
+      "summary": "Exposes the shared, narrowly scoped Changes bridge to the Electron Changes renderer through context isolation.",
+      "tags": [
+        "implementation",
+        "electron",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:fixtures/smoke/bench-question.wav",
+      "type": "file",
+      "name": "bench-question.wav",
+      "filePath": "fixtures/smoke/bench-question.wav",
+      "summary": "Provides a recorded question for repeatable, timed voice benchmarks.",
+      "tags": [
+        "asset",
+        "fixture",
+        "wav"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:fixtures/smoke/hello.wav",
+      "type": "file",
+      "name": "hello.wav",
+      "filePath": "fixtures/smoke/hello.wav",
+      "summary": "Provides the PCM WAV utterance replayed by speech and end-to-end smoke tests.",
+      "tags": [
+        "asset",
+        "fixture",
+        "wav"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "package.json",
+      "summary": "Defines Vizzo's desktop development and verification commands, dependencies, and electron-builder application and DMG packaging settings.",
+      "tags": [
+        "configuration",
+        "project",
+        "json"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/after-pack.cjs",
+      "type": "file",
+      "name": "after-pack.cjs",
+      "filePath": "scripts/after-pack.cjs",
+      "summary": "Replaces the generated macOS icon with the bundled high-resolution ICNS before app signing.",
+      "tags": [
+        "implementation",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/dmg-background.swift",
+      "type": "file",
+      "name": "dmg-background.swift",
+      "filePath": "scripts/dmg-background.swift",
+      "summary": "Renders the install disk image's 1× and Retina drag-to-Applications artwork at the Finder icon positions defined for packaging.",
+      "tags": [
+        "implementation",
+        "scripts",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/dmg-background.swift:rgb",
+      "type": "function",
+      "name": "rgb",
+      "filePath": "scripts/dmg-background.swift",
+      "summary": "Implements the `rgb` operation using `r`, `g`, `b`, `alpha`.",
+      "lineRange": [
+        19,
+        21
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/dmg-background.swift:cloud",
+      "type": "function",
+      "name": "cloud",
+      "filePath": "scripts/dmg-background.swift",
+      "summary": "Implements the `cloud` operation using `x`, `y`, `w`, `h`.",
+      "lineRange": [
+        28,
+        36
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/dmg-background.swift:hill",
+      "type": "function",
+      "name": "hill",
+      "filePath": "scripts/dmg-background.swift",
+      "summary": "Implements the `hill` operation using `y0`, `c1`, `c2`, `y1`.",
+      "lineRange": [
+        42,
+        52
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/dmg-background.swift:pill",
+      "type": "function",
+      "name": "pill",
+      "filePath": "scripts/dmg-background.swift",
+      "summary": "Implements the `pill` operation using `iconX`, `w`.",
+      "lineRange": [
+        79,
+        85
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/ensure-uv.test.ts",
+      "type": "file",
+      "name": "ensure-uv.test.ts",
+      "filePath": "scripts/ensure-uv.test.ts",
+      "summary": "Checks uv discovery and consent-controlled installation using isolated command fixtures.",
+      "tags": [
+        "test",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/ensure-uv.test.ts:fixture",
+      "type": "function",
+      "name": "fixture",
+      "filePath": "scripts/ensure-uv.test.ts",
+      "summary": "Implements the `fixture` operation through `mkdtempSync`, `join`, `tmpdir`.",
+      "lineRange": [
+        10,
+        23
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/icon-compose.swift",
+      "type": "file",
+      "name": "icon-compose.swift",
+      "filePath": "scripts/icon-compose.swift",
+      "summary": "Scales Icon Composer artwork to the macOS icon grid and writes PNGs with the platform-style shadow.",
+      "tags": [
+        "implementation",
+        "scripts",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/smoke-changes-electron.cjs",
+      "type": "file",
+      "name": "smoke-changes-electron.cjs",
+      "filePath": "scripts/smoke-changes-electron.cjs",
+      "summary": "Exercises the real desktop shell and sandboxed preload wiring for Changes windows using a disposable server and document.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:scripts/smoke-changes-electron.cjs:until",
+      "type": "function",
+      "name": "until",
+      "filePath": "scripts/smoke-changes-electron.cjs",
+      "summary": "Implements the `until` operation using `check`, `label`.",
+      "lineRange": [
+        122,
+        134
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-changes-electron.cjs:panelNode",
+      "type": "function",
+      "name": "panelNode",
+      "filePath": "scripts/smoke-changes-electron.cjs",
+      "summary": "Implements the `panelNode` operation using `page`, `selector`.",
+      "lineRange": [
+        136,
+        147
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-changes-electron.cjs:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "scripts/smoke-changes-electron.cjs",
+      "summary": "Implements the `run` operation through `app.whenReady`, `session.fromPartition(\"changes\").protocol.handle`, `session.fromPartition`.",
+      "lineRange": [
+        167,
+        348
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-changes-ui.cjs",
+      "type": "file",
+      "name": "smoke-changes-ui.cjs",
+      "filePath": "scripts/smoke-changes-ui.cjs",
+      "summary": "Tests the built Changes renderer against local HTTP and WebSocket fixtures in an isolated Electron window.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:scripts/smoke-changes-ui.cjs:serve",
+      "type": "function",
+      "name": "serve",
+      "filePath": "scripts/smoke-changes-ui.cjs",
+      "summary": "Implements the `serve` operation using `req`, `res`.",
+      "lineRange": [
+        55,
+        143
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/smoke-changes-ui.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-changes-ui.cjs",
+      "summary": "Implements the `main` operation through `server.listen`, `Promise.all`, `app.whenReady`.",
+      "lineRange": [
+        178,
+        389
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:scripts/smoke-delete-quit.cjs",
+      "type": "file",
+      "name": "smoke-delete-quit.cjs",
+      "filePath": "scripts/smoke-delete-quit.cjs",
+      "summary": "Tests recovery of a blocked background commit after the voice utility persists its journal and quits.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/smoke-delete-quit.cjs:boot",
+      "type": "function",
+      "name": "boot",
+      "filePath": "scripts/smoke-delete-quit.cjs",
+      "summary": "Implements the `boot` operation through `utilityProcess.fork`, `join`, `child.on`.",
+      "lineRange": [
+        31,
+        46
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-delete-quit.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-delete-quit.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `execFileSync(join(root, 'node_modules/.bin/tsx'), [join(__dirname, 'smoke-delete-quit-seed.ts'), home], { encoding: 'utf8' }).trim`, `execFileSync`.",
+      "lineRange": [
+        53,
+        107
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-drawing.cjs",
+      "type": "file",
+      "name": "smoke-drawing.cjs",
+      "filePath": "scripts/smoke-drawing.cjs",
+      "summary": "Exercises the drawing overlay with real pointer events and the sandboxed preload, without using speech or model services.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/smoke-drawing.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-drawing.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `path.join`, `win.webContents.on`.",
+      "lineRange": [
+        23,
+        109
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-feedback.cjs",
+      "type": "file",
+      "name": "smoke-feedback.cjs",
+      "filePath": "scripts/smoke-feedback.cjs",
+      "summary": "Verifies typed feedback through the real chat renderer and IPC bridge when microphone permission has been denied.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/smoke-feedback.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-feedback.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `session.defaultSession.setPermissionRequestHandler`, `callback`.",
+      "lineRange": [
+        39,
+        123
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-markdown.cjs",
+      "type": "file",
+      "name": "smoke-markdown.cjs",
+      "filePath": "scripts/smoke-markdown.cjs",
+      "summary": "Verifies streamed, final-only, and background-job Markdown rendering in the real chat sidebar.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/smoke-markdown.cjs:startTurn",
+      "type": "function",
+      "name": "startTurn",
+      "filePath": "scripts/smoke-markdown.cjs",
+      "summary": "Starts turn through `evaluate`, `until`.",
+      "lineRange": [
+        32,
+        42
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-markdown.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-markdown.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `session.defaultSession.setPermissionRequestHandler`, `cb`.",
+      "lineRange": [
+        51,
+        194
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-marker-overflow.cjs",
+      "type": "file",
+      "name": "smoke-marker-overflow.cjs",
+      "filePath": "scripts/smoke-marker-overflow.cjs",
+      "summary": "Checks that offscreen drawing markers from the real page preload leave page dimensions unchanged.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-marker-overflow.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-marker-overflow.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `path.resolve`, `win.loadURL`.",
+      "lineRange": [
+        13,
+        45
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/smoke-panel-drag.cjs",
+      "type": "file",
+      "name": "smoke-panel-drag.cjs",
+      "filePath": "scripts/smoke-panel-drag.cjs",
+      "summary": "Exercises native pointer dragging of page panels in the sandboxed preload, including geometry updates during the gesture.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/smoke-panel-drag.cjs:node",
+      "type": "function",
+      "name": "node",
+      "filePath": "scripts/smoke-panel-drag.cjs",
+      "summary": "Implements the `node` operation using `selector`.",
+      "lineRange": [
+        30,
+        42
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-panel-drag.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-panel-drag.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `path.resolve`, `setTimeout`.",
+      "lineRange": [
+        79,
+        171
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-reset-confirm.cjs",
+      "type": "file",
+      "name": "smoke-reset-confirm.cjs",
+      "filePath": "scripts/smoke-reset-confirm.cjs",
+      "summary": "Tests confirmation and impact reporting before starting a new conversation that would delete threads or stop active work.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:scripts/smoke-reset-confirm.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-reset-confirm.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `session.defaultSession.setPermissionRequestHandler`, `cb`.",
+      "lineRange": [
+        64,
+        274
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:scripts/smoke-session-badges.cjs",
+      "type": "file",
+      "name": "smoke-session-badges.cjs",
+      "filePath": "scripts/smoke-session-badges.cjs",
+      "summary": "Exercises session badge behavior, isolated thread panels, preferences updates, and native clipboard handling end to end.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:scripts/smoke-session-badges.cjs:until",
+      "type": "function",
+      "name": "until",
+      "filePath": "scripts/smoke-session-badges.cjs",
+      "summary": "Implements the `until` operation using `fn`, `label`.",
+      "lineRange": [
+        50,
+        62
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-session-badges.cjs:node",
+      "type": "function",
+      "name": "node",
+      "filePath": "scripts/smoke-session-badges.cjs",
+      "summary": "Implements the `node` operation using `selector`.",
+      "lineRange": [
+        64,
+        74
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-session-badges.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-session-badges.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `Promise.all`, `(await clipboard.read()).map`.",
+      "lineRange": [
+        91,
+        242
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke-settings.cjs",
+      "type": "file",
+      "name": "smoke-settings.cjs",
+      "filePath": "scripts/smoke-settings.cjs",
+      "summary": "Starts the real Settings renderer with isolated preferences and local API fixtures to test its setup screens and updates.",
+      "tags": [
+        "test",
+        "scripts",
+        "javascript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:scripts/smoke-settings.cjs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/smoke-settings.cjs",
+      "summary": "Implements the `main` operation through `app.whenReady`, `import`, `createServer`.",
+      "lineRange": [
+        73,
+        284
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:package.json",
+      "target": "file:electron/main.ts",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/preload.ts",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/page-preload.ts",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/panel-preload.ts",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/changes-preload.ts",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/build-native.sh",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/release.sh",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/setup-local-tts.sh",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/setup-local-stt.sh",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/build-icon.sh",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/build-dmg-background.sh",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/after-pack.cjs",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:scripts/theme-css.ts",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:electron/server-entry.ts",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:server/changes/ledgerWorker.ts",
+      "type": "configures",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/dmg-background.swift",
+      "target": "function:scripts/dmg-background.swift:rgb",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/dmg-background.swift",
+      "target": "function:scripts/dmg-background.swift:rgb",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/dmg-background.swift",
+      "target": "function:scripts/dmg-background.swift:cloud",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/dmg-background.swift",
+      "target": "function:scripts/dmg-background.swift:cloud",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/dmg-background.swift",
+      "target": "function:scripts/dmg-background.swift:hill",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/dmg-background.swift",
+      "target": "function:scripts/dmg-background.swift:hill",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/dmg-background.swift",
+      "target": "function:scripts/dmg-background.swift:pill",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/dmg-background.swift",
+      "target": "function:scripts/dmg-background.swift:pill",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/dmg-background.swift:cloud",
+      "target": "function:scripts/dmg-background.swift:rgb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/dmg-background.swift:pill",
+      "target": "function:scripts/dmg-background.swift:rgb",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/ensure-uv.test.ts",
+      "target": "function:scripts/ensure-uv.test.ts:fixture",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-changes-electron.cjs",
+      "target": "function:scripts/smoke-changes-electron.cjs:until",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-changes-electron.cjs",
+      "target": "function:scripts/smoke-changes-electron.cjs:panelNode",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-changes-electron.cjs",
+      "target": "function:scripts/smoke-changes-electron.cjs:run",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-changes-electron.cjs:run",
+      "target": "function:scripts/smoke-changes-electron.cjs:until",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-changes-electron.cjs:run",
+      "target": "function:scripts/smoke-changes-electron.cjs:panelNode",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-changes-ui.cjs",
+      "target": "function:scripts/smoke-changes-ui.cjs:serve",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-changes-ui.cjs",
+      "target": "function:scripts/smoke-changes-ui.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-delete-quit.cjs",
+      "target": "function:scripts/smoke-delete-quit.cjs:boot",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-delete-quit.cjs",
+      "target": "function:scripts/smoke-delete-quit.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-delete-quit.cjs:main",
+      "target": "function:scripts/smoke-delete-quit.cjs:boot",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-drawing.cjs",
+      "target": "function:scripts/smoke-drawing.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-feedback.cjs",
+      "target": "function:scripts/smoke-feedback.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-markdown.cjs",
+      "target": "function:scripts/smoke-markdown.cjs:startTurn",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-markdown.cjs",
+      "target": "function:scripts/smoke-markdown.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-markdown.cjs:main",
+      "target": "function:scripts/smoke-markdown.cjs:startTurn",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-marker-overflow.cjs",
+      "target": "function:scripts/smoke-marker-overflow.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-panel-drag.cjs",
+      "target": "function:scripts/smoke-panel-drag.cjs:node",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-panel-drag.cjs",
+      "target": "function:scripts/smoke-panel-drag.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-panel-drag.cjs:main",
+      "target": "function:scripts/smoke-panel-drag.cjs:node",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-reset-confirm.cjs",
+      "target": "function:scripts/smoke-reset-confirm.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-session-badges.cjs",
+      "target": "function:scripts/smoke-session-badges.cjs:until",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-session-badges.cjs",
+      "target": "function:scripts/smoke-session-badges.cjs:node",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-session-badges.cjs",
+      "target": "function:scripts/smoke-session-badges.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-session-badges.cjs:main",
+      "target": "function:scripts/smoke-session-badges.cjs:until",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-session-badges.cjs:main",
+      "target": "function:scripts/smoke-session-badges.cjs:node",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-settings.cjs",
+      "target": "function:scripts/smoke-settings.cjs:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    }
+  ]
+}

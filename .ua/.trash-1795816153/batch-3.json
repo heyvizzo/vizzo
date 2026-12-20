@@ -1,0 +1,4904 @@
+{
+  "nodes": [
+    {
+      "id": "file:server/changes/http.test.ts",
+      "type": "file",
+      "name": "http.test.ts",
+      "filePath": "server/changes/http.test.ts",
+      "summary": "Exercises Changes request validation, project scope, status broadcasts, exact review and generated commit-message context.",
+      "tags": [
+        "test",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/changes/http.test.ts:setup",
+      "type": "function",
+      "name": "setup",
+      "filePath": "server/changes/http.test.ts",
+      "summary": "Implements the `setup` operation using `opts`, `format`.",
+      "lineRange": [
+        37,
+        113
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/changes/http.test.ts:addThread",
+      "type": "function",
+      "name": "addThread",
+      "filePath": "server/changes/http.test.ts",
+      "summary": "Implements the `addThread` operation using `scope`, `title`.",
+      "lineRange": [
+        115,
+        127
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/http.test.ts:captureCommitHarness",
+      "type": "function",
+      "name": "captureCommitHarness",
+      "filePath": "server/changes/http.test.ts",
+      "summary": "Implements the `captureCommitHarness` operation using `folder`, `hooks`.",
+      "lineRange": [
+        129,
+        150
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/changes/http.ts",
+      "type": "file",
+      "name": "http.ts",
+      "filePath": "server/changes/http.ts",
+      "summary": "Exposes local Changes HTTP and WebSocket status operations for review, diffs, commit messages, publication and jobs.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/changes/http.ts:isLocalChangesRequest",
+      "type": "function",
+      "name": "isLocalChangesRequest",
+      "filePath": "server/changes/http.ts",
+      "summary": "Checks whether is local changes request using `req`.",
+      "lineRange": [
+        20,
+        26
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/http.ts:changesStatus",
+      "type": "function",
+      "name": "changesStatus",
+      "filePath": "server/changes/http.ts",
+      "summary": "Implements the `changesStatus` operation using `service`.",
+      "lineRange": [
+        28,
+        45
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/http.ts:subscribeChangesStatus",
+      "type": "function",
+      "name": "subscribeChangesStatus",
+      "filePath": "server/changes/http.ts",
+      "summary": "Implements the `subscribeChangesStatus` operation using `service`, `listener`.",
+      "lineRange": [
+        47,
+        56
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/http.ts:readJson",
+      "type": "function",
+      "name": "readJson",
+      "filePath": "server/changes/http.ts",
+      "summary": "Reads json using `req`.",
+      "lineRange": [
+        91,
+        109
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/http.ts:changeRoutes",
+      "type": "function",
+      "name": "changeRoutes",
+      "filePath": "server/changes/http.ts",
+      "summary": "Implements the `changeRoutes` operation using `service`, `opts`.",
+      "lineRange": [
+        148,
+        272
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/changes/ledger.test.ts",
+      "type": "file",
+      "name": "ledger.test.ts",
+      "filePath": "server/changes/ledger.test.ts",
+      "summary": "Exercises edit evidence placement, chain ownership, Git base selection, pending events and durable ledger behavior.",
+      "tags": [
+        "test",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/changes/ledger.ts",
+      "type": "file",
+      "name": "ledger.ts",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Stores versioned file evidence, pending edit events, writer ownership and durable commit jobs for Changes review and recovery.",
+      "tags": [
+        "source-control",
+        "ownership",
+        "git",
+        "ledger",
+        "persistence"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/changes/ledger.ts:blobIds",
+      "type": "function",
+      "name": "blobIds",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Implements the `blobIds` operation using `state`.",
+      "lineRange": [
+        141,
+        165
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledger.ts:normalizeChanges",
+      "type": "function",
+      "name": "normalizeChanges",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Normalizes changes using `project`, `changes`, `content`.",
+      "lineRange": [
+        180,
+        227
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledger.ts:expire",
+      "type": "function",
+      "name": "expire",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Implements the `expire` operation using `state`, `now`, `paths`.",
+      "lineRange": [
+        234,
+        246
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledger.ts:applyPending",
+      "type": "function",
+      "name": "applyPending",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Implements the `applyPending` operation using `state`, `content`.",
+      "lineRange": [
+        248,
+        293
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledger.ts:summarizeJob",
+      "type": "function",
+      "name": "summarizeJob",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Implements the `summarizeJob` operation using `job`.",
+      "lineRange": [
+        349,
+        360
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledger.ts:rebaseState",
+      "type": "function",
+      "name": "rebaseState",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Implements the `rebaseState` operation using `state`, `project`, `head`, `content`.",
+      "lineRange": [
+        369,
+        383
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledger.ts:observeHeldRollbacks",
+      "type": "function",
+      "name": "observeHeldRollbacks",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Implements the `observeHeldRollbacks` operation using `state`, `project`, `units`.",
+      "lineRange": [
+        409,
+        427
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledger.ts:explainFrozenGaps",
+      "type": "function",
+      "name": "explainFrozenGaps",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Implements the `explainFrozenGaps` operation using `state`, `plan`, `nextHead`, `content`.",
+      "lineRange": [
+        434,
+        461
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledger.ts:reconnectHeldRollbacks",
+      "type": "function",
+      "name": "reconnectHeldRollbacks",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Implements the `reconnectHeldRollbacks` operation using `state`, `key`, `receipt`, `observed`.",
+      "lineRange": [
+        463,
+        492
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledger.ts:replayHeld",
+      "type": "function",
+      "name": "replayHeld",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Implements the `replayHeld` operation using `state`, `project`, `before`, `settled`.",
+      "lineRange": [
+        494,
+        524
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/changes/ledger.ts:LedgerCommitPinnedError",
+      "type": "class",
+      "name": "LedgerCommitPinnedError",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Defines the `LedgerCommitPinnedError` type and its contract.",
+      "lineRange": [
+        97,
+        97
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/changes/ledger.ts:LedgerStore",
+      "type": "class",
+      "name": "LedgerStore",
+      "filePath": "server/changes/ledger.ts",
+      "summary": "Encapsulates ledger store behavior and exposes `constructor`, `loadProject`, `saveProject`, `open`.",
+      "lineRange": [
+        527,
+        1058
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/changes/ledgerLease.test.ts",
+      "type": "file",
+      "name": "ledgerLease.test.ts",
+      "filePath": "server/changes/ledgerLease.test.ts",
+      "summary": "Tests exclusive journal leases, canonical paths, descriptor lifetime and refusal to write after lock replacement.",
+      "tags": [
+        "test",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/changes/ledgerLease.ts",
+      "type": "file",
+      "name": "ledgerLease.ts",
+      "filePath": "server/changes/ledgerLease.ts",
+      "summary": "Maintains exclusive ledger ownership and verifies that the held lock still protects the intended private journal.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/changes/ledgerLease.ts:isLedgerLeaseRefused",
+      "type": "function",
+      "name": "isLedgerLeaseRefused",
+      "filePath": "server/changes/ledgerLease.ts",
+      "summary": "Checks whether is ledger lease refused using `error`.",
+      "lineRange": [
+        14,
+        16
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledgerLease.ts:lockLinuxDescriptor",
+      "type": "function",
+      "name": "lockLinuxDescriptor",
+      "filePath": "server/changes/ledgerLease.ts",
+      "summary": "Implements the `lockLinuxDescriptor` operation using `fd`.",
+      "lineRange": [
+        22,
+        33
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/changes/ledgerLease.ts:LedgerLeaseRefusedError",
+      "type": "class",
+      "name": "LedgerLeaseRefusedError",
+      "filePath": "server/changes/ledgerLease.ts",
+      "summary": "Encapsulates ledger lease refused error behavior and exposes `code`.",
+      "lineRange": [
+        10,
+        12
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/changes/ledgerLease.ts:LedgerLease",
+      "type": "class",
+      "name": "LedgerLease",
+      "filePath": "server/changes/ledgerLease.ts",
+      "summary": "Encapsulates ledger lease behavior and exposes `constructor`, `acquire`, `assertHeld`, `close`.",
+      "lineRange": [
+        36,
+        97
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/changes/ledgerWorker.ts",
+      "type": "file",
+      "name": "ledgerWorker.ts",
+      "filePath": "server/changes/ledgerWorker.ts",
+      "summary": "Runs ledger operations in a worker thread, responding to requests and notifying the parent when state or pending evidence expiry changes.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/changes/ledgerWorker.ts:scheduleExpiry",
+      "type": "function",
+      "name": "scheduleExpiry",
+      "filePath": "server/changes/ledgerWorker.ts",
+      "summary": "Implements the `scheduleExpiry` operation using `deadline`.",
+      "lineRange": [
+        21,
+        31
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/ledgerWorker.ts:receive",
+      "type": "function",
+      "name": "receive",
+      "filePath": "server/changes/ledgerWorker.ts",
+      "summary": "Implements the `receive` operation using `request`.",
+      "lineRange": [
+        33,
+        117
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/changes/ledgerWorkerClient.ts",
+      "type": "file",
+      "name": "ledgerWorkerClient.ts",
+      "filePath": "server/changes/ledgerWorkerClient.ts",
+      "summary": "Provides the asynchronous client for worker-backed ledger operations and translates worker failures into caller-facing errors.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/changes/ledgerWorkerClient.ts:isLedgerCommitPinned",
+      "type": "function",
+      "name": "isLedgerCommitPinned",
+      "filePath": "server/changes/ledgerWorkerClient.ts",
+      "summary": "Checks whether is ledger commit pinned using `error`.",
+      "lineRange": [
+        40,
+        42
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/changes/ledgerWorkerClient.ts:LedgerWorkerClient",
+      "type": "class",
+      "name": "LedgerWorkerClient",
+      "filePath": "server/changes/ledgerWorkerClient.ts",
+      "summary": "Encapsulates ledger worker client behavior and exposes `constructor`, `request`, `discover`, `onChanged`.",
+      "lineRange": [
+        44,
+        200
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/changes/lineDiff.ts",
+      "type": "file",
+      "name": "lineDiff.ts",
+      "filePath": "server/changes/lineDiff.ts",
+      "summary": "Computes line-level diff ranges and alternative hunk boundaries from exact before and after file content.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/changes/lineDiff.ts:lineDiff",
+      "type": "function",
+      "name": "lineDiff",
+      "filePath": "server/changes/lineDiff.ts",
+      "summary": "Implements the `lineDiff` operation using `before`, `after`.",
+      "lineRange": [
+        14,
+        52
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/lineDiff.ts:lineCount",
+      "type": "function",
+      "name": "lineCount",
+      "filePath": "server/changes/lineDiff.ts",
+      "summary": "Implements the `lineCount` operation using `content`.",
+      "lineRange": [
+        54,
+        58
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/lineDiff.ts:hunkAlternatives",
+      "type": "function",
+      "name": "hunkAlternatives",
+      "filePath": "server/changes/lineDiff.ts",
+      "summary": "Implements the `hunkAlternatives` operation using `before`, `after`.",
+      "lineRange": [
+        74,
+        94
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/changes/message.ts",
+      "type": "file",
+      "name": "message.ts",
+      "filePath": "server/changes/message.ts",
+      "summary": "Drafts a bounded commit message from reviewed changes and writer context, with a fallback when model generation is unavailable.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/changes/message.ts:generateMessage",
+      "type": "function",
+      "name": "generateMessage",
+      "filePath": "server/changes/message.ts",
+      "summary": "Implements the `generateMessage` operation using `tier`, `system`, `prompt`, `timeoutMs`.",
+      "lineRange": [
+        21,
+        36
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/message.ts:prepareCommitMessage",
+      "type": "function",
+      "name": "prepareCommitMessage",
+      "filePath": "server/changes/message.ts",
+      "summary": "Implements the `prepareCommitMessage` operation using `review`, `selected`, `writers`, `options`.",
+      "lineRange": [
+        51,
+        133
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/changes/messageContext.ts",
+      "type": "file",
+      "name": "messageContext.ts",
+      "filePath": "server/changes/messageContext.ts",
+      "summary": "Extracts bounded, chronological thread messages for commit drafting and reconstructs context from older retained ledger groups.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/changes/messageContext.ts:recentMessages",
+      "type": "function",
+      "name": "recentMessages",
+      "filePath": "server/changes/messageContext.ts",
+      "summary": "Implements the `recentMessages` operation using `items`, `toMessage`.",
+      "lineRange": [
+        18,
+        30
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/messageContext.ts:threadMessageContext",
+      "type": "function",
+      "name": "threadMessageContext",
+      "filePath": "server/changes/messageContext.ts",
+      "summary": "Implements the `threadMessageContext` operation using `messages`.",
+      "lineRange": [
+        32,
+        45
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/messageContext.ts:closedMessageContext",
+      "type": "function",
+      "name": "closedMessageContext",
+      "filePath": "server/changes/messageContext.ts",
+      "summary": "Closeds message context using `{ messageContext, requests, summary }`.",
+      "lineRange": [
+        48,
+        56
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/changes/persistence.ts",
+      "type": "file",
+      "name": "persistence.ts",
+      "filePath": "server/changes/persistence.ts",
+      "summary": "Persists Changes ledger records and content-addressed blobs with atomic writes and filesystem checks.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/changes/persistence.ts:ledgerFile",
+      "type": "function",
+      "name": "ledgerFile",
+      "filePath": "server/changes/persistence.ts",
+      "summary": "Implements the `ledgerFile` operation through `join`, `dirname`, `threadsFile`.",
+      "lineRange": [
+        13,
+        15
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/persistence.ts:readRegular",
+      "type": "function",
+      "name": "readRegular",
+      "filePath": "server/changes/persistence.ts",
+      "summary": "Reads regular using `path`, `limit`.",
+      "lineRange": [
+        36,
+        45
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/persistence.ts:writeAtomic",
+      "type": "function",
+      "name": "writeAtomic",
+      "filePath": "server/changes/persistence.ts",
+      "summary": "Writes atomic using `target`, `bytes`, `guard`.",
+      "lineRange": [
+        47,
+        68
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/persistence.ts:hash",
+      "type": "function",
+      "name": "hash",
+      "filePath": "server/changes/persistence.ts",
+      "summary": "Implements the `hash` operation using `bytes`.",
+      "lineRange": [
+        225,
+        227
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/changes/persistence.ts:LedgerPersistence",
+      "type": "class",
+      "name": "LedgerPersistence",
+      "filePath": "server/changes/persistence.ts",
+      "summary": "Encapsulates ledger persistence behavior and exposes `constructor`, `acquireLease`, `load`, `save`.",
+      "lineRange": [
+        84,
+        180
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/changes/persistence.ts:DiskContent",
+      "type": "class",
+      "name": "DiskContent",
+      "filePath": "server/changes/persistence.ts",
+      "summary": "Encapsulates disk content behavior and exposes `constructor`, `get`, `put`, `prune`.",
+      "lineRange": [
+        182,
+        223
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/changes/project.test.ts",
+      "type": "file",
+      "name": "project.test.ts",
+      "filePath": "server/changes/project.test.ts",
+      "summary": "Checks that Git base lookup selects the requested path when the tree output also returns adjacent paths.",
+      "tags": [
+        "test",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/changes/project.ts",
+      "type": "file",
+      "name": "project.ts",
+      "filePath": "server/changes/project.ts",
+      "summary": "Discovers canonical Git project identities, reads HEAD and base or working entries, and verifies whether paths can carry edit evidence.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/changes/project.ts:runGit",
+      "type": "function",
+      "name": "runGit",
+      "filePath": "server/changes/project.ts",
+      "summary": "Runs git using `cwd`, `args`, `{ discovery = false }`.",
+      "lineRange": [
+        38,
+        51
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:assertIdentity",
+      "type": "function",
+      "name": "assertIdentity",
+      "filePath": "server/changes/project.ts",
+      "summary": "Implements the `assertIdentity` operation using `project`.",
+      "lineRange": [
+        82,
+        99
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:assertOutsideGitStorage",
+      "type": "function",
+      "name": "assertOutsideGitStorage",
+      "filePath": "server/changes/project.ts",
+      "summary": "Implements the `assertOutsideGitStorage` operation using `directory`.",
+      "lineRange": [
+        112,
+        127
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:discoverLedgerProject",
+      "type": "function",
+      "name": "discoverLedgerProject",
+      "filePath": "server/changes/project.ts",
+      "summary": "Implements the `discoverLedgerProject` operation using `directory`.",
+      "lineRange": [
+        129,
+        166
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:readLedgerHead",
+      "type": "function",
+      "name": "readLedgerHead",
+      "filePath": "server/changes/project.ts",
+      "summary": "Reads ledger head using `project`.",
+      "lineRange": [
+        168,
+        180
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:sameHead",
+      "type": "function",
+      "name": "sameHead",
+      "filePath": "server/changes/project.ts",
+      "summary": "Implements the `sameHead` operation using `a`, `b`.",
+      "lineRange": [
+        182,
+        184
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:evidencePath",
+      "type": "function",
+      "name": "evidencePath",
+      "filePath": "server/changes/project.ts",
+      "summary": "Implements the `evidencePath` operation using `project`, `path`.",
+      "lineRange": [
+        187,
+        196
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:pathWithinProject",
+      "type": "function",
+      "name": "pathWithinProject",
+      "filePath": "server/changes/project.ts",
+      "summary": "Implements the `pathWithinProject` operation using `project`, `repoPath`.",
+      "lineRange": [
+        198,
+        211
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:pathStatus",
+      "type": "function",
+      "name": "pathStatus",
+      "filePath": "server/changes/project.ts",
+      "summary": "Implements the `pathStatus` operation using `project`, `repoPath`.",
+      "lineRange": [
+        218,
+        250
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:pathAcceptsEvidence",
+      "type": "function",
+      "name": "pathAcceptsEvidence",
+      "filePath": "server/changes/project.ts",
+      "summary": "Implements the `pathAcceptsEvidence` operation using `project`, `repoPath`, `caseSource`.",
+      "lineRange": [
+        253,
+        262
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:readWorkingEntry",
+      "type": "function",
+      "name": "readWorkingEntry",
+      "filePath": "server/changes/project.ts",
+      "summary": "Reads working entry using `project`, `repoPath`.",
+      "lineRange": [
+        264,
+        300
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/project.ts:readBaseEntry",
+      "type": "function",
+      "name": "readBaseEntry",
+      "filePath": "server/changes/project.ts",
+      "summary": "Reads base entry using `project`, `repoPath`, `head`.",
+      "lineRange": [
+        308,
+        354
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/changes/scanRuntime.test.ts",
+      "type": "file",
+      "name": "scanRuntime.test.ts",
+      "filePath": "server/changes/scanRuntime.test.ts",
+      "summary": "Tests review generation invalidation, project isolation, frozen selection precision and coalesced scanning.",
+      "tags": [
+        "test",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/changes/scanRuntime.test.ts:fixture",
+      "type": "function",
+      "name": "fixture",
+      "filePath": "server/changes/scanRuntime.test.ts",
+      "summary": "Implements the `fixture` operation using `format`.",
+      "lineRange": [
+        48,
+        124
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/changes/scanRuntime.ts",
+      "type": "file",
+      "name": "scanRuntime.ts",
+      "filePath": "server/changes/scanRuntime.ts",
+      "summary": "Coordinates scoped Git and ledger scans, serving immutable review generations that invalidate when the observed changes or ownership moves.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/changes/scanRuntime.ts:reconcile",
+      "type": "function",
+      "name": "reconcile",
+      "filePath": "server/changes/scanRuntime.ts",
+      "summary": "Implements the `reconcile` operation using `gitEntries`, `ledger`.",
+      "lineRange": [
+        100,
+        134
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/changes/scanRuntime.ts:isGitScanUnavailable",
+      "type": "function",
+      "name": "isGitScanUnavailable",
+      "filePath": "server/changes/scanRuntime.ts",
+      "summary": "Checks whether is git scan unavailable using `error`.",
+      "lineRange": [
+        141,
+        143
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/changes/scanRuntime.ts:ScanRuntime",
+      "type": "class",
+      "name": "ScanRuntime",
+      "filePath": "server/changes/scanRuntime.ts",
+      "summary": "Encapsulates scan runtime behavior and exposes `constructor`, `status`, `subscribeStatus`, `notifyStatus`.",
+      "lineRange": [
+        149,
+        418
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/changes/writers.test.ts",
+      "type": "file",
+      "name": "writers.test.ts",
+      "filePath": "server/changes/writers.test.ts",
+      "summary": "Tests writer registration, execution handoff, delayed evidence, uncertain stops and startup reconciliation.",
+      "tags": [
+        "test",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/changes/writers.ts",
+      "type": "file",
+      "name": "writers.ts",
+      "filePath": "server/changes/writers.ts",
+      "summary": "Tracks source-control writers and their executions from dispatch through handoff, completion or reconciled stop.",
+      "tags": [
+        "implementation",
+        "server",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:server/changes/writers.ts:WriterRegistry",
+      "type": "class",
+      "name": "WriterRegistry",
+      "filePath": "server/changes/writers.ts",
+      "summary": "Encapsulates writer registry behavior and exposes `constructor`, `ledger`, `restore`, `project`.",
+      "lineRange": [
+        61,
+        146
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/changes/writers.ts:WriterExecution",
+      "type": "class",
+      "name": "WriterExecution",
+      "filePath": "server/changes/writers.ts",
+      "summary": "Encapsulates writer execution behavior and exposes `constructor`, `id`, `folder`, `stopRequested`.",
+      "lineRange": [
+        148,
+        303
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "server/index.ts",
+      "summary": "Starts the local Node HTTP and WebSocket server, wiring API routes and per-connection voice session orchestration.",
+      "tags": [
+        "entry-point",
+        "node",
+        "http",
+        "websocket",
+        "voice-server"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/index.ts:startServer",
+      "type": "function",
+      "name": "startServer",
+      "filePath": "server/index.ts",
+      "summary": "Starts server using `port`, `opts`.",
+      "lineRange": [
+        34,
+        302
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/sourceControlGate.test.ts",
+      "type": "file",
+      "name": "sourceControlGate.test.ts",
+      "filePath": "server/sourceControlGate.test.ts",
+      "summary": "Checks the default Git-backed source-control mode and verifies that opting out preserves basic thread and socket behavior.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/threads/lifecycle.lease.test.ts",
+      "type": "file",
+      "name": "lifecycle.lease.test.ts",
+      "filePath": "server/threads/lifecycle.lease.test.ts",
+      "summary": "Exercises thread lifecycle behavior when source-control ledger lease ownership cannot be acquired.",
+      "tags": [
+        "test",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/threads/lifecycle.ts",
+      "type": "file",
+      "name": "lifecycle.ts",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Coordinates durable thread completion, startup recovery and deletion previews across native harness sessions and Changes.",
+      "tags": [
+        "implementation",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:threadDeleteTarget",
+      "type": "function",
+      "name": "threadDeleteTarget",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Implements the `threadDeleteTarget` operation using `record`, `mode`.",
+      "lineRange": [
+        14,
+        23
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:legacyPreflight",
+      "type": "function",
+      "name": "legacyPreflight",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Implements the `legacyPreflight` operation using `targets`.",
+      "lineRange": [
+        26,
+        35
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:previewThreadDeletes",
+      "type": "function",
+      "name": "previewThreadDeletes",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Implements the `previewThreadDeletes` operation using `store`, `threadIds`, `changes`, `isEnabled`.",
+      "lineRange": [
+        37,
+        62
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:deleteThreads",
+      "type": "function",
+      "name": "deleteThreads",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Implements the `deleteThreads` operation using `store`, `choices`, `reset`, `changes`.",
+      "lineRange": [
+        64,
+        105
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:savedNativeSession",
+      "type": "function",
+      "name": "savedNativeSession",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Saveds native session using `record`.",
+      "lineRange": [
+        107,
+        109
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:applyCompletion",
+      "type": "function",
+      "name": "applyCompletion",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Implements the `applyCompletion` operation using `store`, `receipt`.",
+      "lineRange": [
+        111,
+        125
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:refreshThreadCompletion",
+      "type": "function",
+      "name": "refreshThreadCompletion",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Implements the `refreshThreadCompletion` operation using `store`, `threadId`.",
+      "lineRange": [
+        127,
+        129
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:refreshThreadCompletions",
+      "type": "function",
+      "name": "refreshThreadCompletions",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Implements the `refreshThreadCompletions` operation using `store`, `ids`, `service`.",
+      "lineRange": [
+        131,
+        150
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:monitorThreadCompletion",
+      "type": "function",
+      "name": "monitorThreadCompletion",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Implements the `monitorThreadCompletion` operation using `service`, `store`.",
+      "lineRange": [
+        153,
+        160
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:restoreThreadLifecycle",
+      "type": "function",
+      "name": "restoreThreadLifecycle",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Implements the `restoreThreadLifecycle` operation using `file`, `service`, `store`.",
+      "lineRange": [
+        162,
+        175
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/lifecycle.ts:flushThreadLifecycle",
+      "type": "function",
+      "name": "flushThreadLifecycle",
+      "filePath": "server/threads/lifecycle.ts",
+      "summary": "Implements the `flushThreadLifecycle` operation using `service`, `store`.",
+      "lineRange": [
+        178,
+        183
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/changes.ts",
+      "type": "file",
+      "name": "changes.ts",
+      "filePath": "shared/changes.ts",
+      "summary": "Defines server and desktop Changes data types and helpers for grouping review components and counting affected files.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:shared/changes.ts:groupComponents",
+      "type": "function",
+      "name": "groupComponents",
+      "filePath": "shared/changes.ts",
+      "summary": "Implements the `groupComponents` operation using `group`, `components`.",
+      "lineRange": [
+        47,
+        49
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/changes.ts:changedFileCount",
+      "type": "function",
+      "name": "changedFileCount",
+      "filePath": "shared/changes.ts",
+      "summary": "Implements the `changedFileCount` operation using `components`.",
+      "lineRange": [
+        51,
+        53
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/changes/api.ts",
+      "type": "file",
+      "name": "api.ts",
+      "filePath": "web/changes/api.ts",
+      "summary": "Wraps the renderer's local Changes HTTP requests and exposes structured errors to the review UI.",
+      "tags": [
+        "implementation",
+        "web",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/api.ts:request",
+      "type": "function",
+      "name": "request",
+      "filePath": "web/changes/api.ts",
+      "summary": "Implements the `request` operation using `route`, `init`.",
+      "lineRange": [
+        11,
+        21
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:web/changes/api.ts:ChangesError",
+      "type": "class",
+      "name": "ChangesError",
+      "filePath": "web/changes/api.ts",
+      "summary": "Encapsulates changes error behavior and exposes `constructor`.",
+      "lineRange": [
+        7,
+        9
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/changes/list.ts",
+      "type": "file",
+      "name": "list.ts",
+      "filePath": "web/changes/list.ts",
+      "summary": "Renders Changes writer groups, selectable components, file labels and inline diff hunks.",
+      "tags": [
+        "implementation",
+        "web",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/changes/list.ts:element",
+      "type": "function",
+      "name": "element",
+      "filePath": "web/changes/list.ts",
+      "summary": "Implements the `element` operation using `tag`, `className`, `text`.",
+      "lineRange": [
+        5,
+        10
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/list.ts:hunkNode",
+      "type": "function",
+      "name": "hunkNode",
+      "filePath": "web/changes/list.ts",
+      "summary": "Implements the `hunkNode` operation using `hunk`, `writers`.",
+      "lineRange": [
+        26,
+        41
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:web/changes/list.ts:ChangesList",
+      "type": "class",
+      "name": "ChangesList",
+      "filePath": "web/changes/list.ts",
+      "summary": "Encapsulates changes list behavior and exposes `constructor`, `resetDisclosures`, `render`, `syncSelection`.",
+      "lineRange": [
+        43,
+        233
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/changes/main.ts",
+      "type": "file",
+      "name": "main.ts",
+      "filePath": "web/changes/main.ts",
+      "summary": "Drives the Changes window, refreshing review and job status, reconciling user selection, drafting messages and submitting commits.",
+      "tags": [
+        "implementation",
+        "web",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/changes/main.ts:renderReview",
+      "type": "function",
+      "name": "renderReview",
+      "filePath": "web/changes/main.ts",
+      "summary": "Renders review through `list.render`, `$`, `view?.branch?.replace`.",
+      "lineRange": [
+        51,
+        68
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:showResult",
+      "type": "function",
+      "name": "showResult",
+      "filePath": "web/changes/main.ts",
+      "summary": "Implements the `showResult` operation using `reason`, `commits`, `error`.",
+      "lineRange": [
+        80,
+        91
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:syncActions",
+      "type": "function",
+      "name": "syncActions",
+      "filePath": "web/changes/main.ts",
+      "summary": "Implements the `syncActions` operation through `list.syncSelection`, `message.value.trim`, `jobList.querySelectorAll`.",
+      "lineRange": [
+        93,
+        111
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:requestMessage",
+      "type": "function",
+      "name": "requestMessage",
+      "filePath": "web/changes/main.ts",
+      "summary": "Implements the `requestMessage` operation using `selection`, `manual`.",
+      "lineRange": [
+        130,
+        159
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:renderJobs",
+      "type": "function",
+      "name": "renderJobs",
+      "filePath": "web/changes/main.ts",
+      "summary": "Renders jobs using `project`, `jobs`, `error`.",
+      "lineRange": [
+        168,
+        205
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:loadJobs",
+      "type": "function",
+      "name": "loadJobs",
+      "filePath": "web/changes/main.ts",
+      "summary": "Loads jobs using `project`.",
+      "lineRange": [
+        209,
+        223
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:applyStatus",
+      "type": "function",
+      "name": "applyStatus",
+      "filePath": "web/changes/main.ts",
+      "summary": "Implements the `applyStatus` operation using `next`.",
+      "lineRange": [
+        225,
+        244
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:refresh",
+      "type": "function",
+      "name": "refresh",
+      "filePath": "web/changes/main.ts",
+      "summary": "Implements the `refresh` operation using `hint`, `retry`.",
+      "lineRange": [
+        246,
+        275
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:applyView",
+      "type": "function",
+      "name": "applyView",
+      "filePath": "web/changes/main.ts",
+      "summary": "Implements the `applyView` operation using `project`, `view`.",
+      "lineRange": [
+        277,
+        287
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:submit",
+      "type": "function",
+      "name": "submit",
+      "filePath": "web/changes/main.ts",
+      "summary": "Implements the `submit` operation using `separately`.",
+      "lineRange": [
+        289,
+        320
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:runAction",
+      "type": "function",
+      "name": "runAction",
+      "filePath": "web/changes/main.ts",
+      "summary": "Runs action using `project`, `action`, `success`.",
+      "lineRange": [
+        328,
+        347
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:openScope",
+      "type": "function",
+      "name": "openScope",
+      "filePath": "web/changes/main.ts",
+      "summary": "Opens scope through `review.open`, `scopeFromHash`, `draft.reset`.",
+      "lineRange": [
+        349,
+        359
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/changes/main.ts:watchChanges",
+      "type": "function",
+      "name": "watchChanges",
+      "filePath": "web/changes/main.ts",
+      "summary": "Implements the `watchChanges` operation through `refresh`, `setTimeout`, `JSON.parse`.",
+      "lineRange": [
+        393,
+        405
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/changes/review.test.ts",
+      "type": "file",
+      "name": "review.test.ts",
+      "filePath": "web/changes/review.test.ts",
+      "summary": "Tests exact selection preservation, scoped bulk toggles and explicit prerequisite or Other ticks across Changes refreshes.",
+      "tags": [
+        "test",
+        "web",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/changes/review.ts",
+      "type": "file",
+      "name": "review.ts",
+      "filePath": "web/changes/review.ts",
+      "summary": "Keeps review selection and commit-message draft state consistent across scope changes and refreshed component generations.",
+      "tags": [
+        "implementation",
+        "web",
+        "changes",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/changes/review.ts:scopeFromHash",
+      "type": "function",
+      "name": "scopeFromHash",
+      "filePath": "web/changes/review.ts",
+      "summary": "Implements the `scopeFromHash` operation using `hash`.",
+      "lineRange": [
+        3,
+        5
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:web/changes/review.ts:ChangesReview",
+      "type": "class",
+      "name": "ChangesReview",
+      "filePath": "web/changes/review.ts",
+      "summary": "Encapsulates changes review behavior and exposes `open`, `suspend`, `invalidate`, `apply`.",
+      "lineRange": [
+        7,
+        107
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:web/changes/review.ts:MessageDraft",
+      "type": "class",
+      "name": "MessageDraft",
+      "filePath": "web/changes/review.ts",
+      "summary": "Encapsulates message draft behavior and exposes `reset`, `edit`, `update`, `begin`.",
+      "lineRange": [
+        110,
+        150
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:electron/webServer.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/changes/changesService.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/changes/gitPublication.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/changes/http.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/changes/ledgerWorkerClient.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/index.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/llmSelection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/threads/lifecycle.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:shared/changesPreferences.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:server/changes/http.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "function:server/changes/http.test.ts:setup",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "function:server/changes/http.test.ts:addThread",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.test.ts",
+      "target": "function:server/changes/http.test.ts:captureCommitHarness",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.test.ts:setup",
+      "target": "function:server/index.ts:startServer",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.test.ts:setup",
+      "target": "function:server/threads/store.ts:resetThreadStore",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.test.ts:captureCommitHarness",
+      "target": "function:server/adapters/warmPool.ts:setAgentFactory",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.test.ts:captureCommitHarness",
+      "target": "function:server/adapters/warmPool.ts:stopWarm",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:server/activity.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:server/changes/changesService.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:server/changes/commitSeparately.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:server/changes/ledger.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:server/changes/message.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:server/changes/scanRuntime.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "function:server/changes/http.ts:isLocalChangesRequest",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "function:server/changes/http.ts:isLocalChangesRequest",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "function:server/changes/http.ts:changesStatus",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "function:server/changes/http.ts:changesStatus",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "function:server/changes/http.ts:subscribeChangesStatus",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "function:server/changes/http.ts:subscribeChangesStatus",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "function:server/changes/http.ts:readJson",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "function:server/changes/http.ts:changeRoutes",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/http.ts",
+      "target": "function:server/changes/http.ts:changeRoutes",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.ts:changesStatus",
+      "target": "function:shared/changes.ts:changedFileCount",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.ts:changesStatus",
+      "target": "function:shared/changes.ts:groupComponents",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.ts:subscribeChangesStatus",
+      "target": "function:server/changes/http.ts:changesStatus",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.ts:changeRoutes",
+      "target": "function:server/changes/http.ts:isLocalChangesRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.ts:changeRoutes",
+      "target": "function:server/changes/http.ts:changesStatus",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.ts:changeRoutes",
+      "target": "function:server/changes/http.ts:readJson",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.ts:changeRoutes",
+      "target": "function:electron/settings.ts:readChangesPreferences",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.ts:changeRoutes",
+      "target": "function:server/changes/message.ts:prepareCommitMessage",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.ts:changeRoutes",
+      "target": "function:server/activity.ts:beginTask",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/http.ts:changeRoutes",
+      "target": "function:server/changes/commitSeparately.ts:commitReviewedChanges",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.test.ts",
+      "target": "file:server/changes/evidence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.test.ts",
+      "target": "file:server/changes/ledger.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.test.ts",
+      "target": "file:server/changes/ledgerWorkerClient.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.test.ts",
+      "target": "file:server/changes/lineDiff.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.test.ts",
+      "target": "file:server/changes/persistence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.test.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/ledger.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/adapters/nativeProcess.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/chain.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/commitOwnership.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/commitRecovery.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/commitTransaction.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/components.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/entries.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/evidence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/messageContext.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/persistence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "function:server/changes/ledger.ts:blobIds",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "function:server/changes/ledger.ts:normalizeChanges",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "function:server/changes/ledger.ts:expire",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "function:server/changes/ledger.ts:applyPending",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "function:server/changes/ledger.ts:summarizeJob",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "function:server/changes/ledger.ts:rebaseState",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "function:server/changes/ledger.ts:observeHeldRollbacks",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "function:server/changes/ledger.ts:explainFrozenGaps",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "function:server/changes/ledger.ts:reconnectHeldRollbacks",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "function:server/changes/ledger.ts:replayHeld",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "class:server/changes/ledger.ts:LedgerCommitPinnedError",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "class:server/changes/ledger.ts:LedgerCommitPinnedError",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "class:server/changes/ledger.ts:LedgerStore",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledger.ts",
+      "target": "class:server/changes/ledger.ts:LedgerStore",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:normalizeChanges",
+      "target": "function:server/changes/evidence.ts:exactText",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:normalizeChanges",
+      "target": "function:server/changes/evidence.ts:parsePatch",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:applyPending",
+      "target": "function:server/changes/project.ts:pathAcceptsEvidence",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:applyPending",
+      "target": "function:server/changes/chain.ts:place",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:applyPending",
+      "target": "function:server/changes/chain.ts:insert",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:rebaseState",
+      "target": "function:server/changes/entries.ts:storeEntry",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:rebaseState",
+      "target": "function:server/changes/project.ts:readBaseEntry",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:rebaseState",
+      "target": "function:server/changes/entries.ts:sameEntry",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:rebaseState",
+      "target": "function:server/changes/chain.ts:changeBase",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:rebaseState",
+      "target": "function:server/changes/ledger.ts:expire",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:observeHeldRollbacks",
+      "target": "function:server/changes/chain.ts:tip",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:observeHeldRollbacks",
+      "target": "function:server/changes/project.ts:readWorkingEntry",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:observeHeldRollbacks",
+      "target": "function:server/changes/persistence.ts:hash",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:explainFrozenGaps",
+      "target": "function:server/changes/project.ts:sameHead",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:explainFrozenGaps",
+      "target": "function:server/changes/chain.ts:place",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:explainFrozenGaps",
+      "target": "function:server/changes/chain.ts:insert",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:explainFrozenGaps",
+      "target": "function:server/changes/commitOwnership.ts:verifyLateCommitEdit",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:reconnectHeldRollbacks",
+      "target": "function:server/changes/chain.ts:observe",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:reconnectHeldRollbacks",
+      "target": "function:server/changes/entries.ts:sameEntry",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:reconnectHeldRollbacks",
+      "target": "function:server/changes/chain.ts:tip",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:reconnectHeldRollbacks",
+      "target": "function:server/changes/chain.ts:place",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:reconnectHeldRollbacks",
+      "target": "function:server/changes/chain.ts:insert",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:replayHeld",
+      "target": "function:server/changes/ledger.ts:expire",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:replayHeld",
+      "target": "function:server/changes/project.ts:sameHead",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:replayHeld",
+      "target": "function:server/changes/ledger.ts:rebaseState",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:replayHeld",
+      "target": "function:server/changes/ledger.ts:reconnectHeldRollbacks",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledger.ts:replayHeld",
+      "target": "function:server/changes/ledger.ts:applyPending",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerLease.test.ts",
+      "target": "file:server/changes/persistence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerLease.ts",
+      "target": "function:server/changes/ledgerLease.ts:isLedgerLeaseRefused",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerLease.ts",
+      "target": "function:server/changes/ledgerLease.ts:isLedgerLeaseRefused",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerLease.ts",
+      "target": "function:server/changes/ledgerLease.ts:lockLinuxDescriptor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerLease.ts",
+      "target": "class:server/changes/ledgerLease.ts:LedgerLeaseRefusedError",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerLease.ts",
+      "target": "class:server/changes/ledgerLease.ts:LedgerLeaseRefusedError",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerLease.ts",
+      "target": "class:server/changes/ledgerLease.ts:LedgerLease",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerLease.ts",
+      "target": "class:server/changes/ledgerLease.ts:LedgerLease",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorker.ts",
+      "target": "file:server/changes/ledger.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorker.ts",
+      "target": "file:server/changes/ledgerLease.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorker.ts",
+      "target": "file:server/changes/ledgerWorkerClient.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorker.ts",
+      "target": "file:server/changes/persistence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorker.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorker.ts",
+      "target": "function:server/changes/ledgerWorker.ts:scheduleExpiry",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorker.ts",
+      "target": "function:server/changes/ledgerWorker.ts:receive",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledgerWorker.ts:scheduleExpiry",
+      "target": "function:server/changes/ledgerWorker.ts:scheduleExpiry",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledgerWorker.ts:receive",
+      "target": "function:server/changes/project.ts:discoverLedgerProject",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledgerWorker.ts:receive",
+      "target": "function:server/changes/ledgerWorker.ts:scheduleExpiry",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/ledgerWorker.ts:receive",
+      "target": "function:server/changes/ledgerLease.ts:isLedgerLeaseRefused",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "file:server/changes/commitOwnership.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "file:server/changes/commitRecovery.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "file:server/changes/commitTransaction.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "file:server/changes/evidence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "file:server/changes/ledger.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "file:server/changes/ledgerLease.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "function:server/changes/ledgerWorkerClient.ts:isLedgerCommitPinned",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "function:server/changes/ledgerWorkerClient.ts:isLedgerCommitPinned",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "class:server/changes/ledgerWorkerClient.ts:LedgerWorkerClient",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/ledgerWorkerClient.ts",
+      "target": "class:server/changes/ledgerWorkerClient.ts:LedgerWorkerClient",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/lineDiff.ts",
+      "target": "function:server/changes/lineDiff.ts:lineDiff",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/lineDiff.ts",
+      "target": "function:server/changes/lineDiff.ts:lineDiff",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/lineDiff.ts",
+      "target": "function:server/changes/lineDiff.ts:lineCount",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/lineDiff.ts",
+      "target": "function:server/changes/lineDiff.ts:lineCount",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/lineDiff.ts",
+      "target": "function:server/changes/lineDiff.ts:hunkAlternatives",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/lineDiff.ts",
+      "target": "function:server/changes/lineDiff.ts:hunkAlternatives",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/lineDiff.ts:lineDiff",
+      "target": "function:server/changes/lineDiff.ts:lineCount",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/lineDiff.ts:hunkAlternatives",
+      "target": "function:server/changes/lineDiff.ts:lineDiff",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "file:server/adapters/llmApi.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "file:server/changes/components.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "file:server/changes/messageContext.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "file:server/changes/scanRuntime.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "file:server/llmSelection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "function:server/changes/message.ts:generateMessage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "function:server/changes/message.ts:prepareCommitMessage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/message.ts",
+      "target": "function:server/changes/message.ts:prepareCommitMessage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/message.ts:generateMessage",
+      "target": "function:server/llmSelection.ts:settledSelection",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/message.ts:generateMessage",
+      "target": "function:server/adapters/llmApi.ts:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/message.ts:generateMessage",
+      "target": "function:server/adapters/warmPool.ts:harnessRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/message.ts:prepareCommitMessage",
+      "target": "function:server/changes/components.ts:changeWriterId",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/message.ts:prepareCommitMessage",
+      "target": "function:server/changes/components.ts:getComponentDiff",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/message.ts:prepareCommitMessage",
+      "target": "function:server/changes/message.ts:generateMessage",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/messageContext.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/messageContext.ts",
+      "target": "function:server/changes/messageContext.ts:recentMessages",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/messageContext.ts",
+      "target": "function:server/changes/messageContext.ts:threadMessageContext",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/messageContext.ts",
+      "target": "function:server/changes/messageContext.ts:threadMessageContext",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/messageContext.ts",
+      "target": "function:server/changes/messageContext.ts:closedMessageContext",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/messageContext.ts",
+      "target": "function:server/changes/messageContext.ts:closedMessageContext",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/messageContext.ts:threadMessageContext",
+      "target": "function:server/changes/messageContext.ts:recentMessages",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/messageContext.ts:closedMessageContext",
+      "target": "function:server/changes/messageContext.ts:recentMessages",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "file:server/changes/entries.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "file:server/changes/evidence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "file:server/changes/ledgerLease.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "file:server/threads/persist.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "function:server/changes/persistence.ts:ledgerFile",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "function:server/changes/persistence.ts:ledgerFile",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "function:server/changes/persistence.ts:readRegular",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "function:server/changes/persistence.ts:writeAtomic",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "function:server/changes/persistence.ts:hash",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "function:server/changes/persistence.ts:hash",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "class:server/changes/persistence.ts:LedgerPersistence",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "class:server/changes/persistence.ts:LedgerPersistence",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/persistence.ts",
+      "target": "class:server/changes/persistence.ts:DiskContent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/persistence.ts:ledgerFile",
+      "target": "function:server/threads/persist.ts:threadsFile",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.test.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "file:server/changes/project.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "file:server/changes/entries.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "file:server/changes/evidence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:runGit",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:assertIdentity",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:assertOutsideGitStorage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:assertOutsideGitStorage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:discoverLedgerProject",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:discoverLedgerProject",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:readLedgerHead",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:readLedgerHead",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:sameHead",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:sameHead",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:evidencePath",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:evidencePath",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:pathWithinProject",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:pathStatus",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:pathAcceptsEvidence",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:pathAcceptsEvidence",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:readWorkingEntry",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:readWorkingEntry",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:readBaseEntry",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/project.ts",
+      "target": "function:server/changes/project.ts:readBaseEntry",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:assertOutsideGitStorage",
+      "target": "function:server/changes/project.ts:runGit",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:discoverLedgerProject",
+      "target": "function:server/changes/evidence.ts:exactText",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:discoverLedgerProject",
+      "target": "function:server/changes/project.ts:runGit",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:discoverLedgerProject",
+      "target": "function:server/changes/project.ts:assertIdentity",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:readLedgerHead",
+      "target": "function:server/changes/project.ts:assertIdentity",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:evidencePath",
+      "target": "function:server/changes/evidence.ts:exactText",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:evidencePath",
+      "target": "function:server/changes/project.ts:pathWithinProject",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:pathWithinProject",
+      "target": "function:server/changes/evidence.ts:exactText",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:pathStatus",
+      "target": "function:server/changes/project.ts:pathWithinProject",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:pathAcceptsEvidence",
+      "target": "function:server/changes/project.ts:assertIdentity",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:pathAcceptsEvidence",
+      "target": "function:server/changes/project.ts:pathStatus",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:readWorkingEntry",
+      "target": "function:server/changes/project.ts:assertIdentity",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:readWorkingEntry",
+      "target": "function:server/changes/project.ts:pathStatus",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:readBaseEntry",
+      "target": "function:server/changes/project.ts:assertIdentity",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/project.ts:readBaseEntry",
+      "target": "function:server/changes/project.ts:pathWithinProject",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.test.ts",
+      "target": "file:server/changes/commitTransaction.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.test.ts",
+      "target": "file:server/changes/components.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.test.ts",
+      "target": "file:server/changes/evidence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.test.ts",
+      "target": "file:server/changes/ledger.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.test.ts",
+      "target": "file:server/changes/ledgerWorkerClient.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.test.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.test.ts",
+      "target": "file:server/changes/scanRuntime.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.test.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "file:server/changes/scanRuntime.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.test.ts",
+      "target": "function:server/changes/scanRuntime.test.ts:fixture",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "file:server/changes/commitTransaction.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "file:server/changes/components.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "file:server/changes/entries.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "file:server/changes/gitPublication.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "file:server/changes/gitScan.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "file:server/changes/ledger.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "file:server/changes/ledgerWorkerClient.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "function:server/changes/scanRuntime.ts:reconcile",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "function:server/changes/scanRuntime.ts:isGitScanUnavailable",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "function:server/changes/scanRuntime.ts:isGitScanUnavailable",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "class:server/changes/scanRuntime.ts:ScanRuntime",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/scanRuntime.ts",
+      "target": "class:server/changes/scanRuntime.ts:ScanRuntime",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/changes/scanRuntime.ts:reconcile",
+      "target": "function:server/changes/entries.ts:sameEntry",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.test.ts",
+      "target": "file:server/adapters/nativeProcess.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.test.ts",
+      "target": "file:server/changes/ledgerLease.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.test.ts",
+      "target": "file:server/changes/ledgerWorkerClient.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.test.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "file:server/changes/writers.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "file:server/adapters/nativeProcess.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "file:server/changes/evidence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "file:server/changes/ledgerLease.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "file:server/changes/ledgerWorkerClient.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "class:server/changes/writers.ts:WriterRegistry",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "class:server/changes/writers.ts:WriterRegistry",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "class:server/changes/writers.ts:WriterExecution",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/changes/writers.ts",
+      "target": "class:server/changes/writers.ts:WriterExecution",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:server/changes/changesService.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:server/changes/http.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:server/memory.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:server/session.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "function:server/index.ts:startServer",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/index.ts",
+      "target": "function:server/index.ts:startServer",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/index.ts:startServer",
+      "target": "function:server/changes/http.ts:changeRoutes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/index.ts:startServer",
+      "target": "function:electron/settings.ts:readChangesPreferences",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/index.ts:startServer",
+      "target": "function:server/project.ts:watchProject",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/index.ts:startServer",
+      "target": "function:server/project.ts:projectFile",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/index.ts:startServer",
+      "target": "function:server/adapters/warmPool.ts:warmStatus",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/index.ts:startServer",
+      "target": "function:server/changes/http.ts:subscribeChangesStatus",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/index.ts:startServer",
+      "target": "function:server/changes/http.ts:isLocalChangesRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/index.ts:startServer",
+      "target": "function:server/memory.ts:watchMemory",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sourceControlGate.test.ts",
+      "target": "file:server/changes/changesService.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sourceControlGate.test.ts",
+      "target": "file:server/index.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sourceControlGate.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sourceControlGate.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.lease.test.ts",
+      "target": "file:server/changes/changesService.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.lease.test.ts",
+      "target": "file:server/changes/ledgerWorkerClient.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.lease.test.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.lease.test.ts",
+      "target": "file:server/threads/lifecycle.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.lease.test.ts",
+      "target": "file:server/threads/persist.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.lease.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "file:server/changes/changesService.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "file:server/changes/deleteFlows.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "file:server/changes/messageContext.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "file:server/changes/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:threadDeleteTarget",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:threadDeleteTarget",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:legacyPreflight",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:previewThreadDeletes",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:previewThreadDeletes",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:deleteThreads",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:deleteThreads",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:savedNativeSession",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:savedNativeSession",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:applyCompletion",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:refreshThreadCompletion",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:refreshThreadCompletion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:refreshThreadCompletions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:monitorThreadCompletion",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:monitorThreadCompletion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:restoreThreadLifecycle",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:restoreThreadLifecycle",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:flushThreadLifecycle",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "function:server/threads/lifecycle.ts:flushThreadLifecycle",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:threadDeleteTarget",
+      "target": "function:server/changes/messageContext.ts:threadMessageContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:legacyPreflight",
+      "target": "function:server/changes/project.ts:discoverLedgerProject",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:previewThreadDeletes",
+      "target": "function:server/threads/lifecycle.ts:threadDeleteTarget",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:previewThreadDeletes",
+      "target": "function:server/threads/lifecycle.ts:legacyPreflight",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:previewThreadDeletes",
+      "target": "function:server/threads/lifecycle.ts:applyCompletion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:deleteThreads",
+      "target": "function:server/threads/lifecycle.ts:threadDeleteTarget",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:deleteThreads",
+      "target": "function:server/threads/lifecycle.ts:legacyPreflight",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:applyCompletion",
+      "target": "function:server/threads/lifecycle.ts:savedNativeSession",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:refreshThreadCompletion",
+      "target": "function:server/threads/lifecycle.ts:refreshThreadCompletions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:refreshThreadCompletions",
+      "target": "function:server/threads/lifecycle.ts:threadDeleteTarget",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:refreshThreadCompletions",
+      "target": "function:server/threads/lifecycle.ts:applyCompletion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/lifecycle.ts:monitorThreadCompletion",
+      "target": "function:server/threads/lifecycle.ts:refreshThreadCompletions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/changes.ts",
+      "target": "function:shared/changes.ts:groupComponents",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/changes.ts",
+      "target": "function:shared/changes.ts:groupComponents",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/changes.ts",
+      "target": "function:shared/changes.ts:changedFileCount",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/changes.ts",
+      "target": "function:shared/changes.ts:changedFileCount",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/api.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/api.ts",
+      "target": "function:web/changes/api.ts:request",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/api.ts",
+      "target": "class:web/changes/api.ts:ChangesError",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/api.ts",
+      "target": "class:web/changes/api.ts:ChangesError",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/list.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/list.ts",
+      "target": "file:web/changes/api.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/list.ts",
+      "target": "file:web/changes/review.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/list.ts",
+      "target": "function:web/changes/list.ts:element",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/list.ts",
+      "target": "function:web/changes/list.ts:element",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/list.ts",
+      "target": "function:web/changes/list.ts:hunkNode",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/list.ts",
+      "target": "class:web/changes/list.ts:ChangesList",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/list.ts",
+      "target": "class:web/changes/list.ts:ChangesList",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/list.ts:hunkNode",
+      "target": "function:web/changes/list.ts:element",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "file:web/changes/api.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "file:web/changes/changes.css",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "file:web/changes/list.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "file:web/changes/review.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:renderReview",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:showResult",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:syncActions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:requestMessage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:renderJobs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:loadJobs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:applyStatus",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:refresh",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:applyView",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:submit",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:runAction",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:openScope",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/main.ts",
+      "target": "function:web/changes/main.ts:watchChanges",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:renderReview",
+      "target": "function:web/changes/list.ts:element",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:showResult",
+      "target": "function:web/changes/list.ts:element",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:renderJobs",
+      "target": "function:web/changes/list.ts:element",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:renderJobs",
+      "target": "function:web/changes/main.ts:runAction",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:renderJobs",
+      "target": "function:web/changes/main.ts:syncActions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:loadJobs",
+      "target": "function:web/changes/main.ts:renderJobs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:applyStatus",
+      "target": "function:web/changes/main.ts:renderJobs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:applyStatus",
+      "target": "function:web/changes/main.ts:showResult",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:applyStatus",
+      "target": "function:web/changes/main.ts:renderReview",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:refresh",
+      "target": "function:web/changes/main.ts:applyStatus",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:refresh",
+      "target": "function:web/changes/main.ts:loadJobs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:refresh",
+      "target": "function:web/changes/main.ts:applyView",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:refresh",
+      "target": "function:web/changes/main.ts:refresh",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:refresh",
+      "target": "function:web/changes/main.ts:renderReview",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:applyView",
+      "target": "function:web/changes/main.ts:renderReview",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:applyView",
+      "target": "function:web/changes/main.ts:showResult",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:submit",
+      "target": "function:web/changes/main.ts:syncActions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:submit",
+      "target": "function:web/changes/main.ts:showResult",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:runAction",
+      "target": "function:web/changes/main.ts:syncActions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:runAction",
+      "target": "function:web/changes/main.ts:showResult",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:openScope",
+      "target": "function:web/changes/review.ts:scopeFromHash",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:openScope",
+      "target": "function:web/changes/main.ts:showResult",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:openScope",
+      "target": "function:web/changes/main.ts:renderReview",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:openScope",
+      "target": "function:web/changes/main.ts:refresh",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/changes/main.ts:watchChanges",
+      "target": "function:web/changes/main.ts:refresh",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/review.test.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/review.test.ts",
+      "target": "file:web/changes/review.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/review.ts",
+      "target": "file:web/changes/review.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/review.ts",
+      "target": "file:shared/changes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/review.ts",
+      "target": "function:web/changes/review.ts:scopeFromHash",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/review.ts",
+      "target": "function:web/changes/review.ts:scopeFromHash",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/review.ts",
+      "target": "class:web/changes/review.ts:ChangesReview",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/review.ts",
+      "target": "class:web/changes/review.ts:ChangesReview",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/review.ts",
+      "target": "class:web/changes/review.ts:MessageDraft",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/changes/review.ts",
+      "target": "class:web/changes/review.ts:MessageDraft",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

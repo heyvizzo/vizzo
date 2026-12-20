@@ -22,7 +22,7 @@ import { createThreadPanels, markerLook, askingLabel, STATE_LABEL, type PanelSna
 import { MARKER, OVERHANG, TAIL, TAIL_REACH, TAIL_GAP, PANEL_WIDTH, PANEL_HEIGHT, tailOffset, markerPoint, type Spot, type MarkerGeometry } from "./threadLayout.ts";
 
 export { markerPoint, panelPosition } from "./threadLayout.ts";
-export { STATE_LABEL, deleteConfirmation } from "./threadPanel.ts";
+export { STATE_LABEL, deleteConfirmation, FORCE_DELETE_NOTE } from "./threadPanel.ts";
 
 /** Markers of threads on one element sit side by side, this far apart. */
 const MARKER_STEP = 24;

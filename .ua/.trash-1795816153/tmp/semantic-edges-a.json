@@ -1,0 +1,292 @@
+[
+  {
+    "sourcePath": "docs/ARCHITECTURE.md",
+    "targetPath": "shared/protocol.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/ARCHITECTURE.md",
+    "targetPath": "shared/pointing.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/ARCHITECTURE.md",
+    "targetPath": "shared/annotations.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/ARCHITECTURE.md",
+    "targetPath": "server/traceStore.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/ARCHITECTURE.md",
+    "targetPath": "server/centralSession.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-drawing.md",
+    "targetPath": "shared/annotations.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-drawing.md",
+    "targetPath": "web/cursor/drawingOverlay.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-drawing.md",
+    "targetPath": "electron/page-preload.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-drawing.md",
+    "targetPath": "electron/main.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-drawing.md",
+    "targetPath": "electron/preload.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-drawing.md",
+    "targetPath": "web/cursor/pageBridge.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-drawing.md",
+    "targetPath": "web/chat/main.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-threads.md",
+    "targetPath": "shared/threads.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-threads.md",
+    "targetPath": "shared/protocol.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-threads.md",
+    "targetPath": "shared/anchor.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-source-control.md",
+    "targetPath": "server/changes/writers.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-source-control.md",
+    "targetPath": "shared/changes.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-source-control.md",
+    "targetPath": "web/changes.html",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-source-control.md",
+    "targetPath": "electron/main.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "docs/PLAN-source-control.md",
+    "targetPath": "electron/shell/index.html",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+    "targetPath": "web/chat/settings.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+    "targetPath": "web/chat/settings.test.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+    "targetPath": "docs/ARCHITECTURE.md",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+    "targetPath": "package.json",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+    "targetPath": "scripts/build-dmg-background.sh",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+    "targetPath": "scripts/dmg-background.swift",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+    "targetPath": "scripts/release.sh",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/vizzo-codebase-2026-11-27.md",
+    "targetPath": "web/chat/main.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/vizzo-codebase-2026-11-27.md",
+    "targetPath": "shared/pointing.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/vizzo-codebase-2026-11-27.md",
+    "targetPath": "electron/page-preload.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/vizzo-codebase-2026-11-27.md",
+    "targetPath": "electron/threadPanel.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/vizzo-codebase-2026-11-27.md",
+    "targetPath": "web/settings/main.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/vizzo-codebase-2026-11-27.md",
+    "targetPath": "server/speechEngines.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/vizzo-codebase-2026-11-27.md",
+    "targetPath": "server/changes/components.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/vizzo-codebase-2026-11-27.md",
+    "targetPath": "server/changes/changesService.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/vizzo-codebase-2026-11-27.md",
+    "targetPath": "server/changes/commitTransaction.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "deep-dive/interruption-behavior-2026-11-16.md",
+    "targetPath": "web/chat/main.ts",
+    "type": "documents"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "electron/main.ts",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "electron/preload.ts",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "electron/page-preload.ts",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "electron/panel-preload.ts",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "electron/changes-preload.ts",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "scripts/build-native.sh",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "scripts/release.sh",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "scripts/setup-local-tts.sh",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "scripts/setup-local-stt.sh",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "scripts/build-icon.sh",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "package.json",
+    "targetPath": "scripts/build-dmg-background.sh",
+    "type": "configures"
+  },
+  {
+    "sourcePath": "scripts/setup-local-stt.sh",
+    "targetPath": "scripts/ensure-uv.sh",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "scripts/setup-local-tts.sh",
+    "targetPath": "scripts/ensure-uv.sh",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "scripts/build-dmg-background.sh",
+    "targetPath": "scripts/dmg-background.swift",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "scripts/build-icon.sh",
+    "targetPath": "scripts/icon-compose.swift",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "electron/main.ts",
+    "targetPath": "electron/shell/index.html",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "electron/main.ts",
+    "targetPath": "electron/shell/folder.html",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "electron/main.ts",
+    "targetPath": "electron/shell/divider.html",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "electron/main.ts",
+    "targetPath": "electron/shell/tooltip.html",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "electron/main.ts",
+    "targetPath": "electron/shell/gate.html",
+    "type": "depends_on"
+  },
+  {
+    "sourcePath": "electron/threadPanel.ts",
+    "targetPath": "electron/shell/thread-panel.html",
+    "type": "depends_on"
+  }
+]

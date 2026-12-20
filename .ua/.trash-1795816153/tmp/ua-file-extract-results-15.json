@@ -1,0 +1,222 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 3,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 3
+    }
+  },
+  "results": [
+    {
+      "path": "deep-dive/interruption-behavior-2026-11-16.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 44,
+      "nonEmptyLines": 30,
+      "sections": [
+        {
+          "heading": "Vizzo interruption behavior",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Evidence from the two requests",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "When interruption cancels work",
+          "level": 2,
+          "line": 22
+        },
+        {
+          "heading": "Key components and why the behavior occurs",
+          "level": 2,
+          "line": 36
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "deep-dive/trace-default-and-dmg-layout-2026-11-27.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 138,
+      "nonEmptyLines": 92,
+      "sections": [
+        {
+          "heading": "AntiVibe Deep Dive into Trace Defaults and the macOS Installer",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Overview",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Code Walkthrough",
+          "level": 2,
+          "line": 13
+        },
+        {
+          "heading": "`web/chat/settings.ts`",
+          "level": 3,
+          "line": 15
+        },
+        {
+          "heading": "`web/chat/settings.test.ts`",
+          "level": 3,
+          "line": 36
+        },
+        {
+          "heading": "`docs/ARCHITECTURE.md`",
+          "level": 3,
+          "line": 47
+        },
+        {
+          "heading": "`package.json`",
+          "level": 3,
+          "line": 55
+        },
+        {
+          "heading": "How the artwork generator fits",
+          "level": 3,
+          "line": 70
+        },
+        {
+          "heading": "Concepts Explained",
+          "level": 2,
+          "line": 76
+        },
+        {
+          "heading": "Default-on preferences and compatibility",
+          "level": 3,
+          "line": 84
+        },
+        {
+          "heading": "Run configuration and structured trace records",
+          "level": 3,
+          "line": 88
+        },
+        {
+          "heading": "Layout coordinates and repeatable packaging",
+          "level": 3,
+          "line": 94
+        },
+        {
+          "heading": "Learning Resources",
+          "level": 2,
+          "line": 98
+        },
+        {
+          "heading": "Official documentation",
+          "level": 3,
+          "line": 100
+        },
+        {
+          "heading": "Tutorials and video",
+          "level": 3,
+          "line": 106
+        },
+        {
+          "heading": "Related concepts",
+          "level": 3,
+          "line": 112
+        },
+        {
+          "heading": "Related Code in This Project",
+          "level": 2,
+          "line": 118
+        },
+        {
+          "heading": "Verification",
+          "level": 2,
+          "line": 129
+        },
+        {
+          "heading": "Next Steps",
+          "level": 2,
+          "line": 134
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 19
+      }
+    },
+    {
+      "path": "deep-dive/vizzo-codebase-2026-11-27.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 56,
+      "nonEmptyLines": 39,
+      "sections": [
+        {
+          "heading": "Vizzo codebase deep dive",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Overview",
+          "level": 2,
+          "line": 5
+        },
+        {
+          "heading": "Key components",
+          "level": 2,
+          "line": 24
+        },
+        {
+          "heading": "Concepts and decisions",
+          "level": 2,
+          "line": 32
+        },
+        {
+          "heading": "Align the word with the pointer",
+          "level": 3,
+          "line": 34
+        },
+        {
+          "heading": "Stream the response while work continues",
+          "level": 3,
+          "line": 38
+        },
+        {
+          "heading": "Give each kind of work a matching lifetime",
+          "level": 3,
+          "line": 42
+        },
+        {
+          "heading": "Other subsystems",
+          "level": 2,
+          "line": 46
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 8
+      }
+    }
+  ]
+}

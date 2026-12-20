@@ -1,0 +1,424 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-27T21:48:41.564Z",
+  "files": {
+    "shared/protocol.ts": {
+      "overview": "This file is the TypeScript contract for Vizzo’s JSON WebSocket messages. It describes how a renderer identifies turns and background work, how the server returns speech events and results, and which client payloads get runtime checks.",
+      "sections": [
+        {
+          "title": "Client turn and task messages",
+          "lineRange": [
+            300,
+            346
+          ],
+          "explanation": "The client uses the same `turnId` to associate cursor samples, the first audio sample, release, playback, and interruption with its active turn. A `TaskRef` separately identifies work that can outlive that turn, either a background job or an element thread.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Server events and speech framing",
+          "lineRange": [
+            348,
+            391
+          ],
+          "explanation": "The server interleaves transcription, decisions, model output, and speech controls on the WebSocket. `audio.segment` gives the renderer the segment boundaries while `notice` and `thread.say` label audio that can arrive outside an active turn.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Usage and run record",
+          "lineRange": [
+            393,
+            441
+          ],
+          "explanation": "`Usage` keeps provider-specific accounting data, including the actual solver tier and model when a saved session keeps its original choice. `RunRecord` collects turn content, clock synchronization, marks, metrics, and costs in the object sent with `turn.done`.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Selective runtime checks",
+          "lineRange": [
+            443,
+            491
+          ],
+          "explanation": "`parseClientMsg` starts with `unknown`, checks the message envelope, then validates drawing annotations and selected thread mutation payloads. The final cast gives handlers a discriminated union, so a new variant can still need its own runtime checks even when its types compile.",
+          "tourOrder": 3
+        }
+      ]
+    },
+    "server/index.ts": {
+      "overview": "The voice server creates a single HTTP listener and attaches the WebSocket used for renderer sessions. It also hosts the local APIs through which the desktop surfaces obtain project, model, speech, and Changes state.",
+      "sections": [
+        {
+          "title": "HTTP setup and Changes revision",
+          "lineRange": [
+            34,
+            59
+          ],
+          "explanation": "`startServer` wires the project watcher and routes Changes requests through a dedicated handler. A captured source-control revision lets that handler check that its permission to use Changes still holds when a request reaches a later stage.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Saved session and project routes",
+          "lineRange": [
+            60,
+            98
+          ],
+          "explanation": "The session endpoints either transfer a saved context into the conversation or await release for a terminal handoff. The project routes serve approved files and emit save notifications on a separate server-sent event stream.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Model and trace settings routes",
+          "lineRange": [
+            99,
+            155
+          ],
+          "explanation": "Settings gets provider availability, model lists, and selection state over HTTP. The trace routes reveal, clear, or inspect the local trace log, while the model selection route accepts and saves a new selection.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Local transcription and health",
+          "lineRange": [
+            201,
+            238
+          ],
+          "explanation": "The standalone transcription endpoint accepts an audio buffer for an on-device model and closes its recognizer in `finally`. The health response provides readiness and credential-presence signals to the local UI.",
+          "tourOrder": 4
+        },
+        {
+          "title": "WebSocket connection modes",
+          "lineRange": [
+            240,
+            266
+          ],
+          "explanation": "The `/ws` listener distinguishes a Changes watcher from a voice connection. A voice connection gets a `Session` with injected orchestration options, while the Changes subscribers receive generation or status events.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Listen and coordinated shutdown",
+          "lineRange": [
+            268,
+            302
+          ],
+          "explanation": "The promise resolves with the actual listening port, so callers can request an ephemeral port. The returned `close` method terminates WebSockets and releases the project watcher, status subscription, event streams, and HTTP listener together.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "server/session.ts": {
+      "overview": "A `Session` owns one renderer WebSocket and coordinates the active voice or typed turn on that connection. It handles the wire events and playback acknowledgments while passing provider work to the selected orchestrator.",
+      "sections": [
+        {
+          "title": "Connection lifecycle and framing",
+          "lineRange": [
+            138,
+            176
+          ],
+          "explanation": "The message listener dispatches binary PCM separately from parsed JSON controls. The connection subscribes to the current thread snapshot and disposes of its turn, speaking floor, and connection state when the socket closes.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Active turn event dispatch",
+          "lineRange": [
+            178,
+            229
+          ],
+          "explanation": "The `switch` routes cursor, page context, audio-start, release, and playback updates to the matching turn. Release changes the turn state before invoking its handler, and changing the speaking session makes the user’s new live turn take priority over announcements.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Interruptions and thread actions",
+          "lineRange": [
+            230,
+            317
+          ],
+          "explanation": "A cancel clears the active turn and can preserve its partial conversational reply when memory is enabled. Thread reset and deletion use separate asynchronous actions with a source-control revision check for commit choices, while stop messages select a job or a thread by its task reference.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Orchestrator context and clock",
+          "lineRange": [
+            351,
+            411
+          ],
+          "explanation": "`startTurn` cancels older handlers, normalizes the model config, and allocates state for one turn. The orchestrator gets callbacks for client-clock timing and page context, and guards on outgoing messages prevent an older turn from writing into its replacement.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Playback and run completion",
+          "lineRange": [
+            413,
+            445
+          ],
+          "explanation": "The session records a memory-enabled reply before waiting for the renderer to acknowledge played segments. After the bounded playback wait it emits the run record and can persist it with timing, cost, and thread accounting.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "server/orchestrators/pipeline.ts": {
+      "overview": "This orchestrator turns speech or typed input into a routed reply, an element-thread request, or a background job. It coordinates model adapters and speech segment timing through injected dependencies and the per-turn `TurnBase` lifecycle.",
+      "sections": [
+        {
+          "title": "Streaming speech segments",
+          "lineRange": [
+            74,
+            150
+          ],
+          "explanation": "`SegmentTts` can begin opening the provider while it still has neither text nor an assigned output label. The queues preserve text sent before the stream opens and audio received before labeling, and `cut` releases both the provider and the output wait.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Per-turn setup and transcription",
+          "lineRange": [
+            153,
+            234
+          ],
+          "explanation": "The factory builds a `TurnBase`, collects model and speech usage through callbacks, and can warm recognition and the first synthesis stream. Typed turns supply synthetic words, while spoken turns await recognition before resolving pointing and collecting different amounts of page context for the router and solver.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Streaming route decisions",
+          "lineRange": [
+            289,
+            345
+          ],
+          "explanation": "The router can stream spoken text and a decision as it generates them, allowing synthesis before the whole routing response completes. The handler computes whether delegation runs in the current turn or in the background using the thread plan, available background channel, and estimated duration.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Thread and job handoff",
+          "lineRange": [
+            347,
+            403
+          ],
+          "explanation": "The pipeline records user input and immediate speech for a matched thread before preparing a richer solver request. Telling a saved result, submitting thread work, and starting a central job take different paths while keeping the current turn’s audio lifecycle intact.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Inline solver and progress audio",
+          "lineRange": [
+            405,
+            500
+          ],
+          "explanation": "An inline solve can use the thread runner, the central saved session, or a fresh solver agent. Optional fillers occupy the speaking channel until the solver’s spoken line is ready, at which point the answer can cut them short.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Long-running work and cleanup",
+          "lineRange": [
+            501,
+            594
+          ],
+          "explanation": "A race between solver completion, turn completion, and the handoff timer can promote the same running request to background work. The returned handlers accept audio until the turn ends, commit recognition on release for spoken turns, and give the session a completion promise.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "server/adapters/claude.ts": {
+      "overview": "This adapter constructs prompts and interprets streamed output for Vizzo’s router, progress lines, and solver. The role interfaces also work with direct model APIs and several native coding harnesses.",
+      "sections": [
+        {
+          "title": "Prompt and role configuration",
+          "lineRange": [
+            143,
+            234
+          ],
+          "explanation": "Each role combines its prompt file with output instructions or project context. Solver prompts include the current saved instruction scopes, and fast requests dispatch through either a direct provider API or a harness with flattened conversation text.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Formatting references for prompts",
+          "lineRange": [
+            243,
+            272
+          ],
+          "explanation": "`formatPointingForPrompt` translates resolved references into text that the model can associate with the user’s words. It keeps speech order and can include selectors alongside source and element details when the caller requests them.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Streamed router result",
+          "lineRange": [
+            390,
+            507
+          ],
+          "explanation": "A streaming parser starts at the first opening brace and reports decision and speech fields as they become usable. The final JSON passes a mode-aware validator before delegation, and completed direct speech or thread-result decisions can survive a truncated tail.",
+          "tourOrder": 5
+        },
+        {
+          "title": "One-request solver streaming",
+          "lineRange": [
+            592,
+            640
+          ],
+          "explanation": "`solveTask` enriches the request with pointing and applicable project context, then runs a dedicated solver request through `harnessRequest`. The narration gate and spoken-line parser separate the short line sent to speech synthesis from the detailed response stream.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Solver inside a saved thread",
+          "lineRange": [
+            682,
+            767
+          ],
+          "explanation": "`solveInThread` sends its request through the existing harness thread, using that session’s choice and project context. Prompt inspection records what actually dispatched and whether the session was live, resumed, forked, or replayed.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "server/adapters/warmPool.ts": {
+      "overview": "The warm pool manages coding agents that can start before a turn needs them. It also coordinates when persistent sessions get dedicated agents and keeps shared provider processes available until their current work is settled.",
+      "sections": [
+        {
+          "title": "Agent specification and pool identity",
+          "lineRange": [
+            35,
+            54
+          ],
+          "explanation": "`agentSpec` resolves the role’s current prompt, project scope, provider, model, and capability settings. The pool key also incorporates system text and persistence so a changed specification cannot silently reuse an agent started with older settings.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Acquire and refill agents",
+          "lineRange": [
+            56,
+            91
+          ],
+          "explanation": "The pool filters out dead agents, prefers one that has finished starting, and creates a replacement on a microtask after each acquisition. A harness can still start synchronously on acquisition when the pool has nobody waiting.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Reconcile the selected tiers",
+          "lineRange": [
+            96,
+            144
+          ],
+          "explanation": "`configureWarm` derives the desired pools for each role and retires pools outside the current selection. Shared transport cleanup accounts for current pools, in-flight requests, and persistent agents before stopping an unused transport.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Request abort and settlement",
+          "lineRange": [
+            150,
+            190
+          ],
+          "explanation": "`harnessRequest` races the native result against the caller’s abort signal and directs the agent to stop when necessary. It keeps the shared transport counted as in use until the harness turn’s settlement promise resolves, so cancellation seen by the user can precede native cleanup.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Persistent session handoff",
+          "lineRange": [
+            192,
+            241
+          ],
+          "explanation": "A newly created session can retain a compatible pooled agent, while resumption and forking create agents with the native session reference. Terminal handoff awaits native release before allowing the saved session to be taken over.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "server/adapters/harnesses.ts": {
+      "overview": "This file maps major coding-agent CLIs and local servers onto a common TypeScript agent contract. Compare the shared lifecycle at the top with how two multiplexed transports, Codex and OpenCode, implement it.",
+      "sections": [
+        {
+          "title": "Shared role and session contracts",
+          "lineRange": [
+            39,
+            101
+          ],
+          "explanation": "`HarnessResult` gives callers a common response shape even when raw usage and events vary by provider. A fixed `AgentSpec` binds an agent to its role and project, while the `SessionStart` union distinguishes new conversations from resume and fork operations.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Native writer settlement",
+          "lineRange": [
+            102,
+            171
+          ],
+          "explanation": "`HarnessTurn` ties an edit-writing request to the native terminal signal and forwards attributed edits while the request can still be writing. A stop starts confirmation handling, and failure to confirm can be recorded separately from the earlier caller-facing cancellation.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Operations every agent exposes",
+          "lineRange": [
+            173,
+            199
+          ],
+          "explanation": "The `WarmAgent` interface describes startup readiness, request streaming, and termination for all providers. Optional methods let an implementation support persistent state, interruption, and terminal handoff according to the underlying harness.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Codex JSON-RPC multiplexing",
+          "lineRange": [
+            931,
+            1001
+          ],
+          "explanation": "The wrapper starts and initializes a local app-server and matches JSON-RPC responses against its pending request IDs. Separate listeners receive notifications keyed by thread ID, so several logical agents can share one app-server process.",
+          "tourOrder": 5
+        },
+        {
+          "title": "OpenCode HTTP event streams",
+          "lineRange": [
+            1303,
+            1378
+          ],
+          "explanation": "The OpenCode wrapper starts a local HTTP server and sends requests in the corresponding project context. It opens one server-sent event reader per directory and uses session IDs in parsed events to locate the interested agent.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Provider registration and cleanup",
+          "lineRange": [
+            1645,
+            1672
+          ],
+          "explanation": "The factory table selects the implementation for each provider, including a shared RPC adapter for Pi and OhMyPi. A separate allowlist marks which pooled instances can become persistent sessions, and the shared server helpers expose process cleanup to the pool.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "server/threads/store.ts": {
+      "overview": "The thread store holds element-thread records and their relationship to native sessions for the life of the voice process. It broadcasts snapshots and changes to connected renderers and can persist the data needed to restore threads after a restart.",
+      "sections": [
+        {
+          "title": "Records and renderer subscriptions",
+          "lineRange": [
+            23,
+            91
+          ],
+          "explanation": "`ThreadRecord` contains both the UI-facing thread and its live or restorable harness state. A subscriber immediately receives a snapshot, and the store can choose the most recently active subscriber’s speaking floor for follow-up announcements.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Thread creation and updates",
+          "lineRange": [
+            93,
+            168
+          ],
+          "explanation": "A new thread keeps its page anchor and the project folder in effect when it was created. Updates publish a fresh snapshot, and message insertion retains a bounded number of full drawing images while keeping older drawing context in text.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Deletion and ledger handoff",
+          "lineRange": [
+            171,
+            209
+          ],
+          "explanation": "Removing a thread stops its work, drops queued speech, and broadcasts its removal. The durable path writes the surviving records after the Changes ledger has accepted the threads being removed.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Restore and schedule persistence",
+          "lineRange": [
+            212,
+            260
+          ],
+          "explanation": "`persistTo` reconciles pending removals before restoring saved threads, with a read-only path when this process does not own the Changes ledger. The save timer coalesces rapid streaming updates while `flush` can force pending state to disk on shutdown.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Sessions that survive restart",
+          "lineRange": [
+            263,
+            290
+          ],
+          "explanation": "`savedOf` stores the best available harness specification and session reference for reopening a thread. If a saved thread was running, restore converts it to idle with an interruption record and retains resumable context separately from any live agent.",
+          "tourOrder": 6
+        }
+      ]
+    }
+  }
+}

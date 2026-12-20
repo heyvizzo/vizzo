@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "document:server/prompts/fillers.md",
+      "type": "document",
+      "name": "fillers.md",
+      "filePath": "server/prompts/fillers.md",
+      "summary": "Defines the model prompt and output conventions for short spoken progress lines during foreground work.",
+      "tags": [
+        "documentation",
+        "server",
+        "prompts",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:server/prompts/router.md",
+      "type": "document",
+      "name": "router.md",
+      "filePath": "server/prompts/router.md",
+      "summary": "Specifies how the routing model should classify requests, interpret pointing context and return structured intent, timing and spoken text.",
+      "tags": [
+        "documentation",
+        "server",
+        "prompts",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:server/prompts/solver.md",
+      "type": "document",
+      "name": "solver.md",
+      "filePath": "server/prompts/solver.md",
+      "summary": "Defines how the coding model should use captured web context, conversation history and drawing attachments, and return spoken and detailed replies.",
+      "tags": [
+        "documentation",
+        "server",
+        "prompts",
+        "markdown"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

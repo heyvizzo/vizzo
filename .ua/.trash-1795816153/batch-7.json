@@ -1,0 +1,3762 @@
+{
+  "nodes": [
+    {
+      "id": "file:server/orchestrators/orchestrators.test.ts",
+      "type": "file",
+      "name": "orchestrators.test.ts",
+      "filePath": "server/orchestrators/orchestrators.test.ts",
+      "summary": "Tests end-to-end orchestration with injected adapters, covering speech ordering, typed comments, silent turns and cancellation.",
+      "tags": [
+        "test",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/orchestrators/orchestrators.test.ts:harness",
+      "type": "function",
+      "name": "harness",
+      "filePath": "server/orchestrators/orchestrators.test.ts",
+      "summary": "Implements the `harness` operation using `config`, `connection`.",
+      "lineRange": [
+        25,
+        50
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/orchestrators/pipeline.ts",
+      "type": "file",
+      "name": "pipeline.ts",
+      "filePath": "server/orchestrators/pipeline.ts",
+      "summary": "Coordinates transcription and pointing, routes voice or typed requests, and hands off solver work while streaming text and speech to the client.",
+      "tags": [
+        "implementation",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/orchestrators/pipeline.ts:createPipelineOrchestrator",
+      "type": "function",
+      "name": "createPipelineOrchestrator",
+      "filePath": "server/orchestrators/pipeline.ts",
+      "summary": "Creates turn handlers whose run loop resolves speech and pointing, dispatches requests by route and emits segmented responses.",
+      "lineRange": [
+        153,
+        592
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:server/orchestrators/pipeline.ts:SegmentTts",
+      "type": "class",
+      "name": "SegmentTts",
+      "filePath": "server/orchestrators/pipeline.ts",
+      "summary": "Tracks the lifecycle of a synthesis stream for one spoken segment and sends its audio through the turn output.",
+      "lineRange": [
+        71,
+        151
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/orchestrators/shared.ts",
+      "type": "file",
+      "name": "shared.ts",
+      "filePath": "server/orchestrators/shared.ts",
+      "summary": "Lazily opens a per-turn speech recognizer, buffering audio until the stream is ready and forwarding partial transcripts.",
+      "tags": [
+        "implementation",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/orchestrators/shared.ts:LazyScribe",
+      "type": "class",
+      "name": "LazyScribe",
+      "filePath": "server/orchestrators/shared.ts",
+      "summary": "Encapsulates lazy scribe behavior and exposes `constructor`, `open`, `push`, `final`.",
+      "lineRange": [
+        13,
+        56
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/orchestrators/trace.ts",
+      "type": "file",
+      "name": "trace.ts",
+      "filePath": "server/orchestrators/trace.ts",
+      "summary": "Pairs model prompts and responses by call ID, annotates billing and optionally records traces on disk.",
+      "tags": [
+        "implementation",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/trace.ts:priced",
+      "type": "function",
+      "name": "priced",
+      "filePath": "server/orchestrators/trace.ts",
+      "summary": "Implements the `priced` operation using `r`.",
+      "lineRange": [
+        9,
+        14
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/trace.ts:tracer",
+      "type": "function",
+      "name": "tracer",
+      "filePath": "server/orchestrators/trace.ts",
+      "summary": "Implements the `tracer` operation using `send`, `turnId`, `jobId`, `capture`.",
+      "lineRange": [
+        26,
+        43
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/orchestrators/turnBase.ts",
+      "type": "file",
+      "name": "turnBase.ts",
+      "filePath": "server/orchestrators/turnBase.ts",
+      "summary": "Manages shared turn lifecycle, cancellation and timeouts, pointing resolution, and ordered output of text and audio segments.",
+      "tags": [
+        "implementation",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/orchestrators/turnBase.ts:errMessage",
+      "type": "function",
+      "name": "errMessage",
+      "filePath": "server/orchestrators/turnBase.ts",
+      "summary": "Implements the `errMessage` operation using `err`.",
+      "lineRange": [
+        340,
+        342
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/turnBase.ts:sleep",
+      "type": "function",
+      "name": "sleep",
+      "filePath": "server/orchestrators/turnBase.ts",
+      "summary": "Implements the `sleep` operation using `ms`.",
+      "lineRange": [
+        345,
+        350
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/turnBase.ts:relabelTtsMark",
+      "type": "function",
+      "name": "relabelTtsMark",
+      "filePath": "server/orchestrators/turnBase.ts",
+      "summary": "Implements the `relabelTtsMark` operation using `mark`, `label`.",
+      "lineRange": [
+        353,
+        360
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/orchestrators/turnBase.ts:SegmentOutput",
+      "type": "class",
+      "name": "SegmentOutput",
+      "filePath": "server/orchestrators/turnBase.ts",
+      "summary": "Serializes speech segments and sends segment boundaries and PCM frames in order.",
+      "lineRange": [
+        36,
+        100
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/orchestrators/turnBase.ts:Writer",
+      "type": "class",
+      "name": "Writer",
+      "filePath": "server/orchestrators/turnBase.ts",
+      "summary": "Encapsulates writer behavior and exposes `constructor`, `push`, `end`, `drop`.",
+      "lineRange": [
+        102,
+        130
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/orchestrators/turnBase.ts:TurnBase",
+      "type": "class",
+      "name": "TurnBase",
+      "filePath": "server/orchestrators/turnBase.ts",
+      "summary": "Shares cancellation, resource tracking, transcription and pointing events across voice and cursor-only turns.",
+      "lineRange": [
+        142,
+        338
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/orchestrators/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "server/orchestrators/types.ts",
+      "summary": "Defines how orchestrators receive turns and dependencies, register audio and cancel handlers, and publish connection-level output.",
+      "tags": [
+        "implementation",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/session.test.ts",
+      "type": "file",
+      "name": "session.test.ts",
+      "filePath": "server/session.test.ts",
+      "summary": "Exercises the WebSocket session's thread snapshots, native release, resume behavior and cost attribution.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/session.test.ts:turn",
+      "type": "function",
+      "name": "turn",
+      "filePath": "server/session.test.ts",
+      "summary": "Implements the `turn` operation using `ws`, `turnId`.",
+      "lineRange": [
+        23,
+        36
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/session.test.ts:FakeWs",
+      "type": "class",
+      "name": "FakeWs",
+      "filePath": "server/session.test.ts",
+      "summary": "Encapsulates fake ws behavior and exposes `send`, `client`.",
+      "lineRange": [
+        15,
+        21
+      ],
+      "tags": [
+        "class",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/session.ts",
+      "type": "file",
+      "name": "session.ts",
+      "filePath": "server/session.ts",
+      "summary": "Translates WebSocket messages and binary audio into active turn handlers and manages thread, resume and playback bookkeeping for the connection.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/session.ts:continuationConfig",
+      "type": "function",
+      "name": "continuationConfig",
+      "filePath": "server/session.ts",
+      "summary": "Implements the `continuationConfig` operation using `sent`.",
+      "lineRange": [
+        449,
+        459
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/session.ts:Session",
+      "type": "class",
+      "name": "Session",
+      "filePath": "server/session.ts",
+      "summary": "Owns the WebSocket connection state and routes text protocol events and audio frames to one active orchestrator turn.",
+      "lineRange": [
+        73,
+        446
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/sessionResume.test.ts",
+      "type": "file",
+      "name": "sessionResume.test.ts",
+      "filePath": "server/sessionResume.test.ts",
+      "summary": "Verifies that terminal resume waits for the requested native session to release and reports unrelated IDs or release failures.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/sessionResume.ts",
+      "type": "file",
+      "name": "sessionResume.ts",
+      "filePath": "server/sessionResume.ts",
+      "summary": "Releases the matching central or element-thread harness for terminal resume and waits for the active writer to close.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/sessionResume.ts:releaseSessionForResume",
+      "type": "function",
+      "name": "releaseSessionForResume",
+      "filePath": "server/sessionResume.ts",
+      "summary": "Implements the `releaseSessionForResume` operation using `sessionId`.",
+      "lineRange": [
+        5,
+        14
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/threads/floor.test.ts",
+      "type": "file",
+      "name": "floor.test.ts",
+      "filePath": "server/threads/floor.test.ts",
+      "summary": "Checks that spoken notices serialize, yield to an active turn and follow priority, cancellation and silent-mode rules.",
+      "tags": [
+        "test",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/threads/floor.test.ts:setup",
+      "type": "function",
+      "name": "setup",
+      "filePath": "server/threads/floor.test.ts",
+      "summary": "Implements the `setup` operation using `focused`.",
+      "lineRange": [
+        19,
+        30
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/threads/floor.ts",
+      "type": "file",
+      "name": "floor.ts",
+      "filePath": "server/threads/floor.ts",
+      "summary": "Queues thread announcements on a shared speaking floor and yields that audio channel when a live turn starts.",
+      "tags": [
+        "implementation",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/threads/floor.ts:ttsSpeaker",
+      "type": "function",
+      "name": "ttsSpeaker",
+      "filePath": "server/threads/floor.ts",
+      "summary": "Implements the `ttsSpeaker` operation using `deps`, `config`, `language`.",
+      "lineRange": [
+        54,
+        74
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/threads/floor.ts:Floor",
+      "type": "class",
+      "name": "Floor",
+      "filePath": "server/threads/floor.ts",
+      "summary": "Encapsulates floor behavior and exposes `constructor`, `speaking`, `queued`, `enqueue`.",
+      "lineRange": [
+        78,
+        211
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/threads/lifecycle.test.ts",
+      "type": "file",
+      "name": "lifecycle.test.ts",
+      "filePath": "server/threads/lifecycle.test.ts",
+      "summary": "Exercises thread deletion, reset and quit coordination with persisted state and source-control handoffs.",
+      "tags": [
+        "test",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/threads/persist.test.ts",
+      "type": "file",
+      "name": "persist.test.ts",
+      "filePath": "server/threads/persist.test.ts",
+      "summary": "Verifies that thread messages, anchors and interrupted work survive restarts and that invalid saved records are ignored.",
+      "tags": [
+        "test",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/threads/persist.ts",
+      "type": "file",
+      "name": "persist.ts",
+      "filePath": "server/threads/persist.ts",
+      "summary": "Reads and writes the on-disk thread snapshots used to restore state when a project reopens.",
+      "tags": [
+        "implementation",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/threads/persist.ts:threadsFile",
+      "type": "function",
+      "name": "threadsFile",
+      "filePath": "server/threads/persist.ts",
+      "summary": "Implements the `threadsFile` operation through `join`, `homedir`.",
+      "lineRange": [
+        30,
+        32
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/persist.ts:loadThreads",
+      "type": "function",
+      "name": "loadThreads",
+      "filePath": "server/threads/persist.ts",
+      "summary": "Loads threads using `file`, `strict`.",
+      "lineRange": [
+        35,
+        52
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/persist.ts:writeThreads",
+      "type": "function",
+      "name": "writeThreads",
+      "filePath": "server/threads/persist.ts",
+      "summary": "Writes threads using `file`, `threads`, `durable`.",
+      "lineRange": [
+        55,
+        71
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/threads/pipeline.test.ts",
+      "type": "file",
+      "name": "pipeline.test.ts",
+      "filePath": "server/threads/pipeline.test.ts",
+      "summary": "Checks how the voice pipeline creates, clarifies, follows up on, corrects and announces element threads.",
+      "tags": [
+        "test",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/threads/pipeline.test.ts:setup",
+      "type": "function",
+      "name": "setup",
+      "filePath": "server/threads/pipeline.test.ts",
+      "summary": "Implements the `setup` operation using `sc`.",
+      "lineRange": [
+        42,
+        56
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/threads/policy.test.ts",
+      "type": "file",
+      "name": "policy.test.ts",
+      "filePath": "server/threads/policy.test.ts",
+      "summary": "Tests focus selection and multilingual completion, reminder and reconciliation text for thread notices.",
+      "tags": [
+        "test",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/threads/policy.ts",
+      "type": "file",
+      "name": "policy.ts",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Chooses how thread activity is announced based on focus, concurrent work, page context and language.",
+      "tags": [
+        "implementation",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/threads/policy.ts:focusedThreadId",
+      "type": "function",
+      "name": "focusedThreadId",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Implements the `focusedThreadId` operation using `threads`.",
+      "lineRange": [
+        10,
+        14
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/policy.ts:finishMode",
+      "type": "function",
+      "name": "finishMode",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Implements the `finishMode` operation using `threadId`, `threads`.",
+      "lineRange": [
+        17,
+        20
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/policy.ts:joinTitles",
+      "type": "function",
+      "name": "joinTitles",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Implements the `joinTitles` operation using `titles`, `language`.",
+      "lineRange": [
+        25,
+        29
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/policy.ts:reminderText",
+      "type": "function",
+      "name": "reminderText",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Implements the `reminderText` operation using `titles`, `language`.",
+      "lineRange": [
+        32,
+        42
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/policy.ts:pageName",
+      "type": "function",
+      "name": "pageName",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Implements the `pageName` operation using `url`, `language`.",
+      "lineRange": [
+        48,
+        60
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/policy.ts:awayText",
+      "type": "function",
+      "name": "awayText",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Implements the `awayText` operation using `title`, `pageUrl`, `language`.",
+      "lineRange": [
+        63,
+        68
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/policy.ts:failureText",
+      "type": "function",
+      "name": "failureText",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Implements the `failureText` operation using `title`, `language`.",
+      "lineRange": [
+        71,
+        73
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/policy.ts:startedLine",
+      "type": "function",
+      "name": "startedLine",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Starteds line using `title`, `request`.",
+      "lineRange": [
+        76,
+        78
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/policy.ts:finishedLine",
+      "type": "function",
+      "name": "finishedLine",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Implements the `finishedLine` operation using `title`, `spoken`.",
+      "lineRange": [
+        79,
+        82
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/policy.ts:reconcileText",
+      "type": "function",
+      "name": "reconcileText",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Implements the `reconcileText` operation using `files`.",
+      "lineRange": [
+        85,
+        90
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/policy.ts:linePriority",
+      "type": "function",
+      "name": "linePriority",
+      "filePath": "server/threads/policy.ts",
+      "summary": "Implements the `linePriority` operation using `kind`, `focused`.",
+      "lineRange": [
+        93,
+        96
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/threads/runner.test.ts",
+      "type": "file",
+      "name": "runner.test.ts",
+      "filePath": "server/threads/runner.test.ts",
+      "summary": "Tests per-thread execution queues, corrections, cancellation, overlapping file edits and completion announcements.",
+      "tags": [
+        "test",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/threads/runner.test.ts:anchor",
+      "type": "function",
+      "name": "anchor",
+      "filePath": "server/threads/runner.test.ts",
+      "summary": "Implements the `anchor` operation using `selector`.",
+      "lineRange": [
+        13,
+        16
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/threads/runner.ts",
+      "type": "file",
+      "name": "runner.ts",
+      "filePath": "server/threads/runner.ts",
+      "summary": "Serializes requests inside a persistent element-thread harness, manages corrections and interruptions, and coordinates result announcements and edit reconciliation.",
+      "tags": [
+        "implementation",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/threads/runner.ts:speakResult",
+      "type": "function",
+      "name": "speakResult",
+      "filePath": "server/threads/runner.ts",
+      "summary": "Implements the `speakResult` operation using `store`, `id`, `spoken`, `speaker`.",
+      "lineRange": [
+        47,
+        65
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/runner.ts:replayText",
+      "type": "function",
+      "name": "replayText",
+      "filePath": "server/threads/runner.ts",
+      "summary": "Implements the `replayText` operation using `t`, `cut`.",
+      "lineRange": [
+        409,
+        421
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/runner.ts:replayAnnotations",
+      "type": "function",
+      "name": "replayAnnotations",
+      "filePath": "server/threads/runner.ts",
+      "summary": "Collects earlier drawing attachments for replay when a thread reopens its harness.",
+      "lineRange": [
+        423,
+        426
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/runner.ts:submitRun",
+      "type": "function",
+      "name": "submitRun",
+      "filePath": "server/threads/runner.ts",
+      "summary": "Queues a new request on the runner for the addressed element thread.",
+      "lineRange": [
+        437,
+        440
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/runner.ts:correctRun",
+      "type": "function",
+      "name": "correctRun",
+      "filePath": "server/threads/runner.ts",
+      "summary": "Interrupts the active request and prioritizes a revised specification on its thread.",
+      "lineRange": [
+        443,
+        446
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/runner.ts:cancelRun",
+      "type": "function",
+      "name": "cancelRun",
+      "filePath": "server/threads/runner.ts",
+      "summary": "Implements the `cancelRun` operation using `threadId`, `store`.",
+      "lineRange": [
+        449,
+        452
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/runner.ts:isRunning",
+      "type": "function",
+      "name": "isRunning",
+      "filePath": "server/threads/runner.ts",
+      "summary": "Checks whether is running using `threadId`, `store`.",
+      "lineRange": [
+        455,
+        458
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/threads/runner.ts:ThreadRunner",
+      "type": "class",
+      "name": "ThreadRunner",
+      "filePath": "server/threads/runner.ts",
+      "summary": "Queues work against one thread’s harness and coordinates correction, cancellation, notice and file reconciliation.",
+      "lineRange": [
+        114,
+        396
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/threads/store.ts",
+      "type": "file",
+      "name": "store.ts",
+      "filePath": "server/threads/store.ts",
+      "summary": "Owns element-thread records, exposes snapshots and events, and saves thread state for restoration across launches.",
+      "tags": [
+        "implementation",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/threads/store.ts:resetThreadStore",
+      "type": "function",
+      "name": "resetThreadStore",
+      "filePath": "server/threads/store.ts",
+      "summary": "Implements the `resetThreadStore` operation through `store.reset`.",
+      "lineRange": [
+        297,
+        301
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/threads/store.ts:ThreadStore",
+      "type": "class",
+      "name": "ThreadStore",
+      "filePath": "server/threads/store.ts",
+      "summary": "Keeps the live records for element threads, broadcasts snapshots and coordinates persistence.",
+      "lineRange": [
+        48,
+        261
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/threads/turn.test.ts",
+      "type": "file",
+      "name": "turn.test.ts",
+      "filePath": "server/threads/turn.test.ts",
+      "summary": "Tests how spoken, typed and pinned-panel feedback selects an existing thread, starts a new one or stays in the central conversation.",
+      "tags": [
+        "test",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/threads/turn.ts",
+      "type": "file",
+      "name": "turn.ts",
+      "filePath": "server/threads/turn.ts",
+      "summary": "Builds element anchors and thread briefs for the router, then decides which thread or conversation should receive the request.",
+      "tags": [
+        "implementation",
+        "server",
+        "threads",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/threads/turn.ts:threadsEnabled",
+      "type": "function",
+      "name": "threadsEnabled",
+      "filePath": "server/threads/turn.ts",
+      "summary": "Implements the `threadsEnabled` operation using `cfg`, `deps`, `ctx`.",
+      "lineRange": [
+        38,
+        40
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/turn.ts:prepareThreads",
+      "type": "function",
+      "name": "prepareThreads",
+      "filePath": "server/threads/turn.ts",
+      "summary": "Implements the `prepareThreads` operation using `input`, `store`, `pinned`, `flags`.",
+      "lineRange": [
+        50,
+        82
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/threads/turn.ts:planThread",
+      "type": "function",
+      "name": "planThread",
+      "filePath": "server/threads/turn.ts",
+      "summary": "Implements the `planThread` operation using `d`, `tt`, `store`.",
+      "lineRange": [
+        93,
+        119
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/config.test.ts",
+      "type": "file",
+      "name": "config.test.ts",
+      "filePath": "shared/config.test.ts",
+      "summary": "Checks task timeout validation and compatibility with saved configuration made before the timeout fields existed.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/config.ts",
+      "type": "file",
+      "name": "config.ts",
+      "filePath": "shared/config.ts",
+      "summary": "Defines run settings, speech engine and model catalogs, language support, harness choices and validation defaults shared by client and server.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:shared/config.ts:sttLanguageOptions",
+      "type": "function",
+      "name": "sttLanguageOptions",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `sttLanguageOptions` operation using `model`.",
+      "lineRange": [
+        86,
+        89
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/config.ts:sttLanguagesFor",
+      "type": "function",
+      "name": "sttLanguagesFor",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `sttLanguagesFor` operation using `model`, `selection`, `legacy`.",
+      "lineRange": [
+        95,
+        103
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/config.ts:toggleDefault",
+      "type": "function",
+      "name": "toggleDefault",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `toggleDefault` operation using `t`, `tier`.",
+      "lineRange": [
+        229,
+        231
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/config.ts:toggleOn",
+      "type": "function",
+      "name": "toggleOn",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `toggleOn` operation using `harness`, `toggles`, `id`, `tier`.",
+      "lineRange": [
+        233,
+        236
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/config.ts:cleanToggles",
+      "type": "function",
+      "name": "cleanToggles",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `cleanToggles` operation using `harness`, `toggles`, `tier`.",
+      "lineRange": [
+        238,
+        242
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/config.ts:migrateChoice",
+      "type": "function",
+      "name": "migrateChoice",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `migrateChoice` operation using `tier`, `choice`.",
+      "lineRange": [
+        249,
+        253
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/config.ts:defaultLevel",
+      "type": "function",
+      "name": "defaultLevel",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `defaultLevel` operation using `info`, `tier`.",
+      "lineRange": [
+        280,
+        285
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/config.ts:llmOf",
+      "type": "function",
+      "name": "llmOf",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `llmOf` operation using `config`.",
+      "lineRange": [
+        368,
+        375
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/config.ts:turnLanguages",
+      "type": "function",
+      "name": "turnLanguages",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `turnLanguages` operation using `config`.",
+      "lineRange": [
+        378,
+        381
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/config.ts:sttLanguageOpts",
+      "type": "function",
+      "name": "sttLanguageOpts",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `sttLanguageOpts` operation using `config`.",
+      "lineRange": [
+        384,
+        388
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/config.ts:taskTimeoutMs",
+      "type": "function",
+      "name": "taskTimeoutMs",
+      "filePath": "shared/config.ts",
+      "summary": "Implements the `taskTimeoutMs` operation using `config`.",
+      "lineRange": [
+        395,
+        397
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/threads.ts",
+      "type": "file",
+      "name": "threads.ts",
+      "filePath": "shared/threads.ts",
+      "summary": "Defines thread records, anchors, activity and notice state shared across the server and UI, plus display title and page URL helpers.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:shared/threads.ts:displayTitle",
+      "type": "function",
+      "name": "displayTitle",
+      "filePath": "shared/threads.ts",
+      "summary": "Implements the `displayTitle` operation using `title`.",
+      "lineRange": [
+        145,
+        147
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/threads.ts:normalizePageUrl",
+      "type": "function",
+      "name": "normalizePageUrl",
+      "filePath": "shared/threads.ts",
+      "summary": "Normalizes page url using `url`.",
+      "lineRange": [
+        153,
+        156
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:server/orchestrators/orchestrators.test.ts",
+      "target": "file:server/connection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/orchestrators.test.ts",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/orchestrators.test.ts",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/orchestrators.test.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/orchestrators.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/orchestrators.test.ts",
+      "target": "file:shared/marks.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/orchestrators.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/orchestrators.test.ts",
+      "target": "function:server/orchestrators/orchestrators.test.ts:harness",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/adapters/sessionInfo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/adapters/voiceCues.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/browserPage.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/centralSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/cost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/orchestrators/deps.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/orchestrators/fillers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/orchestrators/shared.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/orchestrators/trace.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/orchestrators/turnBase.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/threads/policy.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/threads/runner.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/threads/turn.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:shared/comment.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:shared/speech.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "function:server/orchestrators/pipeline.ts:createPipelineOrchestrator",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "function:server/orchestrators/pipeline.ts:createPipelineOrchestrator",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "class:server/orchestrators/pipeline.ts:SegmentTts",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/pipeline.ts:createPipelineOrchestrator",
+      "target": "function:server/conversation.ts:getConversation",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/pipeline.ts:createPipelineOrchestrator",
+      "target": "function:server/cost.ts:sttUsage",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/pipeline.ts:createPipelineOrchestrator",
+      "target": "function:server/browserPage.ts:browserUrl",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/shared.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/shared.ts",
+      "target": "file:server/orchestrators/turnBase.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/shared.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/shared.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/shared.ts",
+      "target": "class:server/orchestrators/shared.ts:LazyScribe",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/shared.ts",
+      "target": "class:server/orchestrators/shared.ts:LazyScribe",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/trace.ts",
+      "target": "file:server/cost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/trace.ts",
+      "target": "file:server/traceStore.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/trace.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/trace.ts",
+      "target": "function:server/orchestrators/trace.ts:priced",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/trace.ts",
+      "target": "function:server/orchestrators/trace.ts:priced",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/trace.ts",
+      "target": "function:server/orchestrators/trace.ts:tracer",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/trace.ts",
+      "target": "function:server/orchestrators/trace.ts:tracer",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/trace.ts:priced",
+      "target": "function:server/cost.ts:callCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/trace.ts:tracer",
+      "target": "function:server/traceStore.ts:recordTrace",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/trace.ts:tracer",
+      "target": "function:server/orchestrators/trace.ts:priced",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "file:server/browserPage.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "file:server/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "file:shared/elementDetails.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "file:shared/marks.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "file:shared/pointing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "function:server/orchestrators/turnBase.ts:errMessage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "function:server/orchestrators/turnBase.ts:errMessage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "function:server/orchestrators/turnBase.ts:sleep",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "function:server/orchestrators/turnBase.ts:sleep",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "function:server/orchestrators/turnBase.ts:relabelTtsMark",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "function:server/orchestrators/turnBase.ts:relabelTtsMark",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "class:server/orchestrators/turnBase.ts:SegmentOutput",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "class:server/orchestrators/turnBase.ts:SegmentOutput",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "class:server/orchestrators/turnBase.ts:Writer",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "class:server/orchestrators/turnBase.ts:TurnBase",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/turnBase.ts",
+      "target": "class:server/orchestrators/turnBase.ts:TurnBase",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/types.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/types.ts",
+      "target": "file:server/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/types.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/types.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/types.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "file:server/session.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "file:server/sessionResume.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/session.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "function:server/session.test.ts:turn",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.test.ts",
+      "target": "class:server/session.test.ts:FakeWs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/activity.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/adapters/sessionInfo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/centralSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/changes/changesService.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/connection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/cost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/orchestrators/cursorOnly.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/orchestrators/deps.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/results.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/threads/floor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/threads/lifecycle.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/threads/runner.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:shared/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:shared/marks.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "function:server/session.ts:continuationConfig",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "class:server/session.ts:Session",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/session.ts",
+      "target": "class:server/session.ts:Session",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/session.ts:continuationConfig",
+      "target": "function:shared/config.ts:llmOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sessionResume.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sessionResume.test.ts",
+      "target": "file:server/centralSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sessionResume.test.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sessionResume.test.ts",
+      "target": "file:server/index.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sessionResume.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sessionResume.test.ts",
+      "target": "file:shared/sessionResume.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/sessionResume.ts",
+      "target": "file:server/sessionResume.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sessionResume.ts",
+      "target": "file:server/centralSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sessionResume.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sessionResume.ts",
+      "target": "function:server/sessionResume.ts:releaseSessionForResume",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/sessionResume.ts",
+      "target": "function:server/sessionResume.ts:releaseSessionForResume",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.test.ts",
+      "target": "file:server/threads/floor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "file:server/threads/floor.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.test.ts",
+      "target": "function:server/threads/floor.test.ts:setup",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "file:server/threads/policy.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "function:server/threads/floor.ts:ttsSpeaker",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "function:server/threads/floor.ts:ttsSpeaker",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "class:server/threads/floor.ts:Floor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/floor.ts",
+      "target": "class:server/threads/floor.ts:Floor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/floor.ts:ttsSpeaker",
+      "target": "function:server/orchestrators/jobs.ts:spokenCostItem",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.test.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.test.ts",
+      "target": "file:server/threads/lifecycle.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.test.ts",
+      "target": "file:server/threads/persist.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.test.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/lifecycle.ts",
+      "target": "file:server/threads/lifecycle.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.test.ts",
+      "target": "file:server/activity.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.test.ts",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.test.ts",
+      "target": "file:server/threads/persist.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.test.ts",
+      "target": "file:server/threads/runner.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.test.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.ts",
+      "target": "file:server/threads/persist.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.ts",
+      "target": "function:server/threads/persist.ts:threadsFile",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.ts",
+      "target": "function:server/threads/persist.ts:threadsFile",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.ts",
+      "target": "function:server/threads/persist.ts:loadThreads",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.ts",
+      "target": "function:server/threads/persist.ts:loadThreads",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.ts",
+      "target": "function:server/threads/persist.ts:writeThreads",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/persist.ts",
+      "target": "function:server/threads/persist.ts:writeThreads",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:server/connection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:server/threads/floor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:server/threads/runner.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/pipeline.ts",
+      "target": "file:server/threads/pipeline.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/pipeline.test.ts",
+      "target": "function:server/threads/pipeline.test.ts:setup",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/pipeline.test.ts:setup",
+      "target": "function:server/orchestrators/fakes.ts:createFakeDeps",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.test.ts",
+      "target": "file:server/threads/policy.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "file:server/threads/policy.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:focusedThreadId",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:focusedThreadId",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:finishMode",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:finishMode",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:joinTitles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:joinTitles",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:reminderText",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:reminderText",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:pageName",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:pageName",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:awayText",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:awayText",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:failureText",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:failureText",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:startedLine",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:startedLine",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:finishedLine",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:finishedLine",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:reconcileText",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:reconcileText",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:linePriority",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/policy.ts",
+      "target": "function:server/threads/policy.ts:linePriority",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/policy.ts:finishMode",
+      "target": "function:server/threads/policy.ts:focusedThreadId",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/policy.ts:reminderText",
+      "target": "function:server/threads/policy.ts:joinTitles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/policy.ts:awayText",
+      "target": "function:server/threads/policy.ts:pageName",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/policy.ts:reconcileText",
+      "target": "function:server/threads/policy.ts:joinTitles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "file:server/activity.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "file:server/browserPage.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "file:server/threads/floor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "file:server/threads/lifecycle.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "file:server/threads/runner.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/threads/runner.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "function:server/threads/runner.test.ts:anchor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.test.ts",
+      "target": "function:server/threads/runner.test.ts:anchor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/activity.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/adapters/sessionInfo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/adapters/voiceCues.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/browserPage.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/cost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/orchestrators/trace.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/threads/floor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/threads/lifecycle.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/threads/policy.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:shared/cues.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:speakResult",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:replayText",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:replayText",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:replayAnnotations",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:replayAnnotations",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:submitRun",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:submitRun",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:correctRun",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:correctRun",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:cancelRun",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:cancelRun",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:isRunning",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "function:server/threads/runner.ts:isRunning",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/runner.ts",
+      "target": "class:server/threads/runner.ts:ThreadRunner",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/runner.ts:replayText",
+      "target": "function:server/conversation.ts:fitLines",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/runner.ts:replayText",
+      "target": "function:server/adapters/drawing.ts:drawingContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "file:server/threads/floor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "file:server/threads/persist.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "file:server/threads/policy.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "file:server/threads/runner.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "function:server/threads/store.ts:resetThreadStore",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "function:server/threads/store.ts:resetThreadStore",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "class:server/threads/store.ts:ThreadStore",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/store.ts",
+      "target": "class:server/threads/store.ts:ThreadStore",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.test.ts",
+      "target": "file:server/threads/turn.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.test.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "file:server/threads/turn.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "file:shared/anchor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "function:server/threads/turn.ts:threadsEnabled",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "function:server/threads/turn.ts:threadsEnabled",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "function:server/threads/turn.ts:prepareThreads",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "function:server/threads/turn.ts:prepareThreads",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "function:server/threads/turn.ts:planThread",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/threads/turn.ts",
+      "target": "function:server/threads/turn.ts:planThread",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/turn.ts:prepareThreads",
+      "target": "function:shared/threads.ts:normalizePageUrl",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/turn.ts:prepareThreads",
+      "target": "function:shared/anchor.ts:inferAnchor",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/turn.ts:prepareThreads",
+      "target": "function:shared/anchor.ts:matchAnchor",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/turn.ts:prepareThreads",
+      "target": "function:shared/anchor.ts:anchorTitle",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/threads/turn.ts:planThread",
+      "target": "function:shared/anchor.ts:matchAnchor",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "file:shared/config.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "file:shared/languages.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:sttLanguageOptions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:sttLanguageOptions",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:sttLanguagesFor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:sttLanguagesFor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:toggleDefault",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:toggleDefault",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:toggleOn",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:toggleOn",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:cleanToggles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:cleanToggles",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:migrateChoice",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:migrateChoice",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:defaultLevel",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:defaultLevel",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:llmOf",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:llmOf",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:turnLanguages",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:turnLanguages",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:sttLanguageOpts",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:sttLanguageOpts",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:taskTimeoutMs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/config.ts",
+      "target": "function:shared/config.ts:taskTimeoutMs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/config.ts:sttLanguagesFor",
+      "target": "function:shared/config.ts:sttLanguageOptions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/config.ts:toggleOn",
+      "target": "function:shared/config.ts:toggleDefault",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:shared/config.ts:cleanToggles",
+      "target": "function:shared/config.ts:toggleDefault",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/threads.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/threads.ts",
+      "target": "file:shared/harnessSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/threads.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/threads.ts",
+      "target": "function:shared/threads.ts:displayTitle",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/threads.ts",
+      "target": "function:shared/threads.ts:displayTitle",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/threads.ts",
+      "target": "function:shared/threads.ts:normalizePageUrl",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/threads.ts",
+      "target": "function:shared/threads.ts:normalizePageUrl",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

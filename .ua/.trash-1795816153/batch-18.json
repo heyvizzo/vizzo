@@ -1,0 +1,176 @@
+{
+  "nodes": [
+    {
+      "id": "file:scripts/build-dmg-background.sh",
+      "type": "file",
+      "name": "build-dmg-background.sh",
+      "filePath": "scripts/build-dmg-background.sh",
+      "summary": "Generates normal and HiDPI macOS disk-image artwork from the Swift drawing script for electron-builder packaging.",
+      "tags": [
+        "automation",
+        "scripts",
+        "shell"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/build-icon.sh",
+      "type": "file",
+      "name": "build-icon.sh",
+      "filePath": "scripts/build-icon.sh",
+      "summary": "Combines macOS icon renders into the app's Finder icon and fills the renderer favicon from the same source design.",
+      "tags": [
+        "automation",
+        "scripts",
+        "shell"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/build-native.sh",
+      "type": "file",
+      "name": "build-native.sh",
+      "filePath": "scripts/build-native.sh",
+      "summary": "Compiles the Swift speech helpers into content-hashed build outputs used in the packaged desktop app.",
+      "tags": [
+        "automation",
+        "scripts",
+        "shell"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/ensure-uv.sh",
+      "type": "file",
+      "name": "ensure-uv.sh",
+      "filePath": "scripts/ensure-uv.sh",
+      "summary": "Makes the uv package runner available to an authorized local speech setup and shares that logic between installers.",
+      "tags": [
+        "automation",
+        "scripts",
+        "shell"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/ensure-uv.sh:ensure_uv",
+      "type": "function",
+      "name": "ensure_uv",
+      "filePath": "scripts/ensure-uv.sh",
+      "summary": "Implements the `ensure_uv` operation.",
+      "lineRange": [
+        3,
+        18
+      ],
+      "tags": [
+        "function",
+        "local",
+        "shell"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/publish-tap.sh",
+      "type": "file",
+      "name": "publish-tap.sh",
+      "filePath": "scripts/publish-tap.sh",
+      "summary": "Publishes a built macOS disk image and updates the associated Homebrew cask version and checksum.",
+      "tags": [
+        "automation",
+        "scripts",
+        "shell"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/release.sh",
+      "type": "file",
+      "name": "release.sh",
+      "filePath": "scripts/release.sh",
+      "summary": "Bumps the version, verifies the project, packages the macOS disk image and restores the prior version if the build fails.",
+      "tags": [
+        "automation",
+        "scripts",
+        "shell"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/setup-local-stt.sh",
+      "type": "file",
+      "name": "setup-local-stt.sh",
+      "filePath": "scripts/setup-local-stt.sh",
+      "summary": "Installs optional local speech recognition environments and model assets for the chosen engines.",
+      "tags": [
+        "automation",
+        "scripts",
+        "shell"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/setup-local-tts.sh",
+      "type": "file",
+      "name": "setup-local-tts.sh",
+      "filePath": "scripts/setup-local-tts.sh",
+      "summary": "Installs optional local speech synthesis environments and downloads the selected models and voice presets.",
+      "tags": [
+        "automation",
+        "scripts",
+        "shell"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:scripts/build-dmg-background.sh",
+      "target": "file:scripts/dmg-background.swift",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/build-icon.sh",
+      "target": "file:scripts/icon-compose.swift",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/build-native.sh",
+      "target": "file:tools/macstt/main.swift",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/build-native.sh",
+      "target": "file:tools/mactts/main.swift",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/ensure-uv.sh",
+      "target": "function:scripts/ensure-uv.sh:ensure_uv",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/setup-local-stt.sh",
+      "target": "file:scripts/ensure-uv.sh",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/setup-local-tts.sh",
+      "target": "file:scripts/ensure-uv.sh",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    }
+  ]
+}

@@ -1,0 +1,2247 @@
+{
+  "nodes": [
+    {
+      "id": "file:scripts/bench-tts.ts",
+      "type": "file",
+      "name": "bench-tts.ts",
+      "filePath": "scripts/bench-tts.ts",
+      "summary": "Benchmarks the configured TTS adapters across repeated utterances and reports latency percentiles and related measurements.",
+      "tags": [
+        "implementation",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/bench-tts.ts:one",
+      "type": "function",
+      "name": "one",
+      "filePath": "scripts/bench-tts.ts",
+      "summary": "Implements the `one` operation using `model`, `lang`, `i`.",
+      "lineRange": [
+        31,
+        46
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/bench-tts.ts:turn",
+      "type": "function",
+      "name": "turn",
+      "filePath": "scripts/bench-tts.ts",
+      "summary": "Implements the `turn` operation using `model`, `i`.",
+      "lineRange": [
+        56,
+        103
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/bench-tts.ts:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/bench-tts.ts",
+      "summary": "Implements the `main` operation through `new Date().toISOString`, `Promise.all`, `localModels.map`.",
+      "lineRange": [
+        109,
+        185
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/engineHost.test.ts",
+      "type": "file",
+      "name": "engineHost.test.ts",
+      "filePath": "server/adapters/engineHost.test.ts",
+      "summary": "Exercises helper startup, readiness, shutdown, process crashes and retry through the local speech engine host.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/engineHost.test.ts:FakeHelper",
+      "type": "class",
+      "name": "FakeHelper",
+      "filePath": "server/adapters/engineHost.test.ts",
+      "summary": "Encapsulates fake helper behavior and exposes `constructor`, `kill`.",
+      "lineRange": [
+        5,
+        15
+      ],
+      "tags": [
+        "class",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/engineHost.ts",
+      "type": "file",
+      "name": "engineHost.ts",
+      "filePath": "server/adapters/engineHost.ts",
+      "summary": "Manages one helper process per local speech engine and reports startup, readiness, failures and stop state.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/engineHost.ts:EngineHost",
+      "type": "class",
+      "name": "EngineHost",
+      "filePath": "server/adapters/engineHost.ts",
+      "summary": "Tracks a helper per engine from loading to ready, handles process exit and prevents stopped engines from staying resident.",
+      "lineRange": [
+        25,
+        91
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/fishTts.test.ts",
+      "type": "file",
+      "name": "fishTts.test.ts",
+      "filePath": "server/adapters/fishTts.test.ts",
+      "summary": "Checks OpenRouter Fish Audio request styling, voice selection and resampling, including clipping and failed requests.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/fishTts.test.ts:fakeFetch",
+      "type": "function",
+      "name": "fakeFetch",
+      "filePath": "server/adapters/fishTts.test.ts",
+      "summary": "Implements the `fakeFetch` operation using `status`.",
+      "lineRange": [
+        5,
+        15
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/fishTts.ts",
+      "type": "file",
+      "name": "fishTts.ts",
+      "filePath": "server/adapters/fishTts.ts",
+      "summary": "Sends sentence-level synthesis requests to Fish Audio through OpenRouter and resamples the returned PCM to Vizzo's playback rate.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/fishTts.ts:createFishTts",
+      "type": "function",
+      "name": "createFishTts",
+      "filePath": "server/adapters/fishTts.ts",
+      "summary": "Creates fish tts using `deps`.",
+      "lineRange": [
+        28,
+        53
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/localStt.test.ts",
+      "type": "file",
+      "name": "localStt.test.ts",
+      "filePath": "server/adapters/localStt.test.ts",
+      "summary": "Tests WhisperKit confidence scoring across candidate languages and how recognition handles silence.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/localStt.ts",
+      "type": "file",
+      "name": "localStt.ts",
+      "filePath": "server/adapters/localStt.ts",
+      "summary": "Adapts installed on-device recognizers to the common STT interface and handles model startup, helper communication and language selection.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/localStt.ts:freePort",
+      "type": "function",
+      "name": "freePort",
+      "filePath": "server/adapters/localStt.ts",
+      "summary": "Implements the `freePort` operation through `createServer`, `srv.once`, `srv.listen`.",
+      "lineRange": [
+        45,
+        54
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/localStt.ts:whisperKitCli",
+      "type": "function",
+      "name": "whisperKitCli",
+      "filePath": "server/adapters/localStt.ts",
+      "summary": "Implements the `whisperKitCli` operation through `(process.env.PATH ?? \"\").split`, `existsSync`.",
+      "lineRange": [
+        79,
+        83
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/localStt.ts:whisperKitTranscribe",
+      "type": "function",
+      "name": "whisperKitTranscribe",
+      "filePath": "server/adapters/localStt.ts",
+      "summary": "Implements the `whisperKitTranscribe` operation using `pcm`, `language`, `signal`.",
+      "lineRange": [
+        209,
+        226
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/localStt.ts:transcriptScore",
+      "type": "function",
+      "name": "transcriptScore",
+      "filePath": "server/adapters/localStt.ts",
+      "summary": "Implements the `transcriptScore` operation using `segments`.",
+      "lineRange": [
+        233,
+        242
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/localStt.ts:whisperKitAmong",
+      "type": "function",
+      "name": "whisperKitAmong",
+      "filePath": "server/adapters/localStt.ts",
+      "summary": "Implements the `whisperKitAmong` operation using `languages`, `transcribe`.",
+      "lineRange": [
+        248,
+        260
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/localStt.ts:openLocalStt",
+      "type": "function",
+      "name": "openLocalStt",
+      "filePath": "server/adapters/localStt.ts",
+      "summary": "Opens local stt using `engine`.",
+      "lineRange": [
+        263,
+        343
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/localStt.ts:SttHelper",
+      "type": "class",
+      "name": "SttHelper",
+      "filePath": "server/adapters/localStt.ts",
+      "summary": "Encapsulates stt helper behavior and exposes `pid`, `constructor`, `onData`, `send`.",
+      "lineRange": [
+        111,
+        188
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/localTts.test.ts",
+      "type": "file",
+      "name": "localTts.test.ts",
+      "filePath": "server/adapters/localTts.test.ts",
+      "summary": "Checks local synthesis engine discovery and the clause heuristics used to split long sentences.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/localTts.ts",
+      "type": "file",
+      "name": "localTts.ts",
+      "filePath": "server/adapters/localTts.ts",
+      "summary": "Adapts installed local TTS models to the streaming synthesis interface using Python helpers and framed audio.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/localTts.ts:openLocalTts",
+      "type": "function",
+      "name": "openLocalTts",
+      "filePath": "server/adapters/localTts.ts",
+      "summary": "Opens local tts using `engine`.",
+      "lineRange": [
+        166,
+        233
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/localTts.ts:FramedHelper",
+      "type": "class",
+      "name": "FramedHelper",
+      "filePath": "server/adapters/localTts.ts",
+      "summary": "Encapsulates framed helper behavior and exposes `pid`, `constructor`, `onData`, `say`.",
+      "lineRange": [
+        80,
+        145
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/macTts.test.ts",
+      "type": "file",
+      "name": "macTts.test.ts",
+      "filePath": "server/adapters/macTts.test.ts",
+      "summary": "Tests sentence splitting and checks the macOS helper's streaming audio and first-byte timing when available.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/macTts.ts",
+      "type": "file",
+      "name": "macTts.ts",
+      "filePath": "server/adapters/macTts.ts",
+      "summary": "Builds and manages the Swift macOS text-to-speech helper and exposes it through the common streaming interface.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/macTts.ts:buildSwiftHelper",
+      "type": "function",
+      "name": "buildSwiftHelper",
+      "filePath": "server/adapters/macTts.ts",
+      "summary": "Builds swift helper using `name`.",
+      "lineRange": [
+        26,
+        39
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/openaiTts.test.ts",
+      "type": "file",
+      "name": "openaiTts.test.ts",
+      "filePath": "server/adapters/openaiTts.test.ts",
+      "summary": "Verifies that sentence requests can finish out of order while audio remains ordered and aligned to 16-bit samples.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/openaiTts.test.ts:fakeFetch",
+      "type": "function",
+      "name": "fakeFetch",
+      "filePath": "server/adapters/openaiTts.test.ts",
+      "summary": "Implements the `fakeFetch` operation using `plan`.",
+      "lineRange": [
+        5,
+        21
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/openaiTts.ts",
+      "type": "file",
+      "name": "openaiTts.ts",
+      "filePath": "server/adapters/openaiTts.ts",
+      "summary": "Wraps the OpenAI speech endpoint in the streaming TTS interface and requests PCM per sentence.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/openaiTts.ts:createOpenAiTts",
+      "type": "function",
+      "name": "createOpenAiTts",
+      "filePath": "server/adapters/openaiTts.ts",
+      "summary": "Creates open ai tts using `deps`.",
+      "lineRange": [
+        19,
+        40
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/pcmResample.test.ts",
+      "type": "file",
+      "name": "pcmResample.test.ts",
+      "filePath": "server/adapters/pcmResample.test.ts",
+      "summary": "Verifies PCM output length, matching-rate pass-through and invariance to input chunk boundaries.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/pcmResample.ts",
+      "type": "file",
+      "name": "pcmResample.ts",
+      "filePath": "server/adapters/pcmResample.ts",
+      "summary": "Implements a stateful streaming PCM16 resampler that preserves interpolation across chunk boundaries.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/pcmResample.ts:createPcm16Resampler",
+      "type": "function",
+      "name": "createPcm16Resampler",
+      "filePath": "server/adapters/pcmResample.ts",
+      "summary": "Creates pcm16 resampler using `inRate`, `outRate`.",
+      "lineRange": [
+        5,
+        31
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/sentenceTts.ts",
+      "type": "file",
+      "name": "sentenceTts.ts",
+      "filePath": "server/adapters/sentenceTts.ts",
+      "summary": "Turns per-sentence synthesis requests into an ordered PCM stream with buffering, timing marks and cancellation.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/sentenceTts.ts:openSentenceTts",
+      "type": "function",
+      "name": "openSentenceTts",
+      "filePath": "server/adapters/sentenceTts.ts",
+      "summary": "Opens sentence tts using `{ fetchPcm, mark, segment, markMeta }`.",
+      "lineRange": [
+        20,
+        107
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/sentences.ts",
+      "type": "file",
+      "name": "sentences.ts",
+      "filePath": "server/adapters/sentences.ts",
+      "summary": "Splits streamed text into complete sentences or clauses while keeping remaining text for subsequent input.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/sentences.ts:takeSentences",
+      "type": "function",
+      "name": "takeSentences",
+      "filePath": "server/adapters/sentences.ts",
+      "summary": "Implements the `takeSentences` operation using `text`.",
+      "lineRange": [
+        4,
+        15
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/sentences.ts:splitClauses",
+      "type": "function",
+      "name": "splitClauses",
+      "filePath": "server/adapters/sentences.ts",
+      "summary": "Implements the `splitClauses` operation using `sentence`, `max`, `min`.",
+      "lineRange": [
+        22,
+        33
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/paths.ts",
+      "type": "file",
+      "name": "paths.ts",
+      "filePath": "server/paths.ts",
+      "summary": "Resolves server assets and writable speech model and environment directories for development and packaged Electron builds.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/results.ts",
+      "type": "file",
+      "name": "results.ts",
+      "filePath": "server/results.ts",
+      "summary": "Appends per-turn run records to dated JSONL traces, with separate naming for chat and benchmark sessions.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/results.ts:appendRun",
+      "type": "function",
+      "name": "appendRun",
+      "filePath": "server/results.ts",
+      "summary": "Implements the `appendRun` operation using `run`.",
+      "lineRange": [
+        10,
+        14
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/speechEngines.test.ts",
+      "type": "file",
+      "name": "speechEngines.test.ts",
+      "filePath": "server/speechEngines.test.ts",
+      "summary": "Checks persisted model normalization and the mapping from selected speech options to local engines.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/speechEngines.ts",
+      "type": "file",
+      "name": "speechEngines.ts",
+      "filePath": "server/speechEngines.ts",
+      "summary": "Persists speech selections and starts or stops the corresponding local engines while exposing process and readiness state.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/speechEngines.ts:normalizeSelection",
+      "type": "function",
+      "name": "normalizeSelection",
+      "filePath": "server/speechEngines.ts",
+      "summary": "Normalizes selection using `v`.",
+      "lineRange": [
+        29,
+        35
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/speechEngines.ts:currentSpeech",
+      "type": "function",
+      "name": "currentSpeech",
+      "filePath": "server/speechEngines.ts",
+      "summary": "Implements the `currentSpeech` operation through `normalizeSelection`, `JSON.parse`, `readFileSync`.",
+      "lineRange": [
+        38,
+        42
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/speechEngines.ts:setSpeech",
+      "type": "function",
+      "name": "setSpeech",
+      "filePath": "server/speechEngines.ts",
+      "summary": "Implements the `setSpeech` operation using `sel`.",
+      "lineRange": [
+        55,
+        69
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/speechEngines.ts:startSavedSpeech",
+      "type": "function",
+      "name": "startSavedSpeech",
+      "filePath": "server/speechEngines.ts",
+      "summary": "Starts saved speech through `apply`, `currentSpeech`.",
+      "lineRange": [
+        72,
+        74
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/speechEngines.ts:speechEnginePids",
+      "type": "function",
+      "name": "speechEnginePids",
+      "filePath": "server/speechEngines.ts",
+      "summary": "Implements the `speechEnginePids` operation through `[...localTtsStates(), ...localSttStates()].flatMap`, `localTtsStates`, `localSttStates`.",
+      "lineRange": [
+        77,
+        79
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/speechEngines.ts:speechEngineStates",
+      "type": "function",
+      "name": "speechEngineStates",
+      "filePath": "server/speechEngines.ts",
+      "summary": "Implements the `speechEngineStates` operation through `localTtsStates().map`, `localTtsStates`, `localSttStates().map`.",
+      "lineRange": [
+        82,
+        90
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/speechInstall.test.ts",
+      "type": "file",
+      "name": "speechInstall.test.ts",
+      "filePath": "server/speechInstall.test.ts",
+      "summary": "Exercises the installer queue, prerequisite consent, progress reporting and detection of incomplete installations.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/speechInstall.test.ts:setup",
+      "type": "function",
+      "name": "setup",
+      "filePath": "server/speechInstall.test.ts",
+      "summary": "Implements the `setup` operation using `script`, `extra`.",
+      "lineRange": [
+        31,
+        51
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/speechInstall.ts",
+      "type": "file",
+      "name": "speechInstall.ts",
+      "filePath": "server/speechInstall.ts",
+      "summary": "Queues local speech model installation and removal, checks prerequisites and reports download, process and disk progress.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/speechInstall.ts:processTreeMeter",
+      "type": "function",
+      "name": "processTreeMeter",
+      "filePath": "server/speechInstall.ts",
+      "summary": "Implements the `processTreeMeter` operation using `rootPid`.",
+      "lineRange": [
+        87,
+        120
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/speechInstall.ts:downloadProgress",
+      "type": "function",
+      "name": "downloadProgress",
+      "filePath": "server/speechInstall.ts",
+      "summary": "Implements the `downloadProgress` operation using `phase`, `fileBytes`, `netBytes`, `total`.",
+      "lineRange": [
+        127,
+        131
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/speechInstall.ts:toolPath",
+      "type": "function",
+      "name": "toolPath",
+      "filePath": "server/speechInstall.ts",
+      "summary": "Implements the `toolPath` operation using `path`.",
+      "lineRange": [
+        134,
+        138
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/speechInstall.ts:hasUv",
+      "type": "function",
+      "name": "hasUv",
+      "filePath": "server/speechInstall.ts",
+      "summary": "Checks whether has uv using `path`.",
+      "lineRange": [
+        140,
+        144
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/speechInstall.ts:dirBytes",
+      "type": "function",
+      "name": "dirBytes",
+      "filePath": "server/speechInstall.ts",
+      "summary": "Implements the `dirBytes` operation using `path`.",
+      "lineRange": [
+        161,
+        170
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/speechInstall.ts:createInstaller",
+      "type": "function",
+      "name": "createInstaller",
+      "filePath": "server/speechInstall.ts",
+      "summary": "Creates the serialized installer and its progress and state API for local recognition and synthesis models.",
+      "lineRange": [
+        205,
+        417
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/speechInstall.ts:speechInstaller",
+      "type": "function",
+      "name": "speechInstaller",
+      "filePath": "server/speechInstall.ts",
+      "summary": "Implements the `speechInstaller` operation through `createInstaller`, `import(\"./speechEngines.ts\").then`, `import`.",
+      "lineRange": [
+        428,
+        435
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/speechInstall.ts:UvRequiredError",
+      "type": "class",
+      "name": "UvRequiredError",
+      "filePath": "server/speechInstall.ts",
+      "summary": "Encapsulates uv required error behavior and exposes `constructor`.",
+      "lineRange": [
+        146,
+        148
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/ttsVoices.test.ts",
+      "type": "file",
+      "name": "ttsVoices.test.ts",
+      "filePath": "server/ttsVoices.test.ts",
+      "summary": "Checks voice menus for local models, including installation-aware Piper listing and default ranking.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/ttsVoices.test.ts:piperDir",
+      "type": "function",
+      "name": "piperDir",
+      "filePath": "server/ttsVoices.test.ts",
+      "summary": "Implements the `piperDir` operation using `voices`, `speakers`.",
+      "lineRange": [
+        24,
+        33
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/ttsVoices.ts",
+      "type": "file",
+      "name": "ttsVoices.ts",
+      "filePath": "server/ttsVoices.ts",
+      "summary": "Builds available voice catalogs for system and local speech engines from presets and installed model files.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/ttsVoices.ts:piperVoices",
+      "type": "function",
+      "name": "piperVoices",
+      "filePath": "server/ttsVoices.ts",
+      "summary": "Implements the `piperVoices` operation using `dir`.",
+      "lineRange": [
+        46,
+        63
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/ttsVoices.ts:zonos3Voices",
+      "type": "function",
+      "name": "zonos3Voices",
+      "filePath": "server/ttsVoices.ts",
+      "summary": "Implements the `zonos3Voices` operation using `dir`.",
+      "lineRange": [
+        77,
+        89
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/ttsVoices.ts:ttsVoices",
+      "type": "function",
+      "name": "ttsVoices",
+      "filePath": "server/ttsVoices.ts",
+      "summary": "Implements the `ttsVoices` operation through `piperVoices`, `zonos3Voices`, `TTS1_VOICES.map`.",
+      "lineRange": [
+        91,
+        98
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:scripts/bench-tts.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-tts.ts",
+      "target": "file:server/adapters/elevenTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-tts.ts",
+      "target": "file:server/adapters/fishTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-tts.ts",
+      "target": "file:server/adapters/localTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-tts.ts",
+      "target": "file:server/adapters/openaiTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-tts.ts",
+      "target": "file:server/speechInstall.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-tts.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-tts.ts",
+      "target": "function:scripts/bench-tts.ts:one",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-tts.ts",
+      "target": "function:scripts/bench-tts.ts:turn",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-tts.ts",
+      "target": "function:scripts/bench-tts.ts:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/bench-tts.ts:one",
+      "target": "function:server/adapters/localTts.ts:openLocalTts",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/bench-tts.ts:main",
+      "target": "function:scripts/bench-tts.ts:one",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/bench-tts.ts:main",
+      "target": "function:scripts/bench-tts.ts:turn",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/engineHost.test.ts",
+      "target": "file:server/adapters/engineHost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/engineHost.ts",
+      "target": "file:server/adapters/engineHost.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/engineHost.test.ts",
+      "target": "class:server/adapters/engineHost.test.ts:FakeHelper",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/engineHost.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/engineHost.ts",
+      "target": "class:server/adapters/engineHost.ts:EngineHost",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/engineHost.ts",
+      "target": "class:server/adapters/engineHost.ts:EngineHost",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/fishTts.test.ts",
+      "target": "file:server/adapters/fishTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/fishTts.ts",
+      "target": "file:server/adapters/fishTts.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/fishTts.test.ts",
+      "target": "function:server/adapters/fishTts.test.ts:fakeFetch",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/fishTts.ts",
+      "target": "file:server/adapters/pcmResample.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/fishTts.ts",
+      "target": "file:server/adapters/sentenceTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/fishTts.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/fishTts.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/fishTts.ts",
+      "target": "function:server/adapters/fishTts.ts:createFishTts",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/fishTts.ts",
+      "target": "function:server/adapters/fishTts.ts:createFishTts",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/fishTts.ts:createFishTts",
+      "target": "function:server/adapters/sentenceTts.ts:openSentenceTts",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.test.ts",
+      "target": "file:server/adapters/localStt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.test.ts",
+      "target": "file:server/speechInstall.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.test.ts",
+      "target": "file:shared/languages.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "file:server/adapters/localStt.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "file:server/adapters/engineHost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "file:server/adapters/openRouterStt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "file:server/paths.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "function:server/adapters/localStt.ts:freePort",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "function:server/adapters/localStt.ts:whisperKitCli",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "function:server/adapters/localStt.ts:whisperKitCli",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "function:server/adapters/localStt.ts:whisperKitTranscribe",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "function:server/adapters/localStt.ts:transcriptScore",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "function:server/adapters/localStt.ts:transcriptScore",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "function:server/adapters/localStt.ts:whisperKitAmong",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "function:server/adapters/localStt.ts:whisperKitAmong",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "function:server/adapters/localStt.ts:openLocalStt",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "function:server/adapters/localStt.ts:openLocalStt",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "class:server/adapters/localStt.ts:SttHelper",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "class:server/adapters/localStt.ts:SttHelper",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/localStt.ts:whisperKitTranscribe",
+      "target": "function:server/adapters/openRouterStt.ts:pcmToWav",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/localStt.ts:whisperKitTranscribe",
+      "target": "function:server/adapters/localStt.ts:transcriptScore",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "file:tools/macstt/main.swift",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localStt.ts",
+      "target": "file:tools/localstt/server.py",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.test.ts",
+      "target": "file:server/adapters/localTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.test.ts",
+      "target": "file:server/adapters/sentences.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.test.ts",
+      "target": "file:server/paths.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "file:server/adapters/localTts.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "file:server/adapters/engineHost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "file:server/adapters/sentences.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "file:server/paths.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "function:server/adapters/localTts.ts:openLocalTts",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "function:server/adapters/localTts.ts:openLocalTts",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "class:server/adapters/localTts.ts:FramedHelper",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "class:server/adapters/localTts.ts:FramedHelper",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/localTts.ts",
+      "target": "file:tools/localtts/server.py",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/macTts.test.ts",
+      "target": "file:server/adapters/macTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/macTts.ts",
+      "target": "file:server/adapters/macTts.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/macTts.ts",
+      "target": "file:server/adapters/localTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/macTts.ts",
+      "target": "file:server/adapters/sentences.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/macTts.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/macTts.ts",
+      "target": "file:server/paths.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/macTts.ts",
+      "target": "function:server/adapters/macTts.ts:buildSwiftHelper",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/macTts.ts",
+      "target": "function:server/adapters/macTts.ts:buildSwiftHelper",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/macTts.ts",
+      "target": "file:tools/mactts/main.swift",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openaiTts.test.ts",
+      "target": "file:server/adapters/openaiTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openaiTts.ts",
+      "target": "file:server/adapters/openaiTts.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openaiTts.test.ts",
+      "target": "function:server/adapters/openaiTts.test.ts:fakeFetch",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openaiTts.ts",
+      "target": "file:server/adapters/sentenceTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openaiTts.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openaiTts.ts",
+      "target": "function:server/adapters/openaiTts.ts:createOpenAiTts",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openaiTts.ts",
+      "target": "function:server/adapters/openaiTts.ts:createOpenAiTts",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/openaiTts.ts:createOpenAiTts",
+      "target": "function:server/adapters/sentenceTts.ts:openSentenceTts",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/pcmResample.test.ts",
+      "target": "file:server/adapters/pcmResample.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/pcmResample.ts",
+      "target": "file:server/adapters/pcmResample.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/pcmResample.ts",
+      "target": "function:server/adapters/pcmResample.ts:createPcm16Resampler",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/pcmResample.ts",
+      "target": "function:server/adapters/pcmResample.ts:createPcm16Resampler",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sentenceTts.ts",
+      "target": "file:server/adapters/sentences.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sentenceTts.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sentenceTts.ts",
+      "target": "file:server/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sentenceTts.ts",
+      "target": "function:server/adapters/sentenceTts.ts:openSentenceTts",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sentenceTts.ts",
+      "target": "function:server/adapters/sentenceTts.ts:openSentenceTts",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sentences.ts",
+      "target": "function:server/adapters/sentences.ts:takeSentences",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sentences.ts",
+      "target": "function:server/adapters/sentences.ts:takeSentences",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sentences.ts",
+      "target": "function:server/adapters/sentences.ts:splitClauses",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sentences.ts",
+      "target": "function:server/adapters/sentences.ts:splitClauses",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/results.ts",
+      "target": "file:server/paths.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/results.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/results.ts",
+      "target": "function:server/results.ts:appendRun",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/results.ts",
+      "target": "function:server/results.ts:appendRun",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.test.ts",
+      "target": "file:server/speechEngines.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "file:server/speechEngines.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "file:server/adapters/localStt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "file:server/adapters/localTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:normalizeSelection",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:normalizeSelection",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:currentSpeech",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:currentSpeech",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:setSpeech",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:setSpeech",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:startSavedSpeech",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:startSavedSpeech",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:speechEnginePids",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:speechEnginePids",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:speechEngineStates",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechEngines.ts",
+      "target": "function:server/speechEngines.ts:speechEngineStates",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/speechEngines.ts:currentSpeech",
+      "target": "function:server/speechEngines.ts:normalizeSelection",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/speechEngines.ts:setSpeech",
+      "target": "function:server/speechEngines.ts:normalizeSelection",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/speechEngines.ts:startSavedSpeech",
+      "target": "function:server/speechEngines.ts:currentSpeech",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.test.ts",
+      "target": "file:server/speechInstall.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "file:server/speechInstall.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.test.ts",
+      "target": "function:server/speechInstall.test.ts:setup",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/speechInstall.test.ts:setup",
+      "target": "function:server/speechInstall.ts:createInstaller",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "file:server/adapters/localStt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "file:server/adapters/localTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "file:server/paths.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "file:server/ttsVoices.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:processTreeMeter",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:processTreeMeter",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:downloadProgress",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:downloadProgress",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:toolPath",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:toolPath",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:hasUv",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:hasUv",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:dirBytes",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:dirBytes",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:createInstaller",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:createInstaller",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:speechInstaller",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "function:server/speechInstall.ts:speechInstaller",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "class:server/speechInstall.ts:UvRequiredError",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/speechInstall.ts",
+      "target": "class:server/speechInstall.ts:UvRequiredError",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/speechInstall.ts:hasUv",
+      "target": "function:server/speechInstall.ts:toolPath",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/speechInstall.ts:createInstaller",
+      "target": "function:server/adapters/localStt.ts:whisperKitCli",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/speechInstall.ts:speechInstaller",
+      "target": "function:server/speechInstall.ts:createInstaller",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.test.ts",
+      "target": "file:server/ttsVoices.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.ts",
+      "target": "file:server/ttsVoices.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.test.ts",
+      "target": "function:server/ttsVoices.test.ts:piperDir",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.ts",
+      "target": "file:server/adapters/openaiTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.ts",
+      "target": "file:server/paths.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.ts",
+      "target": "file:shared/languages.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.ts",
+      "target": "function:server/ttsVoices.ts:piperVoices",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.ts",
+      "target": "function:server/ttsVoices.ts:piperVoices",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.ts",
+      "target": "function:server/ttsVoices.ts:zonos3Voices",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.ts",
+      "target": "function:server/ttsVoices.ts:zonos3Voices",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.ts",
+      "target": "function:server/ttsVoices.ts:ttsVoices",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/ttsVoices.ts",
+      "target": "function:server/ttsVoices.ts:ttsVoices",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/ttsVoices.ts:zonos3Voices",
+      "target": "function:shared/languages.ts:languageName",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/ttsVoices.ts:ttsVoices",
+      "target": "function:server/ttsVoices.ts:piperVoices",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/ttsVoices.ts:ttsVoices",
+      "target": "function:server/ttsVoices.ts:zonos3Voices",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

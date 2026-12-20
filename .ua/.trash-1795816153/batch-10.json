@@ -1,0 +1,3123 @@
+{
+  "nodes": [
+    {
+      "id": "file:shared/instructions.ts",
+      "type": "file",
+      "name": "instructions.ts",
+      "filePath": "shared/instructions.ts",
+      "summary": "Defines the shared shape of global and per-project instructions, snapshots, edits, and the Electron bridge used by Settings.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/languages.test.ts",
+      "type": "file",
+      "name": "languages.test.ts",
+      "filePath": "shared/languages.test.ts",
+      "summary": "Tests speech language normalization, multilingual pointing vocabulary, and language selection rules for different STT capabilities.",
+      "tags": [
+        "test",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:shared/languages.ts",
+      "type": "file",
+      "name": "languages.ts",
+      "filePath": "shared/languages.ts",
+      "summary": "Catalogs speech languages, normalizes provider language identifiers, and supplies editable default pointing vocabularies.",
+      "tags": [
+        "speech-to-text",
+        "internationalization",
+        "pointing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:shared/languages.ts:languageCode",
+      "type": "function",
+      "name": "languageCode",
+      "filePath": "shared/languages.ts",
+      "summary": "Normalizes a speech provider's language code, locale, or name to a supported code.",
+      "lineRange": [
+        84,
+        92
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/languages.ts:languageName",
+      "type": "function",
+      "name": "languageName",
+      "filePath": "shared/languages.ts",
+      "summary": "Implements the `languageName` operation using `code`.",
+      "lineRange": [
+        95,
+        97
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/languages.ts:languageLabel",
+      "type": "function",
+      "name": "languageLabel",
+      "filePath": "shared/languages.ts",
+      "summary": "Implements the `languageLabel` operation using `code`.",
+      "lineRange": [
+        100,
+        103
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/languages.ts:parsePointingWords",
+      "type": "function",
+      "name": "parsePointingWords",
+      "filePath": "shared/languages.ts",
+      "summary": "Converts a settings textarea into a list of pointing terms.",
+      "lineRange": [
+        176,
+        178
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/languages.ts:pointingWordsFor",
+      "type": "function",
+      "name": "pointingWordsFor",
+      "filePath": "shared/languages.ts",
+      "summary": "Returns a language's custom pointing terms when present and its default list otherwise.",
+      "lineRange": [
+        181,
+        183
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:shared/sessionResume.ts",
+      "type": "file",
+      "name": "sessionResume.ts",
+      "filePath": "shared/sessionResume.ts",
+      "summary": "Calls the session release and continue endpoints so either the chat sidebar or isolated-page bridge can hand off a saved native session.",
+      "tags": [
+        "implementation",
+        "shared",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/sessionResume.ts:prepareSessionResume",
+      "type": "function",
+      "name": "prepareSessionResume",
+      "filePath": "shared/sessionResume.ts",
+      "summary": "Implements the `prepareSessionResume` operation using `sessionId`, `base`.",
+      "lineRange": [
+        2,
+        4
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:shared/sessionResume.ts:continueSession",
+      "type": "function",
+      "name": "continueSession",
+      "filePath": "shared/sessionResume.ts",
+      "summary": "Implements the `continueSession` operation using `sessionId`, `base`, `context`.",
+      "lineRange": [
+        7,
+        9
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/chat/attention.ts",
+      "type": "file",
+      "name": "attention.ts",
+      "filePath": "web/chat/attention.ts",
+      "summary": "Displays setup problems in the chat sidebar and links to the Settings section where the user can resolve each one.",
+      "tags": [
+        "implementation",
+        "web",
+        "chat",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/chat/attention.ts:mountAttention",
+      "type": "function",
+      "name": "mountAttention",
+      "filePath": "web/chat/attention.ts",
+      "summary": "Implements the `mountAttention` operation using `box`, `deps`.",
+      "lineRange": [
+        30,
+        139
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/chat/combo.test.ts",
+      "type": "file",
+      "name": "combo.test.ts",
+      "filePath": "web/chat/combo.test.ts",
+      "summary": "Tests case-insensitive substring filtering and when the suggestion list should show every option.",
+      "tags": [
+        "test",
+        "web",
+        "chat",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/chat/combo.ts",
+      "type": "file",
+      "name": "combo.ts",
+      "filePath": "web/chat/combo.ts",
+      "summary": "Implements an editable DOM suggestion list whose popup aligns with input fields inside the offset Electron chat view.",
+      "tags": [
+        "implementation",
+        "web",
+        "chat",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/chat/combo.ts:comboMatches",
+      "type": "function",
+      "name": "comboMatches",
+      "filePath": "web/chat/combo.ts",
+      "summary": "Implements the `comboMatches` operation using `options`, `typed`.",
+      "lineRange": [
+        7,
+        11
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/combo.ts:attachCombo",
+      "type": "function",
+      "name": "attachCombo",
+      "filePath": "web/chat/combo.ts",
+      "summary": "Implements the `attachCombo` operation using `input`.",
+      "lineRange": [
+        21,
+        114
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/chat/logic.test.ts",
+      "type": "file",
+      "name": "logic.test.ts",
+      "filePath": "web/chat/logic.test.ts",
+      "summary": "Tests chat presentation helpers for timing, decisions, playback, thread grouping, and speech engine status.",
+      "tags": [
+        "test",
+        "web",
+        "chat",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/chat/logic.ts",
+      "type": "file",
+      "name": "logic.ts",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Formats chat estimates, router badges, spoken and detailed replies, background jobs, and thread groups while tracking pending playback.",
+      "tags": [
+        "implementation",
+        "web",
+        "chat",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/chat/logic.ts:fmtEstimate",
+      "type": "function",
+      "name": "fmtEstimate",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `fmtEstimate` operation using `s`.",
+      "lineRange": [
+        9,
+        18
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:fmtElapsed",
+      "type": "function",
+      "name": "fmtElapsed",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `fmtElapsed` operation using `ms`.",
+      "lineRange": [
+        25,
+        31
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:decisionBadges",
+      "type": "function",
+      "name": "decisionBadges",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `decisionBadges` operation using `d`.",
+      "lineRange": [
+        36,
+        44
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:detailOf",
+      "type": "function",
+      "name": "detailOf",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `detailOf` operation using `solverText`.",
+      "lineRange": [
+        47,
+        51
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:spokenOf",
+      "type": "function",
+      "name": "spokenOf",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `spokenOf` operation using `text`.",
+      "lineRange": [
+        54,
+        56
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:jobHeadline",
+      "type": "function",
+      "name": "jobHeadline",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `jobHeadline` operation using `job`, `elapsedMs`.",
+      "lineRange": [
+        59,
+        66
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:markerLabel",
+      "type": "function",
+      "name": "markerLabel",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `markerLabel` operation using `question`, `max`.",
+      "lineRange": [
+        69,
+        75
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:runningLabel",
+      "type": "function",
+      "name": "runningLabel",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Runnings label using `n`.",
+      "lineRange": [
+        78,
+        80
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:replyNeedsReply",
+      "type": "function",
+      "name": "replyNeedsReply",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `replyNeedsReply` operation using `intent`, `text`.",
+      "lineRange": [
+        111,
+        113
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:threadsOnPage",
+      "type": "function",
+      "name": "threadsOnPage",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `threadsOnPage` operation using `threads`, `url`.",
+      "lineRange": [
+        116,
+        120
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:lastActivityAt",
+      "type": "function",
+      "name": "lastActivityAt",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `lastActivityAt` operation using `t`.",
+      "lineRange": [
+        125,
+        127
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:groupThreads",
+      "type": "function",
+      "name": "groupThreads",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `groupThreads` operation using `threads`, `url`.",
+      "lineRange": [
+        133,
+        141
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:fmtBytes",
+      "type": "function",
+      "name": "fmtBytes",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `fmtBytes` operation using `n`.",
+      "lineRange": [
+        144,
+        147
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:engineStatus",
+      "type": "function",
+      "name": "engineStatus",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `engineStatus` operation using `engine`, `kind`, `engines`, `pending`.",
+      "lineRange": [
+        153,
+        162
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:pageLabel",
+      "type": "function",
+      "name": "pageLabel",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `pageLabel` operation using `pageUrl`.",
+      "lineRange": [
+        165,
+        174
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/logic.ts:sttLanguageWarning",
+      "type": "function",
+      "name": "sttLanguageWarning",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Implements the `sttLanguageWarning` operation using `model`, `languages`.",
+      "lineRange": [
+        177,
+        188
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:web/chat/logic.ts:PlaybackClock",
+      "type": "class",
+      "name": "PlaybackClock",
+      "filePath": "web/chat/logic.ts",
+      "summary": "Encapsulates playback clock behavior and exposes `push`, `reset`, `cut`, `isPlaying`.",
+      "lineRange": [
+        88,
+        106
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/chat/settings.test.ts",
+      "type": "file",
+      "name": "settings.test.ts",
+      "filePath": "web/chat/settings.test.ts",
+      "summary": "Verifies defaults and migration for trace capture, solver-session display, and independently stored source-control preferences.",
+      "tags": [
+        "test",
+        "web",
+        "chat",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/chat/settings.ts",
+      "type": "file",
+      "name": "settings.ts",
+      "filePath": "web/chat/settings.ts",
+      "summary": "Normalizes persisted chat settings and saves only the keys owned by the sidebar or Settings window, including speech language and source-control preferences.",
+      "tags": [
+        "settings",
+        "renderer",
+        "persistence"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/chat/settings.ts:normalizeSettings",
+      "type": "function",
+      "name": "normalizeSettings",
+      "filePath": "web/chat/settings.ts",
+      "summary": "Validates old or partial persisted settings and populates the chat defaults.",
+      "lineRange": [
+        90,
+        146
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/chat/settings.ts:loadSettings",
+      "type": "function",
+      "name": "loadSettings",
+      "filePath": "web/chat/settings.ts",
+      "summary": "Loads settings using `bridge`.",
+      "lineRange": [
+        149,
+        154
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/settings.ts:saveSettingsKeys",
+      "type": "function",
+      "name": "saveSettingsKeys",
+      "filePath": "web/chat/settings.ts",
+      "summary": "Sends only the keys owned by the calling renderer to the settings bridge.",
+      "lineRange": [
+        157,
+        161
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/settings.ts:fishVoice",
+      "type": "function",
+      "name": "fishVoice",
+      "filePath": "web/chat/settings.ts",
+      "summary": "Implements the `fishVoice` operation using `settings`.",
+      "lineRange": [
+        164,
+        166
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/settings.ts:sttLanguages",
+      "type": "function",
+      "name": "sttLanguages",
+      "filePath": "web/chat/settings.ts",
+      "summary": "Implements the `sttLanguages` operation using `settings`, `model`.",
+      "lineRange": [
+        169,
+        171
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/chat/settings.ts:languageConfig",
+      "type": "function",
+      "name": "languageConfig",
+      "filePath": "web/chat/settings.ts",
+      "summary": "Builds the turn's speech language and pointing-word options from the chosen model and user settings.",
+      "lineRange": [
+        177,
+        185
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/settings/attention.test.ts",
+      "type": "file",
+      "name": "attention.test.ts",
+      "filePath": "web/settings/attention.test.ts",
+      "summary": "Checks setup diagnostics for missing harnesses or keys, speech engine readiness, and required macOS permissions.",
+      "tags": [
+        "test",
+        "web",
+        "settings",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/settings/attention.ts",
+      "type": "file",
+      "name": "attention.ts",
+      "filePath": "web/settings/attention.ts",
+      "summary": "Builds the shared setup diagnostics shown in the Settings Dashboard and chat sidebar from provider, speech, permission, and key status.",
+      "tags": [
+        "implementation",
+        "web",
+        "settings",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/settings/attention.ts:tierProblems",
+      "type": "function",
+      "name": "tierProblems",
+      "filePath": "web/settings/attention.ts",
+      "summary": "Implements the `tierProblems` operation using `tier`, `choice`, `providers`.",
+      "lineRange": [
+        28,
+        32
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/attention.ts:speechProblems",
+      "type": "function",
+      "name": "speechProblems",
+      "filePath": "web/settings/attention.ts",
+      "summary": "Implements the `speechProblems` operation using `kind`, `st`.",
+      "lineRange": [
+        35,
+        44
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/attention.ts:permissionProblems",
+      "type": "function",
+      "name": "permissionProblems",
+      "filePath": "web/settings/attention.ts",
+      "summary": "Implements the `permissionProblems` operation using `rows`.",
+      "lineRange": [
+        46,
+        48
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/attention.ts:keyProblems",
+      "type": "function",
+      "name": "keyProblems",
+      "filePath": "web/settings/attention.ts",
+      "summary": "Implements the `keyProblems` operation using `unreadable`, `keyLabel`.",
+      "lineRange": [
+        50,
+        53
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/attention.ts:sortProblems",
+      "type": "function",
+      "name": "sortProblems",
+      "filePath": "web/settings/attention.ts",
+      "summary": "Implements the `sortProblems` operation using `problems`.",
+      "lineRange": [
+        56,
+        59
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/attention.ts:verdict",
+      "type": "function",
+      "name": "verdict",
+      "filePath": "web/settings/attention.ts",
+      "summary": "Implements the `verdict` operation using `problems`.",
+      "lineRange": [
+        62,
+        67
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/attention.ts:speechStatusOf",
+      "type": "function",
+      "name": "speechStatusOf",
+      "filePath": "web/settings/attention.ts",
+      "summary": "Implements the `speechStatusOf` operation using `kind`, `model`, `ctx`, `keyLabel`.",
+      "lineRange": [
+        73,
+        81
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/settings/instructions.test.ts",
+      "type": "file",
+      "name": "instructions.test.ts",
+      "filePath": "web/settings/instructions.test.ts",
+      "summary": "Verifies multiline edits, clearing, and race-safe loading and retry when switching project folders.",
+      "tags": [
+        "test",
+        "web",
+        "settings",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/settings/instructions.ts",
+      "type": "file",
+      "name": "instructions.ts",
+      "filePath": "web/settings/instructions.ts",
+      "summary": "Binds the global and project instruction editors to the preferences bridge while tracking the folder and unsaved edits across asynchronous updates.",
+      "tags": [
+        "implementation",
+        "web",
+        "settings",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/settings/instructions.ts:mountInstructions",
+      "type": "function",
+      "name": "mountInstructions",
+      "filePath": "web/settings/instructions.ts",
+      "summary": "Implements the `mountInstructions` operation using `bridge`, `onProject`, `el`.",
+      "lineRange": [
+        13,
+        91
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/settings/languageView.ts",
+      "type": "file",
+      "name": "languageView.ts",
+      "filePath": "web/settings/languageView.ts",
+      "summary": "Renders capability-aware speech language pickers and tabbed editors for each language's pointing words.",
+      "tags": [
+        "implementation",
+        "web",
+        "settings",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/settings/languageView.ts:languagePicker",
+      "type": "function",
+      "name": "languagePicker",
+      "filePath": "web/settings/languageView.ts",
+      "summary": "Implements the `languagePicker` operation using `model`, `settings`, `changed`.",
+      "lineRange": [
+        35,
+        109
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/settings/languageView.ts:isDefaultList",
+      "type": "function",
+      "name": "isDefaultList",
+      "filePath": "web/settings/languageView.ts",
+      "summary": "Checks whether is default list using `code`, `entries`.",
+      "lineRange": [
+        112,
+        115
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/languageView.ts:pointingTabs",
+      "type": "function",
+      "name": "pointingTabs",
+      "filePath": "web/settings/languageView.ts",
+      "summary": "Implements the `pointingTabs` operation using `settings`, `opened`.",
+      "lineRange": [
+        121,
+        124
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/languageView.ts:closableTab",
+      "type": "function",
+      "name": "closableTab",
+      "filePath": "web/settings/languageView.ts",
+      "summary": "Implements the `closableTab` operation using `settings`, `code`, `opened`.",
+      "lineRange": [
+        133,
+        135
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/languageView.ts:mountPointingWords",
+      "type": "function",
+      "name": "mountPointingWords",
+      "filePath": "web/settings/languageView.ts",
+      "summary": "Implements the `mountPointingWords` operation using `box`, `settings`, `save`.",
+      "lineRange": [
+        138,
+        233
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/settings/main.ts",
+      "type": "file",
+      "name": "main.ts",
+      "filePath": "web/settings/main.ts",
+      "summary": "Bootstraps Electron Settings, connects its sections to preferences, permissions, cookies, secrets, and voice-server APIs, and presents their current status on the Dashboard.",
+      "tags": [
+        "settings",
+        "renderer",
+        "entry-point"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/settings/main.ts:checkLongTask",
+      "type": "function",
+      "name": "checkLongTask",
+      "filePath": "web/settings/main.ts",
+      "summary": "Implements the `checkLongTask` operation through `longTask.value.trim`, `Number`, `Number.isInteger`.",
+      "lineRange": [
+        101,
+        111
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:checkTaskTimeout",
+      "type": "function",
+      "name": "checkTaskTimeout",
+      "filePath": "web/settings/main.ts",
+      "summary": "Implements the `checkTaskTimeout` operation through `taskTimeout.value.trim`, `Number`, `Number.isInteger`.",
+      "lineRange": [
+        124,
+        134
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:fitChoice",
+      "type": "function",
+      "name": "fitChoice",
+      "filePath": "web/settings/main.ts",
+      "summary": "Implements the `fitChoice` operation using `tier`, `c`.",
+      "lineRange": [
+        205,
+        216
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:renderTier",
+      "type": "function",
+      "name": "renderTier",
+      "filePath": "web/settings/main.ts",
+      "summary": "Renders tier using `tier`.",
+      "lineRange": [
+        232,
+        262
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:renderToggles",
+      "type": "function",
+      "name": "renderToggles",
+      "filePath": "web/settings/main.ts",
+      "summary": "Renders toggles using `tier`.",
+      "lineRange": [
+        265,
+        285
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:loadServerState",
+      "type": "function",
+      "name": "loadServerState",
+      "filePath": "web/settings/main.ts",
+      "summary": "Loads server state using `triesLeft`.",
+      "lineRange": [
+        356,
+        374
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:checkCommitMessageTimeout",
+      "type": "function",
+      "name": "checkCommitMessageTimeout",
+      "filePath": "web/settings/main.ts",
+      "summary": "Implements the `checkCommitMessageTimeout` operation through `Number.isFinite`, `Number.isInteger`, `validCommitMessageTimeout`.",
+      "lineRange": [
+        383,
+        392
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:renderHotkeys",
+      "type": "function",
+      "name": "renderHotkeys",
+      "filePath": "web/settings/main.ts",
+      "summary": "Renders hotkeys through `$(\"hotkeys\").replaceChildren`, `$`, `(Object.keys(HOTKEY_LABELS) as HotkeyAction[]).map`.",
+      "lineRange": [
+        463,
+        487
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:commitHotkey",
+      "type": "function",
+      "name": "commitHotkey",
+      "filePath": "web/settings/main.ts",
+      "summary": "Implements the `commitHotkey` operation using `hk`.",
+      "lineRange": [
+        492,
+        505
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:renderCookieButtons",
+      "type": "function",
+      "name": "renderCookieButtons",
+      "filePath": "web/settings/main.ts",
+      "summary": "Renders cookie buttons through `permissionRows?.some`, `$`, `note.querySelector`.",
+      "lineRange": [
+        565,
+        577
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:renderPermissions",
+      "type": "function",
+      "name": "renderPermissions",
+      "filePath": "web/settings/main.ts",
+      "summary": "Renders permissions using `rows`.",
+      "lineRange": [
+        623,
+        670
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:act",
+      "type": "function",
+      "name": "act",
+      "filePath": "web/settings/main.ts",
+      "summary": "Implements the `act` operation using `id`, `button`.",
+      "lineRange": [
+        672,
+        682
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:fieldControl",
+      "type": "function",
+      "name": "fieldControl",
+      "filePath": "web/settings/main.ts",
+      "summary": "Implements the `fieldControl` operation using `field`, `value`.",
+      "lineRange": [
+        684,
+        719
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:focusKey",
+      "type": "function",
+      "name": "focusKey",
+      "filePath": "web/settings/main.ts",
+      "summary": "Implements the `focusKey` operation using `key`.",
+      "lineRange": [
+        779,
+        789
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:speechLine",
+      "type": "function",
+      "name": "speechLine",
+      "filePath": "web/settings/main.ts",
+      "summary": "Implements the `speechLine` operation using `kind`.",
+      "lineRange": [
+        830,
+        844
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/main.ts:renderDashboard",
+      "type": "function",
+      "name": "renderDashboard",
+      "filePath": "web/settings/main.ts",
+      "summary": "Renders dashboard through `problems.push`, `tierProblems`, `speechProblems`.",
+      "lineRange": [
+        846,
+        951
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/settings/speechInstall.test.ts",
+      "type": "file",
+      "name": "speechInstall.test.ts",
+      "filePath": "web/settings/speechInstall.test.ts",
+      "summary": "Verifies that the speech model installer asks only for missing-uv consent and retries once with explicit approval.",
+      "tags": [
+        "test",
+        "web",
+        "settings",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/settings/speechInstall.ts",
+      "type": "file",
+      "name": "speechInstall.ts",
+      "filePath": "web/settings/speechInstall.ts",
+      "summary": "Runs a speech model installation request and offers a confirmation before retrying when the required uv installer is missing.",
+      "tags": [
+        "implementation",
+        "web",
+        "settings",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/speechInstall.ts:requestSpeechInstall",
+      "type": "function",
+      "name": "requestSpeechInstall",
+      "filePath": "web/settings/speechInstall.ts",
+      "summary": "Implements the `requestSpeechInstall` operation using `request`, `modelName`, `confirmInstall`.",
+      "lineRange": [
+        10,
+        26
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/settings/speechModels.test.ts",
+      "type": "file",
+      "name": "speechModels.test.ts",
+      "filePath": "web/settings/speechModels.test.ts",
+      "summary": "Tests speech model row coverage, credential and language warnings, and installation and selection states.",
+      "tags": [
+        "test",
+        "web",
+        "settings",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/settings/speechModels.ts",
+      "type": "file",
+      "name": "speechModels.ts",
+      "filePath": "web/settings/speechModels.ts",
+      "summary": "Defines the API and on-device speech model rows and computes their availability, warnings, and installation controls independently of the DOM.",
+      "tags": [
+        "implementation",
+        "web",
+        "settings",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/settings/speechModels.ts:rowNotes",
+      "type": "function",
+      "name": "rowNotes",
+      "filePath": "web/settings/speechModels.ts",
+      "summary": "Implements the `rowNotes` operation using `row`, `ctx`, `keyLabel`.",
+      "lineRange": [
+        76,
+        100
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/speechModels.ts:installView",
+      "type": "function",
+      "name": "installView",
+      "filePath": "web/settings/speechModels.ts",
+      "summary": "Installs view using `row`, `install`.",
+      "lineRange": [
+        112,
+        124
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/speechModels.ts:canSelect",
+      "type": "function",
+      "name": "canSelect",
+      "filePath": "web/settings/speechModels.ts",
+      "summary": "Implements the `canSelect` operation using `row`, `install`, `selected`.",
+      "lineRange": [
+        127,
+        129
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/settings/speechModels.ts:voiceNotes",
+      "type": "function",
+      "name": "voiceNotes",
+      "filePath": "web/settings/speechModels.ts",
+      "summary": "Implements the `voiceNotes` operation using `install`, `labelOf`.",
+      "lineRange": [
+        132,
+        140
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/settings/speechView.ts",
+      "type": "file",
+      "name": "speechView.ts",
+      "filePath": "web/settings/speechView.ts",
+      "summary": "Renders speech model choices and configuration fields, updating installation and readiness state in place while the user edits.",
+      "tags": [
+        "implementation",
+        "web",
+        "settings",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/settings/speechView.ts:mountSpeech",
+      "type": "function",
+      "name": "mountSpeech",
+      "filePath": "web/settings/speechView.ts",
+      "summary": "Implements the `mountSpeech` operation using `deps`, `containers`.",
+      "lineRange": [
+        69,
+        392
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:shared/languages.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.test.ts",
+      "target": "file:shared/languages.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.test.ts",
+      "target": "file:shared/pointing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "file:shared/languages.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "function:shared/languages.ts:languageCode",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "function:shared/languages.ts:languageCode",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "function:shared/languages.ts:languageName",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "function:shared/languages.ts:languageName",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "function:shared/languages.ts:languageLabel",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "function:shared/languages.ts:languageLabel",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "function:shared/languages.ts:parsePointingWords",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "function:shared/languages.ts:parsePointingWords",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "function:shared/languages.ts:pointingWordsFor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/languages.ts",
+      "target": "function:shared/languages.ts:pointingWordsFor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/sessionResume.ts",
+      "target": "function:shared/sessionResume.ts:prepareSessionResume",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/sessionResume.ts",
+      "target": "function:shared/sessionResume.ts:prepareSessionResume",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/sessionResume.ts",
+      "target": "function:shared/sessionResume.ts:continueSession",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/sessionResume.ts",
+      "target": "function:shared/sessionResume.ts:continueSession",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/attention.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/attention.ts",
+      "target": "file:web/settings/attention.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/attention.ts",
+      "target": "function:web/chat/attention.ts:mountAttention",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/attention.ts",
+      "target": "function:web/chat/attention.ts:mountAttention",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/combo.test.ts",
+      "target": "file:web/chat/combo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/combo.ts",
+      "target": "file:web/chat/combo.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/combo.ts",
+      "target": "function:web/chat/combo.ts:comboMatches",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/combo.ts",
+      "target": "function:web/chat/combo.ts:comboMatches",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/combo.ts",
+      "target": "function:web/chat/combo.ts:attachCombo",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/combo.ts",
+      "target": "function:web/chat/combo.ts:attachCombo",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.test.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.test.ts",
+      "target": "file:web/chat/logic.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "file:web/chat/logic.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "file:shared/languages.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:fmtEstimate",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:fmtEstimate",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:fmtElapsed",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:fmtElapsed",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:decisionBadges",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:decisionBadges",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:detailOf",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:detailOf",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:spokenOf",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:spokenOf",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:jobHeadline",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:jobHeadline",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:markerLabel",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:markerLabel",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:runningLabel",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:runningLabel",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:replyNeedsReply",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:replyNeedsReply",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:threadsOnPage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:threadsOnPage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:lastActivityAt",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:lastActivityAt",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:groupThreads",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:groupThreads",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:fmtBytes",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:fmtBytes",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:engineStatus",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:engineStatus",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:pageLabel",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:pageLabel",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:sttLanguageWarning",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "function:web/chat/logic.ts:sttLanguageWarning",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "class:web/chat/logic.ts:PlaybackClock",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/logic.ts",
+      "target": "class:web/chat/logic.ts:PlaybackClock",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/logic.ts:decisionBadges",
+      "target": "function:web/chat/logic.ts:fmtEstimate",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/logic.ts:jobHeadline",
+      "target": "function:web/chat/logic.ts:fmtElapsed",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/logic.ts:threadsOnPage",
+      "target": "function:shared/threads.ts:normalizePageUrl",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/logic.ts:groupThreads",
+      "target": "function:shared/threads.ts:normalizePageUrl",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/logic.ts:groupThreads",
+      "target": "function:web/chat/logic.ts:lastActivityAt",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/logic.ts:engineStatus",
+      "target": "function:web/chat/logic.ts:fmtBytes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/logic.ts:sttLanguageWarning",
+      "target": "function:shared/config.ts:sttLanguageOptions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.test.ts",
+      "target": "file:web/chat/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "file:web/chat/settings.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "file:shared/changesPreferences.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "file:shared/hotkeys.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "file:shared/languages.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "file:web/audio/vad.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "file:web/chat/meter.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:normalizeSettings",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:normalizeSettings",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:loadSettings",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:loadSettings",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:saveSettingsKeys",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:saveSettingsKeys",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:fishVoice",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:fishVoice",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:sttLanguages",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:sttLanguages",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:languageConfig",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/chat/settings.ts",
+      "target": "function:web/chat/settings.ts:languageConfig",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/settings.ts:normalizeSettings",
+      "target": "function:shared/changesPreferences.ts:changesPreferences",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/settings.ts:normalizeSettings",
+      "target": "function:shared/config.ts:llmOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/settings.ts:normalizeSettings",
+      "target": "function:shared/config.ts:migrateChoice",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/settings.ts:normalizeSettings",
+      "target": "function:web/chat/meter.ts:clampThreshold",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/settings.ts:normalizeSettings",
+      "target": "function:web/audio/vad.ts:clampHangMs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/settings.ts:normalizeSettings",
+      "target": "function:shared/hotkeys.ts:normalizeHotkeys",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/settings.ts:loadSettings",
+      "target": "function:web/chat/settings.ts:normalizeSettings",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/settings.ts:sttLanguages",
+      "target": "function:shared/config.ts:sttLanguagesFor",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/settings.ts:languageConfig",
+      "target": "function:web/chat/settings.ts:sttLanguages",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/chat/settings.ts:languageConfig",
+      "target": "function:shared/languages.ts:parsePointingWords",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.test.ts",
+      "target": "file:web/settings/attention.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "file:web/settings/attention.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "file:web/settings/speechModels.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:tierProblems",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:tierProblems",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:speechProblems",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:speechProblems",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:permissionProblems",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:permissionProblems",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:keyProblems",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:keyProblems",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:sortProblems",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:sortProblems",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:verdict",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:verdict",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:speechStatusOf",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/attention.ts",
+      "target": "function:web/settings/attention.ts:speechStatusOf",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/attention.ts:speechStatusOf",
+      "target": "function:web/settings/speechModels.ts:rowNotes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/attention.ts:speechStatusOf",
+      "target": "function:web/settings/speechModels.ts:voiceNotes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/instructions.test.ts",
+      "target": "file:shared/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/instructions.test.ts",
+      "target": "file:web/settings/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:shared/instructions.ts",
+      "target": "file:web/settings/instructions.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/instructions.ts",
+      "target": "file:web/settings/instructions.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/instructions.ts",
+      "target": "file:shared/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/instructions.ts",
+      "target": "function:web/settings/instructions.ts:mountInstructions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/instructions.ts",
+      "target": "function:web/settings/instructions.ts:mountInstructions",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "file:shared/languages.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "file:web/chat/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "function:web/settings/languageView.ts:languagePicker",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "function:web/settings/languageView.ts:languagePicker",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "function:web/settings/languageView.ts:isDefaultList",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "function:web/settings/languageView.ts:isDefaultList",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "function:web/settings/languageView.ts:pointingTabs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "function:web/settings/languageView.ts:pointingTabs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "function:web/settings/languageView.ts:closableTab",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "function:web/settings/languageView.ts:closableTab",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "function:web/settings/languageView.ts:mountPointingWords",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/languageView.ts",
+      "target": "function:web/settings/languageView.ts:mountPointingWords",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/languageView.ts:languagePicker",
+      "target": "function:shared/config.ts:sttLanguageOptions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/languageView.ts:languagePicker",
+      "target": "function:shared/languages.ts:languageLabel",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/languageView.ts:mountPointingWords",
+      "target": "function:shared/languages.ts:parsePointingWords",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/languageView.ts:mountPointingWords",
+      "target": "function:web/settings/languageView.ts:isDefaultList",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:shared/changesPreferences.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:shared/hotkeys.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:shared/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:shared/languages.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:web/chat/combo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:web/chat/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:web/settings/attention.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:web/settings/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:web/settings/languageView.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:web/settings/settings.css",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:web/settings/speechModels.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "file:web/settings/speechView.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:checkLongTask",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:checkTaskTimeout",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:fitChoice",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:renderTier",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:renderToggles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:loadServerState",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:checkCommitMessageTimeout",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:renderHotkeys",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:commitHotkey",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:renderCookieButtons",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:renderPermissions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:act",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:fieldControl",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:focusKey",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:speechLine",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/main.ts",
+      "target": "function:web/settings/main.ts:renderDashboard",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:fitChoice",
+      "target": "function:shared/config.ts:cleanToggles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:fitChoice",
+      "target": "function:shared/config.ts:defaultLevel",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderTier",
+      "target": "function:web/settings/main.ts:renderToggles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderTier",
+      "target": "function:web/settings/main.ts:renderTier",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderToggles",
+      "target": "function:shared/config.ts:toggleOn",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:loadServerState",
+      "target": "function:web/settings/main.ts:renderTier",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:loadServerState",
+      "target": "function:shared/config.ts:llmOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:loadServerState",
+      "target": "function:web/settings/main.ts:loadServerState",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:checkCommitMessageTimeout",
+      "target": "function:shared/changesPreferences.ts:validCommitMessageTimeout",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderHotkeys",
+      "target": "function:shared/hotkeys.ts:hotkeyLabel",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderHotkeys",
+      "target": "function:web/settings/main.ts:renderHotkeys",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderHotkeys",
+      "target": "function:shared/hotkeys.ts:sameHotkey",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:commitHotkey",
+      "target": "function:shared/hotkeys.ts:hotkeyProblem",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:commitHotkey",
+      "target": "function:web/settings/main.ts:renderHotkeys",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderPermissions",
+      "target": "function:web/settings/main.ts:renderCookieButtons",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderPermissions",
+      "target": "function:web/settings/main.ts:act",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:act",
+      "target": "function:web/settings/main.ts:renderPermissions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:speechLine",
+      "target": "function:web/chat/settings.ts:sttLanguages",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderDashboard",
+      "target": "function:web/settings/attention.ts:permissionProblems",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderDashboard",
+      "target": "function:web/settings/attention.ts:keyProblems",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderDashboard",
+      "target": "function:web/settings/attention.ts:verdict",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderDashboard",
+      "target": "function:web/settings/attention.ts:sortProblems",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderDashboard",
+      "target": "function:web/settings/main.ts:speechLine",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/main.ts:renderDashboard",
+      "target": "function:shared/hotkeys.ts:hotkeyLabel",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechInstall.test.ts",
+      "target": "file:web/settings/speechInstall.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechInstall.ts",
+      "target": "file:web/settings/speechInstall.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechInstall.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechInstall.ts",
+      "target": "function:web/settings/speechInstall.ts:requestSpeechInstall",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechInstall.ts",
+      "target": "function:web/settings/speechInstall.ts:requestSpeechInstall",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.test.ts",
+      "target": "file:web/settings/speechModels.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "file:web/settings/speechModels.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "file:web/chat/logic.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "function:web/settings/speechModels.ts:rowNotes",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "function:web/settings/speechModels.ts:rowNotes",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "function:web/settings/speechModels.ts:installView",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "function:web/settings/speechModels.ts:installView",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "function:web/settings/speechModels.ts:canSelect",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "function:web/settings/speechModels.ts:canSelect",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "function:web/settings/speechModels.ts:voiceNotes",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechModels.ts",
+      "target": "function:web/settings/speechModels.ts:voiceNotes",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/speechModels.ts:rowNotes",
+      "target": "function:web/chat/logic.ts:sttLanguageWarning",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/speechModels.ts:rowNotes",
+      "target": "function:web/chat/logic.ts:engineStatus",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/settings/speechModels.ts:installView",
+      "target": "function:web/chat/logic.ts:fmtBytes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechView.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechView.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechView.ts",
+      "target": "file:web/chat/logic.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechView.ts",
+      "target": "file:web/chat/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechView.ts",
+      "target": "file:web/settings/attention.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechView.ts",
+      "target": "file:web/settings/languageView.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechView.ts",
+      "target": "file:web/settings/speechInstall.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechView.ts",
+      "target": "file:web/settings/speechModels.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechView.ts",
+      "target": "function:web/settings/speechView.ts:mountSpeech",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/settings/speechView.ts",
+      "target": "function:web/settings/speechView.ts:mountSpeech",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

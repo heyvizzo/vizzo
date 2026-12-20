@@ -1,0 +1,3594 @@
+{
+  "nodes": [
+    {
+      "id": "file:server/adapters/claudeParse.test.ts",
+      "type": "file",
+      "name": "claudeParse.test.ts",
+      "filePath": "server/adapters/claudeParse.test.ts",
+      "summary": "Exercises incremental extraction of Claude router fields, estimates, spoken lines and narration across fragmented JSON, escapes and partial values.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/adapters/claudeParse.ts",
+      "type": "file",
+      "name": "claudeParse.ts",
+      "filePath": "server/adapters/claudeParse.ts",
+      "summary": "Parses streamed router JSON and separates the solver's spoken line from detailed text while preserving incomplete tokens between incoming chunks.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/claudeParse.ts:parseEstimate",
+      "type": "function",
+      "name": "parseEstimate",
+      "filePath": "server/adapters/claudeParse.ts",
+      "summary": "Parses estimate using `v`.",
+      "lineRange": [
+        234,
+        238
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claudeParse.ts:resolveThreadRoute",
+      "type": "function",
+      "name": "resolveThreadRoute",
+      "filePath": "server/adapters/claudeParse.ts",
+      "summary": "Interprets the router’s selection of the central conversation or an element thread.",
+      "lineRange": [
+        260,
+        270
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/claudeParse.ts:JsonTopLevelStream",
+      "type": "class",
+      "name": "JsonTopLevelStream",
+      "filePath": "server/adapters/claudeParse.ts",
+      "summary": "Recognizes top-level JSON fields incrementally so consumers can act before the entire router response arrives.",
+      "lineRange": [
+        22,
+        169
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/claudeParse.ts:JsonStringFieldExtractor",
+      "type": "class",
+      "name": "JsonStringFieldExtractor",
+      "filePath": "server/adapters/claudeParse.ts",
+      "summary": "Emits decoded fragments of a named JSON string field while holding incomplete escapes and surrogate pairs.",
+      "lineRange": [
+        175,
+        202
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/claudeParse.ts:RouteInputStream",
+      "type": "class",
+      "name": "RouteInputStream",
+      "filePath": "server/adapters/claudeParse.ts",
+      "summary": "Tracks the routing decision fields and streams the spoken acknowledgment as the router emits it.",
+      "lineRange": [
+        272,
+        410
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/claudeParse.ts:SpokenLineParser",
+      "type": "class",
+      "name": "SpokenLineParser",
+      "filePath": "server/adapters/claudeParse.ts",
+      "summary": "Separates the solver’s leading spoken line from the detail that follows.",
+      "lineRange": [
+        423,
+        495
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/claudeParse.ts:NarrationGate",
+      "type": "class",
+      "name": "NarrationGate",
+      "filePath": "server/adapters/claudeParse.ts",
+      "summary": "Encapsulates narration gate behavior and exposes `constructor`, `feed`, `end`.",
+      "lineRange": [
+        506,
+        532
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/harnessThread.test.ts",
+      "type": "file",
+      "name": "harnessThread.test.ts",
+      "filePath": "server/adapters/harnessThread.test.ts",
+      "summary": "Checks continuation identity, process release, handoff coordination and the configuration pinned to each native harness session.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:server/adapters/harnessThread.test.ts:Fake",
+      "type": "class",
+      "name": "Fake",
+      "filePath": "server/adapters/harnessThread.test.ts",
+      "summary": "Encapsulates fake behavior and exposes `constructor`, `alive`, `ready`, `keep`.",
+      "lineRange": [
+        28,
+        65
+      ],
+      "tags": [
+        "class",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/openRouterStt.test.ts",
+      "type": "file",
+      "name": "openRouterStt.test.ts",
+      "filePath": "server/adapters/openRouterStt.test.ts",
+      "summary": "Verifies the OpenRouter speech adapter's WAV payload, word timestamps, model selection and empty-input and error behavior.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/openRouterStt.ts",
+      "type": "file",
+      "name": "openRouterStt.ts",
+      "filePath": "server/adapters/openRouterStt.ts",
+      "summary": "Buffers microphone PCM until commit, wraps it as WAV and requests a timestamped Whisper transcript through OpenRouter.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/openRouterStt.ts:pcmToWav",
+      "type": "function",
+      "name": "pcmToWav",
+      "filePath": "server/adapters/openRouterStt.ts",
+      "summary": "Implements the `pcmToWav` operation using `pcm`, `rate`.",
+      "lineRange": [
+        28,
+        34
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/openRouterStt.ts:createOpenRouterStt",
+      "type": "function",
+      "name": "createOpenRouterStt",
+      "filePath": "server/adapters/openRouterStt.ts",
+      "summary": "Creates open router stt using `deps`.",
+      "lineRange": [
+        38,
+        107
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/sessionInfo.test.ts",
+      "type": "file",
+      "name": "sessionInfo.test.ts",
+      "filePath": "server/adapters/sessionInfo.test.ts",
+      "summary": "Tests shell quoting for terminal resume commands and rules for exposing starting, reserved and active harness sessions.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/sessionInfo.ts",
+      "type": "file",
+      "name": "sessionInfo.ts",
+      "filePath": "server/adapters/sessionInfo.ts",
+      "summary": "Formats provider-aware terminal resume commands and exposes active native session metadata in the UI.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/sessionInfo.ts:resumeCommand",
+      "type": "function",
+      "name": "resumeCommand",
+      "filePath": "server/adapters/sessionInfo.ts",
+      "summary": "Implements the `resumeCommand` operation using `spec`, `ref`, `bin`.",
+      "lineRange": [
+        10,
+        18
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/sessionInfo.ts:harnessSessionInfo",
+      "type": "function",
+      "name": "harnessSessionInfo",
+      "filePath": "server/adapters/sessionInfo.ts",
+      "summary": "Implements the `harnessSessionInfo` operation using `thread`.",
+      "lineRange": [
+        20,
+        32
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "server/adapters/types.ts",
+      "summary": "Defines the adapter contracts for speech recognition, synthesis, routing, solver calls and persistent coding harness sessions.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/adapters/voiceCues.ts",
+      "type": "file",
+      "name": "voiceCues.ts",
+      "filePath": "server/adapters/voiceCues.ts",
+      "summary": "Provides English acting cues for Fish Audio and gates their use to the spoken parts of replies on that engine.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/voiceCues.ts:useVoiceCues",
+      "type": "function",
+      "name": "useVoiceCues",
+      "filePath": "server/adapters/voiceCues.ts",
+      "summary": "Implements the `useVoiceCues` operation using `ttsModel`, `language`.",
+      "lineRange": [
+        39,
+        41
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/browserPage.ts",
+      "type": "file",
+      "name": "browserPage.ts",
+      "filePath": "server/browserPage.ts",
+      "summary": "Tracks the Electron browser pane's current URL and lets voice notices check whether the user is still on the originating page.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/browserPage.ts:setBrowserUrl",
+      "type": "function",
+      "name": "setBrowserUrl",
+      "filePath": "server/browserPage.ts",
+      "summary": "Implements the `setBrowserUrl` operation using `next`.",
+      "lineRange": [
+        8,
+        12
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/browserPage.ts:browserUrl",
+      "type": "function",
+      "name": "browserUrl",
+      "filePath": "server/browserPage.ts",
+      "summary": "Implements the `browserUrl` operation.",
+      "lineRange": [
+        14,
+        16
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/browserPage.ts:onBrowserUrl",
+      "type": "function",
+      "name": "onBrowserUrl",
+      "filePath": "server/browserPage.ts",
+      "summary": "Implements the `onBrowserUrl` operation using `fn`.",
+      "lineRange": [
+        19,
+        22
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/browserPage.ts:onPage",
+      "type": "function",
+      "name": "onPage",
+      "filePath": "server/browserPage.ts",
+      "summary": "Implements the `onPage` operation using `page`.",
+      "lineRange": [
+        28,
+        31
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/centralSession.test.ts",
+      "type": "file",
+      "name": "centralSession.test.ts",
+      "filePath": "server/centralSession.test.ts",
+      "summary": "Checks publication and selection of central and background native sessions, including reset and visibility rules.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/centralSession.ts",
+      "type": "file",
+      "name": "centralSession.ts",
+      "filePath": "server/centralSession.ts",
+      "summary": "Manages the native coding harness session for the central conversation and keeps finished background tasks available for follow-up.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/centralSession.ts:open",
+      "type": "function",
+      "name": "open",
+      "filePath": "server/centralSession.ts",
+      "summary": "Implements the `open` operation using `openThread`, `choice`, `forkOf`, `history`.",
+      "lineRange": [
+        58,
+        84
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/centralSession.ts:centralSession",
+      "type": "function",
+      "name": "centralSession",
+      "filePath": "server/centralSession.ts",
+      "summary": "Implements the `centralSession` operation.",
+      "lineRange": [
+        87,
+        89
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/centralSession.ts:continueConversationSession",
+      "type": "function",
+      "name": "continueConversationSession",
+      "filePath": "server/centralSession.ts",
+      "summary": "Implements the `continueConversationSession` operation using `sessionId`, `context`.",
+      "lineRange": [
+        95,
+        106
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/centralSession.ts:finishJobSession",
+      "type": "function",
+      "name": "finishJobSession",
+      "filePath": "server/centralSession.ts",
+      "summary": "Registers a completed background handle for later continuation and releases its native process when possible.",
+      "lineRange": [
+        109,
+        120
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/centralSession.ts:backgroundCentralSession",
+      "type": "function",
+      "name": "backgroundCentralSession",
+      "filePath": "server/centralSession.ts",
+      "summary": "Detaches a foreground harness handle from the main conversation when that request is promoted to a background job.",
+      "lineRange": [
+        123,
+        127
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/centralSession.ts:solveCentral",
+      "type": "function",
+      "name": "solveCentral",
+      "filePath": "server/centralSession.ts",
+      "summary": "Routes a central turn into a retained native session, with replay context when the session does not already have it.",
+      "lineRange": [
+        133,
+        161
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/centralSession.ts:openJobSession",
+      "type": "function",
+      "name": "openJobSession",
+      "filePath": "server/centralSession.ts",
+      "summary": "Opens job session using `openThread`, `choice`, `history`.",
+      "lineRange": [
+        168,
+        173
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/connection.ts",
+      "type": "file",
+      "name": "connection.ts",
+      "filePath": "server/connection.ts",
+      "summary": "Provides a typed WebSocket connection cache that disposes replaced entries and releases resources on disconnect.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/connection.ts:ConnectionState",
+      "type": "class",
+      "name": "ConnectionState",
+      "filePath": "server/connection.ts",
+      "summary": "Encapsulates connection state behavior and exposes `get`, `set`, `delete`, `disposeAll`.",
+      "lineRange": [
+        4,
+        26
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/conversation.ts",
+      "type": "file",
+      "name": "conversation.ts",
+      "filePath": "server/conversation.ts",
+      "summary": "Stores process-wide chat history and prepares bounded replay text and recent drawing context for new model sessions.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/conversation.ts:getConversation",
+      "type": "function",
+      "name": "getConversation",
+      "filePath": "server/conversation.ts",
+      "summary": "Implements the `getConversation` operation using `_conn`.",
+      "lineRange": [
+        26,
+        28
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/conversation.ts:resetConversation",
+      "type": "function",
+      "name": "resetConversation",
+      "filePath": "server/conversation.ts",
+      "summary": "Implements the `resetConversation` operation using `_conn`.",
+      "lineRange": [
+        31,
+        36
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/conversation.ts:onConversationReset",
+      "type": "function",
+      "name": "onConversationReset",
+      "filePath": "server/conversation.ts",
+      "summary": "Implements the `onConversationReset` operation using `fn`.",
+      "lineRange": [
+        39,
+        41
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/conversation.ts:fitHistory",
+      "type": "function",
+      "name": "fitHistory",
+      "filePath": "server/conversation.ts",
+      "summary": "Implements the `fitHistory` operation using `history`, `budget`.",
+      "lineRange": [
+        61,
+        71
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/conversation.ts:fitLines",
+      "type": "function",
+      "name": "fitLines",
+      "filePath": "server/conversation.ts",
+      "summary": "Implements the `fitLines` operation using `lines`, `budget`.",
+      "lineRange": [
+        74,
+        84
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/conversation.ts:conversationText",
+      "type": "function",
+      "name": "conversationText",
+      "filePath": "server/conversation.ts",
+      "summary": "Implements the `conversationText` operation using `turns`, `heading`.",
+      "lineRange": [
+        93,
+        102
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/conversation.ts:retainConversationDrawings",
+      "type": "function",
+      "name": "retainConversationDrawings",
+      "filePath": "server/conversation.ts",
+      "summary": "Implements the `retainConversationDrawings` operation through `[...central].reverse`, `retained.has`, `retained.add`.",
+      "lineRange": [
+        105,
+        113
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/cost.test.ts",
+      "type": "file",
+      "name": "cost.test.ts",
+      "filePath": "server/cost.test.ts",
+      "summary": "Tests voice and model cost calculations, including prompt-size tiers, fast models and complete-turn totals.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/cost.ts",
+      "type": "file",
+      "name": "cost.ts",
+      "filePath": "server/cost.ts",
+      "summary": "Computes per-call and per-turn costs from model token counts, speech duration, synthesized characters and billing metadata.",
+      "tags": [
+        "implementation",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/cost.ts:sttUsage",
+      "type": "function",
+      "name": "sttUsage",
+      "filePath": "server/cost.ts",
+      "summary": "Implements the `sttUsage` operation using `model`, `seconds`.",
+      "lineRange": [
+        45,
+        49
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/cost.ts:openRouterSttCost",
+      "type": "function",
+      "name": "openRouterSttCost",
+      "filePath": "server/cost.ts",
+      "summary": "Opens router stt cost using `usage`.",
+      "lineRange": [
+        51,
+        53
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/cost.ts:haikuCost",
+      "type": "function",
+      "name": "haikuCost",
+      "filePath": "server/cost.ts",
+      "summary": "Implements the `haikuCost` operation using `u`.",
+      "lineRange": [
+        57,
+        65
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/cost.ts:opusCost",
+      "type": "function",
+      "name": "opusCost",
+      "filePath": "server/cost.ts",
+      "summary": "Implements the `opusCost` operation using `u`, `fastFallback`.",
+      "lineRange": [
+        67,
+        74
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/cost.ts:claudeCost",
+      "type": "function",
+      "name": "claudeCost",
+      "filePath": "server/cost.ts",
+      "summary": "Implements the `claudeCost` operation using `u`, `model`, `tier`, `fastFallback`.",
+      "lineRange": [
+        80,
+        88
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/cost.ts:llmCallCost",
+      "type": "function",
+      "name": "llmCallCost",
+      "filePath": "server/cost.ts",
+      "summary": "Implements the `llmCallCost` operation using `config`, `tier`, `u`, `fastFallback`.",
+      "lineRange": [
+        96,
+        105
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/cost.ts:costBreakdown",
+      "type": "function",
+      "name": "costBreakdown",
+      "filePath": "server/cost.ts",
+      "summary": "Implements the `costBreakdown` operation using `turnConfig`, `usage`.",
+      "lineRange": [
+        118,
+        129
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/cost.ts:computeCost",
+      "type": "function",
+      "name": "computeCost",
+      "filePath": "server/cost.ts",
+      "summary": "Implements the `computeCost` operation using `config`, `usage`.",
+      "lineRange": [
+        131,
+        133
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/cost.ts:callCost",
+      "type": "function",
+      "name": "callCost",
+      "filePath": "server/cost.ts",
+      "summary": "Implements the `callCost` operation using `target`, `usage`, `model`.",
+      "lineRange": [
+        138,
+        143
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/cost.ts:llmCostItem",
+      "type": "function",
+      "name": "llmCostItem",
+      "filePath": "server/cost.ts",
+      "summary": "Implements the `llmCostItem` operation using `config`, `tier`, `u`, `role`.",
+      "lineRange": [
+        155,
+        163
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/cost.ts:costItems",
+      "type": "function",
+      "name": "costItems",
+      "filePath": "server/cost.ts",
+      "summary": "Implements the `costItems` operation using `turnConfig`, `usage`.",
+      "lineRange": [
+        168,
+        212
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/drawing.test.ts",
+      "type": "file",
+      "name": "drawing.test.ts",
+      "filePath": "server/drawing.test.ts",
+      "summary": "Tests drawing ingestion and bounded image retention across turn previews, central follow-ups and per-element threads.",
+      "tags": [
+        "test",
+        "server",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/drawing.test.ts:FakeWs",
+      "type": "class",
+      "name": "FakeWs",
+      "filePath": "server/drawing.test.ts",
+      "summary": "Encapsulates fake ws behavior and exposes `send`, `client`.",
+      "lineRange": [
+        24,
+        30
+      ],
+      "tags": [
+        "class",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/orchestrators/chat.test.ts",
+      "type": "file",
+      "name": "chat.test.ts",
+      "filePath": "server/orchestrators/chat.test.ts",
+      "summary": "Exercises spoken acknowledgments, progress lines, navigation-aware replies and background completion in chat mode.",
+      "tags": [
+        "test",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/orchestrators/chat.test.ts:setup",
+      "type": "function",
+      "name": "setup",
+      "filePath": "server/orchestrators/chat.test.ts",
+      "summary": "Implements the `setup` operation using `config`.",
+      "lineRange": [
+        19,
+        39
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/orchestrators/cursorOnly.test.ts",
+      "type": "file",
+      "name": "cursorOnly.test.ts",
+      "filePath": "server/orchestrators/cursorOnly.test.ts",
+      "summary": "Verifies dictation and pointing events on release, including missing audio timestamps, provider failures and cancellation.",
+      "tags": [
+        "test",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/orchestrators/cursorOnly.test.ts:fakeStt",
+      "type": "function",
+      "name": "fakeStt",
+      "filePath": "server/orchestrators/cursorOnly.test.ts",
+      "summary": "Implements the `fakeStt` operation using `result`.",
+      "lineRange": [
+        9,
+        27
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/cursorOnly.test.ts:ctx",
+      "type": "function",
+      "name": "ctx",
+      "filePath": "server/orchestrators/cursorOnly.test.ts",
+      "summary": "Implements the `ctx` operation using `over`.",
+      "lineRange": [
+        33,
+        48
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/orchestrators/cursorOnly.ts",
+      "type": "file",
+      "name": "cursorOnly.ts",
+      "filePath": "server/orchestrators/cursorOnly.ts",
+      "summary": "Runs speech recognition and cursor matching for dictation without invoking routing, the solver or synthesis.",
+      "tags": [
+        "implementation",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/orchestrators/cursorOnly.ts:createCursorOnlyOrchestrator",
+      "type": "function",
+      "name": "createCursorOnlyOrchestrator",
+      "filePath": "server/orchestrators/cursorOnly.ts",
+      "summary": "Creates cursor only orchestrator using `open`.",
+      "lineRange": [
+        11,
+        81
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/orchestrators/deps.ts",
+      "type": "file",
+      "name": "deps.ts",
+      "filePath": "server/orchestrators/deps.ts",
+      "summary": "Connects the orchestration layer's injected interfaces to real speech, router and solver adapters.",
+      "tags": [
+        "implementation",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/deps.ts:openStt",
+      "type": "function",
+      "name": "openStt",
+      "filePath": "server/orchestrators/deps.ts",
+      "summary": "Opens stt using `o`.",
+      "lineRange": [
+        23,
+        26
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/orchestrators/fakes.ts",
+      "type": "file",
+      "name": "fakes.ts",
+      "filePath": "server/orchestrators/fakes.ts",
+      "summary": "Provides configurable fake recognition, synthesis and model responses for deterministic tests and key-free development.",
+      "tags": [
+        "implementation",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/orchestrators/fakes.ts:createFakeDeps",
+      "type": "function",
+      "name": "createFakeDeps",
+      "filePath": "server/orchestrators/fakes.ts",
+      "summary": "Creates fake deps using `t`, `sc`.",
+      "lineRange": [
+        92,
+        346
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/orchestrators/fillers.ts",
+      "type": "file",
+      "name": "fillers.ts",
+      "filePath": "server/orchestrators/fillers.ts",
+      "summary": "Schedules short progress lines while a foreground solver request is running and coordinates stopping them when the answer is ready.",
+      "tags": [
+        "implementation",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/orchestrators/fillers.ts:FillerScheduler",
+      "type": "class",
+      "name": "FillerScheduler",
+      "filePath": "server/orchestrators/fillers.ts",
+      "summary": "Encapsulates filler scheduler behavior and exposes `constructor`, `stop`, `cut`, `live`.",
+      "lineRange": [
+        19,
+        80
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/orchestrators/handoff.test.ts",
+      "type": "file",
+      "name": "handoff.test.ts",
+      "filePath": "server/orchestrators/handoff.test.ts",
+      "summary": "Verifies that underestimated work can move from the foreground into a background job while preserving its native request and reporting the result once.",
+      "tags": [
+        "test",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/orchestrators/handoff.test.ts:setup",
+      "type": "function",
+      "name": "setup",
+      "filePath": "server/orchestrators/handoff.test.ts",
+      "summary": "Implements the `setup` operation using `config`, `scenario`, `solverMs`.",
+      "lineRange": [
+        47,
+        77
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/orchestrators/jobs.ts",
+      "type": "file",
+      "name": "jobs.ts",
+      "filePath": "server/orchestrators/jobs.ts",
+      "summary": "Tracks and cancels background solver requests, then delivers their results and optional speech through the connection channel.",
+      "tags": [
+        "implementation",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/orchestrators/jobs.ts:registry",
+      "type": "function",
+      "name": "registry",
+      "filePath": "server/orchestrators/jobs.ts",
+      "summary": "Implements the `registry` operation using `conn`.",
+      "lineRange": [
+        62,
+        71
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/jobs.ts:cancelJobs",
+      "type": "function",
+      "name": "cancelJobs",
+      "filePath": "server/orchestrators/jobs.ts",
+      "summary": "Implements the `cancelJobs` operation using `conn`.",
+      "lineRange": [
+        74,
+        76
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/jobs.ts:stopJob",
+      "type": "function",
+      "name": "stopJob",
+      "filePath": "server/orchestrators/jobs.ts",
+      "summary": "Cancels the picked background request and updates its connection-visible state.",
+      "lineRange": [
+        82,
+        94
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/jobs.ts:spokenFallback",
+      "type": "function",
+      "name": "spokenFallback",
+      "filePath": "server/orchestrators/jobs.ts",
+      "summary": "Implements the `spokenFallback` operation using `text`.",
+      "lineRange": [
+        102,
+        104
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/jobs.ts:startJob",
+      "type": "function",
+      "name": "startJob",
+      "filePath": "server/orchestrators/jobs.ts",
+      "summary": "Registers an offloaded request, starts or adopts its solver run and publishes its completion to the connection.",
+      "lineRange": [
+        107,
+        220
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/orchestrators/jobs.ts:announce",
+      "type": "function",
+      "name": "announce",
+      "filePath": "server/orchestrators/jobs.ts",
+      "summary": "Implements the `announce` operation using `channel`, `deps`, `config`, `job`.",
+      "lineRange": [
+        223,
+        236
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/jobs.ts:speakOnce",
+      "type": "function",
+      "name": "speakOnce",
+      "filePath": "server/orchestrators/jobs.ts",
+      "summary": "Implements the `speakOnce` operation using `channel`, `deps`, `config`, `job`.",
+      "lineRange": [
+        240,
+        275
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/orchestrators/jobs.ts:spokenCostItem",
+      "type": "function",
+      "name": "spokenCostItem",
+      "filePath": "server/orchestrators/jobs.ts",
+      "summary": "Implements the `spokenCostItem` operation using `config`, `chars`.",
+      "lineRange": [
+        278,
+        286
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/orchestrators/language.test.ts",
+      "type": "file",
+      "name": "language.test.ts",
+      "filePath": "server/orchestrators/language.test.ts",
+      "summary": "Checks language selection across configured languages, recognition hints, router decisions and per-language settings.",
+      "tags": [
+        "test",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/orchestrators/memory.test.ts",
+      "type": "file",
+      "name": "memory.test.ts",
+      "filePath": "server/orchestrators/memory.test.ts",
+      "summary": "Tests how chat history reaches the router and solver, and how reset or stateless modes affect replay.",
+      "tags": [
+        "test",
+        "server",
+        "orchestrators",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:server/adapters/claudeParse.test.ts",
+      "target": "file:server/adapters/claudeParse.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "file:server/adapters/claudeParse.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "function:server/adapters/claudeParse.ts:parseEstimate",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "function:server/adapters/claudeParse.ts:parseEstimate",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "function:server/adapters/claudeParse.ts:resolveThreadRoute",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "function:server/adapters/claudeParse.ts:resolveThreadRoute",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "class:server/adapters/claudeParse.ts:JsonTopLevelStream",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "class:server/adapters/claudeParse.ts:JsonTopLevelStream",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "class:server/adapters/claudeParse.ts:JsonStringFieldExtractor",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "class:server/adapters/claudeParse.ts:JsonStringFieldExtractor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "class:server/adapters/claudeParse.ts:RouteInputStream",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "class:server/adapters/claudeParse.ts:RouteInputStream",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "class:server/adapters/claudeParse.ts:SpokenLineParser",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "class:server/adapters/claudeParse.ts:SpokenLineParser",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "class:server/adapters/claudeParse.ts:NarrationGate",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeParse.ts",
+      "target": "class:server/adapters/claudeParse.ts:NarrationGate",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:server/adapters/drawing.fixture.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:server/adapters/harnessThread.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:server/adapters/sessionInfo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:server/centralSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "file:server/adapters/harnessThread.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.test.ts",
+      "target": "class:server/adapters/harnessThread.test.ts:Fake",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openRouterStt.test.ts",
+      "target": "file:server/adapters/openRouterStt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openRouterStt.ts",
+      "target": "file:server/adapters/openRouterStt.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openRouterStt.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openRouterStt.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openRouterStt.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openRouterStt.ts",
+      "target": "function:server/adapters/openRouterStt.ts:pcmToWav",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openRouterStt.ts",
+      "target": "function:server/adapters/openRouterStt.ts:pcmToWav",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openRouterStt.ts",
+      "target": "function:server/adapters/openRouterStt.ts:createOpenRouterStt",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/openRouterStt.ts",
+      "target": "function:server/adapters/openRouterStt.ts:createOpenRouterStt",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.test.ts",
+      "target": "file:server/adapters/sessionInfo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.ts",
+      "target": "file:server/adapters/sessionInfo.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.ts",
+      "target": "file:server/adapters/claudeCli.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.ts",
+      "target": "file:shared/harnessSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.ts",
+      "target": "function:server/adapters/sessionInfo.ts:resumeCommand",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.ts",
+      "target": "function:server/adapters/sessionInfo.ts:resumeCommand",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.ts",
+      "target": "function:server/adapters/sessionInfo.ts:harnessSessionInfo",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/sessionInfo.ts",
+      "target": "function:server/adapters/sessionInfo.ts:harnessSessionInfo",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/sessionInfo.ts:resumeCommand",
+      "target": "function:server/adapters/harnesses.ts:harnessBin",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/sessionInfo.ts:harnessSessionInfo",
+      "target": "function:server/adapters/sessionInfo.ts:resumeCommand",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/types.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/types.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/types.ts",
+      "target": "file:server/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/types.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/types.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/types.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/types.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/types.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/voiceCues.ts",
+      "target": "function:server/adapters/voiceCues.ts:useVoiceCues",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/voiceCues.ts",
+      "target": "function:server/adapters/voiceCues.ts:useVoiceCues",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/browserPage.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/browserPage.ts",
+      "target": "function:server/browserPage.ts:setBrowserUrl",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/browserPage.ts",
+      "target": "function:server/browserPage.ts:setBrowserUrl",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/browserPage.ts",
+      "target": "function:server/browserPage.ts:browserUrl",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/browserPage.ts",
+      "target": "function:server/browserPage.ts:browserUrl",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/browserPage.ts",
+      "target": "function:server/browserPage.ts:onBrowserUrl",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/browserPage.ts",
+      "target": "function:server/browserPage.ts:onBrowserUrl",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/browserPage.ts",
+      "target": "function:server/browserPage.ts:onPage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/browserPage.ts",
+      "target": "function:server/browserPage.ts:onPage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/browserPage.ts:onPage",
+      "target": "function:shared/threads.ts:normalizePageUrl",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.test.ts",
+      "target": "file:server/adapters/sessionInfo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.test.ts",
+      "target": "file:server/centralSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.test.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.test.ts",
+      "target": "file:server/threads/floor.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "file:server/centralSession.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "file:server/adapters/sessionInfo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:open",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:centralSession",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:centralSession",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:continueConversationSession",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:continueConversationSession",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:finishJobSession",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:finishJobSession",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:backgroundCentralSession",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:backgroundCentralSession",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:solveCentral",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:solveCentral",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:openJobSession",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/centralSession.ts",
+      "target": "function:server/centralSession.ts:openJobSession",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/centralSession.ts:open",
+      "target": "function:server/conversation.ts:getConversation",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/centralSession.ts:continueConversationSession",
+      "target": "function:server/conversation.ts:getConversation",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/centralSession.ts:backgroundCentralSession",
+      "target": "function:server/centralSession.ts:open",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/centralSession.ts:solveCentral",
+      "target": "function:server/centralSession.ts:open",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/centralSession.ts:openJobSession",
+      "target": "function:server/centralSession.ts:open",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/connection.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/connection.ts",
+      "target": "class:server/connection.ts:ConnectionState",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/connection.ts",
+      "target": "class:server/connection.ts:ConnectionState",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:getConversation",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:getConversation",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:resetConversation",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:resetConversation",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:onConversationReset",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:onConversationReset",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:fitHistory",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:fitHistory",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:fitLines",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:fitLines",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:conversationText",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:conversationText",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:retainConversationDrawings",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/conversation.ts",
+      "target": "function:server/conversation.ts:retainConversationDrawings",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/conversation.ts:conversationText",
+      "target": "function:server/conversation.ts:fitHistory",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/conversation.ts:conversationText",
+      "target": "function:server/adapters/drawing.ts:drawingContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/conversation.ts:retainConversationDrawings",
+      "target": "function:server/adapters/drawing.ts:drawingContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.test.ts",
+      "target": "file:server/cost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.test.ts",
+      "target": "file:server/prices.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "file:server/cost.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "file:server/prices.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:sttUsage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:sttUsage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:openRouterSttCost",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:openRouterSttCost",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:haikuCost",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:haikuCost",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:opusCost",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:opusCost",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:claudeCost",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:claudeCost",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:llmCallCost",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:llmCallCost",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:costBreakdown",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:costBreakdown",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:computeCost",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:computeCost",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:callCost",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:callCost",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:llmCostItem",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:llmCostItem",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:costItems",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/cost.ts",
+      "target": "function:server/cost.ts:costItems",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:claudeCost",
+      "target": "function:server/cost.ts:haikuCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:claudeCost",
+      "target": "function:server/cost.ts:opusCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:claudeCost",
+      "target": "function:server/prices.ts:priceOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:claudeCost",
+      "target": "function:server/prices.ts:tokenCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:llmCallCost",
+      "target": "function:shared/config.ts:llmOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:llmCallCost",
+      "target": "function:server/cost.ts:claudeCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:costBreakdown",
+      "target": "function:server/cost.ts:openRouterSttCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:computeCost",
+      "target": "function:server/cost.ts:costBreakdown",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:callCost",
+      "target": "function:server/cost.ts:claudeCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:llmCostItem",
+      "target": "function:shared/config.ts:llmOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:llmCostItem",
+      "target": "function:server/cost.ts:llmCallCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:costItems",
+      "target": "function:server/cost.ts:llmCostItem",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/cost.ts:costItems",
+      "target": "function:server/cost.ts:openRouterSttCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:server/adapters/drawing.fixture.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:server/connection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:server/session.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:server/threads/runner.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/drawing.test.ts",
+      "target": "class:server/drawing.test.ts:FakeWs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/chat.test.ts",
+      "target": "file:server/browserPage.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/chat.test.ts",
+      "target": "file:server/connection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/chat.test.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/chat.test.ts",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/chat.test.ts",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/chat.test.ts",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/chat.test.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/chat.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/chat.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/chat.test.ts",
+      "target": "function:server/orchestrators/chat.test.ts:setup",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.test.ts",
+      "target": "file:server/connection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.test.ts",
+      "target": "file:server/orchestrators/cursorOnly.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.test.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.ts",
+      "target": "file:server/orchestrators/cursorOnly.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.test.ts",
+      "target": "function:server/orchestrators/cursorOnly.test.ts:fakeStt",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.test.ts",
+      "target": "function:server/orchestrators/cursorOnly.test.ts:ctx",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.ts",
+      "target": "file:server/cost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.ts",
+      "target": "file:server/orchestrators/deps.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.ts",
+      "target": "file:shared/pointing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.ts",
+      "target": "function:server/orchestrators/cursorOnly.ts:createCursorOnlyOrchestrator",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/cursorOnly.ts",
+      "target": "function:server/orchestrators/cursorOnly.ts:createCursorOnlyOrchestrator",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/adapters/elevenTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/adapters/fishTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/adapters/harnessThread.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/adapters/localStt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/adapters/localTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/adapters/openRouterStt.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/adapters/openaiTts.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/adapters/scribe.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "function:server/orchestrators/deps.ts:openStt",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/deps.ts",
+      "target": "function:server/orchestrators/deps.ts:openStt",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/deps.ts:openStt",
+      "target": "function:server/adapters/localStt.ts:openLocalStt",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/fakes.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/fakes.ts",
+      "target": "file:server/clock.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/fakes.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/fakes.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/fakes.ts",
+      "target": "function:server/orchestrators/fakes.ts:createFakeDeps",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/fakes.ts",
+      "target": "function:server/orchestrators/fakes.ts:createFakeDeps",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/fillers.ts",
+      "target": "file:server/orchestrators/turnBase.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/fillers.ts",
+      "target": "class:server/orchestrators/fillers.ts:FillerScheduler",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/fillers.ts",
+      "target": "class:server/orchestrators/fillers.ts:FillerScheduler",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:server/browserPage.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:server/centralSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:server/connection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:server/session.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:server/threads/store.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/handoff.test.ts",
+      "target": "function:server/orchestrators/handoff.test.ts:setup",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/handoff.test.ts:setup",
+      "target": "function:server/orchestrators/fakes.ts:createFakeDeps",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/handoff.test.ts:setup",
+      "target": "function:server/orchestrators/pipeline.ts:createPipelineOrchestrator",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/activity.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/adapters/sessionInfo.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/adapters/voiceCues.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/centralSession.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/cost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/orchestrators/trace.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:registry",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:cancelJobs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:cancelJobs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:stopJob",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:stopJob",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:spokenFallback",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:spokenFallback",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:startJob",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:startJob",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:announce",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:speakOnce",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:spokenCostItem",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/jobs.ts",
+      "target": "function:server/orchestrators/jobs.ts:spokenCostItem",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:stopJob",
+      "target": "function:server/conversation.ts:getConversation",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/orchestrators/jobs.ts:registry",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:shared/config.ts:taskTimeoutMs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/adapters/voiceCues.ts:useVoiceCues",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/orchestrators/trace.ts:tracer",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:shared/config.ts:llmOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/centralSession.ts:finishJobSession",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/centralSession.ts:openJobSession",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/activity.ts:beginTask",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/cost.ts:llmCostItem",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/adapters/sessionInfo.ts:harnessSessionInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/orchestrators/jobs.ts:spokenFallback",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/conversation.ts:getConversation",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/conversation.ts:retainConversationDrawings",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:startJob",
+      "target": "function:server/orchestrators/jobs.ts:announce",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:announce",
+      "target": "function:server/orchestrators/jobs.ts:speakOnce",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/orchestrators/jobs.ts:speakOnce",
+      "target": "function:server/orchestrators/jobs.ts:spokenCostItem",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/language.test.ts",
+      "target": "file:server/adapters/claudeParse.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/language.test.ts",
+      "target": "file:server/connection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/language.test.ts",
+      "target": "file:server/orchestrators/turnBase.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/language.test.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/language.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/memory.test.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/memory.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/memory.test.ts",
+      "target": "file:server/connection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/memory.test.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/memory.test.ts",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/memory.test.ts",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/memory.test.ts",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/orchestrators/memory.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    }
+  ]
+}

@@ -1,0 +1,4560 @@
+{
+  "nodes": [
+    {
+      "id": "file:scripts/bench-harness.ts",
+      "type": "file",
+      "name": "bench-harness.ts",
+      "filePath": "scripts/bench-harness.ts",
+      "summary": "Compares warm and cold model-role requests and reports router, filler, and solver latency marks for the chosen tiers.",
+      "tags": [
+        "implementation",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/bench-harness.ts:one",
+      "type": "function",
+      "name": "one",
+      "filePath": "scripts/bench-harness.ts",
+      "summary": "Implements the `one` operation using `v`, `role`.",
+      "lineRange": [
+        48,
+        75
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/bench-harness.ts:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/bench-harness.ts",
+      "summary": "Implements the `main` operation through `setLogger`, `setWarmLogger`, `loadPriceCatalog`.",
+      "lineRange": [
+        80,
+        101
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/smoke-claude.ts",
+      "type": "file",
+      "name": "smoke-claude.ts",
+      "filePath": "scripts/smoke-claude.ts",
+      "summary": "Runs live model-tier smoke checks for routing, streamed progress lines, and a delegated solver turn.",
+      "tags": [
+        "test",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/smoke-claude.ts:router",
+      "type": "function",
+      "name": "router",
+      "filePath": "scripts/smoke-claude.ts",
+      "summary": "Implements the `router` operation using `c`.",
+      "lineRange": [
+        56,
+        72
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-claude.ts:solver",
+      "type": "function",
+      "name": "solver",
+      "filePath": "scripts/smoke-claude.ts",
+      "summary": "Implements the `solver` operation using `question`, `pointing`, `intent`, `label`.",
+      "lineRange": [
+        83,
+        95
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/smoke-sessions.ts",
+      "type": "file",
+      "name": "smoke-sessions.ts",
+      "filePath": "scripts/smoke-sessions.ts",
+      "summary": "Exercises native harness session creation, interruption, resume, fork, and terminal takeover with real harness clients.",
+      "tags": [
+        "test",
+        "scripts",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/smoke-sessions.ts:runCli",
+      "type": "function",
+      "name": "runCli",
+      "filePath": "scripts/smoke-sessions.ts",
+      "summary": "Runs cli using `bin`, `args`.",
+      "lineRange": [
+        46,
+        57
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/smoke-sessions.ts:check",
+      "type": "function",
+      "name": "check",
+      "filePath": "scripts/smoke-sessions.ts",
+      "summary": "Implements the `check` operation using `h`, `model`.",
+      "lineRange": [
+        61,
+        132
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/claude.test.ts",
+      "type": "file",
+      "name": "claude.test.ts",
+      "filePath": "server/adapters/claude.test.ts",
+      "summary": "Uses fake agents and threads to test role prompts, pointing context, streaming classification, and solver response handling.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:server/adapters/claude.test.ts:FakeAgent",
+      "type": "class",
+      "name": "FakeAgent",
+      "filePath": "server/adapters/claude.test.ts",
+      "summary": "Encapsulates fake agent behavior and exposes `constructor`, `alive`, `ready`, `request`.",
+      "lineRange": [
+        33,
+        54
+      ],
+      "tags": [
+        "class",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/claude.test.ts:FakeThread",
+      "type": "class",
+      "name": "FakeThread",
+      "filePath": "server/adapters/claude.test.ts",
+      "summary": "Encapsulates fake thread behavior and exposes `constructor`, `send`, `abort`, `close`.",
+      "lineRange": [
+        435,
+        450
+      ],
+      "tags": [
+        "class",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/claude.ts",
+      "type": "file",
+      "name": "claude.ts",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Builds router, progress, and solver prompts and dispatches them through the chosen API, warm agent, or saved native session while parsing streamed responses.",
+      "tags": [
+        "model-adapter",
+        "prompts",
+        "streaming"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:attachDrawing",
+      "type": "function",
+      "name": "attachDrawing",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `attachDrawing` operation using `params`, `annotation`, `history`.",
+      "lineRange": [
+        41,
+        50
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:flattenMessages",
+      "type": "function",
+      "name": "flattenMessages",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `flattenMessages` operation using `params`.",
+      "lineRange": [
+        53,
+        59
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:extractJsonObject",
+      "type": "function",
+      "name": "extractJsonObject",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Extracts the JSON object used for a streamed model decision.",
+      "lineRange": [
+        62,
+        66
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "type": "function",
+      "name": "harnessPromptInfo",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Builds inspector information for the prompt sent through a coding-agent harness.",
+      "lineRange": [
+        84,
+        112
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:harnessResponseInfo",
+      "type": "function",
+      "name": "harnessResponseInfo",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `harnessResponseInfo` operation using `target`, `t0`, `r`, `choice`.",
+      "lineRange": [
+        115,
+        128
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:errorResponseInfo",
+      "type": "function",
+      "name": "errorResponseInfo",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `errorResponseInfo` operation using `target`, `t0`, `err`.",
+      "lineRange": [
+        131,
+        133
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:languageLine",
+      "type": "function",
+      "name": "languageLine",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `languageLine` operation using `language`, `what`.",
+      "lineRange": [
+        139,
+        141
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:projectNote",
+      "type": "function",
+      "name": "projectNote",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `projectNote` operation using `harness`, `toggles`.",
+      "lineRange": [
+        163,
+        174
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:prompts",
+      "type": "function",
+      "name": "prompts",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `prompts` operation through `(() => {\n    const router = readText(\"prompts/router.md\");\n    const i = router.indexOf(THREADS_MARKER);\n    return {\n      router: (i < 0 ? router : router.slice(0, i)).trim(),\n      routerThreads: i < 0 ? \"\" : router.slice(router.indexOf(\"\\n\", i) + 1).trim(),\n      solver: readText(\"prompts/solver.md\").trim(),\n      fillers: readText(\"prompts/fillers.md\").trim(),\n    };\n  })`, `readText`, `router.indexOf`.",
+      "lineRange": [
+        184,
+        195
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:rolePromptParts",
+      "type": "function",
+      "name": "rolePromptParts",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Assembles the system prompt sections for a model role.",
+      "lineRange": [
+        202,
+        211
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:roleSystem",
+      "type": "function",
+      "name": "roleSystem",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `roleSystem` operation using `role`, `harness`, `toggles`, `dir`.",
+      "lineRange": [
+        214,
+        217
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:formatPointingForPrompt",
+      "type": "function",
+      "name": "formatPointingForPrompt",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Formats resolved spoken references and element metadata for the model prompt.",
+      "lineRange": [
+        251,
+        271
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:historyMessages",
+      "type": "function",
+      "name": "historyMessages",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `historyMessages` operation using `history`, `forSolver`.",
+      "lineRange": [
+        288,
+        297
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:validateRouterInput",
+      "type": "function",
+      "name": "validateRouterInput",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `validateRouterInput` operation using `v`, `mode`.",
+      "lineRange": [
+        303,
+        316
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:formatThreadBriefs",
+      "type": "function",
+      "name": "formatThreadBriefs",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Formats thread briefs using `threads`.",
+      "lineRange": [
+        332,
+        338
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:threadsBlock",
+      "type": "function",
+      "name": "threadsBlock",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `threadsBlock` operation using `threads`, `anchorLabel`, `extra`.",
+      "lineRange": [
+        341,
+        359
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:buildRouterParams",
+      "type": "function",
+      "name": "buildRouterParams",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Builds router params using `transcript`, `pointing`, `mode`, `history`.",
+      "lineRange": [
+        361,
+        376
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:routeTurn",
+      "type": "function",
+      "name": "routeTurn",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `routeTurn` operation through `choiceFor`, `attachDrawing`, `buildRouterParams`.",
+      "lineRange": [
+        390,
+        506
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:buildFillersParams",
+      "type": "function",
+      "name": "buildFillersParams",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Builds fillers params using `transcript`, `question`, `intent`, `pointing`.",
+      "lineRange": [
+        510,
+        521
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:generateFillers",
+      "type": "function",
+      "name": "generateFillers",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `generateFillers` operation through `performance.now`, `choiceFor`, `buildFillersParams`.",
+      "lineRange": [
+        526,
+        547
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:originalWords",
+      "type": "function",
+      "name": "originalWords",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `originalWords` operation using `original`, `question`.",
+      "lineRange": [
+        555,
+        559
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:solverUserMessage",
+      "type": "function",
+      "name": "solverUserMessage",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `solverUserMessage` operation using `question`, `pointing`, `intent`, `pageContext`.",
+      "lineRange": [
+        562,
+        573
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:buildSolverParams",
+      "type": "function",
+      "name": "buildSolverParams",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Builds solver params using `question`, `pointing`, `history`, `intent`.",
+      "lineRange": [
+        575,
+        582
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:solveTask",
+      "type": "function",
+      "name": "solveTask",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `solveTask` operation through `performance.now`, `choiceFor`, `mark`.",
+      "lineRange": [
+        592,
+        639
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:threadUserMessage",
+      "type": "function",
+      "name": "threadUserMessage",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `threadUserMessage` operation using `kind`, `question`, `pointing`, `intent`.",
+      "lineRange": [
+        658,
+        677
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/claude.ts:solveInThread",
+      "type": "function",
+      "name": "solveInThread",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Implements the `solveInThread` operation through `performance.now`, `threadChoice`, `mark`.",
+      "lineRange": [
+        682,
+        750
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/claude.ts:ClaudeRefusalError",
+      "type": "class",
+      "name": "ClaudeRefusalError",
+      "filePath": "server/adapters/claude.ts",
+      "summary": "Encapsulates claude refusal error behavior and exposes `constructor`.",
+      "lineRange": [
+        236,
+        241
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/claudeCli.ts",
+      "type": "file",
+      "name": "claudeCli.ts",
+      "filePath": "server/adapters/claudeCli.ts",
+      "summary": "Streams headless Claude Code and Grok CLI messages over stdin and stdout, with support for warm processes and persistent sessions.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/claudeCli.ts:runStreamJson",
+      "type": "function",
+      "name": "runStreamJson",
+      "filePath": "server/adapters/claudeCli.ts",
+      "summary": "Runs stream json using `label`, `bin`, `args`, `cwd`.",
+      "lineRange": [
+        207,
+        209
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/claudeCli.ts:CliAgent",
+      "type": "class",
+      "name": "CliAgent",
+      "filePath": "server/adapters/claudeCli.ts",
+      "summary": "Encapsulates cli agent behavior and exposes `constructor`, `onData`, `request`, `interrupt`.",
+      "lineRange": [
+        55,
+        201
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/claudeEditEvents.test.ts",
+      "type": "file",
+      "name": "claudeEditEvents.test.ts",
+      "filePath": "server/adapters/claudeEditEvents.test.ts",
+      "summary": "Checks recorded Claude Code edit evidence for creates, exact encoding and line endings, and cases with ambiguous prior content.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/claudeEditEvents.ts",
+      "type": "file",
+      "name": "claudeEditEvents.ts",
+      "filePath": "server/adapters/claudeEditEvents.ts",
+      "summary": "Normalizes recorded Claude Code tool events into edit batches only when before and after content can be established.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/claudeEditEvents.ts:ClaudeEditEvents",
+      "type": "class",
+      "name": "ClaudeEditEvents",
+      "filePath": "server/adapters/claudeEditEvents.ts",
+      "summary": "Encapsulates claude edit events behavior and exposes `accept`.",
+      "lineRange": [
+        17,
+        60
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/codexEditEvents.test.ts",
+      "type": "file",
+      "name": "codexEditEvents.test.ts",
+      "filePath": "server/adapters/codexEditEvents.test.ts",
+      "summary": "Verifies Codex edit batch identity, exact text and deletion handling, and filtering of incomplete or repeated native notifications.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/codexEditEvents.ts",
+      "type": "file",
+      "name": "codexEditEvents.ts",
+      "filePath": "server/adapters/codexEditEvents.ts",
+      "summary": "Decodes completed Codex file-change notifications into canonical edit batches with native IDs and precise content evidence.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/codexEditEvents.ts:isNumberedPatch",
+      "type": "function",
+      "name": "isNumberedPatch",
+      "filePath": "server/adapters/codexEditEvents.ts",
+      "summary": "Checks whether is numbered patch using `diff`.",
+      "lineRange": [
+        31,
+        73
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/codexEditEvents.ts:parseCodexEditEvent",
+      "type": "function",
+      "name": "parseCodexEditEvent",
+      "filePath": "server/adapters/codexEditEvents.ts",
+      "summary": "Parses codex edit event using `method`, `params`.",
+      "lineRange": [
+        76,
+        103
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/drawing.fixture.ts",
+      "type": "file",
+      "name": "drawing.fixture.ts",
+      "filePath": "server/adapters/drawing.fixture.ts",
+      "summary": "Supplies a representative drawing attachment used by the model serialization and native transport tests.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/drawing.test.ts",
+      "type": "file",
+      "name": "drawing.test.ts",
+      "filePath": "server/adapters/drawing.test.ts",
+      "summary": "Tests drawing attachment payloads, vision support enforcement, prompt geometry, and inspection redaction across providers.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/adapters/drawing.ts",
+      "type": "file",
+      "name": "drawing.ts",
+      "filePath": "server/adapters/drawing.ts",
+      "summary": "Converts a marked-up screenshot and its geometry into provider-specific multimodal inputs and removes echoed image bytes from inspection data.",
+      "tags": [
+        "drawing",
+        "multimodal",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/drawing.ts:drawingImage",
+      "type": "function",
+      "name": "drawingImage",
+      "filePath": "server/adapters/drawing.ts",
+      "summary": "Implements the `drawingImage` operation using `a`.",
+      "lineRange": [
+        6,
+        9
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/drawing.ts:drawingContext",
+      "type": "function",
+      "name": "drawingContext",
+      "filePath": "server/adapters/drawing.ts",
+      "summary": "Formats screenshot geometry and drawing references as text for the model.",
+      "lineRange": [
+        11,
+        50
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/drawing.ts:anthropicContent",
+      "type": "function",
+      "name": "anthropicContent",
+      "filePath": "server/adapters/drawing.ts",
+      "summary": "Implements the `anthropicContent` operation using `user`, `annotations`.",
+      "lineRange": [
+        54,
+        60
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/drawing.ts:codexInput",
+      "type": "function",
+      "name": "codexInput",
+      "filePath": "server/adapters/drawing.ts",
+      "summary": "Implements the `codexInput` operation using `user`, `annotations`.",
+      "lineRange": [
+        61,
+        63
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/drawing.ts:rpcImages",
+      "type": "function",
+      "name": "rpcImages",
+      "filePath": "server/adapters/drawing.ts",
+      "summary": "Implements the `rpcImages` operation using `annotations`.",
+      "lineRange": [
+        64,
+        66
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/drawing.ts:opencodeParts",
+      "type": "function",
+      "name": "opencodeParts",
+      "filePath": "server/adapters/drawing.ts",
+      "summary": "Opencodes parts using `user`, `annotations`.",
+      "lineRange": [
+        67,
+        69
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/drawing.ts:openaiContent",
+      "type": "function",
+      "name": "openaiContent",
+      "filePath": "server/adapters/drawing.ts",
+      "summary": "Openais content using `user`, `annotations`.",
+      "lineRange": [
+        70,
+        72
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/drawing.ts:assertDrawingVision",
+      "type": "function",
+      "name": "assertDrawingVision",
+      "filePath": "server/adapters/drawing.ts",
+      "summary": "Rejects a drawing request when the selected model has no confirmed vision support.",
+      "lineRange": [
+        75,
+        77
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/drawing.ts:redactImagePayloads",
+      "type": "function",
+      "name": "redactImagePayloads",
+      "filePath": "server/adapters/drawing.ts",
+      "summary": "Recursively removes image payloads from diagnostic data while preserving its text and structure.",
+      "lineRange": [
+        80,
+        88
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/drawingRpc.test.ts",
+      "type": "file",
+      "name": "drawingRpc.test.ts",
+      "filePath": "server/adapters/drawingRpc.test.ts",
+      "summary": "Tests that supported native RPC harnesses receive drawings and that unsupported models fail before silently omitting the image.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/drawingRpc.test.ts:binary",
+      "type": "function",
+      "name": "binary",
+      "filePath": "server/adapters/drawingRpc.test.ts",
+      "summary": "Implements the `binary` operation using `vision`.",
+      "lineRange": [
+        12,
+        29
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/harnessThread.ts",
+      "type": "file",
+      "name": "harnessThread.ts",
+      "filePath": "server/adapters/harnessThread.ts",
+      "summary": "Maintains a native harness conversation across requests, controls its lifecycle and concurrency, and exposes resumable session references.",
+      "tags": [
+        "model-adapter",
+        "sessions",
+        "lifecycle"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/harnessThread.ts:enforceCap",
+      "type": "function",
+      "name": "enforceCap",
+      "filePath": "server/adapters/harnessThread.ts",
+      "summary": "Implements the `enforceCap` operation using `limit`, `except`.",
+      "lineRange": [
+        272,
+        282
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/harnessThread.ts:Thread",
+      "type": "class",
+      "name": "Thread",
+      "filePath": "server/adapters/harnessThread.ts",
+      "summary": "Encapsulates thread behavior and exposes `constructor`, `choice`, `spec`, `live`.",
+      "lineRange": [
+        39,
+        269
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/adapters/harnesses.test.ts",
+      "type": "file",
+      "name": "harnesses.test.ts",
+      "filePath": "server/adapters/harnesses.test.ts",
+      "summary": "Asserts native CLI flag, model, prompt, tool-permission, and session contract construction across the supported harnesses.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/adapters/harnesses.ts",
+      "type": "file",
+      "name": "harnesses.ts",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the supported coding-agent harness transports behind a shared agent interface, including session lifecycle, response streaming, and edit attribution.",
+      "tags": [
+        "model-adapter",
+        "sessions",
+        "cli"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:harnessBin",
+      "type": "function",
+      "name": "harnessBin",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Finds the executable for a supported coding harness.",
+      "lineRange": [
+        211,
+        220
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:jsonLines",
+      "type": "function",
+      "name": "jsonLines",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `jsonLines` operation using `proc`, `onLine`.",
+      "lineRange": [
+        268,
+        281
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:projectRelative",
+      "type": "function",
+      "name": "projectRelative",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Normalizes an edited file path relative to the project.",
+      "lineRange": [
+        286,
+        291
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:claudeEditedFiles",
+      "type": "function",
+      "name": "claudeEditedFiles",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `claudeEditedFiles` operation using `ev`.",
+      "lineRange": [
+        303,
+        314
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:patchFiles",
+      "type": "function",
+      "name": "patchFiles",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `patchFiles` operation using `patch`.",
+      "lineRange": [
+        317,
+        319
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:codexEditedFiles",
+      "type": "function",
+      "name": "codexEditedFiles",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `codexEditedFiles` operation using `item`.",
+      "lineRange": [
+        322,
+        326
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:opencodeEditedFiles",
+      "type": "function",
+      "name": "opencodeEditedFiles",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Opencodes edited files using `part`.",
+      "lineRange": [
+        330,
+        337
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:rpcEditedFiles",
+      "type": "function",
+      "name": "rpcEditedFiles",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `rpcEditedFiles` operation using `ev`.",
+      "lineRange": [
+        341,
+        348
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:claudeSessionArgs",
+      "type": "function",
+      "name": "claudeSessionArgs",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `claudeSessionArgs` operation using `session`.",
+      "lineRange": [
+        382,
+        388
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:claudeArgs",
+      "type": "function",
+      "name": "claudeArgs",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `claudeArgs` operation using `spec`, `plugins`, `session`.",
+      "lineRange": [
+        390,
+        428
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:claudeEnv",
+      "type": "function",
+      "name": "claudeEnv",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `claudeEnv` operation using `spec`.",
+      "lineRange": [
+        431,
+        434
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:grokDisallowed",
+      "type": "function",
+      "name": "grokDisallowed",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `grokDisallowed` operation using `spec`.",
+      "lineRange": [
+        509,
+        518
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:grokArgs",
+      "type": "function",
+      "name": "grokArgs",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `grokArgs` operation using `spec`, `user`, `session`.",
+      "lineRange": [
+        525,
+        541
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:grokEnv",
+      "type": "function",
+      "name": "grokEnv",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `grokEnv` operation using `spec`, `homes`.",
+      "lineRange": [
+        553,
+        562
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:prepareGrokHome",
+      "type": "function",
+      "name": "prepareGrokHome",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `prepareGrokHome` operation using `spec`, `env`, `realHome`.",
+      "lineRange": [
+        565,
+        585
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:withoutTomlTables",
+      "type": "function",
+      "name": "withoutTomlTables",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `withoutTomlTables` operation using `toml`, `names`.",
+      "lineRange": [
+        588,
+        595
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:rpcArgs",
+      "type": "function",
+      "name": "rpcArgs",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `rpcArgs` operation using `spec`, `start`.",
+      "lineRange": [
+        682,
+        708
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:codexDraftCatalog",
+      "type": "function",
+      "name": "codexDraftCatalog",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `codexDraftCatalog` operation using `bin`.",
+      "lineRange": [
+        876,
+        893
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:codexConfig",
+      "type": "function",
+      "name": "codexConfig",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `codexConfig` operation using `spec`, `mcpServers`.",
+      "lineRange": [
+        1029,
+        1051
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:opencodeSetup",
+      "type": "function",
+      "name": "opencodeSetup",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Opencodes setup using `spec`.",
+      "lineRange": [
+        1234,
+        1249
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:stopSharedServers",
+      "type": "function",
+      "name": "stopSharedServers",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `stopSharedServers` operation using `inUse`.",
+      "lineRange": [
+        1664,
+        1667
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:restartSharedHarness",
+      "type": "function",
+      "name": "restartSharedHarness",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `restartSharedHarness` operation using `harness`.",
+      "lineRange": [
+        1670,
+        1672
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/harnesses.ts:describeAgent",
+      "type": "function",
+      "name": "describeAgent",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Implements the `describeAgent` operation using `spec`.",
+      "lineRange": [
+        1679,
+        1692
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/harnesses.ts:SessionUnavailableError",
+      "type": "class",
+      "name": "SessionUnavailableError",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Signals that a native session reference can no longer be opened.",
+      "lineRange": [
+        98,
+        100
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/harnesses.ts:HarnessTurn",
+      "type": "class",
+      "name": "HarnessTurn",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Coordinates a single native harness turn, including caller completion and confirmation that the native work has settled.",
+      "lineRange": [
+        105,
+        171
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/harnesses.ts:FilesTouched",
+      "type": "class",
+      "name": "FilesTouched",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Collects touched paths reported during a harness turn.",
+      "lineRange": [
+        294,
+        299
+      ],
+      "tags": [
+        "class",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/adapters/harnesses.ts:ClaudeAgent",
+      "type": "class",
+      "name": "ClaudeAgent",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Encapsulates claude agent behavior and exposes `constructor`, `alive`, `ready`, `keep`.",
+      "lineRange": [
+        436,
+        486
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/harnesses.ts:GrokAgent",
+      "type": "class",
+      "name": "GrokAgent",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Encapsulates grok agent behavior and exposes `constructor`, `alive`, `ready`, `session`.",
+      "lineRange": [
+        601,
+        657
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/harnesses.ts:RpcAgent",
+      "type": "class",
+      "name": "RpcAgent",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Encapsulates rpc agent behavior and exposes `constructor`, `alive`, `ready`, `keep`.",
+      "lineRange": [
+        715,
+        869
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/harnesses.ts:CodexServer",
+      "type": "class",
+      "name": "CodexServer",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Encapsulates codex server behavior and exposes `get`, `stop`, `constructor`, `onMessage`.",
+      "lineRange": [
+        896,
+        1023
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/harnesses.ts:CodexAgent",
+      "type": "class",
+      "name": "CodexAgent",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Encapsulates codex agent behavior and exposes `constructor`, `session`, `alive`, `ready`.",
+      "lineRange": [
+        1053,
+        1217
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/harnesses.ts:OpencodeServer",
+      "type": "class",
+      "name": "OpencodeServer",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Encapsulates opencode server behavior and exposes `get`, `stop`, `constructor`, `prepare`.",
+      "lineRange": [
+        1261,
+        1412
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:server/adapters/harnesses.ts:OpencodeAgent",
+      "type": "class",
+      "name": "OpencodeAgent",
+      "filePath": "server/adapters/harnesses.ts",
+      "summary": "Encapsulates opencode agent behavior and exposes `constructor`, `session`, `alive`, `ready`.",
+      "lineRange": [
+        1434,
+        1643
+      ],
+      "tags": [
+        "class",
+        "local",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:server/adapters/llmApi.test.ts",
+      "type": "file",
+      "name": "llmApi.test.ts",
+      "filePath": "server/adapters/llmApi.test.ts",
+      "summary": "Exercises direct model API routing with simulated provider streams, reasoning settings, usage accounting, errors, and multimodal inputs.",
+      "tags": [
+        "test",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/llmApi.test.ts:sse",
+      "type": "function",
+      "name": "sse",
+      "filePath": "server/adapters/llmApi.test.ts",
+      "summary": "Implements the `sse` operation using `events`, `status`.",
+      "lineRange": [
+        29,
+        41
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/llmApi.test.ts:routeEvents",
+      "type": "function",
+      "name": "routeEvents",
+      "filePath": "server/adapters/llmApi.test.ts",
+      "summary": "Implements the `routeEvents` operation using `json`, `usage`.",
+      "lineRange": [
+        44,
+        53
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/llmApi.test.ts:route",
+      "type": "function",
+      "name": "route",
+      "filePath": "server/adapters/llmApi.test.ts",
+      "summary": "Implements the `route` operation using `llm`, `history`.",
+      "lineRange": [
+        65,
+        78
+      ],
+      "tags": [
+        "function",
+        "local",
+        "test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/adapters/llmApi.ts",
+      "type": "file",
+      "name": "llmApi.ts",
+      "filePath": "server/adapters/llmApi.ts",
+      "summary": "Adapts streaming Chat Completions and Anthropic messages to the same results used by the fast-tier harness roles.",
+      "tags": [
+        "implementation",
+        "server",
+        "adapters",
+        "typescript"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/adapters/llmApi.ts:setAnthropicFactory",
+      "type": "function",
+      "name": "setAnthropicFactory",
+      "filePath": "server/adapters/llmApi.ts",
+      "summary": "Implements the `setAnthropicFactory` operation using `fn`.",
+      "lineRange": [
+        35,
+        37
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/llmApi.ts:reasoningParams",
+      "type": "function",
+      "name": "reasoningParams",
+      "filePath": "server/adapters/llmApi.ts",
+      "summary": "Implements the `reasoningParams` operation using `p`, `level`.",
+      "lineRange": [
+        54,
+        64
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/llmApi.ts:usageOf",
+      "type": "function",
+      "name": "usageOf",
+      "filePath": "server/adapters/llmApi.ts",
+      "summary": "Implements the `usageOf` operation using `p`, `model`, `t`, `reportedUsd`.",
+      "lineRange": [
+        69,
+        85
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/llmApi.ts:withDeadline",
+      "type": "function",
+      "name": "withDeadline",
+      "filePath": "server/adapters/llmApi.ts",
+      "summary": "Implements the `withDeadline` operation using `p`, `ms`, `fn`, `external`.",
+      "lineRange": [
+        88,
+        101
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/llmApi.ts:chatCompletions",
+      "type": "function",
+      "name": "chatCompletions",
+      "filePath": "server/adapters/llmApi.ts",
+      "summary": "Implements the `chatCompletions` operation using `p`, `choice`, `req`, `onText`.",
+      "lineRange": [
+        139,
+        192
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/adapters/llmApi.ts:anthropicThinking",
+      "type": "function",
+      "name": "anthropicThinking",
+      "filePath": "server/adapters/llmApi.ts",
+      "summary": "Implements the `anthropicThinking` operation using `level`.",
+      "lineRange": [
+        200,
+        204
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/llmApi.ts:anthropicMessages",
+      "type": "function",
+      "name": "anthropicMessages",
+      "filePath": "server/adapters/llmApi.ts",
+      "summary": "Implements the `anthropicMessages` operation using `choice`, `req`, `onText`, `timeoutMs`.",
+      "lineRange": [
+        206,
+        228
+      ],
+      "tags": [
+        "function",
+        "local",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/llmApi.ts:apiRequest",
+      "type": "function",
+      "name": "apiRequest",
+      "filePath": "server/adapters/llmApi.ts",
+      "summary": "Implements the `apiRequest` operation using `provider`, `choice`, `req`, `onText`.",
+      "lineRange": [
+        231,
+        242
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/adapters/llmApi.ts:describeApi",
+      "type": "function",
+      "name": "describeApi",
+      "filePath": "server/adapters/llmApi.ts",
+      "summary": "Implements the `describeApi` operation using `provider`, `choice`.",
+      "lineRange": [
+        245,
+        249
+      ],
+      "tags": [
+        "function",
+        "exported",
+        "typescript"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:scripts/bench-harness.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-harness.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-harness.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-harness.ts",
+      "target": "file:server/llmSelection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-harness.ts",
+      "target": "file:server/prices.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-harness.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-harness.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-harness.ts",
+      "target": "function:scripts/bench-harness.ts:one",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/bench-harness.ts",
+      "target": "function:scripts/bench-harness.ts:main",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/bench-harness.ts:one",
+      "target": "function:server/adapters/claude.ts:routeTurn",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/bench-harness.ts:one",
+      "target": "function:server/adapters/claude.ts:generateFillers",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/bench-harness.ts:one",
+      "target": "function:server/adapters/claude.ts:solveTask",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/bench-harness.ts:main",
+      "target": "function:server/prices.ts:loadPriceCatalog",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/bench-harness.ts:main",
+      "target": "function:scripts/bench-harness.ts:one",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/bench-harness.ts:main",
+      "target": "function:server/adapters/warmPool.ts:stopWarm",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-claude.ts",
+      "target": "file:electron/settings.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-claude.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-claude.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-claude.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-claude.ts",
+      "target": "file:server/llmSelection.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-claude.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-claude.ts",
+      "target": "file:shared/marks.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-claude.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-claude.ts",
+      "target": "function:scripts/smoke-claude.ts:router",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-claude.ts",
+      "target": "function:scripts/smoke-claude.ts:solver",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-claude.ts:router",
+      "target": "function:server/adapters/claude.ts:routeTurn",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-claude.ts:solver",
+      "target": "function:server/adapters/claude.ts:solveTask",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-sessions.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-sessions.ts",
+      "target": "file:server/adapters/harnessThread.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-sessions.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-sessions.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-sessions.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-sessions.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-sessions.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-sessions.ts",
+      "target": "function:scripts/smoke-sessions.ts:runCli",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:scripts/smoke-sessions.ts",
+      "target": "function:scripts/smoke-sessions.ts:check",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-sessions.ts:check",
+      "target": "function:scripts/smoke-sessions.ts:runCli",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:scripts/smoke-sessions.ts:check",
+      "target": "function:server/adapters/harnesses.ts:harnessBin",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.test.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.test.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.test.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.test.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.test.ts",
+      "target": "file:shared/marks.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/adapters/claude.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.test.ts",
+      "target": "class:server/adapters/claude.test.ts:FakeAgent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.test.ts",
+      "target": "class:server/adapters/claude.test.ts:FakeThread",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/adapters/claudeCli.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/adapters/claudeParse.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/adapters/llmApi.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/adapters/voiceCues.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/conversation.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/gitContext.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/instructions.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/paths.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:shared/languages.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:shared/pointing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:attachDrawing",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:flattenMessages",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:flattenMessages",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:extractJsonObject",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:extractJsonObject",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:harnessResponseInfo",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:harnessResponseInfo",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:errorResponseInfo",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:errorResponseInfo",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:languageLine",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:languageLine",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:projectNote",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:projectNote",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:prompts",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:rolePromptParts",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:rolePromptParts",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:roleSystem",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:roleSystem",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:formatPointingForPrompt",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:formatPointingForPrompt",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:historyMessages",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:historyMessages",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:validateRouterInput",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:validateRouterInput",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:formatThreadBriefs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:formatThreadBriefs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:threadsBlock",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:threadsBlock",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:buildRouterParams",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:buildRouterParams",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:routeTurn",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:routeTurn",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:buildFillersParams",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:buildFillersParams",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:generateFillers",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:generateFillers",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:originalWords",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:originalWords",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:solverUserMessage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:solverUserMessage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:buildSolverParams",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:buildSolverParams",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:solveTask",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:solveTask",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:threadUserMessage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:threadUserMessage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:solveInThread",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "function:server/adapters/claude.ts:solveInThread",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "class:server/adapters/claude.ts:ClaudeRefusalError",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "class:server/adapters/claude.ts:ClaudeRefusalError",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:attachDrawing",
+      "target": "function:server/adapters/drawing.ts:drawingContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "target": "function:server/adapters/claude.ts:roleSystem",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "target": "function:server/adapters/llmApi.ts:describeApi",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "target": "function:server/adapters/warmPool.ts:agentSpec",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "target": "function:server/adapters/claude.ts:rolePromptParts",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "target": "function:server/adapters/claude.ts:flattenMessages",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "target": "function:server/adapters/harnesses.ts:describeAgent",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:harnessResponseInfo",
+      "target": "function:server/adapters/drawing.ts:redactImagePayloads",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:errorResponseInfo",
+      "target": "function:server/adapters/drawing.ts:redactImagePayloads",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:languageLine",
+      "target": "function:shared/languages.ts:languageName",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:rolePromptParts",
+      "target": "function:server/adapters/claude.ts:prompts",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:rolePromptParts",
+      "target": "function:server/adapters/claude.ts:projectNote",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:rolePromptParts",
+      "target": "function:server/instructions.ts:solverInstructions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:roleSystem",
+      "target": "function:server/adapters/claude.ts:rolePromptParts",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:formatPointingForPrompt",
+      "target": "function:shared/pointing.ts:formatPointingLine",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:historyMessages",
+      "target": "function:server/adapters/drawing.ts:drawingContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:validateRouterInput",
+      "target": "function:server/adapters/claudeParse.ts:parseEstimate",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:threadsBlock",
+      "target": "function:server/adapters/claude.ts:prompts",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:threadsBlock",
+      "target": "function:server/adapters/claude.ts:formatThreadBriefs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:buildRouterParams",
+      "target": "function:server/adapters/claude.ts:formatPointingForPrompt",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:buildRouterParams",
+      "target": "function:server/adapters/claude.ts:languageLine",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:buildRouterParams",
+      "target": "function:server/adapters/claude.ts:threadsBlock",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:buildRouterParams",
+      "target": "function:server/adapters/claude.ts:historyMessages",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:routeTurn",
+      "target": "function:server/adapters/claude.ts:attachDrawing",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:routeTurn",
+      "target": "function:server/adapters/claude.ts:buildRouterParams",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:routeTurn",
+      "target": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:routeTurn",
+      "target": "function:server/adapters/claudeParse.ts:resolveThreadRoute",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:routeTurn",
+      "target": "function:server/adapters/claude.ts:extractJsonObject",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:routeTurn",
+      "target": "function:server/adapters/claude.ts:harnessResponseInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:routeTurn",
+      "target": "function:server/adapters/claude.ts:errorResponseInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:routeTurn",
+      "target": "function:server/adapters/claude.ts:validateRouterInput",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:routeTurn",
+      "target": "function:server/adapters/claude.ts:formatPointingForPrompt",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:buildFillersParams",
+      "target": "function:server/adapters/claude.ts:languageLine",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:buildFillersParams",
+      "target": "function:server/adapters/claude.ts:formatPointingForPrompt",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:generateFillers",
+      "target": "function:server/adapters/claude.ts:buildFillersParams",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:generateFillers",
+      "target": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:generateFillers",
+      "target": "function:server/adapters/claude.ts:harnessResponseInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:generateFillers",
+      "target": "function:server/adapters/claude.ts:extractJsonObject",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:generateFillers",
+      "target": "function:server/adapters/claude.ts:errorResponseInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solverUserMessage",
+      "target": "function:server/adapters/claude.ts:languageLine",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solverUserMessage",
+      "target": "function:server/adapters/claude.ts:formatPointingForPrompt",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solverUserMessage",
+      "target": "function:server/adapters/claude.ts:originalWords",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:buildSolverParams",
+      "target": "function:server/adapters/claude.ts:historyMessages",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:buildSolverParams",
+      "target": "function:server/conversation.ts:fitHistory",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:buildSolverParams",
+      "target": "function:server/adapters/claude.ts:solverUserMessage",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveTask",
+      "target": "function:server/adapters/claude.ts:attachDrawing",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveTask",
+      "target": "function:server/adapters/claude.ts:buildSolverParams",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveTask",
+      "target": "function:server/adapters/warmPool.ts:agentSpec",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveTask",
+      "target": "function:server/adapters/claude.ts:harnessPromptInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveTask",
+      "target": "function:server/adapters/warmPool.ts:harnessRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveTask",
+      "target": "function:server/adapters/claude.ts:flattenMessages",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveTask",
+      "target": "function:server/adapters/claude.ts:errorResponseInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveTask",
+      "target": "function:server/adapters/claude.ts:harnessResponseInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:threadUserMessage",
+      "target": "function:server/adapters/claude.ts:originalWords",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:threadUserMessage",
+      "target": "function:server/adapters/claude.ts:solverUserMessage",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveInThread",
+      "target": "function:server/adapters/claude.ts:threadUserMessage",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveInThread",
+      "target": "function:server/adapters/drawing.ts:drawingContext",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveInThread",
+      "target": "function:server/adapters/claude.ts:errorResponseInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/claude.ts:solveInThread",
+      "target": "function:server/adapters/claude.ts:harnessResponseInfo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "document:server/prompts/router.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "document:server/prompts/solver.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claude.ts",
+      "target": "document:server/prompts/fillers.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeCli.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeCli.ts",
+      "target": "file:server/adapters/nativeProcess.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeCli.ts",
+      "target": "function:server/adapters/claudeCli.ts:runStreamJson",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeCli.ts",
+      "target": "function:server/adapters/claudeCli.ts:runStreamJson",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeCli.ts",
+      "target": "class:server/adapters/claudeCli.ts:CliAgent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeCli.ts",
+      "target": "class:server/adapters/claudeCli.ts:CliAgent",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeEditEvents.test.ts",
+      "target": "file:server/adapters/claudeEditEvents.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeEditEvents.ts",
+      "target": "file:server/adapters/claudeEditEvents.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeEditEvents.ts",
+      "target": "class:server/adapters/claudeEditEvents.ts:ClaudeEditEvents",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/claudeEditEvents.ts",
+      "target": "class:server/adapters/claudeEditEvents.ts:ClaudeEditEvents",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/codexEditEvents.test.ts",
+      "target": "config:server/adapters/__fixtures__/codex-0.170.0-edit-events.json",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/codexEditEvents.test.ts",
+      "target": "file:server/adapters/codexEditEvents.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/codexEditEvents.ts",
+      "target": "file:server/adapters/codexEditEvents.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/codexEditEvents.ts",
+      "target": "function:server/adapters/codexEditEvents.ts:isNumberedPatch",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/codexEditEvents.ts",
+      "target": "function:server/adapters/codexEditEvents.ts:parseCodexEditEvent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/codexEditEvents.ts",
+      "target": "function:server/adapters/codexEditEvents.ts:parseCodexEditEvent",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/codexEditEvents.ts:parseCodexEditEvent",
+      "target": "function:server/adapters/codexEditEvents.ts:isNumberedPatch",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.fixture.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.test.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.test.ts",
+      "target": "file:server/adapters/drawing.fixture.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.test.ts",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.test.ts",
+      "target": "file:server/adapters/llmApi.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.test.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "file:server/adapters/drawing.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:drawingImage",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:drawingImage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:drawingContext",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:drawingContext",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:anthropicContent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:anthropicContent",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:codexInput",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:codexInput",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:rpcImages",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:rpcImages",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:opencodeParts",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:opencodeParts",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:openaiContent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:openaiContent",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:assertDrawingVision",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:assertDrawingVision",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:redactImagePayloads",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawing.ts",
+      "target": "function:server/adapters/drawing.ts:redactImagePayloads",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/drawing.ts:drawingContext",
+      "target": "function:server/adapters/drawing.ts:redactImagePayloads",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/drawing.ts:anthropicContent",
+      "target": "function:server/adapters/drawing.ts:drawingImage",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/drawing.ts:rpcImages",
+      "target": "function:server/adapters/drawing.ts:drawingImage",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/drawing.ts:opencodeParts",
+      "target": "function:server/adapters/drawing.ts:drawingImage",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/drawing.ts:redactImagePayloads",
+      "target": "function:server/adapters/drawing.ts:redactImagePayloads",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawingRpc.test.ts",
+      "target": "file:server/adapters/drawing.fixture.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawingRpc.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/drawingRpc.test.ts",
+      "target": "function:server/adapters/drawingRpc.test.ts:binary",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "file:server/adapters/types.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "file:server/project.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "file:shared/threads.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "function:server/adapters/harnessThread.ts:enforceCap",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnessThread.ts",
+      "target": "class:server/adapters/harnessThread.ts:Thread",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.test.ts",
+      "target": "file:server/llmProviders.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/adapters/harnesses.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/adapters/claudeCli.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/adapters/claudeEditEvents.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/adapters/codexEditEvents.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/adapters/nativeProcess.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/adapters/opencodeEditEvents.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/adapters/rpcEditEvents.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/changes/evidence.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/changes/writers.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:server/prices.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:harnessBin",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:harnessBin",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:jsonLines",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:projectRelative",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:projectRelative",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:claudeEditedFiles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:claudeEditedFiles",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:patchFiles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:patchFiles",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:codexEditedFiles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:codexEditedFiles",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:opencodeEditedFiles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:opencodeEditedFiles",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:rpcEditedFiles",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:rpcEditedFiles",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:claudeSessionArgs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:claudeSessionArgs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:claudeArgs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:claudeArgs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:claudeEnv",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:claudeEnv",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:grokDisallowed",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:grokDisallowed",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:grokArgs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:grokArgs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:grokEnv",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:grokEnv",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:prepareGrokHome",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:prepareGrokHome",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:withoutTomlTables",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:withoutTomlTables",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:rpcArgs",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:rpcArgs",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:codexDraftCatalog",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:codexConfig",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:codexConfig",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:opencodeSetup",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:opencodeSetup",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:stopSharedServers",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:stopSharedServers",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:restartSharedHarness",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:restartSharedHarness",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:describeAgent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "function:server/adapters/harnesses.ts:describeAgent",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:SessionUnavailableError",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:SessionUnavailableError",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:HarnessTurn",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:HarnessTurn",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:FilesTouched",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:FilesTouched",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:ClaudeAgent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:GrokAgent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:RpcAgent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:CodexServer",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:CodexAgent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:OpencodeServer",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/harnesses.ts",
+      "target": "class:server/adapters/harnesses.ts:OpencodeAgent",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:opencodeEditedFiles",
+      "target": "function:server/adapters/harnesses.ts:patchFiles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:rpcEditedFiles",
+      "target": "function:server/adapters/harnesses.ts:patchFiles",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:claudeArgs",
+      "target": "function:server/adapters/harnesses.ts:claudeSessionArgs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:grokArgs",
+      "target": "function:server/adapters/harnesses.ts:grokDisallowed",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:prepareGrokHome",
+      "target": "function:server/adapters/harnesses.ts:withoutTomlTables",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:describeAgent",
+      "target": "function:server/adapters/harnesses.ts:claudeEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:describeAgent",
+      "target": "function:server/adapters/harnesses.ts:claudeArgs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:describeAgent",
+      "target": "function:server/adapters/harnesses.ts:grokEnv",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:describeAgent",
+      "target": "function:server/adapters/harnesses.ts:grokArgs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:describeAgent",
+      "target": "function:server/adapters/harnesses.ts:rpcArgs",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:describeAgent",
+      "target": "function:server/adapters/harnesses.ts:codexConfig",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/harnesses.ts:describeAgent",
+      "target": "function:server/adapters/harnesses.ts:opencodeSetup",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "file:server/adapters/llmApi.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "file:server/adapters/warmPool.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "file:server/llmProviders.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "file:server/prices.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "file:shared/protocol.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "file:server/adapters/llmApi.test.ts",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "function:server/adapters/llmApi.test.ts:sse",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "function:server/adapters/llmApi.test.ts:routeEvents",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.test.ts",
+      "target": "function:server/adapters/llmApi.test.ts:route",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.test.ts:route",
+      "target": "function:server/adapters/claude.ts:routeTurn",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "file:server/adapters/claude.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "file:server/cost.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "file:server/prices.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "file:shared/annotations.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "file:shared/config.ts",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:setAnthropicFactory",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:setAnthropicFactory",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:reasoningParams",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:reasoningParams",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:usageOf",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:withDeadline",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:chatCompletions",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:anthropicThinking",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:anthropicThinking",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:anthropicMessages",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:apiRequest",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:apiRequest",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:describeApi",
+      "type": "contains",
+      "weight": 1.0,
+      "direction": "forward"
+    },
+    {
+      "source": "file:server/adapters/llmApi.ts",
+      "target": "function:server/adapters/llmApi.ts:describeApi",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:usageOf",
+      "target": "function:server/cost.ts:claudeCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:usageOf",
+      "target": "function:server/prices.ts:priceOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:usageOf",
+      "target": "function:server/prices.ts:tokenCost",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:chatCompletions",
+      "target": "function:server/adapters/drawing.ts:openaiContent",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:chatCompletions",
+      "target": "function:server/adapters/llmApi.ts:reasoningParams",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:chatCompletions",
+      "target": "function:server/adapters/llmApi.ts:withDeadline",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:chatCompletions",
+      "target": "function:server/adapters/llmApi.ts:usageOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:anthropicMessages",
+      "target": "function:server/adapters/llmApi.ts:withDeadline",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:anthropicMessages",
+      "target": "function:server/adapters/drawing.ts:anthropicContent",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:anthropicMessages",
+      "target": "function:server/adapters/llmApi.ts:anthropicThinking",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:anthropicMessages",
+      "target": "function:server/adapters/llmApi.ts:usageOf",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:apiRequest",
+      "target": "function:server/adapters/llmApi.ts:anthropicMessages",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:apiRequest",
+      "target": "function:server/adapters/llmApi.ts:chatCompletions",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:describeApi",
+      "target": "function:server/adapters/llmApi.ts:anthropicThinking",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:server/adapters/llmApi.ts:describeApi",
+      "target": "function:server/adapters/llmApi.ts:reasoningParams",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

@@ -1,0 +1,875 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 11,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 11,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 11
+    }
+  },
+  "results": [
+    {
+      "path": "docs/API-NOTES.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 301,
+      "nonEmptyLines": 247,
+      "sections": [
+        {
+          "heading": "Vendor API notes",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Prices (for cost per turn)",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Anthropic (Claude)",
+          "level": 2,
+          "line": 22
+        },
+        {
+          "heading": "OpenAI Realtime",
+          "level": 2,
+          "line": 46
+        },
+        {
+          "heading": "ElevenLabs Scribe v2 Realtime (STT) ✅",
+          "level": 2,
+          "line": 50
+        },
+        {
+          "heading": "ElevenLabs TTS (Eleven v4 Turbo)",
+          "level": 2,
+          "line": 75
+        },
+        {
+          "heading": "❗ `eleven_v4_turbo` is NOT available on the TTS `stream-input` WebSocket ✅ (docs, not live)",
+          "level": 3,
+          "line": 80
+        },
+        {
+          "heading": "TTS WebSocket (`eleven_flash_v2_5`) ✅ (docs, not live; stream-input API reference + \"Generate audio in real-time\" guide)",
+          "level": 3,
+          "line": 87
+        },
+        {
+          "heading": "Multi-context TTS WebSocket (flash only) ✅ (docs, not live; multi-stream-input API reference + guide)",
+          "level": 3,
+          "line": 109
+        },
+        {
+          "heading": "Text to Dialogue WebSocket (`eleven_v4_turbo`) ✅ (docs, not live; TTD WebSocket API reference + \"Stream dialogue in real-time\" guide)",
+          "level": 3,
+          "line": 123
+        },
+        {
+          "heading": "HTTP streaming fallback ✅ (docs, not live; \"Stream speech\" / \"Stream dialogue\" API references)",
+          "level": 3,
+          "line": 149
+        },
+        {
+          "heading": "Fast tier on a model API (2026-10-19, with real keys)",
+          "level": 2,
+          "line": 155
+        },
+        {
+          "heading": "Live checks (2026-10-13, with real keys)",
+          "level": 2,
+          "line": 170
+        },
+        {
+          "heading": "OpenAI TTS (`tts-1`) ✅ (docs, and live in `npm run bench:tts`)",
+          "level": 2,
+          "line": 180
+        },
+        {
+          "heading": "Fish Audio Drama 3 via OpenRouter (`fish-audio/drama-3`) ✅ (live, 2026-10-14)",
+          "level": 2,
+          "line": 187
+        },
+        {
+          "heading": "Whisper large v3 via OpenRouter (`openai/whisper-large-v3`) ✅ (live, 2026-10-14)",
+          "level": 2,
+          "line": 195
+        },
+        {
+          "heading": "OpenRouter STT: word timestamps and latency ✅ (live, 2026-10-14)",
+          "level": 2,
+          "line": 205
+        },
+        {
+          "heading": "STT: which engines report the language they heard ✅ (live, 2026-11-11)",
+          "level": 2,
+          "line": 220
+        },
+        {
+          "heading": "Local TTS: Kokoro and Piper ✅ (installed and run locally)",
+          "level": 2,
+          "line": 234
+        },
+        {
+          "heading": "Local STT: Parakeet, Apple SpeechTranscriber, WhisperKit, Moonshine ✅ (installed and run locally, 2026-10-17)",
+          "level": 2,
+          "line": 242
+        },
+        {
+          "heading": "Harness sessions: resume, fork, interrupt, takeover ✅ (live, 2026-11-12, `npm run smoke:sessions`)",
+          "level": 2,
+          "line": 262
+        },
+        {
+          "heading": "Sources",
+          "level": 2,
+          "line": 283
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 22
+      }
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 354,
+      "nonEmptyLines": 276,
+      "sections": [
+        {
+          "heading": "Architecture",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Stack and layout",
+          "level": 2,
+          "line": 5
+        },
+        {
+          "heading": "2. Data flow",
+          "level": 2,
+          "line": 47
+        },
+        {
+          "heading": "3. Browser ↔ server protocol (`shared/protocol.ts`)",
+          "level": 2,
+          "line": 61
+        },
+        {
+          "heading": "Browser audio API (`web/audio/*`)",
+          "level": 3,
+          "line": 117
+        },
+        {
+          "heading": "4. Server adapter interfaces",
+          "level": 2,
+          "line": 123
+        },
+        {
+          "heading": "Claude settings (read `API-NOTES.md` §Claude before writing claude.ts)",
+          "level": 3,
+          "line": 180
+        },
+        {
+          "heading": "Model tiers: a harness, model, level and speed per tier (`RunConfig.llm`)",
+          "level": 3,
+          "line": 186
+        },
+        {
+          "heading": "Harness sessions (`adapters/harnessThread.ts`, `server/centralSession.ts`)",
+          "level": 3,
+          "line": 203
+        },
+        {
+          "heading": "Trace log (`server/traceStore.ts`)",
+          "level": 3,
+          "line": 215
+        },
+        {
+          "heading": "5. Timing model",
+          "level": 2,
+          "line": 218
+        },
+        {
+          "heading": "6. Pointing resolution",
+          "level": 2,
+          "line": 252
+        },
+        {
+          "heading": "7. Orchestrator sketches",
+          "level": 2,
+          "line": 302
+        },
+        {
+          "heading": "As built (T7)",
+          "level": 3,
+          "line": 312
+        },
+        {
+          "heading": "8. Decisions and alternatives",
+          "level": 2,
+          "line": 333
+        },
+        {
+          "heading": "9. Drawing annotation contract",
+          "level": 2,
+          "line": 340
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 16
+      }
+    },
+    {
+      "path": "docs/BENCH-claude-backends.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 103,
+      "nonEmptyLines": 78,
+      "sections": [
+        {
+          "heading": "Claude backends: HTTP API (OpenRouter) vs `claude -p` agents",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Router (Haiku)",
+          "level": 3,
+          "line": 11
+        },
+        {
+          "heading": "Progress lines (Haiku)",
+          "level": 3,
+          "line": 34
+        },
+        {
+          "heading": "Opus",
+          "level": 3,
+          "line": 48
+        },
+        {
+          "heading": "End-to-end B turns (pipeline, real audio over /ws, forced router, no fillers)",
+          "level": 3,
+          "line": 68
+        },
+        {
+          "heading": "Findings",
+          "level": 2,
+          "line": 87
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 6
+      }
+    },
+    {
+      "path": "docs/BENCH-tts.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 76,
+      "nonEmptyLines": 58,
+      "sections": [
+        {
+          "heading": "TTS: ElevenLabs vs on-device macOS speech",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "TTS alone (ms from the first text pushed)",
+          "level": 3,
+          "line": 12
+        },
+        {
+          "heading": "B turns up to the ack (real audio, claude -p agents, forced router, no fillers; ms from key release; the turn is cancelled after the ack, since the answer's timing is Opus's)",
+          "level": 3,
+          "line": 43
+        },
+        {
+          "heading": "Findings",
+          "level": 2,
+          "line": 60
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "docs/PLAN-agent-capabilities-and-debugging.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 234,
+      "nonEmptyLines": 153,
+      "sections": [
+        {
+          "heading": "Plan: native agent capabilities, context continuity, and debugging",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Decisions after review (2026-11-12)",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Implementation status",
+          "level": 2,
+          "line": 16
+        },
+        {
+          "heading": "Objective",
+          "level": 2,
+          "line": 22
+        },
+        {
+          "heading": "Approved decisions",
+          "level": 2,
+          "line": 28
+        },
+        {
+          "heading": "Starting state and ownership",
+          "level": 2,
+          "line": 45
+        },
+        {
+          "heading": "Relevant code and confirmed behavior",
+          "level": 2,
+          "line": 58
+        },
+        {
+          "heading": "Session terminology",
+          "level": 3,
+          "line": 72
+        },
+        {
+          "heading": "Workstream 1: native instruction composition",
+          "level": 2,
+          "line": 84
+        },
+        {
+          "heading": "Workstream 2: solver capabilities and migration",
+          "level": 2,
+          "line": 100
+        },
+        {
+          "heading": "Workstream 3: original request and history",
+          "level": 2,
+          "line": 111
+        },
+        {
+          "heading": "Original wording",
+          "level": 3,
+          "line": 113
+        },
+        {
+          "heading": "Central history budget",
+          "level": 3,
+          "line": 119
+        },
+        {
+          "heading": "Workstream 4: native session resumption",
+          "level": 2,
+          "line": 129
+        },
+        {
+          "heading": "Workstream 5: full-path debug tracing and UI",
+          "level": 2,
+          "line": 147
+        },
+        {
+          "heading": "Storage and retention",
+          "level": 3,
+          "line": 183
+        },
+        {
+          "heading": "Workstream 6: narrow prompt updates",
+          "level": 2,
+          "line": 191
+        },
+        {
+          "heading": "Delivery sequence",
+          "level": 2,
+          "line": 198
+        },
+        {
+          "heading": "Acceptance and validation",
+          "level": 2,
+          "line": 208
+        },
+        {
+          "heading": "Completion report expected from the implementing agent",
+          "level": 2,
+          "line": 227
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 20
+      }
+    },
+    {
+      "path": "docs/PLAN-drawing.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 61,
+      "nonEmptyLines": 44,
+      "sections": [
+        {
+          "heading": "Drawing annotations",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Goal",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "First release",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Shared contract",
+          "level": 2,
+          "line": 17
+        },
+        {
+          "heading": "Parallel work",
+          "level": 2,
+          "line": 21
+        },
+        {
+          "heading": "Validation",
+          "level": 2,
+          "line": 30
+        },
+        {
+          "heading": "Progress",
+          "level": 2,
+          "line": 37
+        },
+        {
+          "heading": "Implementation details and limits",
+          "level": 2,
+          "line": 42
+        },
+        {
+          "heading": "Speech links and moving marks",
+          "level": 2,
+          "line": 53
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 9
+      }
+    },
+    {
+      "path": "docs/PLAN-source-control.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 588,
+      "nonEmptyLines": 523,
+      "sections": [
+        {
+          "heading": "Plan: source control (commit per thread)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Principles",
+          "level": 2,
+          "line": 11
+        },
+        {
+          "heading": "Decisions",
+          "level": 2,
+          "line": 28
+        },
+        {
+          "heading": "The ledger",
+          "level": 2,
+          "line": 46
+        },
+        {
+          "heading": "Edit events",
+          "level": 3,
+          "line": 48
+        },
+        {
+          "heading": "Chain of custody",
+          "level": 3,
+          "line": 72
+        },
+        {
+          "heading": "Scans",
+          "level": 3,
+          "line": 116
+        },
+        {
+          "heading": "HEAD moves",
+          "level": 3,
+          "line": 138
+        },
+        {
+          "heading": "Storage",
+          "level": 3,
+          "line": 151
+        },
+        {
+          "heading": "Committing",
+          "level": 2,
+          "line": 162
+        },
+        {
+          "heading": "Deleting a thread",
+          "level": 2,
+          "line": 275
+        },
+        {
+          "heading": "Stop is a barrier",
+          "level": 3,
+          "line": 313
+        },
+        {
+          "heading": "Projects",
+          "level": 2,
+          "line": 329
+        },
+        {
+          "heading": "The Changes window",
+          "level": 2,
+          "line": 337
+        },
+        {
+          "heading": "Changes to existing code",
+          "level": 2,
+          "line": 368
+        },
+        {
+          "heading": "Tests",
+          "level": 2,
+          "line": 386
+        },
+        {
+          "heading": "Milestones",
+          "level": 2,
+          "line": 420
+        },
+        {
+          "heading": "Out of scope",
+          "level": 2,
+          "line": 428
+        },
+        {
+          "heading": "Deviations",
+          "level": 2,
+          "line": 434
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 19
+      }
+    },
+    {
+      "path": "docs/PLAN-threads.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 76,
+      "nonEmptyLines": 62,
+      "sections": [
+        {
+          "heading": "Plan: element threads",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Decisions",
+          "level": 2,
+          "line": 9
+        },
+        {
+          "heading": "Example",
+          "level": 2,
+          "line": 26
+        },
+        {
+          "heading": "Architecture",
+          "level": 2,
+          "line": 45
+        },
+        {
+          "heading": "Milestones",
+          "level": 2,
+          "line": 68
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "docs/PRD.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 89,
+      "nonEmptyLines": 62,
+      "sections": [
+        {
+          "heading": "PRD: talk to your app (voice + pointing)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Background",
+          "level": 2,
+          "line": 5
+        },
+        {
+          "heading": "2. Goals",
+          "level": 2,
+          "line": 9
+        },
+        {
+          "heading": "3. Non-goals",
+          "level": 2,
+          "line": 17
+        },
+        {
+          "heading": "4. How it works",
+          "level": 2,
+          "line": 23
+        },
+        {
+          "heading": "Hard-task protocol",
+          "level": 3,
+          "line": 27
+        },
+        {
+          "heading": "5. Users",
+          "level": 2,
+          "line": 35
+        },
+        {
+          "heading": "6. Functional requirements",
+          "level": 2,
+          "line": 39
+        },
+        {
+          "heading": "Talking",
+          "level": 3,
+          "line": 41
+        },
+        {
+          "heading": "Pointing",
+          "level": 3,
+          "line": 47
+        },
+        {
+          "heading": "Threads and comments",
+          "level": 3,
+          "line": 52
+        },
+        {
+          "heading": "Settings and visibility",
+          "level": 3,
+          "line": 58
+        },
+        {
+          "heading": "7. Success metrics",
+          "level": 2,
+          "line": 64
+        },
+        {
+          "heading": "8. Constraints",
+          "level": 2,
+          "line": 75
+        },
+        {
+          "heading": "9. History",
+          "level": 2,
+          "line": 80
+        },
+        {
+          "heading": "10. Open questions",
+          "level": 2,
+          "line": 86
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 16
+      }
+    },
+    {
+      "path": "docs/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 51,
+      "nonEmptyLines": 37,
+      "sections": [
+        {
+          "heading": "Vizzo: docs",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Running it",
+          "level": 2,
+          "line": 15
+        },
+        {
+          "heading": "Drawing feedback",
+          "level": 3,
+          "line": 34
+        },
+        {
+          "heading": "Key decisions (short)",
+          "level": 2,
+          "line": 46
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "docs/TASKS.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 97,
+      "nonEmptyLines": 78,
+      "sections": [
+        {
+          "heading": "Tasks: multi-agent work breakdown",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Dependency graph",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Rules for every task",
+          "level": 2,
+          "line": 23
+        },
+        {
+          "heading": "T0: Scaffold",
+          "level": 3,
+          "line": 32
+        },
+        {
+          "heading": "T1: API verification spike",
+          "level": 3,
+          "line": 43
+        },
+        {
+          "heading": "T2: Browser audio I/O",
+          "level": 3,
+          "line": 50
+        },
+        {
+          "heading": "T3: Scribe adapter (`server/adapters/scribe.ts`)",
+          "level": 3,
+          "line": 59
+        },
+        {
+          "heading": "T4: OpenAI Realtime adapter (`server/adapters/openaiRealtime.ts`)",
+          "level": 3,
+          "line": 63
+        },
+        {
+          "heading": "T5: ElevenLabs TTS adapter (`server/adapters/elevenTts.ts`)",
+          "level": 3,
+          "line": 67
+        },
+        {
+          "heading": "T6: Claude adapter (`server/adapters/claude.ts` + `server/prompts/`)",
+          "level": 3,
+          "line": 71
+        },
+        {
+          "heading": "T7: Orchestrators (`server/orchestrators/*`, `server/session.ts`, `server/results.ts`)",
+          "level": 3,
+          "line": 79
+        },
+        {
+          "heading": "T8: Latency lab UI (`web/lab/*`)",
+          "level": 3,
+          "line": 83
+        },
+        {
+          "heading": "T9: Cursor lab (`web/cursor/*`, `shared/pointing.ts`)",
+          "level": 3,
+          "line": 87
+        },
+        {
+          "heading": "T10: Benchmark fixtures",
+          "level": 3,
+          "line": 91
+        },
+        {
+          "heading": "T11: Benchmark and report",
+          "level": 3,
+          "line": 95
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 15
+      }
+    }
+  ]
+}

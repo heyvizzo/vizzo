@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-27T21:48:36.782Z",
+  "files": {
+    "server/threads/runner.ts": {
+      "overview": "A ThreadRunner serializes work for one element thread and keeps that work associated with its native solver session. It records results in the thread store and uses the speaking floor when a result arrives outside a live turn. Follow the gap between an agent replying and its process or edits settling.",
+      "sections": [
+        {
+          "title": "Holding results for a page",
+          "lineRange": [
+            36,
+            77
+          ],
+          "explanation": "A queued full result marks its thread told after the speaking floor reports delivery. Returning to the right page releases a held result and drops its now-redundant reminder if it is still queued.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Queueing and correcting work",
+          "lineRange": [
+            114,
+            157
+          ],
+          "explanation": "Each request gets a writer execution with a fixed project scope before it joins the queue. A correction requests cancellation of the active run and moves the corrected request to the front, still waiting for the queue to advance.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Cancellation and settlement",
+          "lineRange": [
+            159,
+            238
+          ],
+          "explanation": "Cancel drops queued user work and aborts the active run while preserving the thread. Deletion requests cancellation but the ledger can retain late edit evidence. The next queued run and the settlement of the previous execution are tracked separately.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Resuming the native solver",
+          "lineRange": [
+            240,
+            296
+          ],
+          "explanation": "The handle keeps its original model and session context across runs or is reconstructed from saved session information. The replay providers stop before the current request on a fallback session. The worker captures streamed text, spoken output, and touched files for later use.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Results and speaking policy",
+          "lineRange": [
+            298,
+            378
+          ],
+          "explanation": "A run inside an active voice turn leaves playback and central history to that turn. Outside it, the runner records a central update and enqueues either the full result or a reminder depending on thread focus and page. Reconciliation results remain in the thread without an announcement.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Checking overlapping edits",
+          "lineRange": [
+            380,
+            395
+          ],
+          "explanation": "The later-finishing thread compares its run interval and touched files with other completed runs. One system follow-up covers the files shared by overlapping runs. Reconciliation runs are excluded from comparison so they cannot trigger a loop.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "server/threads/floor.ts": {
+      "overview": "The Floor schedules speech outside a foreground user turn for one connection. It protects user input, serializes notices, and tells the originating thread whether playback was interrupted.",
+      "sections": [
+        {
+          "title": "A cancellable speech adapter",
+          "lineRange": [
+            53,
+            74
+          ],
+          "explanation": "The Speaker wrapper turns the configured TTS stream into a stop callback and a completion promise. The stopped flag prevents an asynchronously opened stream from sending audio after cancellation. Silent mode still completes, which lets the floor surface the text.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Yielding to user input",
+          "lineRange": [
+            78,
+            157
+          ],
+          "explanation": "A new turn cuts the active notice, and ending the turn schedules a grace period before another can start. The queue also pauses for another speaker and drops invalid notices just before choosing the next line.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Prioritizing and batching notices",
+          "lineRange": [
+            159,
+            180
+          ],
+          "explanation": "The policy chooses the highest-priority notice with awareness of the focused thread. If a reminder wins, the floor combines all waiting reminders into one line and keeps their original members for callbacks.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Framing and retrying playback",
+          "lineRange": [
+            182,
+            210
+          ],
+          "explanation": "The floor sends a start event immediately before the first PCM frame and an end event when the notice finishes. A new turn requeues a notice that made no sound yet. An interruption after playback began reports an interrupted outcome to the originating thread.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "server/changes/ledger.ts": {
+      "overview": "LedgerStore records exact agent edit evidence and Git observations so review can attribute selected changes to writers. It also journals commit and deletion progress, retaining enough evidence to recover after an interrupted publication. Read the tool receipt and scan paths together to see how they provide different kinds of evidence.",
+      "sections": [
+        {
+          "title": "Placing late edit evidence",
+          "lineRange": [
+            234,
+            319
+          ],
+          "explanation": "Pending receipts are retried as new versions make their preimages available. The placement pass rejects ambiguous matches and waits for both effects of a move before inserting either one. Limits keep a chain with unresolved history from growing indefinitely.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Opening and saving projects",
+          "lineRange": [
+            527,
+            568
+          ],
+          "explanation": "A ledger is keyed by project identity and stored outside the project and its Git directories. Opening compares the stored base with current HEAD and rebases when needed. Saving checks HEAD again to catch a race during the update.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Receipts and scan observations",
+          "lineRange": [
+            570,
+            681
+          ],
+          "explanation": "Ingest pins each execution to its repository and scope, deduplicates tool receipts, and holds new evidence while a commit has a frozen selection. Observe reads working-tree entries as observations and reconciles them with the pending receipts. An incompletely observed move appears with unknown ownership in review.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Journaling thread removal",
+          "lineRange": [
+            713,
+            781
+          ],
+          "explanation": "Deletion first finds the project associated with each thread execution. One durable save records closed threads and any queued commit requests before removing their visible thread records. The pending flag allows interrupted removal to finish later.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Freezing and publishing ownership",
+          "lineRange": [
+            806,
+            929
+          ],
+          "explanation": "A commit cannot start while an unfinished publication blocks its repository. Pinning checks HEAD, settled writer evidence, and the exact selection before committing its ownership plan to disk. On publication, the ledger settles ownership onto the verified new Git base and replays evidence held during the pin.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Recovering commits and writers",
+          "lineRange": [
+            931,
+            1057
+          ],
+          "explanation": "Recovery updates commit outcomes only after checking the saved publication or refusal state. Startup also revisits unsettled native executions and keeps writers unconfirmed when process shutdown could not be established. Pending receipt deadlines let a worker revisit unresolved evidence.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "server/changes/http.ts": {
+      "overview": "The Changes window uses this HTTP adapter for review snapshots, diffs, commit messages, publication, and recovery. Its requests carry project and review identity so the window and source-control service agree on what the user reviewed.",
+      "sections": [
+        {
+          "title": "Local access and status",
+          "lineRange": [
+            20,
+            56
+          ],
+          "explanation": "The request gate checks the local address, host and browser origin metadata. The status projection gives the window, toolbar and thread panel a small summary of the current review and its thread-owned changes. The subscription compares snapshots before broadcasting.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Validating a review request",
+          "lineRange": [
+            64,
+            123
+          ],
+          "explanation": "Helpers turn scan failures into HTTP errors, bound request bodies, and require valid project, generation and component identifiers. Selection resolves the IDs against the current review before a downstream operation can use them.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Reading review and jobs",
+          "lineRange": [
+            148,
+            190
+          ],
+          "explanation": "GET routes expose status, the current snapshot, a selected diff and pending jobs. Diffs require a generation and component ID. Job responses recheck the active scope after asynchronous reads and indicate which recovery actions can be performed from that scope.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Drafting or committing selections",
+          "lineRange": [
+            191,
+            237
+          ],
+          "explanation": "Drafting passes review context and current model preferences to a cancellable request. The route checks the review generation before and after the model call because the selection may have changed while it was waiting. A commit uses the validated selection and reports any partial outcome returned by the service.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Repairing or restarting",
+          "lineRange": [
+            238,
+            271
+          ],
+          "explanation": "Repair checks that the selected job is still eligible within the current project. Harness restart checks that an unresolved execution actually calls for it. Conflicts refresh the scan so the renderer can request a fresh review.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "web/changes/main.ts": {
+      "overview": "This renderer connects the Changes review and draft models to the actual review window. It refreshes scoped changes and pending jobs, protects user edits to the commit message, and submits only the review currently shown.",
+      "sections": [
+        {
+          "title": "Rendering review and controls",
+          "lineRange": [
+            39,
+            111
+          ],
+          "explanation": "The view renders the branch, change counts, notices and whether the window is scoped to a thread. Controls reflect whether an eligible selection and commit message are present, and show dependencies that the reviewer still needs to select.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Protecting commit message edits",
+          "lineRange": [
+            113,
+            166
+          ],
+          "explanation": "Selection changes cancel a previous draft request. An automatic request is debounced, while a manual request starts immediately. Draft versions and abort signals keep a late response from replacing text typed after the request started.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Showing jobs and recovery",
+          "lineRange": [
+            168,
+            223
+          ],
+          "explanation": "The window renders repair and restart actions the server allowed and uses the previous payload to skip identical redraws. It applies a job response only if the request remains live and the same project is open.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Refreshing review generations",
+          "lineRange": [
+            225,
+            287
+          ],
+          "explanation": "A new refresh cancels the previous one and loads a new review when the project or generation changes. The review model reconciles checked components with the next snapshot. If any previously checked entries were lost, the window calls attention to the smaller selection.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Submitting a scoped commit",
+          "lineRange": [
+            289,
+            347
+          ],
+          "explanation": "Submission snapshots the selected project and window scope, then disables the controls while the operation runs. When the scope has changed, the older operation cannot invalidate the new review. Commit IDs stay visible if publication made partial progress.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Watching for changes",
+          "lineRange": [
+            349,
+            408
+          ],
+          "explanation": "Opening another scope clears the previous draft, disclosures and selection before refreshing. The read-only Changes WebSocket provides status hints without becoming the recipient of thread audio. Focus, visibility and reconnect events also refresh the window.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "package.json": {
+      "overview": "The manifest declares Vizzo's desktop entry point, development and verification commands, and Apple Silicon disk image packaging. Read the build targets beside the package file list to see how the renderer, Electron processes and native helpers ship together.",
+      "sections": [
+        {
+          "title": "Starting the desktop",
+          "lineRange": [
+            12,
+            26
+          ],
+          "explanation": "Electron starts the CommonJS main bundle and uses separate preload bundles for its views. The voice server and ledger worker are built as separate ESM bundles. The fake development command sets a vendor flag for local interaction without external model calls.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Verification and optional setup",
+          "lineRange": [
+            27,
+            48
+          ],
+          "explanation": "The scripts expose type checking, the Vitest suite and smoke tests for the voice path, desktop interactions and source control. Electron smoke tests build the required bundles first. Local speech and artwork scripts have dedicated entry points.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Shipping runtime resources",
+          "lineRange": [
+            64,
+            95
+          ],
+          "explanation": "Electron Builder includes the web and Electron output, native binaries, prompts and optional speech installers. Native binaries and other resources that need filesystem access are unpacked from the Electron archive. Test files and Python caches are excluded.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Configuring the macOS installer",
+          "lineRange": [
+            96,
+            133
+          ],
+          "explanation": "The target is an arm64 disk image, with the app icon and microphone and speech usage descriptions set on the macOS bundle. The disk image defines the app and Applications shortcut positions for the drag-to-install layout.",
+          "tourOrder": 8
+        }
+      ]
+    },
+    "scripts/smoke-e2e.ts": {
+      "overview": "This headless smoke test exercises the actual Node server and WebSocket voice path with recorded audio. It can substitute deterministic fake adapters so the request and response sequence is verifiable without provider keys.",
+      "sections": [
+        {
+          "title": "Choosing runnable adapters",
+          "lineRange": [
+            23,
+            58
+          ],
+          "explanation": "The script validates that the WAV fixture is 24 kHz mono before starting. The real pipeline checks provider prerequisites, and fake mode injects an orchestrator with simulated timings and disables persistence. The server uses an ephemeral port.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Synchronizing the clocks",
+          "lineRange": [
+            62,
+            85
+          ],
+          "explanation": "The client separates binary audio frames from JSON events. It gathers ten ping samples and sends the offset from the lowest-round-trip sample so server markers can be compared on the client time base.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Observing returned audio",
+          "lineRange": [
+            94,
+            116
+          ],
+          "explanation": "The client listens for segment starts, errors and completion for the current turn. It acknowledges the first incoming binary frame per segment as played. This measures arrival in the headless client, so actual speaker buffering is outside its timing model.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Replaying a complete turn",
+          "lineRange": [
+            118,
+            134
+          ],
+          "explanation": "A turn starts with press and capture timestamps, followed by fixture audio frames paced at 20 milliseconds. The script also sends batches of synthetic cursor samples, then releases the turn after the final frame interval. This exercises both the audio and pointing inputs of the WebSocket protocol.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Checking timing and completion",
+          "lineRange": [
+            138,
+            178
+          ],
+          "explanation": "Required marks vary by fake or live mode and by whether the run delegates to the solver. The report sorts available timing marks relative to release and fails on missing applicable marks or a run error. It closes both the socket and server before exiting.",
+          "tourOrder": 8
+        }
+      ]
+    }
+  }
+}

@@ -14,6 +14,16 @@ describe("showSolverSession", () => {
   });
 });
 
+describe("captureTrace", () => {
+  it("is on by default", () => {
+    expect(normalizeSettings({}).captureTrace).toBe(true);
+    expect(normalizeSettings(null).captureTrace).toBe(true);
+  });
+  it("stays off once turned off", () => {
+    expect(normalizeSettings({ captureTrace: false }).captureTrace).toBe(false);
+  });
+});
+
 describe("source control preferences", () => {
   it("defaults to Git when settings are missing, legacy, or invalid", () => {
     const defaults = { gitSourceControl: true, commitMessageTier: "fast", autoCommitMessage: true };

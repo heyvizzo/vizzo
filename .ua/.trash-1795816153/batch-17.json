@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "id": "file:electron/shell/divider.html",
+      "type": "file",
+      "name": "divider.html",
+      "filePath": "electron/shell/divider.html",
+      "summary": "Provides the desktop's narrow drag surface for resizing adjacent Electron views.",
+      "tags": [
+        "interface",
+        "electron",
+        "shell",
+        "html"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/shell/folder.html",
+      "type": "file",
+      "name": "folder.html",
+      "filePath": "electron/shell/folder.html",
+      "summary": "Provides desktop sidebar controls to open settings and toggle the chat view.",
+      "tags": [
+        "interface",
+        "electron",
+        "shell",
+        "html"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:electron/shell/gate.html",
+      "type": "file",
+      "name": "gate.html",
+      "filePath": "electron/shell/gate.html",
+      "summary": "Presents the project-folder chooser before normal project-backed interaction is available.",
+      "tags": [
+        "interface",
+        "electron",
+        "shell",
+        "html"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:electron/shell/index.html",
+      "type": "file",
+      "name": "index.html",
+      "filePath": "electron/shell/index.html",
+      "summary": "Provides the desktop browser toolbar with navigation, page address, microphone, feedback modes, queue and Changes controls.",
+      "tags": [
+        "interface",
+        "electron",
+        "shell",
+        "html"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:electron/shell/thread-panel.html",
+      "type": "file",
+      "name": "thread-panel.html",
+      "filePath": "electron/shell/thread-panel.html",
+      "summary": "Provides the sandboxed view shell and styles for the element thread editor.",
+      "tags": [
+        "interface",
+        "electron",
+        "shell",
+        "html"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:electron/shell/tooltip.html",
+      "type": "file",
+      "name": "tooltip.html",
+      "filePath": "electron/shell/tooltip.html",
+      "summary": "Provides the lightweight Electron view that draws a tooltip above the desktop panes.",
+      "tags": [
+        "interface",
+        "electron",
+        "shell",
+        "html"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

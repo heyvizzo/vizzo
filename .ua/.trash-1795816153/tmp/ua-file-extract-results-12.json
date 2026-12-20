@@ -1,0 +1,3452 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 19,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 19,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 19,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "server/adapters/opencodeEditEvents.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 169,
+      "nonEmptyLines": 150,
+      "functions": [
+        {
+          "name": "toolPart",
+          "startLine": 33,
+          "endLine": 37,
+          "params": [
+            "callId",
+            "status"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "toolPart",
+          "callee": "events.find",
+          "lineNumber": 34
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/adapters/opencodeEditEvents.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 107,
+      "nonEmptyLines": 96,
+      "functions": [
+        {
+          "name": "record",
+          "startLine": 15,
+          "endLine": 17,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "filePath",
+          "startLine": 19,
+          "endLine": 21,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "utf8Text",
+          "startLine": 23,
+          "endLine": 25,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "numberedPatch",
+          "startLine": 27,
+          "endLine": 63,
+          "params": [
+            "path",
+            "patch",
+            "deletion"
+          ]
+        },
+        {
+          "name": "patchChanges",
+          "startLine": 65,
+          "endLine": 81,
+          "params": [
+            "files"
+          ]
+        },
+        {
+          "name": "opencodeEditEvent",
+          "startLine": 84,
+          "endLine": 107,
+          "params": [
+            "value"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "opencodeEditEvent",
+          "line": 84,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "record",
+          "callee": "Array.isArray",
+          "lineNumber": 16
+        },
+        {
+          "caller": "filePath",
+          "callee": "isAbsolute",
+          "lineNumber": 20
+        },
+        {
+          "caller": "filePath",
+          "callee": "value.includes",
+          "lineNumber": 20
+        },
+        {
+          "caller": "utf8Text",
+          "callee": "/[\\uD800-\\uDFFF]/u.test",
+          "lineNumber": 24
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "utf8Text",
+          "lineNumber": 28
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "patch.startsWith",
+          "lineNumber": 30
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "patch.slice(header.length).split",
+          "lineNumber": 33
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "patch.slice",
+          "lineNumber": 33
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "lines.pop",
+          "lineNumber": 34
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "/^@@ -(\\d+)(?:,(\\d+))? \\+(\\d+)(?:,(\\d+))? @@$/.exec",
+          "lineNumber": 39
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "Number",
+          "lineNumber": 41
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "Number",
+          "lineNumber": 42
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "Number",
+          "lineNumber": 43
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "Number",
+          "lineNumber": 43
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "Number",
+          "lineNumber": 44
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "Number",
+          "lineNumber": 44
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "Number.isSafeInteger",
+          "lineNumber": 47
+        },
+        {
+          "caller": "numberedPatch",
+          "callee": "Number.isSafeInteger",
+          "lineNumber": 47
+        },
+        {
+          "caller": "patchChanges",
+          "callee": "Array.isArray",
+          "lineNumber": 67
+        },
+        {
+          "caller": "patchChanges",
+          "callee": "record",
+          "lineNumber": 70
+        },
+        {
+          "caller": "patchChanges",
+          "callee": "filePath",
+          "lineNumber": 71
+        },
+        {
+          "caller": "patchChanges",
+          "callee": "normalize(path).normalize(\"NFC\").toLowerCase",
+          "lineNumber": 75
+        },
+        {
+          "caller": "patchChanges",
+          "callee": "normalize(path).normalize",
+          "lineNumber": 75
+        },
+        {
+          "caller": "patchChanges",
+          "callee": "normalize",
+          "lineNumber": 75
+        },
+        {
+          "caller": "patchChanges",
+          "callee": "paths.has",
+          "lineNumber": 76
+        },
+        {
+          "caller": "patchChanges",
+          "callee": "numberedPatch",
+          "lineNumber": 76
+        },
+        {
+          "caller": "patchChanges",
+          "callee": "paths.add",
+          "lineNumber": 77
+        },
+        {
+          "caller": "patchChanges",
+          "callee": "changes.push",
+          "lineNumber": 78
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "record",
+          "lineNumber": 85
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "record",
+          "lineNumber": 86
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "record",
+          "lineNumber": 87
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "part.id.trim",
+          "lineNumber": 88
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "part.sessionID.trim",
+          "lineNumber": 89
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "record",
+          "lineNumber": 91
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "record",
+          "lineNumber": 92
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "patchChanges",
+          "lineNumber": 97
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "record",
+          "lineNumber": 102
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "filePath",
+          "lineNumber": 105
+        },
+        {
+          "caller": "opencodeEditEvent",
+          "callee": "utf8Text",
+          "lineNumber": 105
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/adapters/rpcEditEvents.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 129,
+      "nonEmptyLines": 118,
+      "functions": [
+        {
+          "name": "ompCall",
+          "startLine": 8,
+          "endLine": 13,
+          "params": [
+            "number"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ompCall",
+          "callee": "omp.events.find",
+          "lineNumber": 10
+        },
+        {
+          "caller": "ompCall",
+          "callee": "omp.events.find",
+          "lineNumber": 11
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/adapters/rpcEditEvents.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 82,
+      "nonEmptyLines": 69,
+      "functions": [
+        {
+          "name": "rpcEditAttributionUnavailableReason",
+          "startLine": 16,
+          "endLine": 18,
+          "params": [
+            "harness"
+          ]
+        },
+        {
+          "name": "record",
+          "startLine": 20,
+          "endLine": 21,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "exactText",
+          "startLine": 24,
+          "endLine": 24,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "ompFileChange",
+          "startLine": 26,
+          "endLine": 36,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "ompFileChanges",
+          "startLine": 38,
+          "endLine": 53,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "createRpcEditEventParser",
+          "startLine": 60,
+          "endLine": 82,
+          "params": [
+            "harness"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "rpcEditAttributionUnavailableReason",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "createRpcEditEventParser",
+          "line": 60,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "record",
+          "callee": "Array.isArray",
+          "lineNumber": 21
+        },
+        {
+          "caller": "exactText",
+          "callee": "/[\\uD800-\\uDFFF]/u.test",
+          "lineNumber": 24
+        },
+        {
+          "caller": "ompFileChange",
+          "callee": "record",
+          "lineNumber": 27
+        },
+        {
+          "caller": "ompFileChange",
+          "callee": "exactText",
+          "lineNumber": 30
+        },
+        {
+          "caller": "ompFileChange",
+          "callee": "isAbsolute",
+          "lineNumber": 30
+        },
+        {
+          "caller": "ompFileChange",
+          "callee": "path.includes",
+          "lineNumber": 30
+        },
+        {
+          "caller": "ompFileChange",
+          "callee": "exactText",
+          "lineNumber": 30
+        },
+        {
+          "caller": "ompFileChange",
+          "callee": "exactText",
+          "lineNumber": 35
+        },
+        {
+          "caller": "ompFileChanges",
+          "callee": "record",
+          "lineNumber": 39
+        },
+        {
+          "caller": "ompFileChanges",
+          "callee": "record",
+          "lineNumber": 39
+        },
+        {
+          "caller": "ompFileChanges",
+          "callee": "Array.isArray",
+          "lineNumber": 42
+        },
+        {
+          "caller": "ompFileChanges",
+          "callee": "ompFileChange",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ompFileChanges",
+          "callee": "paths.has",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ompFileChanges",
+          "callee": "paths.add",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ompFileChanges",
+          "callee": "changes.push",
+          "lineNumber": 50
+        },
+        {
+          "caller": "createRpcEditEventParser",
+          "callee": "record",
+          "lineNumber": 65
+        },
+        {
+          "caller": "createRpcEditEventParser",
+          "callee": "record",
+          "lineNumber": 71
+        },
+        {
+          "caller": "createRpcEditEventParser",
+          "callee": "calls.has",
+          "lineNumber": 72
+        },
+        {
+          "caller": "createRpcEditEventParser",
+          "callee": "calls.set",
+          "lineNumber": 72
+        },
+        {
+          "caller": "createRpcEditEventParser",
+          "callee": "calls.get",
+          "lineNumber": 75
+        },
+        {
+          "caller": "createRpcEditEventParser",
+          "callee": "calls.set",
+          "lineNumber": 76
+        },
+        {
+          "caller": "createRpcEditEventParser",
+          "callee": "ompFileChanges",
+          "lineNumber": 79
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/adapters/stopSettlement.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 270,
+      "nonEmptyLines": 255,
+      "functions": [
+        {
+          "name": "deferred",
+          "startLine": 22,
+          "endLine": 26,
+          "params": []
+        },
+        {
+          "name": "fixtureThread",
+          "startLine": 28,
+          "endLine": 34,
+          "params": [
+            "folder",
+            "harness",
+            "mode"
+          ]
+        },
+        {
+          "name": "start",
+          "startLine": 36,
+          "endLine": 50,
+          "params": [
+            "harness",
+            "mode",
+            "taskTimeout",
+            "gate"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "fixtureThread",
+          "callee": "vi.stubEnv",
+          "lineNumber": 29
+        },
+        {
+          "caller": "fixtureThread",
+          "callee": "vi.stubEnv",
+          "lineNumber": 30
+        },
+        {
+          "caller": "fixtureThread",
+          "callee": "vi.stubEnv",
+          "lineNumber": 31
+        },
+        {
+          "caller": "fixtureThread",
+          "callee": "vi.stubEnv",
+          "lineNumber": 32
+        },
+        {
+          "caller": "fixtureThread",
+          "callee": "openHarnessThread",
+          "lineNumber": 33
+        },
+        {
+          "caller": "start",
+          "callee": "realpathSync",
+          "lineNumber": 37
+        },
+        {
+          "caller": "start",
+          "callee": "mkdtempSync",
+          "lineNumber": 37
+        },
+        {
+          "caller": "start",
+          "callee": "join",
+          "lineNumber": 37
+        },
+        {
+          "caller": "start",
+          "callee": "tmpdir",
+          "lineNumber": 37
+        },
+        {
+          "caller": "start",
+          "callee": "vi.fn",
+          "lineNumber": 39
+        },
+        {
+          "caller": "start",
+          "callee": "vi.fn",
+          "lineNumber": 39
+        },
+        {
+          "caller": "start",
+          "callee": "vi.fn",
+          "lineNumber": 39
+        },
+        {
+          "caller": "start",
+          "callee": "vi.fn",
+          "lineNumber": 39
+        },
+        {
+          "caller": "start",
+          "callee": "vi.fn",
+          "lineNumber": 40
+        },
+        {
+          "caller": "start",
+          "callee": "vi.fn",
+          "lineNumber": 40
+        },
+        {
+          "caller": "start",
+          "callee": "deferred",
+          "lineNumber": 42
+        },
+        {
+          "caller": "start",
+          "callee": "fixtureThread",
+          "lineNumber": 43
+        },
+        {
+          "caller": "start",
+          "callee": "thread.send",
+          "lineNumber": 44
+        },
+        {
+          "caller": "start",
+          "callee": "active.resolve",
+          "lineNumber": 44
+        },
+        {
+          "caller": "start",
+          "callee": "answer.catch",
+          "lineNumber": 45
+        },
+        {
+          "caller": "start",
+          "callee": "thread.close",
+          "lineNumber": 47
+        },
+        {
+          "caller": "start",
+          "callee": "rmSync",
+          "lineNumber": 48
+        },
+        {
+          "caller": "phase",
+          "callee": "registry.snapshot",
+          "lineNumber": 130
+        },
+        {
+          "caller": "dispatched",
+          "callee": "existsSync",
+          "lineNumber": 243
+        },
+        {
+          "caller": "dispatched",
+          "callee": "join",
+          "lineNumber": 243
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/adapters/voiceCues.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 40,
+      "callGraph": [
+        {
+          "caller": "text",
+          "callee": "String",
+          "lineNumber": 24
+        },
+        {
+          "caller": "text",
+          "callee": "p.messages.at",
+          "lineNumber": 24
+        },
+        {
+          "caller": "text",
+          "callee": "String",
+          "lineNumber": 33
+        },
+        {
+          "caller": "text",
+          "callee": "p.messages.at",
+          "lineNumber": 33
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/adapters/warmPool.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 130,
+      "nonEmptyLines": 119,
+      "functions": [
+        {
+          "name": "until",
+          "startLine": 8,
+          "endLine": 8,
+          "params": [
+            "f",
+            "ms"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "until",
+          "callee": "Date.now",
+          "lineNumber": 8
+        },
+        {
+          "caller": "until",
+          "callee": "f",
+          "lineNumber": 8
+        },
+        {
+          "caller": "until",
+          "callee": "Date.now",
+          "lineNumber": 8
+        },
+        {
+          "caller": "until",
+          "callee": "setTimeout",
+          "lineNumber": 8
+        },
+        {
+          "caller": "constructor",
+          "callee": "made.push",
+          "lineNumber": 46
+        },
+        {
+          "caller": "constructor",
+          "callee": "hanging.push",
+          "lineNumber": 89
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/adapters/warmPool.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 241,
+      "nonEmptyLines": 218,
+      "functions": [
+        {
+          "name": "log",
+          "startLine": 21,
+          "endLine": 21,
+          "params": [
+            "msg"
+          ]
+        },
+        {
+          "name": "setWarmLogger",
+          "startLine": 22,
+          "endLine": 22,
+          "params": [
+            "fn"
+          ]
+        },
+        {
+          "name": "registerRoleSpecs",
+          "startLine": 27,
+          "endLine": 27,
+          "params": [
+            "fn"
+          ]
+        },
+        {
+          "name": "factory",
+          "startLine": 30,
+          "endLine": 30,
+          "params": [
+            "s",
+            "start"
+          ]
+        },
+        {
+          "name": "setAgentFactory",
+          "startLine": 31,
+          "endLine": 33,
+          "params": [
+            "fn"
+          ]
+        },
+        {
+          "name": "agentSpec",
+          "startLine": 39,
+          "endLine": 52,
+          "params": [
+            "role",
+            "choice",
+            "persist",
+            "projectFolder"
+          ]
+        },
+        {
+          "name": "keyOf",
+          "startLine": 54,
+          "endLine": 54,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "label",
+          "startLine": 93,
+          "endLine": 94,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "hookExit",
+          "startLine": 103,
+          "endLine": 108,
+          "params": []
+        },
+        {
+          "name": "releaseShared",
+          "startLine": 110,
+          "endLine": 115,
+          "params": []
+        },
+        {
+          "name": "configureWarm",
+          "startLine": 121,
+          "endLine": 144,
+          "params": [
+            "selection"
+          ]
+        },
+        {
+          "name": "harnessRequest",
+          "startLine": 150,
+          "endLine": 190,
+          "params": [
+            "role",
+            "choice",
+            "user",
+            "onText",
+            "timeoutMs",
+            "signal",
+            "annotations",
+            "pinned",
+            "execution"
+          ]
+        },
+        {
+          "name": "takeSessionAgent",
+          "startLine": 199,
+          "endLine": 211,
+          "params": [
+            "spec",
+            "start"
+          ]
+        },
+        {
+          "name": "releaseSessionAgent",
+          "startLine": 214,
+          "endLine": 217,
+          "params": [
+            "agent"
+          ]
+        },
+        {
+          "name": "releaseSessionAgentForResume",
+          "startLine": 220,
+          "endLine": 223,
+          "params": [
+            "agent"
+          ]
+        },
+        {
+          "name": "warmStatus",
+          "startLine": 226,
+          "endLine": 232,
+          "params": []
+        },
+        {
+          "name": "stopWarm",
+          "startLine": 235,
+          "endLine": 241,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Pool",
+          "startLine": 56,
+          "endLine": 91,
+          "methods": [
+            "constructor",
+            "fill",
+            "take",
+            "waiting",
+            "readyCount",
+            "stop"
+          ],
+          "properties": [
+            "idle",
+            "stopped"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "POOL_SIZE",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "ROLE_TIER",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "setWarmLogger",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "registerRoleSpecs",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "setAgentFactory",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "agentSpec",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "configureWarm",
+          "line": 121,
+          "isDefault": false
+        },
+        {
+          "name": "harnessRequest",
+          "line": 150,
+          "isDefault": false
+        },
+        {
+          "name": "takeSessionAgent",
+          "line": 199,
+          "isDefault": false
+        },
+        {
+          "name": "releaseSessionAgent",
+          "line": 214,
+          "isDefault": false
+        },
+        {
+          "name": "releaseSessionAgentForResume",
+          "line": 220,
+          "isDefault": false
+        },
+        {
+          "name": "warmStatus",
+          "line": 226,
+          "isDefault": false
+        },
+        {
+          "name": "stopWarm",
+          "line": 235,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "log",
+          "callee": "console.info",
+          "lineNumber": 21
+        },
+        {
+          "caller": "factory",
+          "callee": "AGENT_FACTORIES[s.harness]",
+          "lineNumber": 30
+        },
+        {
+          "caller": "setAgentFactory",
+          "callee": "AGENT_FACTORIES[s.harness]",
+          "lineNumber": 32
+        },
+        {
+          "caller": "agentSpec",
+          "callee": "isHarness",
+          "lineNumber": 42
+        },
+        {
+          "caller": "agentSpec",
+          "callee": "cleanToggles",
+          "lineNumber": 43
+        },
+        {
+          "caller": "agentSpec",
+          "callee": "specSource",
+          "lineNumber": 44
+        },
+        {
+          "caller": "keyOf",
+          "callee": "JSON.stringify",
+          "lineNumber": 54
+        },
+        {
+          "caller": "fill",
+          "callee": "this.idle.filter",
+          "lineNumber": 63
+        },
+        {
+          "caller": "fill",
+          "callee": "a.alive",
+          "lineNumber": 63
+        },
+        {
+          "caller": "fill",
+          "callee": "this.idle.push",
+          "lineNumber": 66
+        },
+        {
+          "caller": "fill",
+          "callee": "factory",
+          "lineNumber": 66
+        },
+        {
+          "caller": "fill",
+          "callee": "log",
+          "lineNumber": 68
+        },
+        {
+          "caller": "fill",
+          "callee": "label",
+          "lineNumber": 68
+        },
+        {
+          "caller": "fill",
+          "callee": "String",
+          "lineNumber": 68
+        },
+        {
+          "caller": "take",
+          "callee": "this.idle.filter",
+          "lineNumber": 76
+        },
+        {
+          "caller": "take",
+          "callee": "a.alive",
+          "lineNumber": 76
+        },
+        {
+          "caller": "take",
+          "callee": "this.idle.findIndex",
+          "lineNumber": 77
+        },
+        {
+          "caller": "take",
+          "callee": "a.ready",
+          "lineNumber": 77
+        },
+        {
+          "caller": "take",
+          "callee": "this.idle.splice",
+          "lineNumber": 78
+        },
+        {
+          "caller": "take",
+          "callee": "this.idle.shift",
+          "lineNumber": 78
+        },
+        {
+          "caller": "take",
+          "callee": "factory",
+          "lineNumber": 78
+        },
+        {
+          "caller": "take",
+          "callee": "queueMicrotask",
+          "lineNumber": 79
+        },
+        {
+          "caller": "take",
+          "callee": "this.fill",
+          "lineNumber": 79
+        },
+        {
+          "caller": "waiting",
+          "callee": "this.idle.filter",
+          "lineNumber": 83
+        },
+        {
+          "caller": "waiting",
+          "callee": "a.alive",
+          "lineNumber": 83
+        },
+        {
+          "caller": "readyCount",
+          "callee": "this.idle.filter",
+          "lineNumber": 84
+        },
+        {
+          "caller": "readyCount",
+          "callee": "a.alive",
+          "lineNumber": 84
+        },
+        {
+          "caller": "readyCount",
+          "callee": "a.ready",
+          "lineNumber": 84
+        },
+        {
+          "caller": "stop",
+          "callee": "a.kill",
+          "lineNumber": 88
+        },
+        {
+          "caller": "hookExit",
+          "callee": "process.once",
+          "lineNumber": 106
+        },
+        {
+          "caller": "hookExit",
+          "callee": "process.once",
+          "lineNumber": 107
+        },
+        {
+          "caller": "hookExit",
+          "callee": "stopWarm",
+          "lineNumber": 107
+        },
+        {
+          "caller": "hookExit",
+          "callee": "process.exit",
+          "lineNumber": 107
+        },
+        {
+          "caller": "releaseShared",
+          "callee": "[...pools.values()].map",
+          "lineNumber": 111
+        },
+        {
+          "caller": "releaseShared",
+          "callee": "pools.values",
+          "lineNumber": 111
+        },
+        {
+          "caller": "releaseShared",
+          "callee": "inUse.add",
+          "lineNumber": 112
+        },
+        {
+          "caller": "releaseShared",
+          "callee": "a.alive",
+          "lineNumber": 113
+        },
+        {
+          "caller": "releaseShared",
+          "callee": "inUse.add",
+          "lineNumber": 113
+        },
+        {
+          "caller": "releaseShared",
+          "callee": "kept.delete",
+          "lineNumber": 113
+        },
+        {
+          "caller": "releaseShared",
+          "callee": "stopSharedServers",
+          "lineNumber": 114
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "hookExit",
+          "lineNumber": 122
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "isHarness",
+          "lineNumber": 126
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "agentSpec",
+          "lineNumber": 128
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "wanted.set",
+          "lineNumber": 129
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "keyOf",
+          "lineNumber": 129
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "wanted.has",
+          "lineNumber": 132
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "pool.stop",
+          "lineNumber": 132
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "pools.delete",
+          "lineNumber": 132
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "releaseShared",
+          "lineNumber": 134
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "pools.has",
+          "lineNumber": 137
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "pools.set",
+          "lineNumber": 139
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "pool.fill",
+          "lineNumber": 140
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "started.push",
+          "lineNumber": 141
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "label",
+          "lineNumber": 141
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "log",
+          "lineNumber": 143
+        },
+        {
+          "caller": "configureWarm",
+          "callee": "started.join",
+          "lineNumber": 143
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "signal?.throwIfAborted",
+          "lineNumber": 153
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "hookExit",
+          "lineNumber": 154
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "agentSpec",
+          "lineNumber": 155
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "keyOf",
+          "lineNumber": 156
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "pools.get",
+          "lineNumber": 157
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "pools.set",
+          "lineNumber": 160
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "pool.take",
+          "lineNumber": 162
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "inflight.set",
+          "lineNumber": 164
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "inflight.get",
+          "lineNumber": 164
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "agent.request",
+          "lineNumber": 168
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "onText",
+          "lineNumber": 168
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "request.catch",
+          "lineNumber": 170
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "turn.stop",
+          "lineNumber": 173
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "agent.kill",
+          "lineNumber": 176
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "agent.abort",
+          "lineNumber": 177
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "reject",
+          "lineNumber": 178
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "onAbort",
+          "lineNumber": 180
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "signal.addEventListener",
+          "lineNumber": 181
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "Promise.race",
+          "lineNumber": 183
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "signal?.removeEventListener",
+          "lineNumber": 185
+        },
+        {
+          "caller": "release",
+          "callee": "inflight.set",
+          "lineNumber": 186
+        },
+        {
+          "caller": "release",
+          "callee": "inflight.get",
+          "lineNumber": 186
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "turn.settled.then",
+          "lineNumber": 187
+        },
+        {
+          "caller": "harnessRequest",
+          "callee": "release",
+          "lineNumber": 188
+        },
+        {
+          "caller": "takeSessionAgent",
+          "callee": "hookExit",
+          "lineNumber": 200
+        },
+        {
+          "caller": "takeSessionAgent",
+          "callee": "pools.get",
+          "lineNumber": 201
+        },
+        {
+          "caller": "takeSessionAgent",
+          "callee": "keyOf",
+          "lineNumber": 201
+        },
+        {
+          "caller": "takeSessionAgent",
+          "callee": "KEEPS_POOLED.has",
+          "lineNumber": 203
+        },
+        {
+          "caller": "takeSessionAgent",
+          "callee": "pool.take",
+          "lineNumber": 204
+        },
+        {
+          "caller": "takeSessionAgent",
+          "callee": "a.keep",
+          "lineNumber": 205
+        },
+        {
+          "caller": "takeSessionAgent",
+          "callee": "a.kill",
+          "lineNumber": 206
+        },
+        {
+          "caller": "takeSessionAgent",
+          "callee": "factory",
+          "lineNumber": 208
+        },
+        {
+          "caller": "takeSessionAgent",
+          "callee": "kept.set",
+          "lineNumber": 209
+        },
+        {
+          "caller": "releaseSessionAgent",
+          "callee": "agent.kill",
+          "lineNumber": 215
+        },
+        {
+          "caller": "releaseSessionAgent",
+          "callee": "kept.delete",
+          "lineNumber": 216
+        },
+        {
+          "caller": "releaseSessionAgent",
+          "callee": "releaseShared",
+          "lineNumber": 216
+        },
+        {
+          "caller": "releaseSessionAgentForResume",
+          "callee": "agent.release",
+          "lineNumber": 221
+        },
+        {
+          "caller": "releaseSessionAgentForResume",
+          "callee": "releaseSessionAgent",
+          "lineNumber": 222
+        },
+        {
+          "caller": "warmStatus",
+          "callee": "[...pools.values()].map",
+          "lineNumber": 227
+        },
+        {
+          "caller": "warmStatus",
+          "callee": "pools.values",
+          "lineNumber": 227
+        },
+        {
+          "caller": "stopWarm",
+          "callee": "pools.values",
+          "lineNumber": 236
+        },
+        {
+          "caller": "stopWarm",
+          "callee": "p.stop",
+          "lineNumber": 236
+        },
+        {
+          "caller": "stopWarm",
+          "callee": "pools.clear",
+          "lineNumber": 237
+        },
+        {
+          "caller": "stopWarm",
+          "callee": "kept.keys",
+          "lineNumber": 238
+        },
+        {
+          "caller": "stopWarm",
+          "callee": "a.kill",
+          "lineNumber": 238
+        },
+        {
+          "caller": "stopWarm",
+          "callee": "kept.clear",
+          "lineNumber": 239
+        },
+        {
+          "caller": "stopWarm",
+          "callee": "stopSharedServers",
+          "lineNumber": 240
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 13,
+        "functionCount": 17,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "server/gitContext.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 29,
+      "functions": [
+        {
+          "name": "tempDir",
+          "startLine": 9,
+          "endLine": 9,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "tempDir",
+          "callee": "mkdtempSync",
+          "lineNumber": 9
+        },
+        {
+          "caller": "tempDir",
+          "callee": "join",
+          "lineNumber": 9
+        },
+        {
+          "caller": "tempDir",
+          "callee": "tmpdir",
+          "lineNumber": 9
+        },
+        {
+          "caller": "tempDir",
+          "callee": "dirs.push",
+          "lineNumber": 9
+        },
+        {
+          "caller": "git",
+          "callee": "execFileSync",
+          "lineNumber": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/gitContext.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 32,
+      "functions": [
+        {
+          "name": "git",
+          "startLine": 10,
+          "endLine": 18,
+          "params": [
+            "dir",
+            "args"
+          ]
+        },
+        {
+          "name": "gitContext",
+          "startLine": 21,
+          "endLine": 35,
+          "params": [
+            "dir"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "gitContext",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "git",
+          "callee": "execFile",
+          "lineNumber": 12
+        },
+        {
+          "caller": "git",
+          "callee": "resolve",
+          "lineNumber": 13
+        },
+        {
+          "caller": "git",
+          "callee": "stdout.trimEnd().split",
+          "lineNumber": 14
+        },
+        {
+          "caller": "git",
+          "callee": "stdout.trimEnd",
+          "lineNumber": 14
+        },
+        {
+          "caller": "git",
+          "callee": "resolve",
+          "lineNumber": 15
+        },
+        {
+          "caller": "git",
+          "callee": "[...lines.slice(0, MAX_LINES), `… ${lines.length - MAX_LINES} more lines`].join",
+          "lineNumber": 15
+        },
+        {
+          "caller": "git",
+          "callee": "lines.slice",
+          "lineNumber": 15
+        },
+        {
+          "caller": "git",
+          "callee": "lines.join",
+          "lineNumber": 15
+        },
+        {
+          "caller": "gitContext",
+          "callee": "Promise.all",
+          "lineNumber": 23
+        },
+        {
+          "caller": "gitContext",
+          "callee": "git",
+          "lineNumber": 24
+        },
+        {
+          "caller": "gitContext",
+          "callee": "git",
+          "lineNumber": 25
+        },
+        {
+          "caller": "gitContext",
+          "callee": "git",
+          "lineNumber": 26
+        },
+        {
+          "caller": "gitContext",
+          "callee": "parts.join",
+          "lineNumber": 34
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/instructions.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 61,
+      "functions": [
+        {
+          "name": "save",
+          "startLine": 20,
+          "endLine": 20,
+          "params": [
+            "global",
+            "local"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "save",
+          "callee": "writeFileSync",
+          "lineNumber": 20
+        },
+        {
+          "caller": "save",
+          "callee": "JSON.stringify",
+          "lineNumber": 20
+        },
+        {
+          "caller": "save",
+          "callee": "realpathSync",
+          "lineNumber": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/instructions.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 19,
+      "functions": [
+        {
+          "name": "solverInstructions",
+          "startLine": 6,
+          "endLine": 17,
+          "params": [
+            "folder"
+          ]
+        },
+        {
+          "name": "appendInstructions",
+          "startLine": 19,
+          "endLine": 21,
+          "params": [
+            "system",
+            "sections"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "solverInstructions",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "appendInstructions",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "solverInstructions",
+          "callee": "projectDir",
+          "lineNumber": 6
+        },
+        {
+          "caller": "solverInstructions",
+          "callee": "instructionSnapshot",
+          "lineNumber": 7
+        },
+        {
+          "caller": "solverInstructions",
+          "callee": "readInstructions",
+          "lineNumber": 7
+        },
+        {
+          "caller": "solverInstructions",
+          "callee": "desktopSettingsPath",
+          "lineNumber": 7
+        },
+        {
+          "caller": "solverInstructions",
+          "callee": "[\n    { label: \"All projects\", text: saved.global.trim() },\n    { label: \"This project\", text: saved.project.trim() },\n  ].filter",
+          "lineNumber": 8
+        },
+        {
+          "caller": "solverInstructions",
+          "callee": "saved.global.trim",
+          "lineNumber": 9
+        },
+        {
+          "caller": "solverInstructions",
+          "callee": "saved.project.trim",
+          "lineNumber": 10
+        },
+        {
+          "caller": "appendInstructions",
+          "callee": "solverInstructions",
+          "lineNumber": 19
+        },
+        {
+          "caller": "appendInstructions",
+          "callee": "[system, ...sections.map(s => `## ${s.label}\\n\\n${s.text}`)].join",
+          "lineNumber": 20
+        },
+        {
+          "caller": "appendInstructions",
+          "callee": "sections.map",
+          "lineNumber": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/llmProviders.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 195,
+      "nonEmptyLines": 178,
+      "functions": [
+        {
+          "name": "providerStatus",
+          "startLine": 35,
+          "endLine": 45,
+          "params": []
+        },
+        {
+          "name": "apiModels",
+          "startLine": 51,
+          "endLine": 56,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "run",
+          "startLine": 59,
+          "endLine": 60,
+          "params": [
+            "bin",
+            "args"
+          ]
+        },
+        {
+          "name": "grokModels",
+          "startLine": 67,
+          "endLine": 95,
+          "params": [
+            "bin"
+          ]
+        },
+        {
+          "name": "parseOpencodeVerbose",
+          "startLine": 98,
+          "endLine": 108,
+          "params": [
+            "out"
+          ]
+        },
+        {
+          "name": "ompFast",
+          "startLine": 111,
+          "endLine": 112,
+          "params": [
+            "provider",
+            "id"
+          ]
+        },
+        {
+          "name": "listModels",
+          "startLine": 114,
+          "endLine": 147,
+          "params": [
+            "id",
+            "bin"
+          ]
+        },
+        {
+          "name": "freshModels",
+          "startLine": 153,
+          "endLine": 164,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "message",
+          "startLine": 166,
+          "endLine": 166,
+          "params": [
+            "e"
+          ]
+        },
+        {
+          "name": "providerModels",
+          "startLine": 169,
+          "endLine": 177,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "scanHarnesses",
+          "startLine": 183,
+          "endLine": 193,
+          "params": [
+            "status",
+            "models"
+          ]
+        },
+        {
+          "name": "isProvider",
+          "startLine": 195,
+          "endLine": 195,
+          "params": [
+            "v"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "providerStatus",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "apiModels",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "parseOpencodeVerbose",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "providerModels",
+          "line": 169,
+          "isDefault": false
+        },
+        {
+          "name": "scanHarnesses",
+          "line": 183,
+          "isDefault": false
+        },
+        {
+          "name": "isProvider",
+          "line": 195,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "providerStatus",
+          "callee": "HARNESSES.map",
+          "lineNumber": 36
+        },
+        {
+          "caller": "providerStatus",
+          "callee": "harnessBin",
+          "lineNumber": 37
+        },
+        {
+          "caller": "providerStatus",
+          "callee": "API_PROVIDERS.map",
+          "lineNumber": 40
+        },
+        {
+          "caller": "providerStatus",
+          "callee": "process.env[API_KEY_ENV[id]]?.trim",
+          "lineNumber": 41
+        },
+        {
+          "caller": "apiModels",
+          "callee": "loadPriceCatalog",
+          "lineNumber": 52
+        },
+        {
+          "caller": "apiModels",
+          "callee": "catalogModels",
+          "lineNumber": 53
+        },
+        {
+          "caller": "apiModels",
+          "callee": "models.map",
+          "lineNumber": 55
+        },
+        {
+          "caller": "apiModels",
+          "callee": "m.levels.includes",
+          "lineNumber": 55
+        },
+        {
+          "caller": "run",
+          "callee": "execFile",
+          "lineNumber": 60
+        },
+        {
+          "caller": "run",
+          "callee": "reject",
+          "lineNumber": 60
+        },
+        {
+          "caller": "run",
+          "callee": "resolve",
+          "lineNumber": 60
+        },
+        {
+          "caller": "run",
+          "callee": "out.trim",
+          "lineNumber": 60
+        },
+        {
+          "caller": "grokModels",
+          "callee": "spawn",
+          "lineNumber": 69
+        },
+        {
+          "caller": "grokModels",
+          "callee": "setTimeout",
+          "lineNumber": 70
+        },
+        {
+          "caller": "grokModels",
+          "callee": "p.kill",
+          "lineNumber": 70
+        },
+        {
+          "caller": "grokModels",
+          "callee": "reject",
+          "lineNumber": 70
+        },
+        {
+          "caller": "grokModels",
+          "callee": "p.stdout.setEncoding",
+          "lineNumber": 72
+        },
+        {
+          "caller": "grokModels",
+          "callee": "p.stdout.on",
+          "lineNumber": 73
+        },
+        {
+          "caller": "grokModels",
+          "callee": "buf.indexOf",
+          "lineNumber": 76
+        },
+        {
+          "caller": "grokModels",
+          "callee": "buf.slice",
+          "lineNumber": 77
+        },
+        {
+          "caller": "grokModels",
+          "callee": "buf.slice",
+          "lineNumber": 78
+        },
+        {
+          "caller": "grokModels",
+          "callee": "JSON.parse",
+          "lineNumber": 80
+        },
+        {
+          "caller": "grokModels",
+          "callee": "clearTimeout",
+          "lineNumber": 82
+        },
+        {
+          "caller": "grokModels",
+          "callee": "p.kill",
+          "lineNumber": 83
+        },
+        {
+          "caller": "grokModels",
+          "callee": "resolve",
+          "lineNumber": 84
+        },
+        {
+          "caller": "grokModels",
+          "callee": "(m.params?.availableModels ?? []).map",
+          "lineNumber": 84
+        },
+        {
+          "caller": "grokModels",
+          "callee": "(x._meta?.reasoningEfforts ?? []).map((e) => e.id).reverse",
+          "lineNumber": 85
+        },
+        {
+          "caller": "grokModels",
+          "callee": "(x._meta?.reasoningEfforts ?? []).map",
+          "lineNumber": 85
+        },
+        {
+          "caller": "grokModels",
+          "callee": "p.on",
+          "lineNumber": 90
+        },
+        {
+          "caller": "grokModels",
+          "callee": "clearTimeout",
+          "lineNumber": 90
+        },
+        {
+          "caller": "grokModels",
+          "callee": "reject",
+          "lineNumber": 90
+        },
+        {
+          "caller": "send",
+          "callee": "p.stdin.write",
+          "lineNumber": 91
+        },
+        {
+          "caller": "send",
+          "callee": "JSON.stringify",
+          "lineNumber": 91
+        },
+        {
+          "caller": "grokModels",
+          "callee": "send",
+          "lineNumber": 92
+        },
+        {
+          "caller": "grokModels",
+          "callee": "send",
+          "lineNumber": 93
+        },
+        {
+          "caller": "parseOpencodeVerbose",
+          "callee": "out.matchAll",
+          "lineNumber": 101
+        },
+        {
+          "caller": "parseOpencodeVerbose",
+          "callee": "JSON.parse",
+          "lineNumber": 103
+        },
+        {
+          "caller": "parseOpencodeVerbose",
+          "callee": "Object.keys",
+          "lineNumber": 104
+        },
+        {
+          "caller": "parseOpencodeVerbose",
+          "callee": "models.push",
+          "lineNumber": 105
+        },
+        {
+          "caller": "parseOpencodeVerbose",
+          "callee": "levels.filter",
+          "lineNumber": 105
+        },
+        {
+          "caller": "parseOpencodeVerbose",
+          "callee": "levels.includes",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ompFast",
+          "callee": "/opus/.test",
+          "lineNumber": 112
+        },
+        {
+          "caller": "listModels",
+          "callee": "CLAUDE_MODELS.map",
+          "lineNumber": 117
+        },
+        {
+          "caller": "listModels",
+          "callee": "/opus-5-5/.test",
+          "lineNumber": 117
+        },
+        {
+          "caller": "listModels",
+          "callee": "join",
+          "lineNumber": 120
+        },
+        {
+          "caller": "listModels",
+          "callee": "homedir",
+          "lineNumber": 120
+        },
+        {
+          "caller": "listModels",
+          "callee": "JSON.parse",
+          "lineNumber": 121
+        },
+        {
+          "caller": "listModels",
+          "callee": "readFileSync",
+          "lineNumber": 121
+        },
+        {
+          "caller": "listModels",
+          "callee": "join",
+          "lineNumber": 121
+        },
+        {
+          "caller": "listModels",
+          "callee": "(cache.models ?? []).filter((m) => m.slug && m.visibility !== \"hide\").map",
+          "lineNumber": 124
+        },
+        {
+          "caller": "listModels",
+          "callee": "(cache.models ?? []).filter",
+          "lineNumber": 124
+        },
+        {
+          "caller": "listModels",
+          "callee": "(m.supported_reasoning_levels ?? []).map",
+          "lineNumber": 125
+        },
+        {
+          "caller": "listModels",
+          "callee": "(m.service_tiers ?? []).some",
+          "lineNumber": 127
+        },
+        {
+          "caller": "listModels",
+          "callee": "grokModels",
+          "lineNumber": 131
+        },
+        {
+          "caller": "listModels",
+          "callee": "[...(await run(bin, [\"models\"])).matchAll(/^\\s*[*-]\\s+(\\S+)/gm)].map",
+          "lineNumber": 132
+        },
+        {
+          "caller": "listModels",
+          "callee": "(await run(bin, [\"models\"])).matchAll",
+          "lineNumber": 132
+        },
+        {
+          "caller": "listModels",
+          "callee": "run",
+          "lineNumber": 132
+        },
+        {
+          "caller": "listModels",
+          "callee": "parseOpencodeVerbose",
+          "lineNumber": 135
+        },
+        {
+          "caller": "listModels",
+          "callee": "run",
+          "lineNumber": 135
+        },
+        {
+          "caller": "listModels",
+          "callee": "(await run(bin, [\"--list-models\"])).split(\"\\n\").map((l) => l.trim().split(/\\s+/))\n        .filter((c) => c.length >= 5 && c[0] !== \"provider\" && /^[\\w.-]+$/.test(c[0]!))\n        .map",
+          "lineNumber": 138
+        },
+        {
+          "caller": "listModels",
+          "callee": "(await run(bin, [\"--list-models\"])).split(\"\\n\").map((l) => l.trim().split(/\\s+/))\n        .filter",
+          "lineNumber": 138
+        },
+        {
+          "caller": "listModels",
+          "callee": "(await run(bin, [\"--list-models\"])).split(\"\\n\").map",
+          "lineNumber": 138
+        },
+        {
+          "caller": "listModels",
+          "callee": "(await run(bin, [\"--list-models\"])).split",
+          "lineNumber": 138
+        },
+        {
+          "caller": "listModels",
+          "callee": "run",
+          "lineNumber": 138
+        },
+        {
+          "caller": "listModels",
+          "callee": "l.trim().split",
+          "lineNumber": 138
+        },
+        {
+          "caller": "listModels",
+          "callee": "l.trim",
+          "lineNumber": 138
+        },
+        {
+          "caller": "listModels",
+          "callee": "/^[\\w.-]+$/.test",
+          "lineNumber": 139
+        },
+        {
+          "caller": "listModels",
+          "callee": "JSON.parse",
+          "lineNumber": 143
+        },
+        {
+          "caller": "listModels",
+          "callee": "run",
+          "lineNumber": 143
+        },
+        {
+          "caller": "listModels",
+          "callee": "(Array.isArray(out) ? out : out.models).map",
+          "lineNumber": 144
+        },
+        {
+          "caller": "listModels",
+          "callee": "Array.isArray",
+          "lineNumber": 144
+        },
+        {
+          "caller": "listModels",
+          "callee": "ompFast",
+          "lineNumber": 144
+        },
+        {
+          "caller": "freshModels",
+          "callee": "isApiProvider",
+          "lineNumber": 154
+        },
+        {
+          "caller": "freshModels",
+          "callee": "apiModels",
+          "lineNumber": 155
+        },
+        {
+          "caller": "freshModels",
+          "callee": "cache.set",
+          "lineNumber": 156
+        },
+        {
+          "caller": "freshModels",
+          "callee": "Date.now",
+          "lineNumber": 156
+        },
+        {
+          "caller": "freshModels",
+          "callee": "harnessBin",
+          "lineNumber": 159
+        },
+        {
+          "caller": "freshModels",
+          "callee": "listModels",
+          "lineNumber": 161
+        },
+        {
+          "caller": "freshModels",
+          "callee": "cache.set",
+          "lineNumber": 162
+        },
+        {
+          "caller": "freshModels",
+          "callee": "Date.now",
+          "lineNumber": 162
+        },
+        {
+          "caller": "message",
+          "callee": "String",
+          "lineNumber": 166
+        },
+        {
+          "caller": "providerModels",
+          "callee": "cache.get",
+          "lineNumber": 170
+        },
+        {
+          "caller": "providerModels",
+          "callee": "Date.now",
+          "lineNumber": 171
+        },
+        {
+          "caller": "providerModels",
+          "callee": "isApiProvider",
+          "lineNumber": 172
+        },
+        {
+          "caller": "providerModels",
+          "callee": "harnessBin",
+          "lineNumber": 172
+        },
+        {
+          "caller": "providerModels",
+          "callee": "freshModels",
+          "lineNumber": 173
+        },
+        {
+          "caller": "providerModels",
+          "callee": "console.info",
+          "lineNumber": 174
+        },
+        {
+          "caller": "providerModels",
+          "callee": "message",
+          "lineNumber": 174
+        },
+        {
+          "caller": "scanHarnesses",
+          "callee": "Promise.all",
+          "lineNumber": 186
+        },
+        {
+          "caller": "scanHarnesses",
+          "callee": "status().map",
+          "lineNumber": 186
+        },
+        {
+          "caller": "scanHarnesses",
+          "callee": "status",
+          "lineNumber": 186
+        },
+        {
+          "caller": "scanHarnesses",
+          "callee": "models",
+          "lineNumber": 188
+        },
+        {
+          "caller": "scanHarnesses",
+          "callee": "console.info",
+          "lineNumber": 189
+        },
+        {
+          "caller": "scanHarnesses",
+          "callee": "message",
+          "lineNumber": 189
+        },
+        {
+          "caller": "scanHarnesses",
+          "callee": "message",
+          "lineNumber": 190
+        },
+        {
+          "caller": "isProvider",
+          "callee": "isLlmProvider",
+          "lineNumber": 195
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 6,
+        "functionCount": 12,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/llmSelection.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 33,
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/llmSelection.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 151,
+      "nonEmptyLines": 134,
+      "functions": [
+        {
+          "name": "file",
+          "startLine": 21,
+          "endLine": 21,
+          "params": []
+        },
+        {
+          "name": "warmEnabled",
+          "startLine": 24,
+          "endLine": 25,
+          "params": []
+        },
+        {
+          "name": "migrateSelection",
+          "startLine": 34,
+          "endLine": 43,
+          "params": [
+            "saved"
+          ]
+        },
+        {
+          "name": "save",
+          "startLine": 45,
+          "endLine": 52,
+          "params": []
+        },
+        {
+          "name": "currentSelection",
+          "startLine": 55,
+          "endLine": 72,
+          "params": []
+        },
+        {
+          "name": "setSelection",
+          "startLine": 75,
+          "endLine": 81,
+          "params": [
+            "sel"
+          ]
+        },
+        {
+          "name": "selectionNotice",
+          "startLine": 84,
+          "endLine": 87,
+          "params": []
+        },
+        {
+          "name": "dismissSelectionNotice",
+          "startLine": 90,
+          "endLine": 95,
+          "params": []
+        },
+        {
+          "name": "resetSelectionCache",
+          "startLine": 98,
+          "endLine": 98,
+          "params": []
+        },
+        {
+          "name": "firstRunChoice",
+          "startLine": 104,
+          "endLine": 116,
+          "params": [
+            "scan"
+          ]
+        },
+        {
+          "name": "setUpFirstRun",
+          "startLine": 125,
+          "endLine": 139,
+          "params": []
+        },
+        {
+          "name": "settledSelection",
+          "startLine": 142,
+          "endLine": 145,
+          "params": []
+        },
+        {
+          "name": "warmSaved",
+          "startLine": 148,
+          "endLine": 151,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "warmEnabled",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "migrateSelection",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "currentSelection",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "setSelection",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "selectionNotice",
+          "line": 84,
+          "isDefault": false
+        },
+        {
+          "name": "dismissSelectionNotice",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "resetSelectionCache",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "firstRunChoice",
+          "line": 104,
+          "isDefault": false
+        },
+        {
+          "name": "settledSelection",
+          "line": 142,
+          "isDefault": false
+        },
+        {
+          "name": "warmSaved",
+          "line": 148,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "file",
+          "callee": "join",
+          "lineNumber": 21
+        },
+        {
+          "caller": "file",
+          "callee": "homedir",
+          "lineNumber": 21
+        },
+        {
+          "caller": "migrateSelection",
+          "callee": "migrateChoice",
+          "lineNumber": 35
+        },
+        {
+          "caller": "migrateSelection",
+          "callee": "isHarness",
+          "lineNumber": 38
+        },
+        {
+          "caller": "migrateSelection",
+          "callee": "HARNESS_TOGGLES[h].filter((t) => !wasOn(t) && toggleOn(h, smart.toggles, t.id, \"smart\")).map",
+          "lineNumber": 41
+        },
+        {
+          "caller": "migrateSelection",
+          "callee": "HARNESS_TOGGLES[h].filter",
+          "lineNumber": 41
+        },
+        {
+          "caller": "migrateSelection",
+          "callee": "wasOn",
+          "lineNumber": 41
+        },
+        {
+          "caller": "migrateSelection",
+          "callee": "toggleOn",
+          "lineNumber": 41
+        },
+        {
+          "caller": "save",
+          "callee": "mkdirSync",
+          "lineNumber": 47
+        },
+        {
+          "caller": "save",
+          "callee": "dirname",
+          "lineNumber": 47
+        },
+        {
+          "caller": "save",
+          "callee": "file",
+          "lineNumber": 47
+        },
+        {
+          "caller": "save",
+          "callee": "writeFileSync",
+          "lineNumber": 48
+        },
+        {
+          "caller": "save",
+          "callee": "file",
+          "lineNumber": 48
+        },
+        {
+          "caller": "save",
+          "callee": "JSON.stringify",
+          "lineNumber": 48
+        },
+        {
+          "caller": "save",
+          "callee": "console.error",
+          "lineNumber": 50
+        },
+        {
+          "caller": "save",
+          "callee": "String",
+          "lineNumber": 50
+        },
+        {
+          "caller": "currentSelection",
+          "callee": "JSON.parse",
+          "lineNumber": 58
+        },
+        {
+          "caller": "currentSelection",
+          "callee": "readFileSync",
+          "lineNumber": 58
+        },
+        {
+          "caller": "currentSelection",
+          "callee": "file",
+          "lineNumber": 58
+        },
+        {
+          "caller": "currentSelection",
+          "callee": "llmOf",
+          "lineNumber": 60
+        },
+        {
+          "caller": "currentSelection",
+          "callee": "migrateSelection",
+          "lineNumber": 62
+        },
+        {
+          "caller": "currentSelection",
+          "callee": "console.log",
+          "lineNumber": 65
+        },
+        {
+          "caller": "currentSelection",
+          "callee": "notice.turnedOn.join",
+          "lineNumber": 65
+        },
+        {
+          "caller": "currentSelection",
+          "callee": "save",
+          "lineNumber": 66
+        },
+        {
+          "caller": "setSelection",
+          "callee": "currentSelection",
+          "lineNumber": 76
+        },
+        {
+          "caller": "setSelection",
+          "callee": "llmOf",
+          "lineNumber": 77
+        },
+        {
+          "caller": "setSelection",
+          "callee": "save",
+          "lineNumber": 78
+        },
+        {
+          "caller": "setSelection",
+          "callee": "warmEnabled",
+          "lineNumber": 79
+        },
+        {
+          "caller": "setSelection",
+          "callee": "configureWarm",
+          "lineNumber": 79
+        },
+        {
+          "caller": "selectionNotice",
+          "callee": "currentSelection",
+          "lineNumber": 85
+        },
+        {
+          "caller": "dismissSelectionNotice",
+          "callee": "currentSelection",
+          "lineNumber": 91
+        },
+        {
+          "caller": "dismissSelectionNotice",
+          "callee": "save",
+          "lineNumber": 94
+        },
+        {
+          "caller": "firstRunChoice",
+          "callee": "scan.filter",
+          "lineNumber": 105
+        },
+        {
+          "caller": "firstRunChoice",
+          "callee": "isHarness",
+          "lineNumber": 105
+        },
+        {
+          "caller": "firstRunChoice",
+          "callee": "usable.some",
+          "lineNumber": 106
+        },
+        {
+          "caller": "pick",
+          "callee": "h.models.some",
+          "lineNumber": 111
+        },
+        {
+          "caller": "pick",
+          "callee": "defaultLevel",
+          "lineNumber": 112
+        },
+        {
+          "caller": "pick",
+          "callee": "h.models.find",
+          "lineNumber": 112
+        },
+        {
+          "caller": "firstRunChoice",
+          "callee": "pick",
+          "lineNumber": 115
+        },
+        {
+          "caller": "firstRunChoice",
+          "callee": "pick",
+          "lineNumber": 115
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "(async () => {\n    const { providerStatus, scanHarnesses } = await import(\"./llmProviders.ts\");\n    const scanning = scanHarnesses().catch(() => []);\n    // Claude Code installed: its defaults right away (the scan goes on, filling the model lists).\n    const scan = providerStatus().some((p) => p.id === \"claude-code\" && p.available)\n      ? [{ id: \"claude-code\" as const, available: true, models: [] }]\n      : await scanning;\n    if (existsSync(file())) return;\n    const sel = firstRunChoice(scan);\n    console.log(`[llm] first run: ${sel.fast.provider} ${sel.fast.model || \"(default)\"} / ${sel.smart.provider} ${sel.smart.model || \"(default)\"}`);\n    setSelection(sel);\n  })",
+          "lineNumber": 126
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "import",
+          "lineNumber": 127
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "scanHarnesses().catch",
+          "lineNumber": 128
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "scanHarnesses",
+          "lineNumber": 128
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "providerStatus().some",
+          "lineNumber": 130
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "providerStatus",
+          "lineNumber": 130
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "existsSync",
+          "lineNumber": 133
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "file",
+          "lineNumber": 133
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "firstRunChoice",
+          "lineNumber": 134
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "console.log",
+          "lineNumber": 135
+        },
+        {
+          "caller": "setUpFirstRun",
+          "callee": "setSelection",
+          "lineNumber": 136
+        },
+        {
+          "caller": "settledSelection",
+          "callee": "currentSelection",
+          "lineNumber": 144
+        },
+        {
+          "caller": "warmSaved",
+          "callee": "existsSync",
+          "lineNumber": 149
+        },
+        {
+          "caller": "warmSaved",
+          "callee": "file",
+          "lineNumber": 149
+        },
+        {
+          "caller": "warmSaved",
+          "callee": "setUpFirstRun",
+          "lineNumber": 149
+        },
+        {
+          "caller": "warmSaved",
+          "callee": "warmEnabled",
+          "lineNumber": 150
+        },
+        {
+          "caller": "warmSaved",
+          "callee": "configureWarm",
+          "lineNumber": 150
+        },
+        {
+          "caller": "warmSaved",
+          "callee": "currentSelection",
+          "lineNumber": 150
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 10,
+        "functionCount": 13,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/llmSelectionMigration.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 51,
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/prices.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 110,
+      "nonEmptyLines": 98,
+      "functions": [
+        {
+          "name": "loadPriceCatalog",
+          "startLine": 27,
+          "endLine": 56,
+          "params": [
+            "log"
+          ]
+        },
+        {
+          "name": "catalogModelInfo",
+          "startLine": 62,
+          "endLine": 68,
+          "params": [
+            "id",
+            "options"
+          ]
+        },
+        {
+          "name": "catalogModels",
+          "startLine": 71,
+          "endLine": 74,
+          "params": [
+            "provider"
+          ]
+        },
+        {
+          "name": "priceOf",
+          "startLine": 83,
+          "endLine": 96,
+          "params": [
+            "provider",
+            "model"
+          ]
+        },
+        {
+          "name": "tokenCost",
+          "startLine": 99,
+          "endLine": 104,
+          "params": [
+            "price",
+            "t"
+          ]
+        },
+        {
+          "name": "setPriceCatalog",
+          "startLine": 107,
+          "endLine": 110,
+          "params": [
+            "entries",
+            "lists"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "loadPriceCatalog",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "catalogModelInfo",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "catalogModels",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "priceOf",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "tokenCost",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "setPriceCatalog",
+          "line": 107,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "(async () => {\n    try {\n      const res = await fetch(CATALOG_URL, { signal: AbortSignal.timeout(15_000) });\n      if (!res.ok) throw new Error(`HTTP ${res.status}`);\n      const data = (await res.json()) as Record<string, { models?: Record<string, {\n        cost?: { input?: number; output?: number; cache_read?: number; cache_write?: number };\n        reasoning?: boolean; reasoning_options?: ReasoningOption[] | null; modalities?: { output?: string[] };\n      }> }>;\n      const wanted = new Set([...Object.values(CATALOG_PROVIDER), ...Object.values(OPENCODE_PROVIDER)].filter(Boolean));\n      const map = new Map<string, TokenPrice>();\n      const lists = new Map<string, LlmModelInfo[]>();\n      for (const p of wanted) {\n        const list: LlmModelInfo[] = [];\n        for (const [id, m] of Object.entries(data[p]?.models ?? {})) {\n          if (!m.modalities?.output || m.modalities.output.includes(\"text\")) list.push(catalogModelInfo(id, m.reasoning ? m.reasoning_options ?? [] : []));\n          const c = m.cost;\n          if (typeof c?.input !== \"number\" || typeof c.output !== \"number\") continue;\n          map.set(`${p}/${id}`, { input: c.input, output: c.output, cacheRead: c.cache_read, cacheWrite: c.cache_write });\n        }\n        lists.set(p, list.sort((a, b) => a.id.localeCompare(b.id)));\n      }\n      catalog = map;\n      catalogLists = lists;\n      log(`[prices] models.dev catalog: ${map.size} model prices`);\n    } catch (e) {\n      log(`[prices] models.dev catalog unavailable (${e instanceof Error ? e.message : String(e)}); non-Claude prices unknown`);\n    }\n  })",
+          "lineNumber": 28
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "fetch",
+          "lineNumber": 30
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "AbortSignal.timeout",
+          "lineNumber": 30
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "res.json",
+          "lineNumber": 32
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "[...Object.values(CATALOG_PROVIDER), ...Object.values(OPENCODE_PROVIDER)].filter",
+          "lineNumber": 36
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "Object.values",
+          "lineNumber": 36
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "Object.values",
+          "lineNumber": 36
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "Object.entries",
+          "lineNumber": 41
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "m.modalities.output.includes",
+          "lineNumber": 42
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "list.push",
+          "lineNumber": 42
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "catalogModelInfo",
+          "lineNumber": 42
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "map.set",
+          "lineNumber": 45
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "lists.set",
+          "lineNumber": 47
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "list.sort",
+          "lineNumber": 47
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "a.id.localeCompare",
+          "lineNumber": 47
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "log",
+          "lineNumber": 51
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "log",
+          "lineNumber": 53
+        },
+        {
+          "caller": "loadPriceCatalog",
+          "callee": "String",
+          "lineNumber": 53
+        },
+        {
+          "caller": "catalogModelInfo",
+          "callee": "options.find",
+          "lineNumber": 63
+        },
+        {
+          "caller": "catalogModelInfo",
+          "callee": "options.some",
+          "lineNumber": 64
+        },
+        {
+          "caller": "catalogModelInfo",
+          "callee": "efforts.includes",
+          "lineNumber": 65
+        },
+        {
+          "caller": "catalogModelInfo",
+          "callee": "levels.includes",
+          "lineNumber": 66
+        },
+        {
+          "caller": "catalogModelInfo",
+          "callee": "levels.includes",
+          "lineNumber": 66
+        },
+        {
+          "caller": "catalogModels",
+          "callee": "catalogLists?.get",
+          "lineNumber": 73
+        },
+        {
+          "caller": "priceOf",
+          "callee": "model.indexOf",
+          "lineNumber": 88
+        },
+        {
+          "caller": "priceOf",
+          "callee": "model.slice",
+          "lineNumber": 89
+        },
+        {
+          "caller": "priceOf",
+          "callee": "model.slice",
+          "lineNumber": 90
+        },
+        {
+          "caller": "priceOf",
+          "callee": "id.replace(/^anthropic\\//, \"\").replace",
+          "lineNumber": 94
+        },
+        {
+          "caller": "priceOf",
+          "callee": "id.replace",
+          "lineNumber": 94
+        },
+        {
+          "caller": "priceOf",
+          "callee": "catalog.get",
+          "lineNumber": 95
+        },
+        {
+          "caller": "setPriceCatalog",
+          "callee": "Object.entries",
+          "lineNumber": 108
+        },
+        {
+          "caller": "setPriceCatalog",
+          "callee": "Object.entries",
+          "lineNumber": 109
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/project.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 89,
+      "nonEmptyLines": 79,
+      "callGraph": [
+        {
+          "caller": "read",
+          "callee": "readFileSync",
+          "lineNumber": 51
+        },
+        {
+          "caller": "read",
+          "callee": "join",
+          "lineNumber": 51
+        },
+        {
+          "caller": "page",
+          "callee": "read",
+          "lineNumber": 52
+        },
+        {
+          "caller": "page",
+          "callee": "html.split",
+          "lineNumber": 52
+        },
+        {
+          "caller": "lineOf",
+          "callee": "lines.findIndex",
+          "lineNumber": 84
+        },
+        {
+          "caller": "lineOf",
+          "callee": "l.includes",
+          "lineNumber": 84
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/project.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 51,
+      "functions": [
+        {
+          "name": "setProjectDir",
+          "startLine": 10,
+          "endLine": 15,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "projectDir",
+          "startLine": 17,
+          "endLine": 17,
+          "params": []
+        },
+        {
+          "name": "projectFile",
+          "startLine": 26,
+          "endLine": 41,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "watchProject",
+          "startLine": 44,
+          "endLine": 58,
+          "params": [
+            "onChange"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "setProjectDir",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "projectDir",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "DEMO_FILES",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "CODEBASE_FILES",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "projectFile",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "watchProject",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "setProjectDir",
+          "callee": "resolve",
+          "lineNumber": 12
+        },
+        {
+          "caller": "setProjectDir",
+          "callee": "statSync(abs, { throwIfNoEntry: false })?.isDirectory",
+          "lineNumber": 13
+        },
+        {
+          "caller": "setProjectDir",
+          "callee": "statSync",
+          "lineNumber": 13
+        },
+        {
+          "caller": "projectFile",
+          "callee": "(DEMO_FILES as readonly string[]).includes",
+          "lineNumber": 28
+        },
+        {
+          "caller": "projectFile",
+          "callee": "readFile",
+          "lineNumber": 30
+        },
+        {
+          "caller": "projectFile",
+          "callee": "join",
+          "lineNumber": 30
+        },
+        {
+          "caller": "projectFile",
+          "callee": "name.endsWith",
+          "lineNumber": 31
+        },
+        {
+          "caller": "projectFile",
+          "callee": "import",
+          "lineNumber": 34
+        },
+        {
+          "caller": "projectFile",
+          "callee": "stripTypeScriptTypes",
+          "lineNumber": 35
+        },
+        {
+          "caller": "projectFile",
+          "callee": "import",
+          "lineNumber": 36
+        },
+        {
+          "caller": "projectFile",
+          "callee": "transformWithEsbuild",
+          "lineNumber": 37
+        },
+        {
+          "caller": "projectFile",
+          "callee": "name.endsWith",
+          "lineNumber": 40
+        },
+        {
+          "caller": "watchProject",
+          "callee": "watch",
+          "lineNumber": 48
+        },
+        {
+          "caller": "watchProject",
+          "callee": "(DEMO_FILES as readonly string[]).includes",
+          "lineNumber": 49
+        },
+        {
+          "caller": "watchProject",
+          "callee": "clearTimeout",
+          "lineNumber": 50
+        },
+        {
+          "caller": "watchProject",
+          "callee": "timers.get",
+          "lineNumber": 50
+        },
+        {
+          "caller": "watchProject",
+          "callee": "timers.set",
+          "lineNumber": 51
+        },
+        {
+          "caller": "watchProject",
+          "callee": "setTimeout",
+          "lineNumber": 51
+        },
+        {
+          "caller": "watchProject",
+          "callee": "timers.delete",
+          "lineNumber": 51
+        },
+        {
+          "caller": "watchProject",
+          "callee": "onChange",
+          "lineNumber": 51
+        },
+        {
+          "caller": "watchProject",
+          "callee": "watcher.on",
+          "lineNumber": 53
+        },
+        {
+          "caller": "watchProject",
+          "callee": "watcher.close",
+          "lineNumber": 55
+        },
+        {
+          "caller": "watchProject",
+          "callee": "timers.values",
+          "lineNumber": 56
+        },
+        {
+          "caller": "watchProject",
+          "callee": "clearTimeout",
+          "lineNumber": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "filePath": "server/threads/runner.ts",
+    "tourOrder": 6
+  },
+  {
+    "filePath": "server/threads/floor.ts",
+    "tourOrder": 6
+  },
+  {
+    "filePath": "server/changes/ledger.ts",
+    "tourOrder": 7
+  },
+  {
+    "filePath": "server/changes/http.ts",
+    "tourOrder": 7
+  },
+  {
+    "filePath": "web/changes/main.ts",
+    "tourOrder": 7
+  },
+  {
+    "filePath": "package.json",
+    "tourOrder": 8
+  },
+  {
+    "filePath": "scripts/smoke-e2e.ts",
+    "tourOrder": 8
+  }
+]

@@ -1,0 +1,1010 @@
+{
+  "nodes": [
+    {
+      "id": "document:docs/API-NOTES.md",
+      "type": "document",
+      "name": "API-NOTES.md",
+      "filePath": "docs/API-NOTES.md",
+      "summary": "Records vendor API contracts, model and voice options, pricing notes and dated verification results for the speech and model adapters.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/ARCHITECTURE.md",
+      "type": "document",
+      "name": "ARCHITECTURE.md",
+      "filePath": "docs/ARCHITECTURE.md",
+      "summary": "Describes Vizzo's process boundaries, voice protocol and adapters, pointing and timing rules, harness sessions, diagnostics and annotations.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/BENCH-claude-backends.md",
+      "type": "document",
+      "name": "BENCH-claude-backends.md",
+      "filePath": "docs/BENCH-claude-backends.md",
+      "summary": "Records latency measurements for Claude API calls and command-line harnesses across routing, progress and end-to-end work.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/BENCH-tts.md",
+      "type": "document",
+      "name": "BENCH-tts.md",
+      "filePath": "docs/BENCH-tts.md",
+      "summary": "Records standalone and end-to-end speech synthesis latency for ElevenLabs and on-device macOS voices.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "type": "document",
+      "name": "PLAN-agent-capabilities-and-debugging.md",
+      "filePath": "docs/PLAN-agent-capabilities-and-debugging.md",
+      "summary": "Documents decisions and implementation work for native agent instructions, session continuity, request context and full-path debugging.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/PLAN-drawing.md",
+      "type": "document",
+      "name": "PLAN-drawing.md",
+      "filePath": "docs/PLAN-drawing.md",
+      "summary": "Describes the drawing feedback feature, shared attachment contract, voice linkage and validation strategy.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/PLAN-source-control.md",
+      "type": "document",
+      "name": "PLAN-source-control.md",
+      "filePath": "docs/PLAN-source-control.md",
+      "summary": "Documents source-control design for thread-owned edits, change review, exact attribution, commit publication and thread deletion.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/PLAN-threads.md",
+      "type": "document",
+      "name": "PLAN-threads.md",
+      "filePath": "docs/PLAN-threads.md",
+      "summary": "Describes how element-anchored threads persist feedback and work across the server and inspected page.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/PRD.md",
+      "type": "document",
+      "name": "PRD.md",
+      "filePath": "docs/PRD.md",
+      "summary": "Defines Vizzo's product goals, voice and pointing flow, interaction requirements and success criteria.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "docs/README.md",
+      "summary": "Introduces Vizzo, development commands, desktop controls, drawing feedback and the documentation index.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/TASKS.md",
+      "type": "document",
+      "name": "TASKS.md",
+      "filePath": "docs/TASKS.md",
+      "summary": "Preserves the original implementation milestones, dependency graph and verification plan for the voice and pointing product.",
+      "tags": [
+        "documentation",
+        "docs",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:scripts/probe-eleven-tts.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:scripts/probe-scribe.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:server/adapters/claude.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:server/adapters/fishTts.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:server/adapters/llmApi.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:server/adapters/localStt.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:shared/config.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:tools/localstt/server.py",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:tools/localtts/server.py",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/API-NOTES.md",
+      "target": "file:tools/macstt/main.swift",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "document:docs/API-NOTES.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "document:docs/BENCH-tts.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "document:docs/PLAN-drawing.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "document:docs/PRD.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:scripts/smoke-drawing.cjs",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/adapters/drawing.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/adapters/macTts.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/adapters/types.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/centralSession.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/conversation.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/cost.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/index.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/llmProviders.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/llmSelection.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/orchestrators/deps.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/orchestrators/fakes.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/orchestrators/types.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/prices.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/session.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/threads/policy.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:server/traceStore.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/annotations.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/config.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/languages.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/marks.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/pointing.test.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/pointing.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:shared/protocol.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:tools/mactts/main.swift",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:web/cursor/dom.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/ARCHITECTURE.md",
+      "target": "file:web/cursor/pageContext.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/BENCH-claude-backends.md",
+      "target": "config:docs/report-data/bench-claude-backends.json",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/BENCH-tts.md",
+      "target": "config:docs/report-data/bench-tts.json",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "document:docs/API-NOTES.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:electron/instructions.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/adapters/claude.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/adapters/harnessThread.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/conversation.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/instructions.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/orchestrators/trace.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:server/threads/runner.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:shared/config.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:shared/instructions.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:shared/protocol.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:shared/threads.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/chat/promptView.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/chat/settings.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/settings.html",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/settings/instructions.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-agent-capabilities-and-debugging.md",
+      "target": "file:web/settings/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:electron/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:electron/page-preload.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:electron/preload.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:shared/annotations.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:web/cursor/drawingOverlay.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-drawing.md",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:electron/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:electron/server-entry.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:electron/shell/index.html",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/activity.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/adapters/claude.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/adapters/harnessThread.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/adapters/harnesses.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/changes/writers.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/instructions.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/orchestrators/jobs.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/orchestrators/pipeline.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/session.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/threads/runner.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:server/threads/store.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:shared/changes.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:shared/protocol.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:vite.config.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:web/changes.html",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:web/chat/main.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-source-control.md",
+      "target": "file:web/cursor/threadOverlay.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "document:docs/ARCHITECTURE.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:server/activity.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:server/adapters/harnessThread.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:server/adapters/types.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:server/threads/persist.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:shared/anchor.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:shared/protocol.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:shared/threads.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PLAN-threads.md",
+      "target": "file:web/cursor/pageBridge.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/PRD.md",
+      "target": "document:docs/API-NOTES.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/README.md",
+      "target": "document:docs/API-NOTES.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/README.md",
+      "target": "document:docs/ARCHITECTURE.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/README.md",
+      "target": "document:docs/BENCH-claude-backends.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/README.md",
+      "target": "document:docs/BENCH-tts.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/README.md",
+      "target": "document:docs/PLAN-drawing.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/README.md",
+      "target": "document:docs/PLAN-threads.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/README.md",
+      "target": "document:docs/PRD.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/README.md",
+      "target": "document:docs/TASKS.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "document:docs/API-NOTES.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "document:docs/ARCHITECTURE.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "document:docs/PRD.md",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:fixtures/smoke/hello.wav",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "config:package.json",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:server/adapters/claude.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:server/adapters/elevenTts.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:server/adapters/scribe.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:server/results.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:server/session.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:shared/config.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:shared/marks.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:shared/pointing.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:shared/protocol.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "document:docs/TASKS.md",
+      "target": "file:web/ws.ts",
+      "type": "documents",
+      "weight": 0.5,
+      "direction": "forward"
+    }
+  ]
+}

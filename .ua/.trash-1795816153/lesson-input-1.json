@@ -1,0 +1,34 @@
+[
+  {
+    "filePath": "docs/README.md",
+    "tourOrder": 1
+  },
+  {
+    "filePath": "electron/main.ts",
+    "tourOrder": 1
+  },
+  {
+    "filePath": "electron/server-entry.ts",
+    "tourOrder": 1
+  },
+  {
+    "filePath": "electron/page-preload.ts",
+    "tourOrder": 2
+  },
+  {
+    "filePath": "web/cursor/pageBridge.ts",
+    "tourOrder": 2
+  },
+  {
+    "filePath": "web/chat/main.ts",
+    "tourOrder": 2
+  },
+  {
+    "filePath": "web/audio/capture.ts",
+    "tourOrder": 3
+  },
+  {
+    "filePath": "web/ws.ts",
+    "tourOrder": 3
+  }
+]
